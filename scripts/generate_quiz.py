@@ -1,0 +1,121 @@
+import json
+import os
+import sys
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from pydantic import BaseModel, Field
+from google import genai
+from google.genai import types
+
+# --- Définition du schéma strict (Structured Outputs) ---
+
+class QuestionSimple(BaseModel):
+    categorie: str = Field(description="Catégorie courte (ex: Histoire, Sciences, Littérature, Géographie, Cinéma, Musique, Arts, Sport)")
+    question: str = Field(description="Énoncé précis et sans ambiguïté")
+    reponse: str = Field(description="Réponse exacte et concise")
+    explication: str = Field(description="Explication détaillée, contexte historique ou scientifique, anecdote mémorable (3-4 phrases)")
+
+class ThemeQuatreALaSuite(BaseModel):
+    titre: str = Field(description="Titre accrocheur du thème")
+    description: str = Field(description="Courte phrase d'introduction au thème")
+    questions: list[QuestionSimple] = Field(min_length=4, max_length=4, description="Exactement 4 questions progressives sur ce thème")
+
+class QuestionFaceAFace(BaseModel):
+    categorie: str = Field(description="Type de sujet (ex: Personnage historique, Œuvre d'art, Concept scientifique, Lieu célèbre)")
+    indices: list[str] = Field(
+        min_length=4,
+        max_length=4,
+        description="Exactement 4 indices classés du plus difficile (4 pts) au plus évident (1 pt). Le dernier indice se termine par 'Je suis...'"
+    )
+    reponse: str = Field(description="La réponse attendue")
+    explication: str = Field(description="Synthèse des points clés à retenir pour Questions pour un champion")
+
+class SessionQPUC(BaseModel):
+    date_generation: str = Field(description="Date au format YYYY-MM-DD")
+    titre_session: str = Field(description="Titre général de la session du jour")
+    neuf_points: list[QuestionSimple] = Field(min_length=9, max_length=9, description="9 questions de rapidité sur des domaines variés")
+    quatre_a_la_suite: list[ThemeQuatreALaSuite] = Field(min_length=2, max_length=2, description="2 thèmes distincts de 4 questions chacun")
+    face_a_face: list[QuestionFaceAFace] = Field(min_length=3, max_length=3, description="3 énigmes progressives à 4 indices")
+
+
+def load_history(history_path: str) -> list[str]:
+    if not os.path.exists(history_path):
+        return []
+    try:
+        with open(history_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+            return data.get("recent_answers", [])
+    except Exception:
+        return []
+
+
+def save_history(history_path: str, existing: list[str], new_answers: list[str]) -> None:
+    # Conserve uniquement les 150 dernières réponses pour éviter de surcharger le prompt
+    combined = (existing + new_answers)[-150:]
+    with open(history_path, "w", encoding="utf-8") as f:
+        json.dump({"recent_answers": combined}, f, ensure_ascii=False, indent=2)
+
+
+def main():
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        print("Erreur : La variable d'environnement GEMINI_API_KEY est manquante.", file=sys.stderr)
+        sys.exit(1)
+
+    os.makedirs("data", exist_ok=True)
+    questions_path = os.path.join("data", "questions.json")
+    history_path = os.path.join("data", "history.json")
+
+    today_paris = datetime.now(ZoneInfo("Europe/Paris")).strftime("%Y-%m-%d")
+    recent_answers = load_history(history_path)
+
+    client = genai.Client(api_key=api_key)
+
+    prompt = f"""
+    Tu es le rédacteur en chef des questions de l'émission télévisée 'Questions pour un champion'.
+    Génère une session d'entraînement complète et exigeante de culture générale pour la date du {today_paris}.
+
+    Règles de qualité impératives :
+    1. Variété : Couvre des domaines équilibrés (Histoire, Géographie, Sciences, Littérature, Arts, Cinéma, Musique, Mythologie, Philosophie).
+    2. Précision : Aucune ambiguïté dans les formulations. Les explications doivent être riches, pédagogiques et permettre de retenir des repères clés (dates, œuvres, mécanismes).
+    3. Face-à-face : L'indice 1 (4 pts) doit être pointu mais exact ; l'indice 2 (3 pts) précise le contexte ; l'indice 3 (2 pts) donne un élément célèbre ; l'indice 4 (1 pt) rend la réponse quasi évidente et se termine par 'Je suis...'.
+    4. Évite absolument d'utiliser les sujets ou réponses suivants déjà tombés récemment :
+       {", ".join(recent_answers) if recent_answers else "Aucun historique pour le moment."}
+    """
+
+    print(f"Génération de la session du {today_paris} via Gemini...")
+
+    response = client.models.generate_content(
+        model="gemini-2.5-flash",
+        contents=prompt,
+        config=types.GenerateContentConfig(
+            response_mime_type="application/json",
+            response_schema=SessionQPUC,
+            temperature=0.8,
+        ),
+    )
+
+    if not response.text:
+        print("Erreur : Réponse vide de l'API Gemini.", file=sys.stderr)
+        sys.exit(1)
+
+    # Validation finale et formatage propre
+    session_data = json.loads(response.text)
+    session_data["date_generation"] = today_paris
+
+    with open(questions_path, "w", encoding="utf-8") as f:
+        json.dump(session_data, f, ensure_ascii=False, indent=2)
+
+    # Mise à jour de l'historique anti-doublon
+    new_answers = (
+        [q["reponse"] for q in session_data["neuf_points"]]
+        + [q["reponse"] for t in session_data["quatre_a_la_suite"] for q in t["questions"]]
+        + [f["reponse"] for f in session_data["face_a_face"]]
+    )
+    save_history(history_path, recent_answers, new_answers)
+
+    print("Succès : data/questions.json généré et validé.")
+
+
+if __name__ == "__main__":
+    main()

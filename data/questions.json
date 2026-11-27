@@ -1,0 +1,157 @@
+{
+  "date_generation": "2026-11-27",
+  "titre_session": "Session d'ouverture — Culture Générale",
+  "neuf_points": [
+    {
+      "categorie": "Littérature",
+      "question": "Quel écrivain français, prix Nobel de littérature en 1957, est l'auteur de La Peste et de L'Étranger ?",
+      "reponse": "Albert Camus",
+      "explication": "Albert Camus reçoit le prix Nobel à 44 ans. L'Étranger (1942) incarne le cycle de l'absurde, tandis que La Peste (1947) ouvre celui de la révolte."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle mer intérieure, bordée par la Russie, l'Iran et le Kazakhstan, est la plus grande étendue d'eau fermée au monde ?",
+      "reponse": "La mer Caspienne",
+      "explication": "Avec 371 000 km², la mer Caspienne est techniquement le plus grand lac endoréique (sans débouché vers l'océan) du monde."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel élément chimique, de symbole W, possède le point de fusion le plus élevé de tous les métaux purs ?",
+      "reponse": "Le tungstène",
+      "explication": "Son symbole W vient de l'allemand Wolfram. Son point de fusion atteint 3 422 °C."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "En quelle année a eu lieu la chute du mur de Berlin ?",
+      "reponse": "1989",
+      "explication": "Érigé en août 1961 par la RDA, le mur tombe dans la nuit du 9 au 10 novembre 1989, ouvrant la voie à la réunification allemande le 3 octobre 1990."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur américain a signé Pulp Fiction, Kill Bill et Inglourious Basterds ?",
+      "reponse": "Quentin Tarantino",
+      "explication": "Célèbre pour sa narration non linéaire et ses dialogues référencés, il remporte la Palme d'or à Cannes en 1994 pour Pulp Fiction."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quel titan a été condamné par Zeus à porter la voûte céleste sur ses épaules ?",
+      "reponse": "Atlas",
+      "explication": "Puni après la Titanomachie, son nom a donné le terme désignant un recueil de cartes géographiques au XVIe siècle."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur allemand, devenu sourd, a composé l'Ode à la joie dans sa neuvième symphonie ?",
+      "reponse": "Ludwig van Beethoven",
+      "explication": "Achevée en 1824, sa Symphonie n° 9 intègre pour la première fois des voix humaines dans une symphonie sur un poème de Schiller."
+    },
+    {
+      "categorie": "Anatomie",
+      "question": "Quel est le nom du plus grand os du corps humain, situé dans la cuisse ?",
+      "reponse": "Le fémur",
+      "explication": "Il représente environ un quart de la taille d'un adulte et supporte des pressions mécaniques considérables."
+    },
+    {
+      "categorie": "Économie",
+      "question": "Quelle institution financière internationale, basée à Washington, veille à la stabilité du système monétaire international ?",
+      "reponse": "Le Fonds monétaire international (FMI)",
+      "explication": "Créé en juillet 1944 lors des accords de Bretton Woods en même temps que la Banque mondiale."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les grands explorateurs",
+      "description": "Quatre figures majeures des grandes découvertes géographiques.",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais a mené la première expédition à réaliser le tour du monde (1519-1522) ?",
+          "reponse": "Fernand de Magellan",
+          "explication": "Mort aux Philippines en 1521, c'est son lieutenant Juan Sebastián Elcano qui ramène la Victoria en Espagne."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur vénitien a dicté le récit de ses voyages en Asie dans Le Devisement du monde ?",
+          "reponse": "Marco Polo",
+          "explication": "Emprisonné à Gênes vers 1298, il dicte ses mémoires à Rustichello de Pise, révélant l'Empire mongol à l'Europe."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur norvégien a été le premier homme à atteindre le pôle Sud en décembre 1911 ?",
+          "reponse": "Roald Amundsen",
+          "explication": "Il atteint le pôle Sud le 14 décembre 1911, devançant de 34 jours l'expédition britannique de Robert Falcon Scott."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur britannique a cartographié la Nouvelle-Zélande et la côte est de l'Australie au XVIIIe siècle ?",
+          "reponse": "James Cook",
+          "explication": "Lors de ses trois voyages dans le Pacifique (1768-1779), il fut aussi le premier à franchir le cercle polaire antarctique."
+        }
+      ]
+    },
+    {
+      "titre": "L'art et les mouvements picturaux",
+      "description": "Des révolutions esthétiques du XIXe et XXe siècles aux maîtres anciens.",
+      "questions": [
+        {
+          "categorie": "Arts",
+          "question": "Quel mouvement artistique du XIXe siècle tire son nom d'un tableau de Claude Monet représentant le port du Havre ?",
+          "reponse": "L'impressionnisme",
+          "explication": "Le terme vient du tableau Impression, soleil levant (1872), d'abord utilisé par dérision par un critique d'art."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre espagnol, cofondateur du cubisme, a peint Guernica en 1937 ?",
+          "reponse": "Pablo Picasso",
+          "explication": "Cette toile monumentale dénonce le bombardement de la ville basque de Guernica par l'aviation allemande pendant la guerre d'Espagne."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel courant artistique du XXe siècle, porté par Dalí et Magritte, explore l'inconscient et le rêve ?",
+          "reponse": "Le surréalisme",
+          "explication": "Théorisé par André Breton en 1924 dans le Manifeste du surréalisme comme un automatisme psychique pur."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre néerlandais du XVIIe siècle est célèbre pour La Jeune Fille à la perle ?",
+          "reponse": "Johannes Vermeer",
+          "explication": "Maître de Delft, il n'a laissé qu'une quarantaine de toiles caractérisées par des scènes d'intérieur intimistes."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Personnage historique",
+      "indices": [
+        "Né en 1769 en Corse, je suis officier d'artillerie pendant la Révolution française.",
+        "Je prends le pouvoir par le coup d'État du 18 Brumaire et deviens Premier Consul en 1799.",
+        "Sacré empereur des Français à Notre-Dame en 1804, j'instaure le Code civil.",
+        "Vaincu à Waterloo en 1815, je finis ma vie en exil à Sainte-Hélène. Je suis..."
+      ],
+      "reponse": "Napoléon Bonaparte (Napoléon Ier)",
+      "explication": "Repères clés : 1769 (Ajaccio), 1799 (Consulat), 1804 (Sacre), 1805 (Austerlitz), 1815 (Waterloo et exil)."
+    },
+    {
+      "categorie": "Œuvre architecturale",
+      "indices": [
+        "Commandée par l'empereur moghol Shâh Jahân au XVIIe siècle, ma construction a duré une vingtaine d'années.",
+        "Située sur la rive droite de la rivière Yamuna, je suis revêtue de marbre blanc.",
+        "Érigée en mémoire de Mumtaz Mahal, je suis un mausolée symétrique flanqué de quatre minarets.",
+        "Située à Agra en Inde, je suis l'une des sept nouvelles merveilles du monde. Je suis..."
+      ],
+      "reponse": "Le Taj Mahal",
+      "explication": "Chef-d'œuvre de l'architecture moghole, il s'agit d'un monument funéraire et non d'un palais résidentiel."
+    },
+    {
+      "categorie": "Concept scientifique",
+      "indices": [
+        "Théorisé dès le XVIIIe siècle sous le nom d'astre occlus, mon existence découle de la relativité générale.",
+        "Ma frontière immatérielle est appelée l'horizon des événements.",
+        "La première image directe de mon ombre, au cœur de la galaxie M87, a été dévoilée en 2019.",
+        "Région de l'espace extrêmement dense issue souvent de l'effondrement d'une étoile massive. Je suis..."
+      ],
+      "reponse": "Un trou noir",
+      "explication": "L'horizon des événements est la limite de non-retour au-delà de laquelle même la lumière ne peut s'échapper."
+    }
+  ]
+}

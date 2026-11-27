@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QPUC Daily — Entraînement Culture Générale</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="badge">QPUC</span>
+      <div>
+        <h1>Entraînement Quotidien</h1>
+        <p id="session-meta">Chargement de la session...</p>
+      </div>
+    </div>
+    <div class="stats-bar">
+      <div class="stat-box">
+        <span class="stat-label">Temps</span>
+        <span id="timer" class="stat-value">00:00</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Score</span>
+        <span id="score-display" class="stat-value">0 / 29 pts</span>
+      </div>
+      <button id="reset-btn" class="btn-ghost" title="Réinitialiser la session du jour">Réinitialiser</button>
+    </div>
+  </header>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="manche1">1. Neuf points gagnants <span id="badge-m1" class="pill">0/9</span></button>
+    <button class="tab" data-tab="manche2">2. Quatre à la suite <span id="badge-m2" class="pill">0/8</span></button>
+    <button class="tab" data-tab="manche3">3. Face-à-face <span id="badge-m3" class="pill">0/12</span></button>
+    <button class="tab" data-tab="bilan">Bilan & Révisions</button>
+  </nav>
+
+  <main class="container">
+    <div id="error-banner" class="error-banner hidden"></div>
+
+    <!-- MANCHE 1 -->
+    <section id="manche1" class="tab-panel active">
+      <div class="panel-header">
+        <h2>Manche 1 : Le « Neuf points gagnants »</h2>
+        <p>9 questions directes (1 point par bonne réponse). Révèle la solution puis évalue ta réponse.</p>
+      </div>
+      <div id="m1-list" class="cards-stack"></div>
+    </section>
+
+    <!-- MANCHE 2 -->
+    <section id="manche2" class="tab-panel">
+      <div class="panel-header">
+        <h2>Manche 2 : Le « Quatre à la suite »</h2>
+        <p>2 thèmes de 4 questions (1 point par question). Enchaîne les réponses sans t'interrompre.</p>
+      </div>
+      <div id="m2-list" class="themes-container"></div>
+    </section>
+
+    <!-- MANCHE 3 -->
+    <section id="manche3" class="tab-panel">
+      <div class="panel-header">
+        <h2>Manche 3 : Le « Face-à-face »</h2>
+        <p>Affiche les indices un par un. Plus tu trouves tôt, plus tu gagnes de points (4, 3, 2 ou 1 pt).</p>
+      </div>
+      <div id="m3-list" class="cards-stack"></div>
+    </section>
+
+    <!-- BILAN -->
+    <section id="bilan" class="tab-panel">
+      <div class="panel-header">
+        <h2>Bilan de la session</h2>
+        <p>Synthèse de tes résultats et fiches de révision du jour.</p>
+      </div>
+      <div id="bilan-content" class="bilan-box"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
