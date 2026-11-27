@@ -1,120 +1,120 @@
 {
-  "date_generation": "2026-11-27",
-  "titre_session": "Session d'ouverture — Culture Générale",
+  "date_generation": "2026-11-28",
+  "titre_session": "Session d'entraînement complète - Culture générale exigeante",
   "neuf_points": [
     {
-      "categorie": "Littérature",
-      "question": "Quel écrivain français, prix Nobel de littérature en 1957, est l'auteur de La Peste et de L'Étranger ?",
-      "reponse": "Albert Camus",
-      "explication": "Albert Camus reçoit le prix Nobel à 44 ans. L'Étranger (1942) incarne le cycle de l'absurde, tandis que La Peste (1947) ouvre celui de la révolte."
-    },
-    {
-      "categorie": "Géographie",
-      "question": "Quelle mer intérieure, bordée par la Russie, l'Iran et le Kazakhstan, est la plus grande étendue d'eau fermée au monde ?",
-      "reponse": "La mer Caspienne",
-      "explication": "Avec 371 000 km², la mer Caspienne est techniquement le plus grand lac endoréique (sans débouché vers l'océan) du monde."
+      "categorie": "Histoire",
+      "question": "Quel empereur romain fit édifier au IIe siècle un mur fortifié long de 117 kilomètres afin de protéger la province de Bretagne des tribus de Calédonie ?",
+      "reponse": "Hadrien",
+      "explication": "Lancé en 122 après J.-C. sur ordre de l'empereur Hadrien, ce limes marquait la frontière septentrionale de l'Empire romain dans l'actuel nord de l'Angleterre. Contrairement à son prédécesseur Trajan, Hadrien privilégia la consolidation et la défense des frontières existantes plutôt que de nouvelles conquêtes. Le mur d'Hadrien a été inscrit au patrimoine mondial de l'UNESCO en 1987."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel élément chimique, de symbole W, possède le point de fusion le plus élevé de tous les métaux purs ?",
-      "reponse": "Le tungstène",
-      "explication": "Son symbole W vient de l'allemand Wolfram. Son point de fusion atteint 3 422 °C."
+      "question": "Quel physicien et chimiste britannique isola l'hydrogène en 1766 en le baptisant alors « air inflammable » ?",
+      "reponse": "Henry Cavendish",
+      "explication": "En faisant réagir des métaux avec des acides, Henry Cavendish mit en évidence un gaz extrêmement léger et inflammable en 1766. Il démontra également en 1781 que la combustion de ce gaz avec l'oxygène produisait uniquement de l'eau, prouvant ainsi que l'eau n'est pas un élément simple. C'est Antoine Lavoisier qui nomma ce gaz hydrogène, signifiant « générateur d'eau », en 1787."
     },
     {
-      "categorie": "Histoire",
-      "question": "En quelle année a eu lieu la chute du mur de Berlin ?",
-      "reponse": "1989",
-      "explication": "Érigé en août 1961 par la RDA, le mur tombe dans la nuit du 9 au 10 novembre 1989, ouvrant la voie à la réunification allemande le 3 octobre 1990."
+      "categorie": "Littérature",
+      "question": "Dans quel roman d'Émile Zola paru en 1885 suit-on la grande grève des mineurs de Montsou menée par Étienne Lantier ?",
+      "reponse": "Germinal",
+      "explication": "Treizième volume de la fresque des Rougon-Macquart, Germinal tire son titre du septième mois du calendrier républicain, symbole du printemps et d'un renouveau social espéré. Pour documenter son œuvre avec réalisme, Émile Zola se rendit dans le bassin minier d'Anzin lors de la grève de 1884 et descendit lui-même dans les fosses. Le roman demeure l'un des chefs-d'œuvre de la littérature naturaliste et sociale du XIXe siècle."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel détroit marin sépare l'île du Nord de l'île du Sud en Nouvelle-Zélande ?",
+      "reponse": "Le détroit de Cook",
+      "explication": "Large d'environ 22 kilomètres à son point le plus resserré, ce détroit relie la mer de Tasman à l'océan Pacifique Sud et borde la capitale néo-zélandaise, Wellington. Il doit son nom au navigateur britannique James Cook, qui le traversa en 1770 lors de son premier voyage d'exploration, démontrant ainsi que la Nouvelle-Zélande était composée de deux îles principales. En langue maorie, il est appelé Te Moana-o-Raukawa."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur américain a signé Pulp Fiction, Kill Bill et Inglourious Basterds ?",
-      "reponse": "Quentin Tarantino",
-      "explication": "Célèbre pour sa narration non linéaire et ses dialogues référencés, il remporte la Palme d'or à Cannes en 1994 pour Pulp Fiction."
-    },
-    {
-      "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quel titan a été condamné par Zeus à porter la voûte céleste sur ses épaules ?",
-      "reponse": "Atlas",
-      "explication": "Puni après la Titanomachie, son nom a donné le terme désignant un recueil de cartes géographiques au XVIe siècle."
+      "question": "Quel cinéaste japonais a remporté la Palme d'or au Festival de Cannes en 1980 pour son film « Kagemusha, l'Ombre du guerrier » ?",
+      "reponse": "Akira Kurosawa",
+      "explication": "En 1980, la Palme d'or fut attribuée ex æquo à Kagemusha d'Akira Kurosawa et à Que le spectacle commence de Bob Fosse. Le film japonais raconte l'histoire d'un petit voleur choisi pour servir de sosie au puissant seigneur Takeda Shingen durant l'époque Sengoku, au XVIe siècle. Produit grâce au soutien de Francis Ford Coppola et George Lucas, ce long-métrage marqua le grand retour international de Kurosawa."
     },
     {
       "categorie": "Musique",
-      "question": "Quel compositeur allemand, devenu sourd, a composé l'Ode à la joie dans sa neuvième symphonie ?",
-      "reponse": "Ludwig van Beethoven",
-      "explication": "Achevée en 1824, sa Symphonie n° 9 intègre pour la première fois des voix humaines dans une symphonie sur un poème de Schiller."
+      "question": "Quel compositeur autrichien est l'auteur du célèbre oratorio « La Création », créé publiquement à Vienne en 1799 ?",
+      "reponse": "Joseph Haydn",
+      "explication": "Inspiré par les grands oratorios de Haendel qu'il avait découverts lors de ses séjours à Londres, Joseph Haydn composa La Création entre 1796 et 1798 sur un livret de Gottfried van Swieten. L'œuvre illustre la genèse du monde selon le livre de la Genèse et Le Paradis perdu de John Milton, s'ouvrant sur une représentation orchestrale saisissante du chaos originel. Elle connut un triomphe immédiat dans toute l'Europe."
     },
     {
-      "categorie": "Anatomie",
-      "question": "Quel est le nom du plus grand os du corps humain, situé dans la cuisse ?",
-      "reponse": "Le fémur",
-      "explication": "Il représente environ un quart de la taille d'un adulte et supporte des pressions mécaniques considérables."
+      "categorie": "Arts",
+      "question": "Quel maître flamand du XVIIe siècle a peint le monumental triptyque « La Descente de croix », conservé dans la cathédrale Notre-Dame d'Anvers ?",
+      "reponse": "Pierre Paul Rubens",
+      "explication": "Commandée en 1611 par la guilde des arquebusiers d'Anvers, cette œuvre achevée en 1614 constitue l'un des sommets de l'art baroque flamand. Pierre Paul Rubens y déploie une composition en diagonale d'une grande intensité dramatique, influencée par ses années d'étude en Italie et par le clair-obscur du Caravage. Ce triptyque forme avec L'Érection de la croix un ensemble emblématique de la Contre-Réforme catholique."
     },
     {
-      "categorie": "Économie",
-      "question": "Quelle institution financière internationale, basée à Washington, veille à la stabilité du système monétaire international ?",
-      "reponse": "Le Fonds monétaire international (FMI)",
-      "explication": "Créé en juillet 1944 lors des accords de Bretton Woods en même temps que la Banque mondiale."
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quelle nymphe fut punie par la déesse Héra en étant condamnée à ne pouvoir répéter que les derniers mots prononcés par autrui ?",
+      "reponse": "Écho",
+      "explication": "Selon les Métamorphoses d'Ovide, Héra infligea ce châtiment à Écho parce que la nymphe l'avait distraite par ses bavardages incessants pendant que Zeus courtisait d'autres nymphes. Éprise du jeune Narcisse qui la repoussa, Écho dépérit de chagrin jusqu'à ce que son corps s'efface, ne laissant subsister que sa voix. Ce mythe offre une explication poétique au phénomène acoustique de la réverbération du son."
+    },
+    {
+      "categorie": "Philosophie",
+      "question": "Quel philosophe allemand né à Königsberg a publié en 1781 la « Critique de la raison pure » ?",
+      "reponse": "Emmanuel Kant",
+      "explication": "Dans cet ouvrage fondamental, Emmanuel Kant opère ce qu'il appelle une « révolution copernicienne » en philosophie en montrant que la connaissance dépend des structures a priori de notre esprit, telles que l'espace, le temps et les catégories de l'entendement. Il cherche ainsi à dépasser l'opposition entre le rationalisme de Descartes ou Leibniz et l'empirisme de Hume. Cette œuvre inaugure son triptyque critique, suivi par la Critique de la raison pratique et la Critique de la faculté de juger."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les grands explorateurs",
-      "description": "Quatre figures majeures des grandes découvertes géographiques.",
+      "titre": "Les grands fleuves à travers les âges",
+      "description": "Quatre questions pour remonter le cours de fleuves célèbres dans la géographie, l'histoire et la musique.",
       "questions": [
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur portugais a mené la première expédition à réaliser le tour du monde (1519-1522) ?",
-          "reponse": "Fernand de Magellan",
-          "explication": "Mort aux Philippines en 1521, c'est son lieutenant Juan Sebastián Elcano qui ramène la Victoria en Espagne."
+          "categorie": "Géographie",
+          "question": "Quel fleuve d'Amérique du Sud possède le plus grand bassin versant du monde et se jette dans l'océan Atlantique au niveau de l'île de Marajó ?",
+          "reponse": "L'Amazone",
+          "explication": "Avec un débit moyen supérieur à 200 000 mètres cubes par seconde, l'Amazone représente à lui seul près d'un cinquième de l'eau douce fluviale déversée dans les océans. Son bassin hydrographique s'étend sur environ sept millions de kilomètres carrés, principalement au Brésil et au Pérou. Long d'environ 6 400 à 6 992 kilomètres selon les mesures, il rivalise avec le Nil pour le titre de plus long fleuve du monde."
         },
         {
           "categorie": "Histoire",
-          "question": "Quel explorateur vénitien a dicté le récit de ses voyages en Asie dans Le Devisement du monde ?",
-          "reponse": "Marco Polo",
-          "explication": "Emprisonné à Gênes vers 1298, il dicte ses mémoires à Rustichello de Pise, révélant l'Empire mongol à l'Europe."
+          "question": "Quel petit fleuve côtier d'Italie Jules César franchit-il avec sa légion en janvier 49 av. J.-C., déclenchant la guerre civile contre Pompée ?",
+          "reponse": "Le Rubicon",
+          "explication": "À la fin de la République romaine, le Rubicon marquait la limite officielle entre la Gaule cisalpine et le territoire de Rome, qu'aucun général ne devait franchir en armes sans l'accord du Sénat. Selon l'historien Suétone, Jules César aurait alors prononcé la célèbre formule « Alea jacta est » (« Le sort en est jeté »). L'expression « franchir le Rubicon » signifie aujourd'hui prendre une décision irrévocable."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel explorateur norvégien a été le premier homme à atteindre le pôle Sud en décembre 1911 ?",
-          "reponse": "Roald Amundsen",
-          "explication": "Il atteint le pôle Sud le 14 décembre 1911, devançant de 34 jours l'expédition britannique de Robert Falcon Scott."
+          "categorie": "Géographie",
+          "question": "Quel grand fleuve d'Afrique centrale est le seul fleuve majeur au monde à traverser deux fois la ligne de l'équateur ?",
+          "reponse": "Le Congo",
+          "explication": "Prenant sa source dans les hauts plateaux du Katanga sous le nom de Lualaba, le fleuve Congo s'écoule d'abord vers le nord et franchit une première fois l'équateur près de Kisangani. Il décrit ensuite une vaste courbe vers l'ouest puis le sud-ouest, recoupant l'équateur une seconde fois en amont de Mbandaka avant de rejoindre l'Atlantique. Ce tracé explique son débit remarquablement régulier tout au long de l'année, alimenté alternativement par les saisons des pluies des deux hémisphères."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur britannique a cartographié la Nouvelle-Zélande et la côte est de l'Australie au XVIIIe siècle ?",
-          "reponse": "James Cook",
-          "explication": "Lors de ses trois voyages dans le Pacifique (1768-1779), il fut aussi le premier à franchir le cercle polaire antarctique."
+          "categorie": "Musique",
+          "question": "Comment se nomme en tchèque le fleuve qui traverse Prague et qui a donné son titre au célèbre poème symphonique de Bedřich Smetana composé en 1874 ?",
+          "reponse": "La Vltava",
+          "explication": "Souvent connue en français sous son nom allemand « La Moldau », la Vltava est le plus long fleuve de la République tchèque avec ses 430 kilomètres. Le poème symphonique éponyme constitue le deuxième volet du cycle « Ma patrie » (Má vlast) de Bedřich Smetana, chef-d'œuvre du romantisme national tchèque. La partition retrace musicalement le parcours du fleuve, depuis deux petites sources en forêt de Bohême jusqu'à sa majestueuse arrivée à Prague."
         }
       ]
     },
     {
-      "titre": "L'art et les mouvements picturaux",
-      "description": "Des révolutions esthétiques du XIXe et XXe siècles aux maîtres anciens.",
+      "titre": "Les lauréats et oubliés du prix Nobel",
+      "description": "Retour sur des découvertes majeures et des figures marquantes liées aux prestigieuses récompenses fondées par Alfred Nobel.",
       "questions": [
         {
-          "categorie": "Arts",
-          "question": "Quel mouvement artistique du XIXe siècle tire son nom d'un tableau de Claude Monet représentant le port du Havre ?",
-          "reponse": "L'impressionnisme",
-          "explication": "Le terme vient du tableau Impression, soleil levant (1872), d'abord utilisé par dérision par un critique d'art."
+          "categorie": "Sciences",
+          "question": "Quel couple de physiciens partagea le prix Nobel de physique en 1903 avec Henri Becquerel pour ses recherches sur les phénomènes de radiation ?",
+          "reponse": "Pierre et Marie Curie",
+          "explication": "En étudiant la pechblende, Pierre et Marie Curie découvrirent deux nouveaux éléments chimiques en 1898 : le polonium et le radium, forgeant également le terme de « radioactivité ». Marie Curie devint ainsi la première femme lauréate d'un prix Nobel. Elle obtint en outre un second prix Nobel en 1911, cette fois en chimie, devenant la première personne récompensée dans deux disciplines scientifiques distinctes."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel peintre espagnol, cofondateur du cubisme, a peint Guernica en 1937 ?",
-          "reponse": "Pablo Picasso",
-          "explication": "Cette toile monumentale dénonce le bombardement de la ville basque de Guernica par l'aviation allemande pendant la guerre d'Espagne."
+          "categorie": "Sciences",
+          "question": "Quel bactériologiste écossais, co-lauréat du prix Nobel de physiologie ou médecine en 1945 avec Ernst Chain et Howard Florey, a découvert la pénicilline en 1928 ?",
+          "reponse": "Alexander Fleming",
+          "explication": "De retour dans son laboratoire du St Mary's Hospital de Londres en septembre 1928, Alexander Fleming observa qu'une moisissure, Penicillium notatum, avait contaminé une boîte de Petri et détruit les colonies de staphylocoques environnantes. Si Fleming identifia l'agent antibactérien qu'il baptisa pénicilline, ce sont les travaux d'Ernst Chain et Howard Florey à Oxford à partir de 1939 qui permirent sa purification et sa production de masse durant la Seconde Guerre mondiale."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel courant artistique du XXe siècle, porté par Dalí et Magritte, explore l'inconscient et le rêve ?",
-          "reponse": "Le surréalisme",
-          "explication": "Théorisé par André Breton en 1924 dans le Manifeste du surréalisme comme un automatisme psychique pur."
+          "categorie": "Littérature",
+          "question": "Quel écrivain et philosophe français refusa le prix Nobel de littérature qui lui fut attribué en octobre 1964 ?",
+          "reponse": "Jean-Paul Sartre",
+          "explication": "Par une lettre adressée à l'Académie suédoise, Jean-Paul Sartre déclina la récompense pour des raisons à la fois personnelles et objectives, affirmant qu'un écrivain ne doit pas se laisser « transformer en institution ». Il craignait notamment que cette distinction ne limite son indépendance intellectuelle et politique durant la guerre froide. Il demeure à ce jour le seul lauréat du prix Nobel de littérature à avoir refusé volontairement le prix."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel peintre néerlandais du XVIIe siècle est célèbre pour La Jeune Fille à la perle ?",
-          "reponse": "Johannes Vermeer",
-          "explication": "Maître de Delft, il n'a laissé qu'une quarantaine de toiles caractérisées par des scènes d'intérieur intimistes."
+          "categorie": "Sciences",
+          "question": "Quelle physico-chimiste et cristallographe britannique obtint en 1952 le célèbre « cliché 51 » par diffraction des rayons X, essentiel à la compréhension de la structure en double hélice de l'ADN ?",
+          "reponse": "Rosalind Franklin",
+          "explication": "Travaillant au King's College de Londres, Rosalind Franklin produisit des images d'une netteté exceptionnelle révélant l'organisation hélicoïdale de l'acide désoxyribonucléique. Ses données furent communiquées à James Watson et Francis Crick, qui publièrent le modèle de la double hélice en 1953 et reçurent le prix Nobel de médecine en 1962 avec Maurice Wilkins. Décédée prématurément d'un cancer en 1958 à l'âge de 37 ans, elle ne put être associée à ce prix qui n'est jamais décerné à titre posthume."
         }
       ]
     }
@@ -123,35 +123,35 @@
     {
       "categorie": "Personnage historique",
       "indices": [
-        "Né en 1769 en Corse, je suis officier d'artillerie pendant la Révolution française.",
-        "Je prends le pouvoir par le coup d'État du 18 Brumaire et deviens Premier Consul en 1799.",
-        "Sacré empereur des Français à Notre-Dame en 1804, j'instaure le Code civil.",
-        "Vaincu à Waterloo en 1815, je finis ma vie en exil à Sainte-Hélène. Je suis..."
+        "Né François-Marie Arouet à Paris en 1694, je fus embastillé à deux reprises dans ma jeunesse avant de connaître un exil formateur en Angleterre entre 1726 et 1728.",
+        "Protégé par la mathématicienne Émilie du Châtelet au château de Cirey, j'entretins par la suite une relation intellectuelle orageuse avec le roi de Prusse Frédéric II à Potsdam.",
+        "Engagé dans la réhabilitation des victimes d'erreurs judiciaires comme dans l'affaire Calas, j'ai publié le « Traité sur la tolérance » ainsi que les contes philosophiques « Zadig » et « Micromégas ».",
+        "Surnommé le patriarche de Ferney et figure emblématique des Lumières, je suis l'auteur de « Candide ou l'Optimisme ». Je suis..."
       ],
-      "reponse": "Napoléon Bonaparte (Napoléon Ier)",
-      "explication": "Repères clés : 1769 (Ajaccio), 1799 (Consulat), 1804 (Sacre), 1805 (Austerlitz), 1815 (Waterloo et exil)."
-    },
-    {
-      "categorie": "Œuvre architecturale",
-      "indices": [
-        "Commandée par l'empereur moghol Shâh Jahân au XVIIe siècle, ma construction a duré une vingtaine d'années.",
-        "Située sur la rive droite de la rivière Yamuna, je suis revêtue de marbre blanc.",
-        "Érigée en mémoire de Mumtaz Mahal, je suis un mausolée symétrique flanqué de quatre minarets.",
-        "Située à Agra en Inde, je suis l'une des sept nouvelles merveilles du monde. Je suis..."
-      ],
-      "reponse": "Le Taj Mahal",
-      "explication": "Chef-d'œuvre de l'architecture moghole, il s'agit d'un monument funéraire et non d'un palais résidentiel."
+      "reponse": "Voltaire",
+      "explication": "Repères clés pour Questions pour un champion : François-Marie Arouet dit Voltaire (1694-1778) incarne l'esprit critique des Lumières françaises. Retenez son séjour anglais qui inspire les Lettres philosophiques (1734), sa vie à Cirey avec Émilie du Châtelet, son séjour auprès de Frédéric II (1750-1753), son installation à Ferney dès 1759, son combat contre le fanatisme (affaires Calas et Sirven) et son célèbre conte Candide (1759) se terminant sur l'invitation à « cultiver notre jardin »."
     },
     {
       "categorie": "Concept scientifique",
       "indices": [
-        "Théorisé dès le XVIIIe siècle sous le nom d'astre occlus, mon existence découle de la relativité générale.",
-        "Ma frontière immatérielle est appelée l'horizon des événements.",
-        "La première image directe de mon ombre, au cœur de la galaxie M87, a été dévoilée en 2019.",
-        "Région de l'espace extrêmement dense issue souvent de l'effondrement d'une étoile massive. Je suis..."
+        "Mon mécanisme biochimique comprend une phase photochimique dans la membrane des thylakoïdes et une phase d'assimilation du carbone appelée cycle de Calvin dans le stroma.",
+        "Élucidée progressivement entre le XVIIIe et le XXe siècle grâce aux travaux de savants tels que Jan Ingenhousz, Nicolas-Théodore de Saussure et Melvin Calvin, je convertis l'énergie lumineuse en énergie chimique.",
+        "Je m'accomplis grâce à des pigments spécialisés, au premier rang desquels la chlorophylle, en consommant du dioxyde de carbone et de l'eau tout en libérant du dioxygène.",
+        "Processus biologique fondamental permettant aux plantes vertes, aux algues et aux cyanobactéries de synthétiser leur matière organique à l'aide de la lumière du Soleil, je suis..."
       ],
-      "reponse": "Un trou noir",
-      "explication": "L'horizon des événements est la limite de non-retour au-delà de laquelle même la lumière ne peut s'échapper."
+      "reponse": "La photosynthèse",
+      "explication": "Repères clés : la photosynthèse oxygénique suit l'équation globale 6 CO2 + 6 H2O + lumière donne C6H12O6 (glucose) + 6 O2. Elle se déroule chez les végétaux au sein d'organites cellulaires appelés chloroplastes, où la chlorophylle absorbe surtout les longueurs d'onde bleues et rouges et réfléchit le vert. Ce processus est à la base de la majorité des chaînes alimentaires terrestres et est responsable de l'enrichissement de l'atmosphère terrestre en dioxygène."
+    },
+    {
+      "categorie": "Lieu célèbre",
+      "indices": [
+        "Cité caravanière fondée vers le VIe siècle avant notre ère par les Nabatéens, je fus annexée par l'empereur romain Trajan en 106 pour former la province d'Arabie.",
+        "Longtemps oubliée du monde occidental jusqu'à sa redécouverte par l'explorateur suisse Jean Louis Burckhardt en 1812, on accède à mon cœur urbain par un étroit défilé rocheux nommé le Siq.",
+        "Mes façades monumentales, dont la plus célèbre est Al-Khazneh ou « le Trésor », ont été directement sculptées à même les falaises de grès rose.",
+        "Site archéologique majeur situé au sud de la Jordanie et classé au patrimoine mondial de l'UNESCO depuis 1985, je suis..."
+      ],
+      "reponse": "Pétra",
+      "explication": "Repères clés : Pétra signifie « rocher » en grec. Capitale du royaume nabatéen, elle prospéra grâce au contrôle des routes commerciales de l'encens et des épices et grâce à un ingénieux système hydraulique de canaux et de citernes en plein désert. Outre le Khazneh, son monument le plus élevé est le Monastère (Al-Deir). En 2007, Pétra a été désignée parmi les sept nouvelles merveilles du monde."
     }
   ]
 }
