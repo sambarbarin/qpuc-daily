@@ -50,7 +50,6 @@ def load_history(history_path: str) -> list[str]:
 
 
 def save_history(history_path: str, existing: list[str], new_answers: list[str]) -> None:
-    # Conserve uniquement les 150 dernières réponses pour éviter de surcharger le prompt
     combined = (existing + new_answers)[-150:]
     with open(history_path, "w", encoding="utf-8") as f:
         json.dump({"recent_answers": combined}, f, ensure_ascii=False, indent=2)
@@ -85,8 +84,8 @@ def main():
 
     print(f"Génération de la session du {today_paris} via Gemini...")
 
-response = client.models.generate_content(
-        model="gemini-4-hydrogen",
+    response = client.models.generate_content(
+        model="gemini-4-hydrogen,
         contents=prompt,
         config=types.GenerateContentConfig(
             response_mime_type="application/json",
@@ -99,14 +98,12 @@ response = client.models.generate_content(
         print("Erreur : Réponse vide de l'API Gemini.", file=sys.stderr)
         sys.exit(1)
 
-    # Validation finale et formatage propre
     session_data = json.loads(response.text)
     session_data["date_generation"] = today_paris
 
     with open(questions_path, "w", encoding="utf-8") as f:
         json.dump(session_data, f, ensure_ascii=False, indent=2)
 
-    # Mise à jour de l'historique anti-doublon
     new_answers = (
         [q["reponse"] for q in session_data["neuf_points"]]
         + [q["reponse"] for t in session_data["quatre_a_la_suite"] for q in t["questions"]]
