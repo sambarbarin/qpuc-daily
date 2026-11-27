@@ -1,6 +1,11 @@
 name: Mise à jour quotidienne du Quiz QPUC
 
 on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'data/**' # Évite de relancer le workflow en boucle lors du commit automatique des questions
   schedule:
     # 04:00 UTC = 06:00 heure de Paris (été) / 05:00 (hiver)
     - cron: '0 4 * * *'
