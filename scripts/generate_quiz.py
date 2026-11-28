@@ -28,7 +28,7 @@ class QuestionFaceAFace(BaseModel):
     indices: list[str] = Field(
         min_length=4,
         max_length=4,
-        description="Exactement 4 indices classés du plus difficile (4 pts) au plus évident (1 pt). Le dernier indice se termine par 'Je suis...'"
+        description="Exactement 4 indices classés du plus difficile (4 pts) au plus évident (1 pt)."
     )
     reponse: str = Field(description="La réponse attendue")
     explication: str = Field(description="Synthèse des points clés à retenir pour Questions pour un champion")
@@ -43,7 +43,11 @@ class SessionQPUC(BaseModel):
 
 
 def get_ranked_text_models(client: genai.Client) -> list[str]:
-    excluded = ("embedding", "imagen", "veo", "aqa", "tts", "audio", "robotics", "computer-use", "deep-research")
+    excluded = (
+        "embedding", "imagen", "veo", "aqa", "tts", "audio",
+        "robotics", "computer-use", "deep-research",
+        "-image", "nano-banana", "omni"
+    )
     candidates = []
 
     for m in client.models.list():
@@ -54,34 +58,38 @@ def get_ranked_text_models(client: genai.Client) -> list[str]:
         if name.startswith("gemini-") and not any(kw in name for kw in excluded):
             candidates.append(name)
 
-    def score_model(name: str) -> int:
-        score = 0
-        if "gemini-3" in name:
-            score += 300
-        elif "gemini-2.5" in name:
-            score += 200
-        elif "gemini-2.0" in name:
-            score += 100
+    def score_model(name: str) -> tuple:
+        # 1. Extraction précise de la version majeure et mineure (ex: gemini-3.8 -> (3, 8))
+        version_match = re.search(r"gemini-(\d+)(?:\.(\d+))?", name)
+        major = int(version_match.group(1)) if version_match else 0
+        minor = int(version_match.group(2)) if (version_match and version_match.group(2)) else 0
 
+        # Ignorer les noms de code expérimentaux non numériques ou spéciaux si nécessaire
+        is_codename = any(code in name for code in ("hydrogen", "carbon", "neon", "argon"))
+
+        # 2. Hiérarchie de qualité pour la culture générale QPUC : pro > flash > flash-lite
         if "flash-lite" in name:
-            score += 60
+            tier = 1
         elif "flash" in name:
-            score += 50
+            tier = 2
         elif "pro" in name:
-            score += 30
+            tier = 3
+        else:
+            tier = 0
 
-        if "exp" in name or "preview" in name:
-            score -= 15
-        if name.endswith("-latest") or not re.search(r"-\d{3,}$", name):
-            score += 10
-        return score
+        # 3. Stabilité (les versions stables passent avant preview/exp à version égale)
+        is_stable = 0 if ("exp" in name or "preview" in name) else 1
+        is_alias = 1 if (name.endswith("-latest") or not re.search(r"-\d{3,}$", name)) else 0
+
+        # Le tuple garantit un tri déterministe :
+        # D'abord éviter les noms de code exotiques, puis la version (major, minor), puis le tier (Pro > Flash > Lite)
+        return (not is_codename, major, minor, tier, is_stable, is_alias)
 
     ranked = sorted(set(candidates), key=score_model, reverse=True)
     if not ranked:
         raise RuntimeError("Aucun modèle texte compatible trouvé sur cette clé API.")
     return ranked
-
-
+    
 def load_history(history_path: str) -> list[str]:
     if not os.path.exists(history_path):
         return []
@@ -146,12 +154,12 @@ def main():
     Génère une session d'entraînement complète et exigeante de culture générale pour la date du {today_paris}.
 
     Structure obligatoire :
-    - 9 questions de rapidité (Neuf points gagnants)
+    - 12 questions de rapidité (Neuf points gagnants)
     - 4 thèmes distincts de 4 questions chacun (Quatre à la suite — 16 questions au total)
-    - 5 énigmes progressives à 4 indices (Face-à-face)
+    - 8 énigmes progressives à 4 indices (Face-à-face)
 
     Règles de qualité impératives :
-    1. Variété : Couvre des domaines équilibrés (Histoire, Géographie, Sciences, Littérature, Arts, Cinéma, Musique, Mythologie, Philosophie, Sport).
+    1. Variété : Couvre des domaines équilibrés (Histoire, Géographie, Sciences, Littérature, Arts, Cinéma, Musique, Mythologie, Philosophie, Sport, Jeux vidéos).
     2. Précision : Aucune ambiguïté dans les formulations. Les explications doivent être riches et pédagogiques.
     3. Moyen mnémotechnique : Fournis systématiquement une astuce courte et maligne pour ancrer la réponse en mémoire.
     4. Face-à-face : L'indice 1 (4 pts) est pointu mais exact ; l'indice 2 (3 pts) précise le contexte ; l'indice 3 (2 pts) donne un élément célèbre ; l'indice 4 (1 pt) rend la réponse quasi évidente et se termine par 'Je suis...'.
