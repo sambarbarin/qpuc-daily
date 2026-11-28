@@ -1768,29 +1768,56 @@ async function getRankedTextModels(apiKey) {
   }
 
   const data = await res.json();
-  const excludedKeywords = ["embedding", "imagen", "veo", "aqa", "tts", "audio", "robotics", "computer-use", "deep-research"];
+  const excludedKeywords = [
+    "embedding", "imagen", "veo", "aqa", "tts", "audio",
+    "robotics", "computer-use", "deep-research",
+    "-image", "nano-banana", "omni"
+  ];
 
   const textModels = (data.models || [])
     .filter((m) => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes("generateContent"))
     .map((m) => m.name.replace(/^models\//, ""))
     .filter((name) => name.startsWith("gemini-") && !excludedKeywords.some((kw) => name.includes(kw)));
 
-  function scoreModel(name) {
-    let score = 0;
-    if (name.includes("gemini-3")) score += 300;
-    else if (name.includes("gemini-2.5")) score += 200;
-    else if (name.includes("gemini-2.0")) score += 100;
+  function getModelMetrics(name) {
+    const versionMatch = name.match(/gemini-(\d+)(?:\.(\d+))?/);
+    const major = versionMatch ? parseInt(versionMatch[1], 10) : 0;
+    const minor = (versionMatch && versionMatch[2]) ? parseInt(versionMatch[2], 10) : 0;
 
-    if (name.includes("flash-lite")) score += 60;
-    else if (name.includes("flash")) score += 50;
-    else if (name.includes("pro")) score += 30;
+    const isCodename = ["hydrogen", "carbon", "neon", "argon"].some((code) => name.includes(code));
 
-    if (name.includes("exp") || name.includes("preview")) score -= 15;
-    if (name.endsWith("-latest") || !/-\d{3,}$/.test(name)) score += 10;
-    return score;
+    let tier = 0;
+    if (name.includes("flash-lite")) tier = 1;
+    else if (name.includes("flash")) tier = 2;
+    else if (name.includes("pro")) tier = 3;
+
+    const isStable = (name.includes("exp") || name.includes("preview")) ? 0 : 1;
+    const isAlias = (name.endsWith("-latest") || !/-\d{3,}$/.test(name)) ? 1 : 0;
+
+    return {
+      notCodename: isCodename ? 0 : 1,
+      major,
+      minor,
+      tier,
+      isStable,
+      isAlias
+    };
   }
 
-  const ranked = [...new Set(textModels)].sort((a, b) => scoreModel(b) - scoreModel(a));
+  const ranked = [...new Set(textModels)].sort((a, b) => {
+    const mA = getModelMetrics(a);
+    const mB = getModelMetrics(b);
+
+    return (
+      (mB.notCodename - mA.notCodename) ||
+      (mB.major - mA.major) ||
+      (mB.minor - mA.minor) ||
+      (mB.tier - mA.tier) ||
+      (mB.isStable - mA.isStable) ||
+      (mB.isAlias - mA.isAlias)
+    );
+  });
+
   if (ranked.length === 0) {
     throw new Error("Aucun modèle de génération de texte compatible trouvé pour cette clé API.");
   }
