@@ -14,22 +14,40 @@ from pydantic import BaseModel, Field
 # 1. SCHÉMA PYDANTIC STRICT (12 + 16 + 8)
 # ==============================================================================
 class QuestionItem(BaseModel):
-    categorie: str = Field(description="Domaine précis : Histoire, Géographie, Sciences, Littérature, Cinéma, Musique, Arts, Mythologie, Sport ou Culture Générale")
-    question: str = Field(description="Question précise, factuelle et sans ambiguïté façon Questions pour un champion")
-    reponse: str = Field(description="Réponse courte, exacte et canonique")
-    explication: str = Field(description="Explication pédagogique détaillée avec contexte historique ou scientifique")
-    moyen_mnemotechnique: str = Field(description="Astuce courte et percutante pour retenir facilement la réponse")
+    categorie: str = Field(
+        description="Domaine précis : Histoire, Géographie, Sciences, Littérature, Cinéma, Musique, Arts, Mythologie, Sport ou Culture Générale"
+    )
+    question: str = Field(
+        description="Question précise, factuelle et sans ambiguïté façon Questions pour un champion"
+    )
+    reponse: str = Field(
+        description="Réponse courte, exacte et canonique"
+    )
+    explication: str = Field(
+        description="Explication pédagogique détaillée avec contexte historique ou scientifique"
+    )
+    moyen_mnemotechnique: str = Field(
+        description="Astuce courte et percutante pour retenir facilement la réponse"
+    )
 
 
 class ThemeQuatreALaSuite(BaseModel):
     titre: str = Field(description="Titre accrocheur du thème")
     description: str = Field(description="Sous-titre précisant le périmètre exact du thème")
-    questions: list[QuestionItem] = Field(description="Exactement 4 questions progressives sur ce thème")
+    questions: list[QuestionItem] = Field(
+        min_length=4,
+        max_length=4,
+        description="OBLIGATOIRE : liste de exactement 4 questions progressives sur ce thème."
+    )
 
 
 class EnigmeFaceAFace(BaseModel):
     categorie: str = Field(description="Domaine de l'énigme")
-    indices: list[str] = Field(description="Exactement 4 indices du plus difficile (4 pts) au plus évident (1 pt), sans jamais citer la réponse")
+    indices: list[str] = Field(
+        min_length=4,
+        max_length=4,
+        description="OBLIGATOIRE : liste de exactement 4 indices du plus difficile (4 pts) au plus évident (1 pt), sans jamais citer la réponse."
+    )
     reponse: str = Field(description="Personnage, lieu, œuvre, notion ou événement recherché")
     explication: str = Field(description="Synthèse culturelle complète sur la réponse")
     moyen_mnemotechnique: str = Field(description="Repère mnémotechnique efficace")
@@ -38,9 +56,21 @@ class EnigmeFaceAFace(BaseModel):
 class SessionQPUC(BaseModel):
     date_generation: str = Field(description="Date au format YYYY-MM-DD")
     titre_session: str = Field(description="Titre éditorial de l'édition du jour")
-    neuf_points: list[QuestionItem] = Field(description="Exactement 12 questions de rapidité variées")
-    quatre_a_la_suite: list[ThemeQuatreALaSuite] = Field(description="Exactement 4 thèmes distincts contenant chacun 4 questions")
-    face_a_face: list[EnigmeFaceAFace] = Field(description="Exactement 8 énigmes progressives à 4 indices")
+    neuf_points: list[QuestionItem] = Field(
+        min_length=12,
+        max_length=12,
+        description="OBLIGATOIRE : liste de exactement 12 questions de rapidité (ni 9, ni 10, exactement 12 éléments)."
+    )
+    quatre_a_la_suite: list[ThemeQuatreALaSuite] = Field(
+        min_length=4,
+        max_length=4,
+        description="OBLIGATOIRE : liste de exactement 4 thèmes distincts contenant chacun 4 questions."
+    )
+    face_a_face: list[EnigmeFaceAFace] = Field(
+        min_length=8,
+        max_length=8,
+        description="OBLIGATOIRE : liste de exactement 8 énigmes progressives à 4 indices (ni 5, exactement 8 éléments)."
+    )
 
 
 # ==============================================================================
@@ -178,10 +208,10 @@ def main() -> None:
 Tu es le rédacteur en chef et auteur principal des questions de l'émission « Questions pour un champion ».
 Génère l'édition complète et rigoureusement vérifiée du {today_str}.
 
-Structure obligatoire :
-- 12 questions de rapidité (neuf_points) couvrant des domaines variés (Histoire, Géographie, Sciences, Littérature, Cinéma, Musique, Arts, Mythologie, Sport).
-- 4 thèmes distincts de 4 questions chacun (quatre_a_la_suite — 16 questions au total), avec progression logique de difficulté au sein de chaque thème.
-- 8 énigmes progressives à 4 indices (face_a_face), du premier indice très pointu (4 pts) au quatrième indice évident (1 pt), sans jamais mentionner la réponse dans les indices.
+ATTENTION AUX QUANTITÉS EXACTES (CRITIQUE) :
+- Le tableau JSON "neuf_points" DOIT contenir EXACTEMENT 12 objets questions (index 0 à 11) couvrant des domaines variés (Histoire, Géographie, Sciences, Littérature, Cinéma, Musique, Arts, Mythologie, Sport). Ne t'arrête surtout pas à 9 questions malgré le nom historique de la manche.
+- Le tableau JSON "quatre_a_la_suite" DOIT contenir EXACTEMENT 4 thèmes distincts, avec EXACTEMENT 4 questions par thème (16 questions au total), avec progression logique de difficulté au sein de chaque thème.
+- Le tableau JSON "face_a_face" DOIT contenir EXACTEMENT 8 énigmes progressives (index 0 à 7), chacune ayant EXACTEMENT 4 indices, du premier indice très pointu (4 pts) au quatrième indice évident (1 pt), sans jamais mentionner la réponse dans les indices.
 
 Exigences éditoriales :
 - Faits 100 % exacts, vérifiables et sans ambiguïté.
@@ -212,7 +242,7 @@ Exigences éditoriales :
             raw_payload["date_generation"] = today_str
             validate_session_structure(raw_payload)
             session_data = raw_payload
-            print(f"Succès avec le modèle {model_name} (12 + 16 + 8 validés) !")
+            print(f"Succès avec le modèle {model_name} (12 + 16 + 8 = 36 questions validées) !")
             break
         except Exception as exc:
             last_error = exc
