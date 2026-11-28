@@ -445,7 +445,7 @@ function renderBilan() {
   `;
 }
 
-// --- MODE ENTRAINEMENT CIBLE (THEME SUR-MESURE + GOOGLE SEARCH GROUNDING) ---
+// --- MODE ENTRAINEMENT CIBLE (DÉCOUVERTE DYNAMIQUE + CASCADE DE FALLBACK) ---
 function setupCustomTraining() {
   const savedKey = localStorage.getItem("qpuc_user_gemini_key");
   const keyInput = document.getElementById("user-api-key");
@@ -465,6 +465,8 @@ function setupCustomTraining() {
     const val = keyInput.value.trim();
     if (!val) return alert("Veuillez saisir une clé API valide.");
     localStorage.setItem("qpuc_user_gemini_key", val);
+    // Réinitialise le cache des modèles découverts si la clé change
+    sessionStorage.removeItem("qpuc_ranked_models");
     keyPanel.classList.add("hidden");
     alert("Clé API enregistrée localement !");
   });
@@ -485,23 +487,79 @@ function setupCustomTraining() {
   });
 }
 
+// Interroge l'API pour lister et classer les meilleurs modèles texte disponibles
+async function getRankedTextModels(apiKey) {
+  const cached = sessionStorage.getItem("qpuc_ranked_models");
+  if (cached) {
+    try {
+      const parsed = JSON.parse(cached);
+      if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+    } catch (_) {}
+  }
+
+  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${encodeURIComponent(apiKey)}`);
+  if (!res.ok) {
+    const errData = await res.json().catch(() => ({}));
+    throw new Error(errData.error?.message || `Impossible de lister les modèles (HTTP ${res.status})`);
+  }
+
+  const data = await res.json();
+  const excludedKeywords = ["embedding", "imagen", "veo", "aqa", "tts", "audio", "robotics", "computer-use", "deep-research"];
+
+  const textModels = (data.models || [])
+    .filter((m) => Array.isArray(m.supportedGenerationMethods) && m.supportedGenerationMethods.includes("generateContent"))
+    .map((m) => m.name.replace(/^models\//, ""))
+    .filter((name) => name.startsWith("gemini-") && !excludedKeywords.some((kw) => name.includes(kw)));
+
+  // Fonction de score pour classer du plus pertinent/rapide au moins prioritaire
+  function scoreModel(name) {
+    let score = 0;
+    // Version du modèle
+    if (name.includes("gemini-3")) score += 300;
+    else if (name.includes("gemini-2.5")) score += 200;
+    else if (name.includes("gemini-2.0")) score += 100;
+
+    // Architecture (Flash & Lite ont les meilleurs quotas gratuits et latences)
+    if (name.includes("flash-lite")) score += 60;
+    else if (name.includes("flash")) score += 50;
+    else if (name.includes("pro")) score += 30;
+
+    // Pénalité légère pour les versions expérimentales / preview instables
+    if (name.includes("exp") || name.includes("preview")) score -= 15;
+    // Bonus pour les alias stables (-latest ou sans suffixe de date)
+    if (name.endsWith("-latest") || !/-\d{3,}$/.test(name)) score += 10;
+
+    return score;
+  }
+
+  const ranked = [...new Set(textModels)].sort((a, b) => scoreModel(b) - scoreModel(a));
+  if (ranked.length === 0) {
+    throw new Error("Aucun modèle de génération de texte compatible trouvé pour cette clé API.");
+  }
+
+  sessionStorage.setItem("qpuc_ranked_models", JSON.stringify(ranked));
+  return ranked;
+}
+
 async function generateCustomSession(apiKey, topic, level) {
   const btn = document.getElementById("generate-custom-btn");
   const statusBox = document.getElementById("custom-status");
+  const statusText = document.getElementById("custom-status-text");
   const resultsBox = document.getElementById("custom-results");
 
   btn.disabled = true;
   resultsBox.classList.add("hidden");
   statusBox.classList.remove("hidden");
+  statusText.textContent = "Détection des meilleurs modèles disponibles sur ta clé...";
 
   const prompt = `
     Tu es un coach de culture générale pour 'Questions pour un champion'.
     L'utilisateur souhaite s'entraîner sur le thème : "${topic}" (Niveau : ${level}).
 
-    Utilise Google Search pour trouver des informations exactes et des sources de référence fiables sur ce sujet.
     Réponds UNIQUEMENT avec un objet JSON valide (sans balises markdown \`\`\`json) respectant exactement cette structure :
     {
       "synthese": "Un paragraphe pédagogique de 4-5 phrases résumant les repères essentiels à maîtriser sur ce thème.",
+      "mots_cles_recherche": ["Expression exacte 1 à rechercher", "Expression exacte 2", "Expression exacte 3"],
       "questions": [
         {
           "question": "Question précise façon QPUC",
@@ -513,36 +571,73 @@ async function generateCustomSession(apiKey, topic, level) {
     Génère exactement 6 questions progressives (de la plus accessible à la plus pointue).
   `;
 
-  try {
-    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
-    const response = await fetch(endpoint, {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        contents: [{ parts: [{ text: prompt }] }],
-        // Activation de Google Search Grounding pour obtenir de vrais liens vérifiés
-        tools: [{ google_search: {} }],
-        generationConfig: {
-          temperature: 0.7
-        }
-      })
-    });
-
-    if (!response.ok) {
-      const errData = await response.json().catch(() => ({}));
-      throw new Error(errData.error?.message || `Erreur HTTP ${response.status}`);
+  async function callGemini(model, useSearch) {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
+    const body = {
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: { temperature: 0.7 }
+    };
+    if (useSearch) {
+      body.tools = [{ google_search: {} }];
+    } else {
+      body.generationConfig.responseMimeType = "application/json";
     }
 
-    const data = await response.json();
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(body)
+    });
+
+    if (!res.ok) {
+      const errData = await res.json().catch(() => ({}));
+      const err = new Error(errData.error?.message || `Erreur HTTP ${res.status}`);
+      err.status = res.status;
+      throw err;
+    }
+    return res.json();
+  }
+
+  try {
+    const rankedModels = await getRankedTextModels(apiKey);
+    // On construit une liste de tentatives ordonnées :
+    // 1. Les 2 meilleurs modèles AVEC Google Search Grounding
+    // 2. Tous les modèles disponibles SANS Google Search (mode JSON pur, quota beaucoup plus large)
+    const attempts = [];
+    rankedModels.slice(0, 2).forEach((m) => attempts.push({ model: m, useSearch: true }));
+    rankedModels.forEach((m) => attempts.push({ model: m, useSearch: false }));
+
+    let data = null;
+    let successfulAttempt = null;
+    let lastError = null;
+
+    for (const attempt of attempts) {
+      try {
+        statusText.textContent = `Génération via ${attempt.model}${attempt.useSearch ? " (avec recherche web)" : " (mode JSON direct)"}...`;
+        data = await callGemini(attempt.model, attempt.useSearch);
+        successfulAttempt = attempt;
+        break; // Succès, on sort de la boucle de fallback
+      } catch (err) {
+        lastError = err;
+        // Si erreur d'authentification (400/403 clé invalide), inutile de tester les autres modèles
+        if (err.status === 400 || err.status === 403) {
+          throw err;
+        }
+        console.warn(`Échec sur ${attempt.model} (search=${attempt.useSearch}) : ${err.message}. Passage au fallback suivant...`);
+      }
+    }
+
+    if (!data) {
+      throw new Error(`Tous les modèles disponibles ont échoué (Dernière erreur : ${lastError?.message})`);
+    }
+
     const candidate = data.candidates?.[0];
     const rawText = candidate?.content?.parts?.map((p) => p.text || "").join("") || "";
-
-    // Extraction propre du JSON même si entouré de texte/markdown
     const jsonMatch = rawText.match(/\{[\s\S]*\}/);
     if (!jsonMatch) throw new Error("Format de réponse invalide reçu de l'IA.");
     customQuizData = JSON.parse(jsonMatch[0]);
 
-    // Extraction des vrais liens vérifiés depuis groundingMetadata
+    // Extraction des liens vérifiés si Google Search Grounding a abouti
     const chunks = candidate?.groundingMetadata?.groundingChunks || [];
     const verifiedLinks = [];
     const seenUrls = new Set();
@@ -557,13 +652,23 @@ async function generateCustomSession(apiKey, topic, level) {
       }
     });
 
+    // Fallback liens : si le modèle est passé en JSON pur sans Grounding, propose des recherches Wikipédia ciblées
+    if (verifiedLinks.length === 0 && Array.isArray(customQuizData.mots_cles_recherche)) {
+      customQuizData.mots_cles_recherche.forEach((kw) => {
+        verifiedLinks.push({
+          title: `Fiche encyclopédique : ${kw}`,
+          uri: `https://fr.wikipedia.org/w/index.php?search=${encodeURIComponent(kw)}`
+        });
+      });
+    }
+
     customState = {};
     renderCustomResults(customQuizData, verifiedLinks);
     statusBox.classList.add("hidden");
     resultsBox.classList.remove("hidden");
   } catch (err) {
     statusBox.classList.add("hidden");
-    alert(`Erreur lors de la génération : ${err.message}`);
+    alert(`Erreur : ${err.message}`);
   } finally {
     btn.disabled = false;
   }
@@ -654,11 +759,3 @@ window.scoreCustom = (idx, isCorrect) => {
   customState[idx] = { revealed: true, correct: isCorrect };
   renderCustomQuestions();
 };
-
-function escapeHtml(str) {
-  return String(str)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
-}
