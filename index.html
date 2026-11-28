@@ -204,20 +204,55 @@
             <h2 class="text-xl font-extrabold text-white">Entraînement ciblé & Ressources IA</h2>
             <p class="text-sm text-slate-400 mt-0.5">Saisis un thème précis pour générer un mini-cours, des liens vérifiés et 6 questions dédiées.</p>
           </div>
-          <button id="toggle-api-config" class="text-xs font-semibold text-indigo-300 hover:text-white bg-indigo-950/80 border border-indigo-500/40 px-3 py-1.5 rounded-lg transition">
-            ⚙ Clé API Gemini
-          </button>
+          <div class="flex items-center gap-2">
+            <span id="api-key-status-badge" class="hidden items-center gap-1.5 text-xs font-bold text-emerald-300 bg-emerald-500/15 border border-emerald-500/35 px-2.5 py-1.5 rounded-lg">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Clé active</span>
+            </span>
+            <button id="toggle-api-config" class="text-xs font-semibold text-indigo-300 hover:text-white bg-indigo-950/80 border border-indigo-500/40 px-3 py-1.5 rounded-lg transition">
+              ⚙ Clé API Gemini
+            </button>
+          </div>
         </div>
 
-        <div id="api-key-panel" class="hidden bg-slate-950/90 border border-slate-800 rounded-xl p-4 space-y-2.5">
-          <label for="user-api-key" class="block text-xs font-semibold text-slate-300">
-            Clé API Google Gemini (stockée uniquement en local dans ton navigateur)
-          </label>
+        <div id="api-key-panel" class="hidden bg-slate-950/90 border border-slate-800 rounded-xl p-4 space-y-3.5">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <label for="user-api-key" class="block text-xs font-semibold text-slate-300">
+              Clé API Google Gemini (stockée uniquement en local dans ton navigateur)
+            </label>
+            <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-300 hover:text-white bg-indigo-500/15 hover:bg-indigo-500/25 border border-indigo-500/40 px-3 py-1 rounded-lg transition">
+              <span>🔑 Obtenir une clé gratuite sur Google AI Studio</span>
+              <span>↗</span>
+            </a>
+          </div>
+
           <div class="flex flex-col sm:flex-row gap-2">
             <input type="password" id="user-api-key" placeholder="AIzaSy..." class="flex-1 bg-slate-900 border border-slate-700 rounded-lg px-3 py-2 text-sm text-white focus:outline-none focus:border-indigo-500" />
-            <button id="save-api-key" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold px-4 py-2 rounded-lg transition">
-              Enregistrer
-            </button>
+            <div class="flex flex-wrap gap-2">
+              <button id="test-api-key" type="button" class="bg-slate-800 hover:bg-slate-700 disabled:opacity-50 text-slate-200 border border-slate-700 text-xs font-bold px-3.5 py-2 rounded-lg transition" title="Vérifier immédiatement la validité de la clé">
+                ⚡ Tester la clé
+              </button>
+              <button id="save-api-key" type="button" class="bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold px-4 py-2 rounded-lg transition">
+                Enregistrer
+              </button>
+              <button id="delete-api-key" type="button" class="hidden bg-rose-500/15 hover:bg-rose-500 text-rose-300 hover:text-white border border-rose-500/40 text-xs font-bold px-3.5 py-2 rounded-lg transition" title="Supprimer la clé enregistrée">
+                🗑 Supprimer
+              </button>
+            </div>
+          </div>
+
+          <!-- Résultat du test instantané de la clé -->
+          <div id="api-test-feedback" class="hidden text-xs font-medium px-3 py-2 rounded-lg border"></div>
+
+          <div class="bg-slate-900/90 border border-slate-800/90 rounded-lg p-3 text-xs text-slate-400 space-y-1.5">
+            <p class="font-semibold text-slate-200">Comment obtenir ton token Gemini en 30 secondes (gratuit) :</p>
+            <ol class="list-decimal list-inside space-y-1">
+              <li>Ouvre <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 underline underline-offset-2">Google AI Studio (aistudio.google.com/apikey)</a> et connecte-toi avec ton compte Google.</li>
+              <li>Clique sur le bouton <strong>« Create API key »</strong> (Créer une clé API), puis sélectionne un projet ou crée-en un en un clic.</li>
+              <li>Copie la clé générée (qui commence par <code class="text-slate-300 bg-slate-950 px-1.5 py-0.5 rounded">AIzaSy...</code>) et colle-la dans le champ ci-dessus.</li>
+            </ol>
+            <p class="text-[11px] text-slate-500 pt-0.5">🔒 Sécurité : ta clé reste enregistrée uniquement dans le <code class="text-slate-400">localStorage</code> de ton navigateur et n'est envoyée à aucun serveur tiers.</p>
           </div>
         </div>
 

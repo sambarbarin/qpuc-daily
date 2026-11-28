@@ -14,8 +14,8 @@ let profile = {
   streak: 0,
   lastActiveDate: null,
   totalCareerPoints: 0,
-  awardedByDate: {}, // { "2026-11-28": 32 } -> permet de cumuler les points même sur les archives !
-  categoryStats: {}, // { "Histoire": { right: 5, total: 6 } }
+  awardedByDate: {},
+  categoryStats: {},
   soundEnabled: true,
   mistakeDeck: []
 };
@@ -133,7 +133,7 @@ async function loadArchiveIndex() {
   const selector = document.getElementById("archive-selector");
   try {
     const res = await fetch(`data/index.json?t=${Date.now()}`);
-    if (!res.ok) return; // Normal tant que la première archive cron n'a pas encore tourné
+    if (!res.ok) return;
     const data = await res.json();
     const sessions = data.sessions || [];
 
@@ -305,7 +305,6 @@ async function loadQuiz(sourcePath, archiveMode) {
   }
 }
 
-// Sauvegarde indépendante par date (permet de rejouer n'importe quelle archive sans écraser le jour J)
 function getStorageKeyForDate(dateStr) {
   return `qpuc_session_${dateStr}`;
 }
@@ -794,7 +793,6 @@ function computeScores() {
   const m3Score = Object.values(state.m3).reduce((acc, v) => acc + (v.points || 0), 0);
   const total = m1Score + m2Score + m3Score;
 
-  // Calcul du taux de complétion (sur 30 questions : 9 + 16 + 5)
   const answeredM1 = Object.values(state.m1).filter((v) => v.correct !== null).length;
   const answeredM2 = Object.values(state.m2).filter((v) => v.correct !== null).length;
   const answeredM3 = Object.values(state.m3).filter((v) => v.points !== null).length;
@@ -844,7 +842,6 @@ function renderBilan() {
     }
   });
 
-  // Barres de performance par catégorie
   const catEntries = Object.entries(profile.categoryStats)
     .map(([name, st]) => ({
       name,
@@ -1014,19 +1011,84 @@ window.gradeCarnet = (idx, remembered) => {
 };
 
 // --- MODE ENTRAINEMENT CIBLE ---
+function updateApiKeyStatusUI() {
+  const savedKey = localStorage.getItem("qpuc_user_gemini_key");
+  const statusBadge = document.getElementById("api-key-status-badge");
+  const deleteBtn = document.getElementById("delete-api-key");
+
+  if (savedKey) {
+    statusBadge.classList.remove("hidden");
+    statusBadge.classList.add("inline-flex");
+    deleteBtn.classList.remove("hidden");
+  } else {
+    statusBadge.classList.add("hidden");
+    statusBadge.classList.remove("inline-flex");
+    deleteBtn.classList.add("hidden");
+  }
+}
+
+function showApiTestFeedback(message, type) {
+  const box = document.getElementById("api-test-feedback");
+  box.textContent = message;
+  box.classList.remove(
+    "hidden",
+    "bg-emerald-500/15", "border-emerald-500/40", "text-emerald-300",
+    "bg-rose-500/15", "border-rose-500/40", "text-rose-300",
+    "bg-slate-800/80", "border-slate-700", "text-slate-300"
+  );
+
+  if (type === "success") {
+    box.classList.add("bg-emerald-500/15", "border-emerald-500/40", "text-emerald-300");
+  } else if (type === "error") {
+    box.classList.add("bg-rose-500/15", "border-rose-500/40", "text-rose-300");
+  } else {
+    box.classList.add("bg-slate-800/80", "border-slate-700", "text-slate-300");
+  }
+}
+
 function setupCustomTraining() {
   const savedKey = localStorage.getItem("qpuc_user_gemini_key");
   const keyInput = document.getElementById("user-api-key");
   const keyPanel = document.getElementById("api-key-panel");
+  const testBtn = document.getElementById("test-api-key");
 
   if (savedKey) {
     keyInput.value = savedKey;
   } else {
     keyPanel.classList.remove("hidden");
   }
+  updateApiKeyStatusUI();
 
   document.getElementById("toggle-api-config").addEventListener("click", () => {
     keyPanel.classList.toggle("hidden");
+  });
+
+  testBtn.addEventListener("click", async () => {
+    const candidateKey = keyInput.value.trim();
+    if (!candidateKey) {
+      showApiTestFeedback("⚠️ Saisis d'abord une clé API dans le champ ci-dessus.", "error");
+      return;
+    }
+
+    testBtn.disabled = true;
+    testBtn.textContent = "⏳ Test...";
+    showApiTestFeedback("Connexion à Google AI Studio en cours...", "info");
+
+    try {
+      sessionStorage.removeItem("qpuc_ranked_models");
+      const models = await getRankedTextModels(candidateKey);
+      AudioEngine.success();
+      showApiTestFeedback(
+        `✅ Clé API valide ! ${models.length} modèles disponibles (modèle principal : ${models[0]}).`,
+        "success"
+      );
+    } catch (err) {
+      AudioEngine.wrong();
+      showApiTestFeedback(`❌ Clé invalide ou refusée : ${err.message}`, "error");
+    } finally {
+      testBtn.disabled = false;
+      testBtn.textContent = "⚡ Tester la clé";
+    }
   });
 
   document.getElementById("save-api-key").addEventListener("click", () => {
@@ -1034,8 +1096,18 @@ function setupCustomTraining() {
     if (!val) return alert("Veuillez saisir une clé API valide.");
     localStorage.setItem("qpuc_user_gemini_key", val);
     sessionStorage.removeItem("qpuc_ranked_models");
+    document.getElementById("api-test-feedback").classList.add("hidden");
+    updateApiKeyStatusUI();
     keyPanel.classList.add("hidden");
-    alert("Clé API enregistrée localement !");
+  });
+
+  document.getElementById("delete-api-key").addEventListener("click", () => {
+    if (!confirm("Supprimer la clé API Gemini enregistrée dans ce navigateur ?")) return;
+    localStorage.removeItem("qpuc_user_gemini_key");
+    sessionStorage.removeItem("qpuc_ranked_models");
+    keyInput.value = "";
+    document.getElementById("api-test-feedback").classList.add("hidden");
+    updateApiKeyStatusUI();
   });
 
   document.getElementById("custom-quiz-form").addEventListener("submit", async (e) => {
