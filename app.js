@@ -31,11 +31,11 @@ let activeBuzzer = {
 document.addEventListener("DOMContentLoaded", async () => {
   loadProfile();
   setupTabs();
+  setupCompactMobileHeader();
   setupCustomTraining();
   setupKeyboardShortcuts();
   setupArchiveControls();
   setupWorldModule();
-  setupCompactMobileHeader();
 
   document.getElementById("reset-btn").addEventListener("click", resetSession);
   document.getElementById("sound-btn").addEventListener("click", toggleSound);
@@ -113,23 +113,29 @@ function toggleSound() {
 // --- GESTION DES ARCHIVES & SELECTEUR DE DATE ---
 function setupArchiveControls() {
   const selector = document.getElementById("archive-selector");
-  selector.addEventListener("change", async (e) => {
-    const val = e.target.value;
-    if (val === "latest") {
-      await loadQuiz("data/questions.json", false);
-    } else {
-      await loadQuiz(val, true);
-    }
-  });
+  if (selector) {
+    selector.addEventListener("change", async (e) => {
+      const val = e.target.value;
+      if (val === "latest") {
+        await loadQuiz("data/questions.json", false);
+      } else {
+        await loadQuiz(val, true);
+      }
+    });
+  }
 
-  document.getElementById("back-to-latest-btn").addEventListener("click", async () => {
-    selector.value = "latest";
-    await loadQuiz("data/questions.json", false);
-  });
+  const backBtn = document.getElementById("back-to-latest-btn");
+  if (backBtn) {
+    backBtn.addEventListener("click", async () => {
+      if (selector) selector.value = "latest";
+      await loadQuiz("data/questions.json", false);
+    });
+  }
 }
 
 async function loadArchiveIndex() {
   const selector = document.getElementById("archive-selector");
+  if (!selector) return;
   try {
     const res = await fetch(`data/index.json?t=${Date.now()}`);
     if (!res.ok) return;
@@ -173,7 +179,8 @@ function updateProfileUI() {
   if (profile.totalCareerPoints >= 500) rank = "Super Champion";
   else if (profile.totalCareerPoints >= 200) rank = "Champion";
   else if (profile.totalCareerPoints >= 60) rank = "Finaliste";
-  document.getElementById("rank-badge").textContent = `${rank} • ${profile.totalCareerPoints} pts`;
+  const rankBadge = document.getElementById("rank-badge");
+  if (rankBadge) rankBadge.textContent = `${rank} • ${profile.totalCareerPoints} pts`;
 }
 
 function recordActivityForStreak() {
@@ -217,11 +224,67 @@ function addToMistakeDeck(item) {
   }
 }
 
-// --- NAVIGATION EN PILULES CENTREES & RACCOURCIS CLAVIER ---
+// --- NAVIGATION EN PILULES CENTREES & HEADER MOBILE AUTO-RETRACTABLE ---
 function setupTabs() {
   document.querySelectorAll(".tab").forEach((btn) => {
     btn.addEventListener("click", () => switchTab(btn.dataset.tab));
   });
+}
+
+function setupCompactMobileHeader() {
+  const navWrapper = document.getElementById("header-nav-wrapper");
+  const toggleBtn = document.getElementById("mobile-nav-toggle");
+  if (!navWrapper || !toggleBtn) return;
+
+  let manualOpen = false;
+  let lastScrollY = window.scrollY;
+
+  function collapseNav() {
+    if (window.innerWidth >= 768) return;
+    navWrapper.classList.add("hidden");
+    navWrapper.classList.remove("flex");
+    toggleBtn.classList.remove("hidden");
+    toggleBtn.classList.add("inline-flex");
+    toggleBtn.setAttribute("aria-expanded", "false");
+  }
+
+  function expandNav() {
+    navWrapper.classList.remove("hidden");
+    navWrapper.classList.add("flex");
+    toggleBtn.classList.add("hidden");
+    toggleBtn.classList.remove("inline-flex");
+    toggleBtn.setAttribute("aria-expanded", "true");
+  }
+
+  toggleBtn.addEventListener("click", () => {
+    manualOpen = true;
+    expandNav();
+  });
+
+  document.querySelectorAll(".tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      manualOpen = false;
+      if (window.scrollY > 90 && window.innerWidth < 768) {
+        collapseNav();
+      }
+    });
+  });
+
+  window.addEventListener("scroll", () => {
+    if (window.innerWidth >= 768) {
+      expandNav();
+      return;
+    }
+
+    const currentY = window.scrollY;
+    if (currentY > 90 && currentY > lastScrollY + 8 && !manualOpen) {
+      collapseNav();
+    } else if (currentY <= 40) {
+      manualOpen = false;
+      expandNav();
+    }
+    lastScrollY = currentY;
+  }, { passive: true });
 }
 
 function switchTab(target) {
@@ -294,65 +357,6 @@ window.digDeeper = (topic) => {
   }
 };
 
-function setupCompactMobileHeader() {
-  const navWrapper = document.getElementById("header-nav-wrapper");
-  const toggleBtn = document.getElementById("mobile-nav-toggle");
-  if (!navWrapper || !toggleBtn) return;
-
-  let manualOpen = false;
-  let lastScrollY = window.scrollY;
-
-  function collapseNav() {
-    if (window.innerWidth >= 768) return; // Uniquement sur mobile/tablette étroite
-    navWrapper.classList.add("hidden");
-    navWrapper.classList.remove("flex");
-    toggleBtn.classList.remove("hidden");
-    toggleBtn.classList.add("inline-flex");
-    toggleBtn.setAttribute("aria-expanded", "false");
-  }
-
-  function expandNav() {
-    navWrapper.classList.remove("hidden");
-    navWrapper.classList.add("flex");
-    toggleBtn.classList.add("hidden");
-    toggleBtn.classList.remove("inline-flex");
-    toggleBtn.setAttribute("aria-expanded", "true");
-  }
-
-  toggleBtn.addEventListener("click", () => {
-    manualOpen = true;
-    expandNav();
-  });
-
-  // Referme automatiquement après le choix d'un onglet si on est déjà descendu dans la page
-  document.querySelectorAll(".tab").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      manualOpen = false;
-      if (window.scrollY > 90 && window.innerWidth < 768) {
-        collapseNav();
-      }
-    });
-  });
-
-  window.addEventListener("scroll", () => {
-    if (window.innerWidth >= 768) {
-      expandNav();
-      return;
-    }
-
-    const currentY = window.scrollY;
-    // Si on descend au-delà de 90px, on réduit le header à une fine barre
-    if (currentY > 90 && currentY > lastScrollY + 8 && !manualOpen) {
-      collapseNav();
-    } else if (currentY <= 40) {
-      // Tout en haut de la page, on réaffiche toujours les onglets
-      manualOpen = false;
-      expandNav();
-    }
-    lastScrollY = currentY;
-  }, { passive: true });
-}
-
 // --- CHARGEMENT & ETAT PAR EDITION ---
 async function loadQuiz(sourcePath, archiveMode) {
   stopActiveBuzzer();
@@ -360,10 +364,12 @@ async function loadQuiz(sourcePath, archiveMode) {
   isViewingArchive = archiveMode;
 
   const archiveNotice = document.getElementById("archive-notice");
-  if (isViewingArchive) {
-    archiveNotice.classList.remove("hidden");
-  } else {
-    archiveNotice.classList.add("hidden");
+  if (archiveNotice) {
+    if (isViewingArchive) {
+      archiveNotice.classList.remove("hidden");
+    } else {
+      archiveNotice.classList.add("hidden");
+    }
   }
 
   try {
@@ -371,8 +377,10 @@ async function loadQuiz(sourcePath, archiveMode) {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     quizData = await res.json();
 
-    document.getElementById("session-meta").textContent =
-      `${quizData.titre_session} • ${quizData.date_generation}`;
+    const metaEl = document.getElementById("session-meta");
+    if (metaEl) {
+      metaEl.textContent = `${quizData.titre_session} • ${quizData.date_generation}`;
+    }
 
     loadSavedStateForDate(quizData.date_generation);
     renderAll();
@@ -463,7 +471,7 @@ function renderManche1() {
       <div class="flex items-center justify-between mb-3">
         <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider border ${badge.color} px-2.5 py-1 rounded-lg">
           <span>${badge.icon}</span>
-          <span>Q${idx + 1} • ${escapeHtml(item.categorie)}</span>
+          <span>Q${idx + 1}/${quizData.neuf_points.length} • ${escapeHtml(item.categorie)}</span>
         </span>
         <span class="text-xs font-bold text-slate-400 bg-slate-950/70 px-2.5 py-1 rounded-md border border-slate-800">1 pt</span>
       </div>
@@ -739,7 +747,7 @@ function renderManche3() {
       <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
         <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider border ${badge.color} px-2.5 py-1 rounded-lg">
           <span>${badge.icon}</span>
-          <span>Face-à-face ${idx + 1}/5 • ${escapeHtml(item.categorie)}</span>
+          <span>Face-à-face ${idx + 1}/${quizData.face_a_face.length} • ${escapeHtml(item.categorie)}</span>
         </span>
         <span class="text-xs font-semibold text-slate-300 bg-slate-950 border border-slate-800 px-3 py-1 rounded-full">
           En jeu : <strong class="text-amber-400">${currentPoints} pt${currentPoints > 1 ? "s" : ""}</strong>
@@ -853,8 +861,16 @@ window.scoreM3 = (idx, pts) => {
   renderManche3();
 };
 
-// --- SCORING, PROGRESSION & BILAN ANALYTIQUE ---
+// --- SCORING DYNAMIQUE, PROGRESSION & BILAN ANALYTIQUE ---
 function computeScores() {
+  const m1Max = quizData?.neuf_points?.length || 12;
+  const m2QuestionsCount = quizData?.quatre_a_la_suite?.reduce((acc, t) => acc + (t.questions?.length || 0), 0) || 16;
+  const m2Max = m2QuestionsCount;
+  const m3Count = quizData?.face_a_face?.length || 8;
+  const m3Max = m3Count * 4;
+  const maxTotal = m1Max + m2Max + m3Max;
+  const totalQuestions = m1Max + m2QuestionsCount + m3Count;
+
   const m1Score = Object.values(state.m1).filter((v) => v.correct === true).length;
   const m2Score = Object.values(state.m2).filter((v) => v.correct === true).length;
   const m3Score = Object.values(state.m3).reduce((acc, v) => acc + (v.points || 0), 0);
@@ -863,7 +879,7 @@ function computeScores() {
   const answeredM1 = Object.values(state.m1).filter((v) => v.correct !== null).length;
   const answeredM2 = Object.values(state.m2).filter((v) => v.correct !== null).length;
   const answeredM3 = Object.values(state.m3).filter((v) => v.points !== null).length;
-  const completionPct = Math.round(((answeredM1 + answeredM2 + answeredM3) / 30) * 100);
+  const completionPct = Math.round(((answeredM1 + answeredM2 + answeredM3) / Math.max(1, totalQuestions)) * 100);
 
   if (quizData && quizData.date_generation) {
     const d = quizData.date_generation;
@@ -876,20 +892,20 @@ function computeScores() {
     }
   }
 
-  return { m1Score, m2Score, m3Score, total, completionPct };
+  return { m1Score, m1Max, m2Score, m2Max, m3Score, m3Max, total, maxTotal, completionPct };
 }
 
 function updateScoreUI() {
-  const { m1Score, m2Score, m3Score, total, completionPct } = computeScores();
-  document.getElementById("score-display").textContent = `${total} / 45`;
-  document.getElementById("badge-m1").textContent = `${m1Score}/9`;
-  document.getElementById("badge-m2").textContent = `${m2Score}/16`;
-  document.getElementById("badge-m3").textContent = `${m3Score}/20`;
+  const { m1Score, m1Max, m2Score, m2Max, m3Score, m3Max, total, maxTotal, completionPct } = computeScores();
+  document.getElementById("score-display").textContent = `${total} / ${maxTotal}`;
+  document.getElementById("badge-m1").textContent = `${m1Score}/${m1Max}`;
+  document.getElementById("badge-m2").textContent = `${m2Score}/${m2Max}`;
+  document.getElementById("badge-m3").textContent = `${m3Score}/${m3Max}`;
   document.getElementById("global-progress-bar").style.width = `${completionPct}%`;
 }
 
 function renderBilan() {
-  const { m1Score, m2Score, m3Score, total, completionPct } = computeScores();
+  const { m1Score, m1Max, m2Score, m2Max, m3Score, m3Max, total, maxTotal, completionPct } = computeScores();
   const container = document.getElementById("bilan-content");
 
   const missed = [];
@@ -945,21 +961,21 @@ function renderBilan() {
           <span class="text-slate-400 font-medium block">Édition du ${escapeHtml(quizData.date_generation)}</span>
           <span class="text-xs text-slate-500">Progression : ${completionPct}% complété</span>
         </div>
-        <span class="text-2xl font-extrabold text-amber-400">${total} / 45 pts</span>
+        <span class="text-2xl font-extrabold text-amber-400">${total} / ${maxTotal} pts</span>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-center">
           <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">9 points gagnants</div>
-          <div class="text-xl font-bold text-white mt-1">${m1Score} / 9</div>
+          <div class="text-xl font-bold text-white mt-1">${m1Score} / ${m1Max}</div>
         </div>
         <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-center">
           <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">4 à la suite</div>
-          <div class="text-xl font-bold text-white mt-1">${m2Score} / 16</div>
+          <div class="text-xl font-bold text-white mt-1">${m2Score} / ${m2Max}</div>
         </div>
         <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-center">
           <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Face-à-face</div>
-          <div class="text-xl font-bold text-white mt-1">${m3Score} / 20</div>
+          <div class="text-xl font-bold text-white mt-1">${m3Score} / ${m3Max}</div>
         </div>
       </div>
 
