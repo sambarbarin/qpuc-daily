@@ -25,31 +25,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  build-and-deploy:
+  build:
     if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout du dépôt
         uses: actions/checkout@v4
 
-      - name: Préparation du dossier statique (_site)
+      - name: Préparation de l'archive Pages (artifact.tar)
         run: |
           mkdir -p _site/data
           cp index.html app.js _site/
           cp data/questions.json _site/data/
+          tar --dereference --hard-dereference -cvf artifact.tar -C _site .
 
-      - name: Configuration de GitHub Pages
-        uses: actions/configure-pages@v5
-
-      - name: Upload de l'artefact statique
-        uses: actions/upload-pages-artifact@v3
+      - name: Upload de l'artefact (v4)
+        uses: actions/upload-artifact@v4
         with:
           name: github-pages
-          path: '_site'
+          path: artifact.tar
+          retention-days: 1
 
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
       - name: Déploiement sur GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
