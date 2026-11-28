@@ -35,6 +35,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   setupKeyboardShortcuts();
   setupArchiveControls();
   setupWorldModule();
+  setupCompactMobileHeader();
 
   document.getElementById("reset-btn").addEventListener("click", resetSession);
   document.getElementById("sound-btn").addEventListener("click", toggleSound);
@@ -292,6 +293,65 @@ window.digDeeper = (topic) => {
     generateCustomSession(apiKey, topic, document.getElementById("custom-level").value);
   }
 };
+
+function setupCompactMobileHeader() {
+  const navWrapper = document.getElementById("header-nav-wrapper");
+  const toggleBtn = document.getElementById("mobile-nav-toggle");
+  if (!navWrapper || !toggleBtn) return;
+
+  let manualOpen = false;
+  let lastScrollY = window.scrollY;
+
+  function collapseNav() {
+    if (window.innerWidth >= 768) return; // Uniquement sur mobile/tablette étroite
+    navWrapper.classList.add("hidden");
+    navWrapper.classList.remove("flex");
+    toggleBtn.classList.remove("hidden");
+    toggleBtn.classList.add("inline-flex");
+    toggleBtn.setAttribute("aria-expanded", "false");
+  }
+
+  function expandNav() {
+    navWrapper.classList.remove("hidden");
+    navWrapper.classList.add("flex");
+    toggleBtn.classList.add("hidden");
+    toggleBtn.classList.remove("inline-flex");
+    toggleBtn.setAttribute("aria-expanded", "true");
+  }
+
+  toggleBtn.addEventListener("click", () => {
+    manualOpen = true;
+    expandNav();
+  });
+
+  // Referme automatiquement après le choix d'un onglet si on est déjà descendu dans la page
+  document.querySelectorAll(".tab").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      manualOpen = false;
+      if (window.scrollY > 90 && window.innerWidth < 768) {
+        collapseNav();
+      }
+    });
+  });
+
+  window.addEventListener("scroll", () => {
+    if (window.innerWidth >= 768) {
+      expandNav();
+      return;
+    }
+
+    const currentY = window.scrollY;
+    // Si on descend au-delà de 90px, on réduit le header à une fine barre
+    if (currentY > 90 && currentY > lastScrollY + 8 && !manualOpen) {
+      collapseNav();
+    } else if (currentY <= 40) {
+      // Tout en haut de la page, on réaffiche toujours les onglets
+      manualOpen = false;
+      expandNav();
+    }
+    lastScrollY = currentY;
+  }, { passive: true });
+}
 
 // --- CHARGEMENT & ETAT PAR EDITION ---
 async function loadQuiz(sourcePath, archiveMode) {
