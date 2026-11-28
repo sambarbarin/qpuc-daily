@@ -36,7 +36,7 @@ jobs:
         run: |
           mkdir -p _site/data
           cp index.html app.js _site/
-          cp data/questions.json _site/data/
+          cp -r data/* _site/data/
           tar --dereference --hard-dereference -cvf artifact.tar -C _site .
 
       - name: Upload de l'artefact (v4)
