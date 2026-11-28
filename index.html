@@ -118,6 +118,9 @@
         <span>Carnet d'erreurs</span>
         <span id="badge-carnet" class="bg-rose-950 text-rose-300 border border-rose-500/30 text-xs px-2 py-0.5 rounded-full">0</span>
       </button>
+      <button class="tab flex items-center gap-2 py-3 px-3 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-emerald-400 hover:text-emerald-300 whitespace-nowrap transition" data-tab="world">
+        <span>🌍 Monde & Drapeaux</span>
+      </button>
       <button class="tab flex items-center gap-2 py-3 px-3 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-indigo-400 hover:text-indigo-300 whitespace-nowrap transition" data-tab="custom">
         <span>✦ Entraînement ciblé</span>
       </button>
@@ -196,6 +199,160 @@
       <div id="carnet-content" class="space-y-4"></div>
     </section>
 
+    <!-- ONGLET MONDE & DRAPEAUX (INDEPENDANT, 0 TOKEN IA) -->
+    <section id="world" class="tab-panel hidden space-y-6">
+      <!-- En-tête + Switch Quiz / Atlas -->
+      <div class="bg-gradient-to-r from-emerald-950/50 via-slate-900 to-teal-950/30 border border-emerald-500/30 rounded-2xl p-5 sm:p-6 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <span class="text-3xl">🌍</span>
+          <div>
+            <div class="flex items-center gap-2">
+              <h2 class="text-xl font-extrabold text-white">Monde, Drapeaux & Capitales</h2>
+              <span id="world-mastery-badge" class="text-xs font-bold bg-emerald-500/15 text-emerald-300 border border-emerald-500/30 px-2.5 py-0.5 rounded-full">0 / 195 maîtrisés</span>
+            </div>
+            <p class="text-sm text-slate-400 mt-0.5">Les 195 États souverains — Entraînement 100 % autonome sans IA.</p>
+          </div>
+        </div>
+
+        <!-- Sélecteur sous-vue : Configurateur Quiz vs Atlas -->
+        <div class="flex bg-slate-950 p-1 rounded-xl border border-slate-800">
+          <button id="world-view-quiz-btn" type="button" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-emerald-500 text-slate-950 transition">
+            🎯 Quiz
+          </button>
+          <button id="world-view-atlas-btn" type="button" class="px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-400 hover:text-white transition">
+            📖 Atlas & Révision
+          </button>
+        </div>
+      </div>
+
+      <!-- SOUS-VUE 1 : QUIZ MONDE -->
+      <div id="world-quiz-view" class="space-y-6">
+        <!-- Panneau de configuration avant de lancer le quiz -->
+        <div id="world-config-panel" class="bg-slate-900/80 border border-slate-800 rounded-2xl p-5 sm:p-6 space-y-6">
+          <h3 class="text-base font-extrabold text-white">Configure ta session de géographie</h3>
+
+          <!-- 1. Choix du continent -->
+          <div class="space-y-2.5">
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-400">1. Zone géographique</label>
+            <div id="world-continent-group" class="grid grid-cols-2 sm:grid-cols-6 gap-2">
+              <button type="button" data-continent="Tous" class="world-opt-continent active bg-emerald-500/20 border-emerald-500 text-emerald-300 border rounded-xl py-2.5 px-3 text-xs font-bold transition">🌐 Tous (195)</button>
+              <button type="button" data-continent="Afrique" class="world-opt-continent bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-2.5 px-3 text-xs font-bold transition">🦁 Afrique (54)</button>
+              <button type="button" data-continent="Amériques" class="world-opt-continent bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-2.5 px-3 text-xs font-bold transition">🗽 Amériques (35)</button>
+              <button type="button" data-continent="Asie" class="world-opt-continent bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-2.5 px-3 text-xs font-bold transition">🏯 Asie (48)</button>
+              <button type="button" data-continent="Europe" class="world-opt-continent bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-2.5 px-3 text-xs font-bold transition">🏰 Europe (44)</button>
+              <button type="button" data-continent="Océanie" class="world-opt-continent bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-2.5 px-3 text-xs font-bold transition">🏝️ Océanie (14)</button>
+            </div>
+          </div>
+
+          <!-- 2. Type d'épreuve -->
+          <div class="space-y-2.5">
+            <label class="block text-xs font-bold uppercase tracking-wider text-slate-400">2. Type d'épreuve</label>
+            <div id="world-mode-group" class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+              <button type="button" data-mode="flag-to-country" class="world-opt-mode active text-left bg-emerald-500/15 border-emerald-500 text-white border rounded-xl p-4 transition">
+                <div class="text-sm font-extrabold">🚩 Drapeau → Pays</div>
+                <div class="text-xs text-slate-400 mt-1">Identifie le pays à partir de son drapeau.</div>
+              </button>
+              <button type="button" data-mode="country-to-capital" class="world-opt-mode text-left bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl p-4 transition">
+                <div class="text-sm font-extrabold">🏛️ Pays → Capitale</div>
+                <div class="text-xs text-slate-400 mt-1">Trouve la capitale du pays affiché.</div>
+              </button>
+              <button type="button" data-mode="capital-to-country" class="world-opt-mode text-left bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl p-4 transition">
+                <div class="text-sm font-extrabold">📍 Capitale → Pays</div>
+                <div class="text-xs text-slate-400 mt-1">Retrouve à quel pays appartient cette capitale.</div>
+              </button>
+            </div>
+          </div>
+
+          <!-- 3. Format de réponse & Longueur -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="space-y-2.5">
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-400">3. Format de réponse</label>
+              <div id="world-input-group" class="grid grid-cols-2 gap-2.5">
+                <button type="button" data-input="qcm" class="world-opt-input active bg-emerald-500/20 border-emerald-500 text-emerald-300 border rounded-xl py-3 px-3 text-xs sm:text-sm font-bold transition">
+                  🔘 QCM (4 choix)
+                </button>
+                <button type="button" data-input="text" class="world-opt-input bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-3 px-3 text-xs sm:text-sm font-bold transition">
+                  ⌨️ Écriture libre
+                </button>
+              </div>
+            </div>
+
+            <div class="space-y-2.5">
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-400">4. Nombre de questions</label>
+              <div id="world-length-group" class="grid grid-cols-3 gap-2.5">
+                <button type="button" data-length="10" class="world-opt-length active bg-emerald-500/20 border-emerald-500 text-emerald-300 border rounded-xl py-3 px-3 text-xs sm:text-sm font-bold transition">
+                  10
+                </button>
+                <button type="button" data-length="20" class="world-opt-length bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-3 px-3 text-xs sm:text-sm font-bold transition">
+                  20
+                </button>
+                <button type="button" data-length="all" class="world-opt-length bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-3 px-3 text-xs sm:text-sm font-bold transition">
+                  Tout le continent
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="pt-2 flex flex-wrap items-center justify-between gap-3 border-t border-slate-800">
+            <span id="world-config-summary" class="text-xs text-slate-400">Sélection : Tous les continents • Drapeau → Pays • QCM • 10 questions</span>
+            <button id="world-start-btn" type="button" class="bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 font-extrabold text-sm px-6 py-3 rounded-xl transition shadow-lg shadow-emerald-500/20">
+              ▶ Démarrer le quiz
+            </button>
+          </div>
+        </div>
+
+        <!-- Arène de jeu active -->
+        <div id="world-play-panel" class="hidden bg-slate-900/85 border border-slate-800 rounded-2xl p-5 sm:p-8 space-y-6">
+          <div class="flex flex-wrap items-center justify-between gap-3 border-b border-slate-800 pb-4">
+            <div class="flex items-center gap-3">
+              <button id="world-quit-btn" type="button" class="text-xs font-semibold text-slate-400 hover:text-white bg-slate-950 border border-slate-800 px-3 py-1.5 rounded-lg transition">
+                ← Changer les options
+              </button>
+              <span id="world-progress-label" class="text-xs sm:text-sm font-bold text-slate-300">Question 1 / 10</span>
+            </div>
+            <div class="flex items-center gap-3">
+              <span id="world-streak-pill" class="text-xs font-bold text-amber-400 bg-amber-500/10 border border-amber-500/30 px-2.5 py-1 rounded-full">Série : 0</span>
+              <span id="world-score-pill" class="text-xs sm:text-sm font-extrabold text-emerald-400 bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 rounded-full">Score : 0</span>
+            </div>
+          </div>
+
+          <!-- Barre de progression de la série -->
+          <div class="w-full h-1.5 bg-slate-950 rounded-full overflow-hidden">
+            <div id="world-quiz-bar" class="h-full bg-emerald-400 transition-all duration-300" style="width: 0%"></div>
+          </div>
+
+          <!-- Zone Question -->
+          <div id="world-question-stage" class="text-center space-y-4 py-2"></div>
+
+          <!-- Zone Réponse (QCM ou Saisie libre) -->
+          <div id="world-answer-stage" class="max-w-xl mx-auto"></div>
+
+          <!-- Zone Feedback après réponse -->
+          <div id="world-feedback-stage" class="hidden max-w-xl mx-auto rounded-xl p-4 border space-y-3"></div>
+        </div>
+
+        <!-- Résultat de fin de quiz Monde -->
+        <div id="world-summary-panel" class="hidden bg-slate-900/85 border border-emerald-500/40 rounded-2xl p-6 sm:p-8 space-y-6 text-center"></div>
+      </div>
+
+      <!-- SOUS-VUE 2 : ATLAS & REVISION -->
+      <div id="world-atlas-view" class="hidden space-y-5">
+        <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-4 sm:p-5 flex flex-col sm:flex-row gap-3 justify-between">
+          <div class="flex flex-wrap gap-1.5" id="atlas-continent-filters">
+            <button type="button" data-atlas-cont="Tous" class="atlas-cont-btn active bg-emerald-500 text-slate-950 text-xs font-bold px-3 py-1.5 rounded-lg transition">Tous (195)</button>
+            <button type="button" data-atlas-cont="Afrique" class="atlas-cont-btn bg-slate-950 text-slate-300 hover:text-white border border-slate-800 text-xs font-bold px-3 py-1.5 rounded-lg transition">Afrique</button>
+            <button type="button" data-atlas-cont="Amériques" class="atlas-cont-btn bg-slate-950 text-slate-300 hover:text-white border border-slate-800 text-xs font-bold px-3 py-1.5 rounded-lg transition">Amériques</button>
+            <button type="button" data-atlas-cont="Asie" class="atlas-cont-btn bg-slate-950 text-slate-300 hover:text-white border border-slate-800 text-xs font-bold px-3 py-1.5 rounded-lg transition">Asie</button>
+            <button type="button" data-atlas-cont="Europe" class="atlas-cont-btn bg-slate-950 text-slate-300 hover:text-white border border-slate-800 text-xs font-bold px-3 py-1.5 rounded-lg transition">Europe</button>
+            <button type="button" data-atlas-cont="Océanie" class="atlas-cont-btn bg-slate-950 text-slate-300 hover:text-white border border-slate-800 text-xs font-bold px-3 py-1.5 rounded-lg transition">Océanie</button>
+          </div>
+          <input type="text" id="atlas-search" placeholder="Rechercher un pays ou une capitale..." class="bg-slate-950 border border-slate-700 rounded-xl px-3.5 py-2 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500 sm:w-72" />
+        </div>
+
+        <div id="atlas-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"></div>
+      </div>
+    </section>
+
     <!-- ENTRAINEMENT CIBLE -->
     <section id="custom" class="tab-panel hidden space-y-6">
       <div class="bg-gradient-to-r from-indigo-950/60 via-slate-900 to-slate-900 border border-indigo-500/30 rounded-2xl p-5 sm:p-6 space-y-4">
@@ -242,7 +399,6 @@
             </div>
           </div>
 
-          <!-- Résultat du test instantané de la clé -->
           <div id="api-test-feedback" class="hidden text-xs font-medium px-3 py-2 rounded-lg border"></div>
 
           <div class="bg-slate-900/90 border border-slate-800/90 rounded-lg p-3 text-xs text-slate-400 space-y-1.5">

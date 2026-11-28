@@ -36,6 +36,7 @@ document.addEventListener("DOMContentLoaded", async () => {
   setupCustomTraining();
   setupKeyboardShortcuts();
   setupArchiveControls();
+  setupWorldModule();
 
   document.getElementById("reset-btn").addEventListener("click", resetSession);
   document.getElementById("sound-btn").addEventListener("click", toggleSound);
@@ -228,8 +229,12 @@ function setupTabs() {
 function switchTab(target) {
   stopActiveBuzzer();
   document.querySelectorAll(".tab").forEach((b) => {
-    b.classList.remove("active", "border-amber-400", "border-indigo-400", "border-rose-400", "text-white");
-    const defaultColor = b.dataset.tab === "custom" ? "text-indigo-400" : b.dataset.tab === "carnet" ? "text-rose-400" : "text-slate-400";
+    b.classList.remove("active", "border-amber-400", "border-indigo-400", "border-rose-400", "border-emerald-400", "text-white");
+    const defaultColor =
+      b.dataset.tab === "custom" ? "text-indigo-400" :
+      b.dataset.tab === "carnet" ? "text-rose-400" :
+      b.dataset.tab === "world" ? "text-emerald-400" :
+      "text-slate-400";
     b.classList.add("border-transparent", defaultColor);
   });
   document.querySelectorAll(".tab-panel").forEach((p) => {
@@ -239,9 +244,13 @@ function switchTab(target) {
 
   const activeBtn = document.querySelector(`.tab[data-tab="${target}"]`);
   if (activeBtn) {
-    const borderCol = target === "custom" ? "border-indigo-400" : target === "carnet" ? "border-rose-400" : "border-amber-400";
+    const borderCol =
+      target === "custom" ? "border-indigo-400" :
+      target === "carnet" ? "border-rose-400" :
+      target === "world" ? "border-emerald-400" :
+      "border-amber-400";
     activeBtn.classList.add("active", borderCol, "text-white");
-    activeBtn.classList.remove("border-transparent", "text-slate-400", "text-indigo-400", "text-rose-400");
+    activeBtn.classList.remove("border-transparent", "text-slate-400", "text-indigo-400", "text-rose-400", "text-emerald-400");
   }
 
   const panel = document.getElementById(target);
@@ -252,6 +261,7 @@ function switchTab(target) {
 
   if (target === "bilan") renderBilan();
   if (target === "carnet") renderCarnet();
+  if (target === "world") ensureWorldDataLoaded();
 }
 
 function setupKeyboardShortcuts() {
@@ -1009,6 +1019,561 @@ window.gradeCarnet = (idx, remembered) => {
   saveProfile();
   renderCarnet();
 };
+
+// =========================================================================
+// MODULE MONDE, DRAPEAUX & CAPITALES (100% AUTONOME, 0 TOKEN IA)
+// =========================================================================
+let worldCountries = [];
+let worldMastered = new Set();
+
+let worldConfig = {
+  continent: "Tous",
+  mode: "flag-to-country",
+  input: "qcm",
+  length: "10"
+};
+
+let worldSession = {
+  questions: [],
+  currentIndex: 0,
+  score: 0,
+  streak: 0,
+  bestStreak: 0,
+  missed: [],
+  answered: false
+};
+
+let atlasFilter = {
+  continent: "Tous",
+  search: ""
+};
+
+function loadWorldMastery() {
+  try {
+    const saved = JSON.parse(localStorage.getItem("qpuc_world_mastered") || "[]");
+    worldMastered = new Set(saved);
+  } catch (_) {
+    worldMastered = new Set();
+  }
+  updateWorldMasteryUI();
+}
+
+function saveWorldMastery() {
+  localStorage.setItem("qpuc_world_mastered", JSON.stringify([...worldMastered]));
+  updateWorldMasteryUI();
+}
+
+function updateWorldMasteryUI() {
+  const badge = document.getElementById("world-mastery-badge");
+  if (badge) {
+    badge.textContent = `${worldMastered.size} / 195 maîtrisés`;
+  }
+}
+
+async function ensureWorldDataLoaded() {
+  if (worldCountries.length > 0) return;
+  try {
+    const res = await fetch(`data/world.json?t=${Date.now()}`);
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    worldCountries = await res.json();
+    renderAtlasGrid();
+  } catch (err) {
+    alert(`Impossible de charger la base des 195 pays (${err.message}).`);
+  }
+}
+
+function setupWorldModule() {
+  loadWorldMastery();
+
+  // Bascule Quiz <-> Atlas
+  const quizViewBtn = document.getElementById("world-view-quiz-btn");
+  const atlasViewBtn = document.getElementById("world-view-atlas-btn");
+  const quizView = document.getElementById("world-quiz-view");
+  const atlasView = document.getElementById("world-atlas-view");
+
+  quizViewBtn.addEventListener("click", () => {
+    quizView.classList.remove("hidden");
+    atlasView.classList.add("hidden");
+    quizViewBtn.className = "px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-emerald-500 text-slate-950 transition";
+    atlasViewBtn.className = "px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-400 hover:text-white transition";
+  });
+
+  atlasViewBtn.addEventListener("click", async () => {
+    await ensureWorldDataLoaded();
+    atlasView.classList.remove("hidden");
+    quizView.classList.add("hidden");
+    atlasViewBtn.className = "px-4 py-2 rounded-lg text-xs sm:text-sm font-bold bg-emerald-500 text-slate-950 transition";
+    quizViewBtn.className = "px-4 py-2 rounded-lg text-xs sm:text-sm font-bold text-slate-400 hover:text-white transition";
+    renderAtlasGrid();
+  });
+
+  // Boutons de configuration : Continent
+  document.querySelectorAll(".world-opt-continent").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".world-opt-continent").forEach((b) => {
+        b.className = "world-opt-continent bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-2.5 px-3 text-xs font-bold transition";
+      });
+      btn.className = "world-opt-continent active bg-emerald-500/20 border-emerald-500 text-emerald-300 border rounded-xl py-2.5 px-3 text-xs font-bold transition";
+      worldConfig.continent = btn.dataset.continent;
+      updateWorldConfigSummary();
+    });
+  });
+
+  // Boutons de configuration : Mode
+  document.querySelectorAll(".world-opt-mode").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".world-opt-mode").forEach((b) => {
+        b.className = "world-opt-mode text-left bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl p-4 transition";
+      });
+      btn.className = "world-opt-mode active text-left bg-emerald-500/15 border-emerald-500 text-white border rounded-xl p-4 transition";
+      worldConfig.mode = btn.dataset.mode;
+      updateWorldConfigSummary();
+    });
+  });
+
+  // Boutons de configuration : Format (QCM vs Écriture)
+  document.querySelectorAll(".world-opt-input").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".world-opt-input").forEach((b) => {
+        b.className = "world-opt-input bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-3 px-3 text-xs sm:text-sm font-bold transition";
+      });
+      btn.className = "world-opt-input active bg-emerald-500/20 border-emerald-500 text-emerald-300 border rounded-xl py-3 px-3 text-xs sm:text-sm font-bold transition";
+      worldConfig.input = btn.dataset.input;
+      updateWorldConfigSummary();
+    });
+  });
+
+  // Boutons de configuration : Longueur
+  document.querySelectorAll(".world-opt-length").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".world-opt-length").forEach((b) => {
+        b.className = "world-opt-length bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-600 border rounded-xl py-3 px-3 text-xs sm:text-sm font-bold transition";
+      });
+      btn.className = "world-opt-length active bg-emerald-500/20 border-emerald-500 text-emerald-300 border rounded-xl py-3 px-3 text-xs sm:text-sm font-bold transition";
+      worldConfig.length = btn.dataset.length;
+      updateWorldConfigSummary();
+    });
+  });
+
+  document.getElementById("world-start-btn").addEventListener("click", startWorldQuiz);
+  document.getElementById("world-quit-btn").addEventListener("click", () => {
+    document.getElementById("world-play-panel").classList.add("hidden");
+    document.getElementById("world-summary-panel").classList.add("hidden");
+    document.getElementById("world-config-panel").classList.remove("hidden");
+  });
+
+  // Filtres Atlas
+  document.querySelectorAll(".atlas-cont-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      document.querySelectorAll(".atlas-cont-btn").forEach((b) => {
+        b.className = "atlas-cont-btn bg-slate-950 text-slate-300 hover:text-white border border-slate-800 text-xs font-bold px-3 py-1.5 rounded-lg transition";
+      });
+      btn.className = "atlas-cont-btn active bg-emerald-500 text-slate-950 text-xs font-bold px-3 py-1.5 rounded-lg transition";
+      atlasFilter.continent = btn.dataset.atlasCont;
+      renderAtlasGrid();
+    });
+  });
+
+  document.getElementById("atlas-search").addEventListener("input", (e) => {
+    atlasFilter.search = e.target.value.trim();
+    renderAtlasGrid();
+  });
+}
+
+function updateWorldConfigSummary() {
+  const modeLabels = {
+    "flag-to-country": "Drapeau → Pays",
+    "country-to-capital": "Pays → Capitale",
+    "capital-to-country": "Capitale → Pays"
+  };
+  const inputLabel = worldConfig.input === "qcm" ? "QCM (4 choix)" : "Écriture libre";
+  const lenLabel = worldConfig.length === "all" ? "Tout le continent" : `${worldConfig.length} questions`;
+  document.getElementById("world-config-summary").textContent =
+    `Sélection : ${worldConfig.continent} • ${modeLabels[worldConfig.mode]} • ${inputLabel} • ${lenLabel}`;
+}
+
+function shuffleArray(arr) {
+  const copy = [...arr];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+async function startWorldQuiz() {
+  await ensureWorldDataLoaded();
+  if (worldCountries.length === 0) return;
+
+  const pool = worldConfig.continent === "Tous"
+    ? [...worldCountries]
+    : worldCountries.filter((c) => c.continent === worldConfig.continent);
+
+  const shuffled = shuffleArray(pool);
+  const count = worldConfig.length === "all" ? shuffled.length : Math.min(Number(worldConfig.length), shuffled.length);
+
+  worldSession = {
+    questions: shuffled.slice(0, count),
+    currentIndex: 0,
+    score: 0,
+    streak: 0,
+    bestStreak: 0,
+    missed: [],
+    answered: false
+  };
+
+  document.getElementById("world-config-panel").classList.add("hidden");
+  document.getElementById("world-summary-panel").classList.add("hidden");
+  document.getElementById("world-play-panel").classList.remove("hidden");
+
+  renderWorldQuestion();
+}
+
+function getFlagUrl(code, width = 320) {
+  return `https://flagcdn.com/w${width}/${code.toLowerCase()}.png`;
+}
+
+function renderWorldQuestion() {
+  const total = worldSession.questions.length;
+  const idx = worldSession.currentIndex;
+  const current = worldSession.questions[idx];
+  worldSession.answered = false;
+
+  document.getElementById("world-progress-label").textContent = `Question ${idx + 1} / ${total}`;
+  document.getElementById("world-streak-pill").textContent = `Série : ${worldSession.streak}`;
+  document.getElementById("world-score-pill").textContent = `Score : ${worldSession.score} / ${total}`;
+  document.getElementById("world-quiz-bar").style.width = `${Math.round((idx / total) * 100)}%`;
+
+  const questionStage = document.getElementById("world-question-stage");
+  const answerStage = document.getElementById("world-answer-stage");
+  const feedbackStage = document.getElementById("world-feedback-stage");
+
+  feedbackStage.classList.add("hidden");
+  feedbackStage.innerHTML = "";
+
+  // Affichage de la consigne selon le mode choisi
+  if (worldConfig.mode === "flag-to-country") {
+    questionStage.innerHTML = `
+      <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 rounded-full">${escapeHtml(current.continent)}</span>
+      <h3 class="text-lg sm:text-xl font-extrabold text-white">À quel pays appartient ce drapeau ?</h3>
+      <div class="flex justify-center py-2">
+        <img src="${getFlagUrl(current.code, 320)}" alt="Drapeau à identifier" class="h-36 sm:h-44 w-auto rounded-xl border-2 border-slate-700 shadow-2xl object-contain bg-slate-950" />
+      </div>
+    `;
+  } else if (worldConfig.mode === "country-to-capital") {
+    questionStage.innerHTML = `
+      <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 rounded-full">${escapeHtml(current.continent)}</span>
+      <h3 class="text-lg sm:text-xl font-extrabold text-white">Quelle est la capitale de ce pays ?</h3>
+      <div class="flex flex-col items-center justify-center gap-3 py-2">
+        <img src="${getFlagUrl(current.code, 160)}" alt="Drapeau ${escapeHtml(current.pays)}" class="h-14 w-auto rounded-lg border border-slate-700 shadow-md" />
+        <div class="text-2xl sm:text-3xl font-black text-amber-300 tracking-tight">${escapeHtml(current.pays)}</div>
+      </div>
+    `;
+  } else {
+    questionStage.innerHTML = `
+      <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 rounded-full">${escapeHtml(current.continent)}</span>
+      <h3 class="text-lg sm:text-xl font-extrabold text-white">De quel pays cette ville est-elle la capitale ?</h3>
+      <div class="py-4">
+        <div class="inline-block bg-slate-950 border border-slate-800 px-6 py-4 rounded-2xl text-2xl sm:text-3xl font-black text-amber-300 shadow-inner">
+          📍 ${escapeHtml(current.capitale)}
+        </div>
+      </div>
+    `;
+  }
+
+  // Rendu QCM ou Écriture libre
+  if (worldConfig.input === "qcm") {
+    const choices = buildWorldQcmChoices(current);
+    answerStage.innerHTML = `
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        ${choices.map((choice) => `
+          <button type="button" data-choice="${escapeHtml(choice)}" class="world-qcm-btn text-left bg-slate-950 hover:bg-slate-800 border border-slate-700 hover:border-emerald-400 text-slate-100 font-semibold text-sm sm:text-base px-4 py-3.5 rounded-xl transition">
+            ${escapeHtml(choice)}
+          </button>
+        `).join("")}
+      </div>
+    `;
+
+    answerStage.querySelectorAll(".world-qcm-btn").forEach((btn) => {
+      btn.addEventListener("click", () => handleWorldAnswer(btn.dataset.choice));
+    });
+  } else {
+    const placeholder = worldConfig.mode === "country-to-capital" ? "Saisis le nom de la capitale..." : "Saisis le nom du pays...";
+    answerStage.innerHTML = `
+      <form id="world-text-form" class="space-y-3">
+        <div class="flex flex-col sm:flex-row gap-2.5">
+          <input type="text" id="world-text-input" autocomplete="off" placeholder="${placeholder}" class="flex-1 bg-slate-950 border border-slate-700 focus:border-emerald-400 rounded-xl px-4 py-3 text-base text-white placeholder-slate-500 focus:outline-none" />
+          <button type="submit" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm px-6 py-3 rounded-xl transition">
+            Valider
+          </button>
+        </div>
+        <div class="text-center">
+          <button type="button" id="world-skip-btn" class="text-xs text-slate-400 hover:text-slate-200 underline underline-offset-4">
+            Je ne sais pas, voir la réponse
+          </button>
+        </div>
+      </form>
+    `;
+
+    const inputEl = document.getElementById("world-text-input");
+    inputEl.focus();
+
+    document.getElementById("world-text-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const val = inputEl.value.trim();
+      if (!val) return;
+      handleWorldAnswer(val);
+    });
+
+    document.getElementById("world-skip-btn").addEventListener("click", () => {
+      handleWorldAnswer("__SKIP__");
+    });
+  }
+}
+
+function buildWorldQcmChoices(target) {
+  const isCapitalTarget = worldConfig.mode === "country-to-capital";
+  const correctValue = isCapitalTarget ? target.capitale : target.pays;
+
+  // Privilégier des distracteurs du même continent pour un challenge crédible
+  let sameContinent = worldCountries.filter((c) => c.code !== target.code && c.continent === target.continent);
+  if (sameContinent.length < 3) {
+    sameContinent = worldCountries.filter((c) => c.code !== target.code);
+  }
+
+  const distractors = shuffleArray(sameContinent)
+    .map((c) => (isCapitalTarget ? c.capitale : c.pays))
+    .filter((val, idx, arr) => val !== correctValue && arr.indexOf(val) === idx)
+    .slice(0, 3);
+
+  return shuffleArray([correctValue, ...distractors]);
+}
+
+// --- NORMALISATION & TOLERANCE ORTHOGRAPHIQUE ---
+function normalizeGeoString(str) {
+  return String(str || "")
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "") // supprime les accents
+    .replace(/[-'’.,()]/g, " ")
+    .replace(/\b(le|la|les|l|du|des|de|d|saint|sainte|st|ste|iles|ile)\b/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function levenshteinDistance(a, b) {
+  const m = a.length;
+  const n = b.length;
+  const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+  for (let i = 0; i <= m; i++) dp[i][0] = i;
+  for (let j = 0; j <= n; j++) dp[0][j] = j;
+
+  for (let i = 1; i <= m; i++) {
+    for (let j = 1; j <= n; j++) {
+      const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+      dp[i][j] = Math.min(dp[i - 1][j] + 1, dp[i][j - 1] + 1, dp[i - 1][j - 1] + cost);
+    }
+  }
+  return dp[m][n];
+}
+
+function isGeoAnswerCorrect(userRaw, countryObj) {
+  if (!userRaw || userRaw === "__SKIP__") return false;
+
+  const isCapitalMode = worldConfig.mode === "country-to-capital";
+  const acceptedList = isCapitalMode
+    ? [countryObj.capitale, ...(countryObj.capAliases || [])]
+    : [countryObj.pays, ...(countryObj.aliases || [])];
+
+  if (worldConfig.input === "qcm") {
+    return acceptedList.includes(userRaw);
+  }
+
+  const normUser = normalizeGeoString(userRaw);
+  if (!normUser) return false;
+
+  return acceptedList.some((candidate) => {
+    const normCand = normalizeGeoString(candidate);
+    if (normUser === normCand) return true;
+    // Tolérance aux fautes de frappe proportionnelle à la longueur du mot
+    const maxTypos = normCand.length >= 9 ? 2 : normCand.length >= 5 ? 1 : 0;
+    return maxTypos > 0 && levenshteinDistance(normUser, normCand) <= maxTypos;
+  });
+}
+
+function handleWorldAnswer(userInput) {
+  if (worldSession.answered) return;
+  worldSession.answered = true;
+
+  const current = worldSession.questions[worldSession.currentIndex];
+  const isCorrect = isGeoAnswerCorrect(userInput, current);
+  const expectedText = worldConfig.mode === "country-to-capital" ? current.capitale : current.pays;
+
+  if (isCorrect) {
+    AudioEngine.success();
+    worldSession.score += 1;
+    worldSession.streak += 1;
+    if (worldSession.streak > worldSession.bestStreak) worldSession.bestStreak = worldSession.streak;
+    worldMastered.add(current.code);
+    saveWorldMastery();
+  } else {
+    AudioEngine.wrong();
+    worldSession.streak = 0;
+    worldSession.missed.push(current);
+  }
+
+  // Colorer les boutons QCM ou verrouiller le champ texte
+  if (worldConfig.input === "qcm") {
+    document.querySelectorAll(".world-qcm-btn").forEach((btn) => {
+      btn.disabled = true;
+      const val = btn.dataset.choice;
+      if (val === expectedText) {
+        btn.className = "world-qcm-btn text-left bg-emerald-500 text-slate-950 border border-emerald-400 font-extrabold text-sm sm:text-base px-4 py-3.5 rounded-xl";
+      } else if (val === userInput && !isCorrect) {
+        btn.className = "world-qcm-btn text-left bg-rose-500 text-white border border-rose-400 font-bold text-sm sm:text-base px-4 py-3.5 rounded-xl";
+      } else {
+        btn.className = "world-qcm-btn text-left bg-slate-950/50 border border-slate-800/60 text-slate-500 font-semibold text-sm sm:text-base px-4 py-3.5 rounded-xl";
+      }
+    });
+  } else {
+    const inputEl = document.getElementById("world-text-input");
+    if (inputEl) inputEl.disabled = true;
+  }
+
+  document.getElementById("world-streak-pill").textContent = `Série : ${worldSession.streak}`;
+  document.getElementById("world-score-pill").textContent = `Score : ${worldSession.score} / ${worldSession.questions.length}`;
+
+  const feedbackStage = document.getElementById("world-feedback-stage");
+  feedbackStage.classList.remove("hidden");
+  feedbackStage.className = `max-w-xl mx-auto rounded-xl p-4 border space-y-3 ${
+    isCorrect ? "bg-emerald-950/30 border-emerald-500/40" : "bg-rose-950/30 border-rose-500/40"
+  }`;
+
+  const isLast = worldSession.currentIndex + 1 >= worldSession.questions.length;
+  feedbackStage.innerHTML = `
+    <div class="flex items-center justify-between gap-3">
+      <div>
+        <div class="text-sm font-extrabold ${isCorrect ? "text-emerald-400" : "text-rose-400"}">
+          ${isCorrect ? "✓ Bonne réponse !" : `✕ Réponse attendue : ${escapeHtml(expectedText)}`}
+        </div>
+        <div class="text-xs text-slate-300 mt-1 flex items-center gap-2">
+          <img src="${getFlagUrl(current.code, 80)}" alt="" class="h-4 w-auto rounded-sm" />
+          <span><strong>${escapeHtml(current.pays)}</strong> • Capitale : <strong>${escapeHtml(current.capitale)}</strong> (${escapeHtml(current.continent)})</span>
+        </div>
+      </div>
+      <button id="world-next-btn" type="button" class="bg-white hover:bg-slate-200 text-slate-950 font-extrabold text-xs sm:text-sm px-4 py-2.5 rounded-xl shrink-0 transition">
+        ${isLast ? "Voir le résultat →" : "Suivant →"}
+      </button>
+    </div>
+  `;
+
+  const nextBtn = document.getElementById("world-next-btn");
+  nextBtn.focus();
+  nextBtn.addEventListener("click", () => {
+    if (isLast) {
+      finishWorldQuiz();
+    } else {
+      worldSession.currentIndex += 1;
+      renderWorldQuestion();
+    }
+  });
+}
+
+function finishWorldQuiz() {
+  document.getElementById("world-play-panel").classList.add("hidden");
+  const summaryPanel = document.getElementById("world-summary-panel");
+  summaryPanel.classList.remove("hidden");
+
+  const total = worldSession.questions.length;
+  const pct = Math.round((worldSession.score / total) * 100);
+
+  if (pct >= 80 && typeof confetti === "function") {
+    AudioEngine.fanfare();
+    confetti({ particleCount: 80, spread: 65, origin: { y: 0.6 } });
+  }
+
+  const missedHtml = worldSession.missed.length === 0
+    ? `<p class="text-sm text-emerald-300 bg-emerald-500/10 border border-emerald-500/30 p-4 rounded-xl">Sans faute ! Tous les pays de cette série sont validés.</p>`
+    : `<div class="text-left space-y-2 max-w-2xl mx-auto">
+        <h4 class="text-xs font-bold uppercase tracking-wider text-rose-400">À revoir (${worldSession.missed.length}) :</h4>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+          ${worldSession.missed.map((m) => `
+            <div class="flex items-center gap-3 bg-slate-950 border border-rose-500/30 p-3 rounded-xl">
+              <img src="${getFlagUrl(m.code, 80)}" alt="${escapeHtml(m.pays)}" class="h-7 w-10 object-cover rounded border border-slate-700 shrink-0" />
+              <div class="min-w-0">
+                <div class="text-xs font-extrabold text-white truncate">${escapeHtml(m.pays)}</div>
+                <div class="text-[11px] text-slate-400 truncate">Capitale : ${escapeHtml(m.capitale)}</div>
+              </div>
+            </div>
+          `).join("")}
+        </div>
+      </div>`;
+
+  summaryPanel.innerHTML = `
+    <div class="space-y-2">
+      <div class="text-4xl">${pct >= 80 ? "🏆" : pct >= 50 ? "👏" : "🧭"}</div>
+      <h3 class="text-2xl font-black text-white">Session terminée : ${worldSession.score} / ${total} (${pct} %)</h3>
+      <p class="text-xs sm:text-sm text-slate-400">Meilleure série : <strong class="text-amber-400">${worldSession.bestStreak}</strong> • Progression globale : <strong class="text-emerald-400">${worldMastered.size} / 195 pays maîtrisés</strong></p>
+    </div>
+
+    ${missedHtml}
+
+    <div class="flex flex-wrap justify-center gap-3 pt-2">
+      <button id="world-replay-btn" type="button" class="bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm px-5 py-2.5 rounded-xl transition">
+        ↻ Rejouer avec les mêmes options
+      </button>
+      <button id="world-reconfig-btn" type="button" class="bg-slate-800 hover:bg-slate-700 text-white font-bold text-sm px-5 py-2.5 rounded-xl border border-slate-700 transition">
+        ⚙ Changer de continent / mode
+      </button>
+    </div>
+  `;
+
+  document.getElementById("world-replay-btn").addEventListener("click", startWorldQuiz);
+  document.getElementById("world-reconfig-btn").addEventListener("click", () => {
+    summaryPanel.classList.add("hidden");
+    document.getElementById("world-config-panel").classList.remove("hidden");
+  });
+}
+
+function renderAtlasGrid() {
+  const grid = document.getElementById("atlas-grid");
+  if (!grid) return;
+
+  const normSearch = normalizeGeoString(atlasFilter.search);
+  const filtered = worldCountries.filter((c) => {
+    const matchCont = atlasFilter.continent === "Tous" || c.continent === atlasFilter.continent;
+    if (!matchCont) return false;
+    if (!normSearch) return true;
+    return (
+      normalizeGeoString(c.pays).includes(normSearch) ||
+      normalizeGeoString(c.capitale).includes(normSearch)
+    );
+  });
+
+  if (filtered.length === 0) {
+    grid.innerHTML = `<p class="text-sm text-slate-400 col-span-full text-center py-8">Aucun pays ne correspond à cette recherche.</p>`;
+    return;
+  }
+
+  grid.innerHTML = filtered
+    .map((c) => {
+      const isMastered = worldMastered.has(c.code);
+      return `
+        <div class="bg-slate-900/80 border ${isMastered ? "border-emerald-500/40" : "border-slate-800"} rounded-2xl p-4 flex items-center gap-3.5 transition hover:border-slate-600">
+          <img src="${getFlagUrl(c.code, 160)}" alt="Drapeau ${escapeHtml(c.pays)}" loading="lazy" class="w-16 h-11 object-cover rounded-lg border border-slate-700 shrink-0 bg-slate-950" />
+          <div class="min-w-0 flex-1">
+            <div class="flex items-center justify-between gap-1">
+              <h4 class="text-sm font-extrabold text-white truncate">${escapeHtml(c.pays)}</h4>
+              ${isMastered ? `<span class="text-emerald-400 text-xs shrink-0" title="Maîtrisé">✓</span>` : ""}
+            </div>
+            <p class="text-xs text-amber-300 font-semibold truncate mt-0.5">📍 ${escapeHtml(c.capitale)}</p>
+            <span class="inline-block text-[10px] text-slate-400 mt-1">${escapeHtml(c.continent)}</span>
+          </div>
+        </div>
+      `;
+    })
+    .join("");
+}
 
 // --- MODE ENTRAINEMENT CIBLE ---
 function updateApiKeyStatusUI() {
