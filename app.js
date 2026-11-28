@@ -4,7 +4,6 @@ let isViewingArchive = false;
 
 let state = {
   date: null,
-  elapsedSeconds: 0,
   m1: {},
   m2: {},
   m3: {}
@@ -22,7 +21,6 @@ let profile = {
 
 let customState = {};
 let customQuizData = null;
-let timerInterval = null;
 
 let activeBuzzer = {
   idx: null,
@@ -43,7 +41,6 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   await loadArchiveIndex();
   await loadQuiz("data/questions.json", false);
-  startTimer();
 });
 
 // --- ICONES & BADGES VISUELS PAR CATEGORIE ---
@@ -219,7 +216,7 @@ function addToMistakeDeck(item) {
   }
 }
 
-// --- NAVIGATION & RACCOURCIS CLAVIER ---
+// --- NAVIGATION EN PILULES CENTREES & RACCOURCIS CLAVIER ---
 function setupTabs() {
   document.querySelectorAll(".tab").forEach((btn) => {
     btn.addEventListener("click", () => switchTab(btn.dataset.tab));
@@ -229,7 +226,13 @@ function setupTabs() {
 function switchTab(target) {
   stopActiveBuzzer();
   document.querySelectorAll(".tab").forEach((b) => {
-    b.classList.remove("active", "border-amber-400", "border-indigo-400", "border-rose-400", "border-emerald-400", "text-white");
+    b.classList.remove(
+      "active", "text-white",
+      "border-amber-400/60", "bg-amber-500/15",
+      "border-emerald-400/60", "bg-emerald-500/15",
+      "border-rose-400/60", "bg-rose-500/15",
+      "border-indigo-400/60", "bg-indigo-500/15"
+    );
     const defaultColor =
       b.dataset.tab === "custom" ? "text-indigo-400" :
       b.dataset.tab === "carnet" ? "text-rose-400" :
@@ -237,6 +240,7 @@ function switchTab(target) {
       "text-slate-400";
     b.classList.add("border-transparent", defaultColor);
   });
+
   document.querySelectorAll(".tab-panel").forEach((p) => {
     p.classList.add("hidden");
     p.classList.remove("block");
@@ -244,12 +248,12 @@ function switchTab(target) {
 
   const activeBtn = document.querySelector(`.tab[data-tab="${target}"]`);
   if (activeBtn) {
-    const borderCol =
-      target === "custom" ? "border-indigo-400" :
-      target === "carnet" ? "border-rose-400" :
-      target === "world" ? "border-emerald-400" :
-      "border-amber-400";
-    activeBtn.classList.add("active", borderCol, "text-white");
+    const activeStyles =
+      target === "custom" ? ["border-indigo-400/60", "bg-indigo-500/15"] :
+      target === "carnet" ? ["border-rose-400/60", "bg-rose-500/15"] :
+      target === "world" ? ["border-emerald-400/60", "bg-emerald-500/15"] :
+      ["border-amber-400/60", "bg-amber-500/15"];
+    activeBtn.classList.add("active", "text-white", ...activeStyles);
     activeBtn.classList.remove("border-transparent", "text-slate-400", "text-indigo-400", "text-rose-400", "text-emerald-400");
   }
 
@@ -262,6 +266,10 @@ function switchTab(target) {
   if (target === "bilan") renderBilan();
   if (target === "carnet") renderCarnet();
   if (target === "world") ensureWorldDataLoaded();
+  if (target === "custom" && !localStorage.getItem("qpuc_user_gemini_key")) {
+    const keyPanel = document.getElementById("api-key-panel");
+    if (keyPanel) keyPanel.classList.remove("hidden");
+  }
 }
 
 function setupKeyboardShortcuts() {
@@ -327,7 +335,7 @@ function loadSavedStateForDate(dateStr) {
       return;
     } catch (_) {}
   }
-  state = { date: dateStr, elapsedSeconds: 0, m1: {}, m2: {}, m3: {} };
+  state = { date: dateStr, m1: {}, m2: {}, m3: {} };
   saveState();
 }
 
@@ -340,20 +348,9 @@ function saveState() {
 function resetSession() {
   if (!confirm(`Veux-tu réinitialiser ta progression pour l'édition du ${quizData.date_generation} ?`)) return;
   stopActiveBuzzer();
-  state = { date: quizData.date_generation, elapsedSeconds: 0, m1: {}, m2: {}, m3: {} };
+  state = { date: quizData.date_generation, m1: {}, m2: {}, m3: {} };
   saveState();
   renderAll();
-}
-
-function startTimer() {
-  if (timerInterval) clearInterval(timerInterval);
-  timerInterval = setInterval(() => {
-    state.elapsedSeconds += 1;
-    const mins = String(Math.floor(state.elapsedSeconds / 60)).padStart(2, "0");
-    const secs = String(state.elapsedSeconds % 60).padStart(2, "0");
-    document.getElementById("timer").textContent = `${mins}:${secs}`;
-    if (state.elapsedSeconds % 5 === 0) saveState();
-  }, 1000);
 }
 
 function renderAll() {
@@ -1072,6 +1069,13 @@ function updateWorldMasteryUI() {
 
 async function ensureWorldDataLoaded() {
   if (worldCountries.length > 0) return;
+
+  if (Array.isArray(window.WORLD_COUNTRIES) && window.WORLD_COUNTRIES.length > 0) {
+    worldCountries = window.WORLD_COUNTRIES;
+    renderAtlasGrid();
+    return;
+  }
+
   try {
     const res = await fetch(`data/world.json?t=${Date.now()}`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -1085,7 +1089,6 @@ async function ensureWorldDataLoaded() {
 function setupWorldModule() {
   loadWorldMastery();
 
-  // Bascule Quiz <-> Atlas
   const quizViewBtn = document.getElementById("world-view-quiz-btn");
   const atlasViewBtn = document.getElementById("world-view-atlas-btn");
   const quizView = document.getElementById("world-quiz-view");
@@ -1107,7 +1110,6 @@ function setupWorldModule() {
     renderAtlasGrid();
   });
 
-  // Boutons de configuration : Continent
   document.querySelectorAll(".world-opt-continent").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".world-opt-continent").forEach((b) => {
@@ -1119,7 +1121,6 @@ function setupWorldModule() {
     });
   });
 
-  // Boutons de configuration : Mode
   document.querySelectorAll(".world-opt-mode").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".world-opt-mode").forEach((b) => {
@@ -1131,7 +1132,6 @@ function setupWorldModule() {
     });
   });
 
-  // Boutons de configuration : Format (QCM vs Écriture)
   document.querySelectorAll(".world-opt-input").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".world-opt-input").forEach((b) => {
@@ -1143,7 +1143,6 @@ function setupWorldModule() {
     });
   });
 
-  // Boutons de configuration : Longueur
   document.querySelectorAll(".world-opt-length").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".world-opt-length").forEach((b) => {
@@ -1162,7 +1161,6 @@ function setupWorldModule() {
     document.getElementById("world-config-panel").classList.remove("hidden");
   });
 
-  // Filtres Atlas
   document.querySelectorAll(".atlas-cont-btn").forEach((btn) => {
     btn.addEventListener("click", () => {
       document.querySelectorAll(".atlas-cont-btn").forEach((b) => {
@@ -1251,7 +1249,6 @@ function renderWorldQuestion() {
   feedbackStage.classList.add("hidden");
   feedbackStage.innerHTML = "";
 
-  // Affichage de la consigne selon le mode choisi
   if (worldConfig.mode === "flag-to-country") {
     questionStage.innerHTML = `
       <span class="inline-block text-xs font-bold uppercase tracking-wider text-emerald-400 bg-emerald-500/10 border border-emerald-500/25 px-3 py-1 rounded-full">${escapeHtml(current.continent)}</span>
@@ -1281,7 +1278,6 @@ function renderWorldQuestion() {
     `;
   }
 
-  // Rendu QCM ou Écriture libre
   if (worldConfig.input === "qcm") {
     const choices = buildWorldQcmChoices(current);
     answerStage.innerHTML = `
@@ -1335,7 +1331,6 @@ function buildWorldQcmChoices(target) {
   const isCapitalTarget = worldConfig.mode === "country-to-capital";
   const correctValue = isCapitalTarget ? target.capitale : target.pays;
 
-  // Privilégier des distracteurs du même continent pour un challenge crédible
   let sameContinent = worldCountries.filter((c) => c.code !== target.code && c.continent === target.continent);
   if (sameContinent.length < 3) {
     sameContinent = worldCountries.filter((c) => c.code !== target.code);
@@ -1349,12 +1344,11 @@ function buildWorldQcmChoices(target) {
   return shuffleArray([correctValue, ...distractors]);
 }
 
-// --- NORMALISATION & TOLERANCE ORTHOGRAPHIQUE ---
 function normalizeGeoString(str) {
   return String(str || "")
     .toLowerCase()
     .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "") // supprime les accents
+    .replace(/[\u0300-\u036f]/g, "")
     .replace(/[-'’.,()]/g, " ")
     .replace(/\b(le|la|les|l|du|des|de|d|saint|sainte|st|ste|iles|ile)\b/g, " ")
     .replace(/\s+/g, " ")
@@ -1395,7 +1389,6 @@ function isGeoAnswerCorrect(userRaw, countryObj) {
   return acceptedList.some((candidate) => {
     const normCand = normalizeGeoString(candidate);
     if (normUser === normCand) return true;
-    // Tolérance aux fautes de frappe proportionnelle à la longueur du mot
     const maxTypos = normCand.length >= 9 ? 2 : normCand.length >= 5 ? 1 : 0;
     return maxTypos > 0 && levenshteinDistance(normUser, normCand) <= maxTypos;
   });
@@ -1422,7 +1415,6 @@ function handleWorldAnswer(userInput) {
     worldSession.missed.push(current);
   }
 
-  // Colorer les boutons QCM ou verrouiller le champ texte
   if (worldConfig.input === "qcm") {
     document.querySelectorAll(".world-qcm-btn").forEach((btn) => {
       btn.disabled = true;
@@ -1580,15 +1572,24 @@ function updateApiKeyStatusUI() {
   const savedKey = localStorage.getItem("qpuc_user_gemini_key");
   const statusBadge = document.getElementById("api-key-status-badge");
   const deleteBtn = document.getElementById("delete-api-key");
+  const headerDot = document.getElementById("header-api-dot");
 
   if (savedKey) {
     statusBadge.classList.remove("hidden");
     statusBadge.classList.add("inline-flex");
     deleteBtn.classList.remove("hidden");
+    if (headerDot) {
+      headerDot.className = "w-2 h-2 rounded-full bg-emerald-400 shadow-sm shadow-emerald-400";
+      headerDot.title = "Clé API Gemini active";
+    }
   } else {
     statusBadge.classList.add("hidden");
     statusBadge.classList.remove("inline-flex");
     deleteBtn.classList.add("hidden");
+    if (headerDot) {
+      headerDot.className = "w-2 h-2 rounded-full bg-slate-600";
+      headerDot.title = "Clé API Gemini non configurée";
+    }
   }
 }
 
