@@ -1,23 +1,17 @@
-name: Mise à jour quotidienne du Quiz QPUC
+name: 1. Génération des questions (Gemini)
 
 on:
-  push:
-    branches:
-      - main
-    paths-ignore:
-      - 'data/**' # Évite de relancer le workflow en boucle lors du commit automatique des questions
   schedule:
     # 04:00 UTC = 06:00 heure de Paris (été) / 05:00 (hiver)
     - cron: '0 4 * * *'
-  workflow_dispatch: # Permet de lancer le script manuellement
+  workflow_dispatch: # Déclenchement manuel
 
 permissions:
   contents: write
 
 jobs:
-  generate-quiz:
+  fetch-questions:
     runs-on: ubuntu-latest
-
     steps:
       - name: Checkout du dépôt
         uses: actions/checkout@v4
@@ -32,20 +26,20 @@ jobs:
           pip install --upgrade pip
           pip install google-genai pydantic
 
-      - name: Génération des questions via Gemini
+      - name: Appel API Gemini
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python scripts/generate_quiz.py
 
-      - name: Commit et push des nouvelles questions
+      - name: Commit des nouvelles questions
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add data/questions.json data/history.json
           if git diff --staged --quiet; then
-            echo "Aucune modification détectée."
+            echo "Aucune modification."
           else
-            git commit -m "chore: mise à jour des questions du $(date +'%Y-%m-%d')"
+            git commit -m "chore(data): questions du $(date +'%Y-%m-%d')"
             git push
           fi

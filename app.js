@@ -2,15 +2,18 @@ let quizData = null;
 let state = {
   date: null,
   elapsedSeconds: 0,
-  m1: {}, // index -> { revealed: bool, correct: bool|null }
-  m2: {}, // "themeIdx-qIdx" -> { revealed: bool, correct: bool|null }
-  m3: {}  // index -> { cluesShown: number (1..4), revealed: bool, points: number|null }
+  m1: {},
+  m2: {},
+  m3: {}
 };
 
+let customState = {}; // index -> { revealed: bool, correct: bool|null }
+let customQuizData = null;
 let timerInterval = null;
 
 document.addEventListener("DOMContentLoaded", async () => {
   setupTabs();
+  setupCustomTraining();
   document.getElementById("reset-btn").addEventListener("click", resetSession);
   await loadQuiz();
   startTimer();
@@ -19,11 +22,24 @@ document.addEventListener("DOMContentLoaded", async () => {
 function setupTabs() {
   document.querySelectorAll(".tab").forEach((btn) => {
     btn.addEventListener("click", () => {
-      document.querySelectorAll(".tab").forEach((b) => b.classList.remove("active"));
-      document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
-      btn.classList.add("active");
+      document.querySelectorAll(".tab").forEach((b) => {
+        b.classList.remove("active", "border-amber-400", "border-indigo-400", "text-white");
+        b.classList.add("border-transparent", b.dataset.tab === "custom" ? "text-indigo-400" : "text-slate-400");
+      });
+      document.querySelectorAll(".tab-panel").forEach((p) => {
+        p.classList.add("hidden");
+        p.classList.remove("block");
+      });
+
+      const isCustom = btn.dataset.tab === "custom";
+      btn.classList.add("active", isCustom ? "border-indigo-400" : "border-amber-400", "text-white");
+      btn.classList.remove("border-transparent", "text-slate-400", "text-indigo-400");
+
       const target = btn.dataset.tab;
-      document.getElementById(target).classList.add("active");
+      const panel = document.getElementById(target);
+      panel.classList.remove("hidden");
+      panel.classList.add("block");
+
       if (target === "bilan") renderBilan();
     });
   });
@@ -31,7 +47,6 @@ function setupTabs() {
 
 async function loadQuiz() {
   try {
-    // Cache-busting pour forcer GitHub Pages à servir la dernière version
     const res = await fetch(`data/questions.json?t=${Date.now()}`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     quizData = await res.json();
@@ -93,6 +108,12 @@ function renderAll() {
   updateScoreUI();
 }
 
+function cardBorderClass(status) {
+  if (status === true) return "border-emerald-500/60 bg-emerald-950/10";
+  if (status === false) return "border-rose-500/60 bg-rose-950/10";
+  return "border-slate-800 bg-slate-900/70";
+}
+
 // --- MANCHE 1 : NEUF POINTS GAGNANTS ---
 function renderManche1() {
   const container = document.getElementById("m1-list");
@@ -101,24 +122,40 @@ function renderManche1() {
   quizData.neuf_points.forEach((item, idx) => {
     const s = state.m1[idx] || { revealed: false, correct: null };
     const card = document.createElement("div");
-    card.className = `card ${s.correct === true ? "answered-correct" : s.correct === false ? "answered-wrong" : ""}`;
+    card.className = `border ${cardBorderClass(s.correct)} rounded-2xl p-5 sm:p-6 transition-all shadow-sm`;
 
     card.innerHTML = `
-      <div class="card-top">
-        <span class="cat-tag">Question ${idx + 1} • ${escapeHtml(item.categorie)}</span>
-        <span>1 pt</span>
+      <div class="flex items-center justify-between mb-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-400/10 px-2.5 py-1 rounded-md">
+          Question ${idx + 1} • ${escapeHtml(item.categorie)}
+        </span>
+        <span class="text-xs font-semibold text-slate-400">1 pt</span>
       </div>
-      <p class="question-text">${escapeHtml(item.question)}</p>
+      <p class="text-base sm:text-lg font-medium text-slate-100 mb-4 leading-relaxed">${escapeHtml(item.question)}</p>
       ${
         !s.revealed
-          ? `<button class="btn-primary" onclick="revealM1(${idx})">Voir la réponse</button>`
+          ? `<button onclick="revealM1(${idx})" class="bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold px-4 py-2.5 rounded-xl transition shadow-md shadow-blue-600/20">
+              Voir la réponse
+            </button>`
           : `
-            <div class="answer-box">
-              <div class="answer-title">Réponse : ${escapeHtml(item.reponse)}</div>
-              <div class="answer-exp">${escapeHtml(item.explication)}</div>
-              <div class="eval-actions">
-                <button class="btn-success ${s.correct === true ? "selected" : ""}" onclick="scoreM1(${idx}, true)">J'avais juste (+1 pt)</button>
-                <button class="btn-danger ${s.correct === false ? "selected" : ""}" onclick="scoreM1(${idx}, false)">J'avais faux (0 pt)</button>
+            <div class="mt-4 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+              <div class="text-base font-bold text-emerald-400">Réponse : ${escapeHtml(item.reponse)}</div>
+              <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(item.explication)}</p>
+              <div class="flex flex-wrap gap-2.5 pt-2">
+                <button onclick="scoreM1(${idx}, true)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
+                  s.correct === true
+                    ? "bg-emerald-500 text-slate-950 border-emerald-500"
+                    : "bg-emerald-500/10 text-emerald-400 border-emerald-500/40 hover:bg-emerald-500/20"
+                }">
+                  ✓ J'avais juste (+1 pt)
+                </button>
+                <button onclick="scoreM1(${idx}, false)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
+                  s.correct === false
+                    ? "bg-rose-500 text-white border-rose-500"
+                    : "bg-rose-500/10 text-rose-400 border-rose-500/40 hover:bg-rose-500/20"
+                }">
+                  ✕ J'avais faux (0 pt)
+                </button>
               </div>
             </div>
           `
@@ -147,13 +184,13 @@ function renderManche2() {
 
   quizData.quatre_a_la_suite.forEach((theme, tIdx) => {
     const block = document.createElement("div");
-    block.className = "theme-block";
+    block.className = "space-y-4";
     block.innerHTML = `
-      <div class="theme-header">
-        <h3>Thème ${tIdx + 1} : ${escapeHtml(theme.titre)}</h3>
-        <p style="color: var(--muted); font-size: 0.9rem;">${escapeHtml(theme.description)}</p>
+      <div class="bg-slate-900 border-l-4 border-amber-400 rounded-r-2xl p-4 sm:p-5">
+        <h3 class="text-lg font-bold text-white">Thème ${tIdx + 1} : ${escapeHtml(theme.titre)}</h3>
+        <p class="text-sm text-slate-400 mt-0.5">${escapeHtml(theme.description)}</p>
       </div>
-      <div class="cards-stack" id="m2-theme-${tIdx}"></div>
+      <div class="space-y-3" id="m2-theme-${tIdx}"></div>
     `;
     container.appendChild(block);
 
@@ -162,24 +199,40 @@ function renderManche2() {
       const key = `${tIdx}-${qIdx}`;
       const s = state.m2[key] || { revealed: false, correct: null };
       const card = document.createElement("div");
-      card.className = `card ${s.correct === true ? "answered-correct" : s.correct === false ? "answered-wrong" : ""}`;
+      card.className = `border ${cardBorderClass(s.correct)} rounded-2xl p-5 transition-all`;
 
       card.innerHTML = `
-        <div class="card-top">
-          <span class="cat-tag">Question ${qIdx + 1}/4 • ${escapeHtml(q.categorie)}</span>
-          <span>1 pt</span>
+        <div class="flex items-center justify-between mb-2.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-400">
+            Question ${qIdx + 1}/4 • ${escapeHtml(q.categorie)}
+          </span>
+          <span class="text-xs font-semibold text-slate-400">1 pt</span>
         </div>
-        <p class="question-text">${escapeHtml(q.question)}</p>
+        <p class="text-base font-medium text-slate-100 mb-4">${escapeHtml(q.question)}</p>
         ${
           !s.revealed
-            ? `<button class="btn-primary" onclick="revealM2('${key}')">Voir la réponse</button>`
+            ? `<button onclick="revealM2('${key}')" class="bg-blue-600 hover:bg-blue-500 text-white text-sm font-semibold px-4 py-2 rounded-xl transition">
+                Voir la réponse
+              </button>`
             : `
-              <div class="answer-box">
-                <div class="answer-title">Réponse : ${escapeHtml(q.reponse)}</div>
-                <div class="answer-exp">${escapeHtml(q.explication)}</div>
-                <div class="eval-actions">
-                  <button class="btn-success ${s.correct === true ? "selected" : ""}" onclick="scoreM2('${key}', true)">J'avais juste (+1 pt)</button>
-                  <button class="btn-danger ${s.correct === false ? "selected" : ""}" onclick="scoreM2('${key}', false)">J'avais faux (0 pt)</button>
+              <div class="mt-3 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2">
+                <div class="text-base font-bold text-emerald-400">Réponse : ${escapeHtml(q.reponse)}</div>
+                <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(q.explication)}</p>
+                <div class="flex flex-wrap gap-2.5 pt-2">
+                  <button onclick="scoreM2('${key}', true)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
+                    s.correct === true
+                      ? "bg-emerald-500 text-slate-950 border-emerald-500"
+                      : "bg-emerald-500/10 text-emerald-400 border-emerald-500/40 hover:bg-emerald-500/20"
+                  }">
+                    ✓ J'avais juste (+1 pt)
+                  </button>
+                  <button onclick="scoreM2('${key}', false)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
+                    s.correct === false
+                      ? "bg-rose-500 text-white border-rose-500"
+                      : "bg-rose-500/10 text-rose-400 border-rose-500/40 hover:bg-rose-500/20"
+                  }">
+                    ✕ J'avais faux (0 pt)
+                  </button>
                 </div>
               </div>
             `
@@ -209,47 +262,70 @@ function renderManche3() {
 
   quizData.face_a_face.forEach((item, idx) => {
     const s = state.m3[idx] || { cluesShown: 1, revealed: false, points: null };
-    const currentPoints = 5 - s.cluesShown; // 1 indice = 4 pts, 4 indices = 1 pt
+    const currentPoints = 5 - s.cluesShown;
+    const status = s.points > 0 ? true : s.points === 0 ? false : null;
 
     const card = document.createElement("div");
-    card.className = `card ${s.points > 0 ? "answered-correct" : s.points === 0 ? "answered-wrong" : ""}`;
+    card.className = `border ${cardBorderClass(status)} rounded-2xl p-5 sm:p-6 transition-all`;
 
     let cluesHtml = "";
     for (let i = 0; i < s.cluesShown; i++) {
       const pts = 4 - i;
       cluesHtml += `
-        <li class="clue-item">
-          <span class="clue-pts">${pts} pt${pts > 1 ? "s" : ""}</span>
-          <span>${escapeHtml(item.indices[i])}</span>
+        <li class="flex items-start gap-3 bg-slate-950/90 border border-slate-800/90 p-3.5 rounded-xl">
+          <span class="bg-amber-400 text-slate-950 font-extrabold text-xs px-2.5 py-1 rounded-md shrink-0 mt-0.5">
+            ${pts} pt${pts > 1 ? "s" : ""}
+          </span>
+          <span class="text-sm sm:text-base text-slate-200 leading-relaxed">${escapeHtml(item.indices[i])}</span>
         </li>
       `;
     }
 
     card.innerHTML = `
-      <div class="card-top">
-        <span class="cat-tag">Face-à-face ${idx + 1} • ${escapeHtml(item.categorie)}</span>
-        <span>Valeur actuelle : <strong>${currentPoints} pt${currentPoints > 1 ? "s" : ""}</strong></span>
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-400/10 px-2.5 py-1 rounded-md">
+          Face-à-face ${idx + 1} • ${escapeHtml(item.categorie)}
+        </span>
+        <span class="text-xs font-semibold text-slate-300 bg-slate-800 px-3 py-1 rounded-full">
+          En jeu : <strong class="text-amber-400">${currentPoints} pt${currentPoints > 1 ? "s" : ""}</strong>
+        </span>
       </div>
-      <ul class="clue-list">${cluesHtml}</ul>
+      <ul class="space-y-2.5 mb-4">${cluesHtml}</ul>
       ${
         !s.revealed
           ? `
-            <div class="eval-actions">
+            <div class="flex flex-wrap gap-3">
               ${
                 s.cluesShown < 4
-                  ? `<button class="btn-ghost" onclick="nextClueM3(${idx})">Indice suivant (${currentPoints - 1} pt${currentPoints - 1 > 1 ? "s" : ""})</button>`
+                  ? `<button onclick="nextClueM3(${idx})" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold px-4 py-2.5 rounded-xl border border-slate-700 transition">
+                      Indice suivant (${currentPoints - 1} pt${currentPoints - 1 > 1 ? "s" : ""})
+                    </button>`
                   : ""
               }
-              <button class="btn-accent" onclick="revealM3(${idx})">J'ai trouvé ! Voir la réponse</button>
+              <button onclick="revealM3(${idx})" class="bg-amber-500 hover:bg-amber-400 text-slate-950 text-sm font-bold px-4 py-2.5 rounded-xl transition shadow-md shadow-amber-500/20">
+                J'ai trouvé ! Voir la réponse
+              </button>
             </div>
           `
           : `
-            <div class="answer-box">
-              <div class="answer-title">Réponse : ${escapeHtml(item.reponse)}</div>
-              <div class="answer-exp">${escapeHtml(item.explication)}</div>
-              <div class="eval-actions">
-                <button class="btn-success ${s.points === currentPoints ? "selected" : ""}" onclick="scoreM3(${idx}, ${currentPoints})">Validé (+${currentPoints} pt${currentPoints > 1 ? "s" : ""})</button>
-                <button class="btn-danger ${s.points === 0 ? "selected" : ""}" onclick="scoreM3(${idx}, 0)">Raté (0 pt)</button>
+            <div class="mt-4 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+              <div class="text-base font-bold text-emerald-400">Réponse : ${escapeHtml(item.reponse)}</div>
+              <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(item.explication)}</p>
+              <div class="flex flex-wrap gap-2.5 pt-2">
+                <button onclick="scoreM3(${idx}, ${currentPoints})" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
+                  s.points === currentPoints
+                    ? "bg-emerald-500 text-slate-950 border-emerald-500"
+                    : "bg-emerald-500/10 text-emerald-400 border-emerald-500/40 hover:bg-emerald-500/20"
+                }">
+                  ✓ Validé (+${currentPoints} pt${currentPoints > 1 ? "s" : ""})
+                </button>
+                <button onclick="scoreM3(${idx}, 0)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
+                  s.points === 0
+                    ? "bg-rose-500 text-white border-rose-500"
+                    : "bg-rose-500/10 text-rose-400 border-rose-500/40 hover:bg-rose-500/20"
+                }">
+                  ✕ Raté (0 pt)
+                </button>
               </div>
             </div>
           `
@@ -323,43 +399,261 @@ function renderBilan() {
   });
 
   container.innerHTML = `
-    <h3>Score global : ${total} / 29 points</h3>
-    <div class="bilan-grid">
-      <div class="bilan-card">
-        <div class="stat-label">9 points gagnants</div>
-        <div class="stat-value">${m1Score} / 9</div>
+    <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-6">
+      <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+        <span class="text-slate-400 font-medium">Score total de la session</span>
+        <span class="text-2xl font-extrabold text-amber-400">${total} / 29 pts</span>
       </div>
-      <div class="bilan-card">
-        <div class="stat-label">4 à la suite</div>
-        <div class="stat-value">${m2Score} / 8</div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-center">
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">9 points gagnants</div>
+          <div class="text-xl font-bold text-white mt-1">${m1Score} / 9</div>
+        </div>
+        <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-center">
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">4 à la suite</div>
+          <div class="text-xl font-bold text-white mt-1">${m2Score} / 8</div>
+        </div>
+        <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-center">
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Face-à-face</div>
+          <div class="text-xl font-bold text-white mt-1">${m3Score} / 12</div>
+        </div>
       </div>
-      <div class="bilan-card">
-        <div class="stat-label">Face-à-face</div>
-        <div class="stat-value">${m3Score} / 12</div>
+
+      <div class="pt-2">
+        <h3 class="text-lg font-bold text-white mb-4">Fiches de révision du jour (${missed.length})</h3>
+        ${
+          missed.length === 0
+            ? `<p class="text-sm text-slate-400 bg-slate-950/60 border border-slate-800 p-4 rounded-xl">Aucune erreur enregistrée pour le moment. Termine les manches ou évalue tes réponses pour voir apparaître tes fiches de révision ici.</p>`
+            : `<div class="space-y-3">
+                ${missed
+                  .map(
+                    (m) => `
+                  <div class="bg-slate-950 border border-rose-500/40 rounded-xl p-4 space-y-1.5">
+                    <span class="text-xs font-bold uppercase tracking-wider text-rose-400">${escapeHtml(m.manche)}</span>
+                    <p class="text-sm font-semibold text-slate-100">${escapeHtml(m.question)}</p>
+                    <p class="text-sm font-bold text-emerald-400">Réponse : ${escapeHtml(m.reponse)}</p>
+                    <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${escapeHtml(m.explication)}</p>
+                  </div>
+                `
+                  )
+                  .join("")}
+              </div>`
+        }
       </div>
     </div>
-
-    <h3 style="margin-bottom: 1rem;">Points à réviser aujourd'hui (${missed.length})</h3>
-    ${
-      missed.length === 0
-        ? `<p style="color: var(--muted);">Aucune erreur enregistrée pour le moment. Termine les manches ou évalue tes réponses pour voir apparaître tes fiches de révision ici.</p>`
-        : `<div class="cards-stack">
-            ${missed
-              .map(
-                (m) => `
-              <div class="card answered-wrong">
-                <span class="cat-tag">${escapeHtml(m.manche)}</span>
-                <p style="margin: 0.4rem 0; font-weight: 600;">${escapeHtml(m.question)}</p>
-                <p style="color: var(--green); font-weight: 700;">Réponse : ${escapeHtml(m.reponse)}</p>
-                <p style="color: #cbd5e1; font-size: 0.9rem; margin-top: 0.3rem;">${escapeHtml(m.explication)}</p>
-              </div>
-            `
-              )
-              .join("")}
-          </div>`
-    }
   `;
 }
+
+// --- MODE ENTRAINEMENT CIBLE (THEME SUR-MESURE + GOOGLE SEARCH GROUNDING) ---
+function setupCustomTraining() {
+  const savedKey = localStorage.getItem("qpuc_user_gemini_key");
+  const keyInput = document.getElementById("user-api-key");
+  const keyPanel = document.getElementById("api-key-panel");
+
+  if (savedKey) {
+    keyInput.value = savedKey;
+  } else {
+    keyPanel.classList.remove("hidden");
+  }
+
+  document.getElementById("toggle-api-config").addEventListener("click", () => {
+    keyPanel.classList.toggle("hidden");
+  });
+
+  document.getElementById("save-api-key").addEventListener("click", () => {
+    const val = keyInput.value.trim();
+    if (!val) return alert("Veuillez saisir une clé API valide.");
+    localStorage.setItem("qpuc_user_gemini_key", val);
+    keyPanel.classList.add("hidden");
+    alert("Clé API enregistrée localement !");
+  });
+
+  document.getElementById("custom-quiz-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const apiKey = localStorage.getItem("qpuc_user_gemini_key");
+    if (!apiKey) {
+      keyPanel.classList.remove("hidden");
+      return alert("Configure d'abord ta clé API Gemini pour utiliser le mode d'entraînement ciblé.");
+    }
+
+    const topic = document.getElementById("custom-topic").value.trim();
+    const level = document.getElementById("custom-level").value;
+    if (!topic) return;
+
+    await generateCustomSession(apiKey, topic, level);
+  });
+}
+
+async function generateCustomSession(apiKey, topic, level) {
+  const btn = document.getElementById("generate-custom-btn");
+  const statusBox = document.getElementById("custom-status");
+  const resultsBox = document.getElementById("custom-results");
+
+  btn.disabled = true;
+  resultsBox.classList.add("hidden");
+  statusBox.classList.remove("hidden");
+
+  const prompt = `
+    Tu es un coach de culture générale pour 'Questions pour un champion'.
+    L'utilisateur souhaite s'entraîner sur le thème : "${topic}" (Niveau : ${level}).
+
+    Utilise Google Search pour trouver des informations exactes et des sources de référence fiables sur ce sujet.
+    Réponds UNIQUEMENT avec un objet JSON valide (sans balises markdown \`\`\`json) respectant exactement cette structure :
+    {
+      "synthese": "Un paragraphe pédagogique de 4-5 phrases résumant les repères essentiels à maîtriser sur ce thème.",
+      "questions": [
+        {
+          "question": "Question précise façon QPUC",
+          "reponse": "Réponse exacte",
+          "explication": "Explication détaillée avec contexte et anecdote."
+        }
+      ]
+    }
+    Génère exactement 6 questions progressives (de la plus accessible à la plus pointue).
+  `;
+
+  try {
+    const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key=${encodeURIComponent(apiKey)}`;
+    const response = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        contents: [{ parts: [{ text: prompt }] }],
+        // Activation de Google Search Grounding pour obtenir de vrais liens vérifiés
+        tools: [{ google_search: {} }],
+        generationConfig: {
+          temperature: 0.7
+        }
+      })
+    });
+
+    if (!response.ok) {
+      const errData = await response.json().catch(() => ({}));
+      throw new Error(errData.error?.message || `Erreur HTTP ${response.status}`);
+    }
+
+    const data = await response.json();
+    const candidate = data.candidates?.[0];
+    const rawText = candidate?.content?.parts?.map((p) => p.text || "").join("") || "";
+
+    // Extraction propre du JSON même si entouré de texte/markdown
+    const jsonMatch = rawText.match(/\{[\s\S]*\}/);
+    if (!jsonMatch) throw new Error("Format de réponse invalide reçu de l'IA.");
+    customQuizData = JSON.parse(jsonMatch[0]);
+
+    // Extraction des vrais liens vérifiés depuis groundingMetadata
+    const chunks = candidate?.groundingMetadata?.groundingChunks || [];
+    const verifiedLinks = [];
+    const seenUrls = new Set();
+
+    chunks.forEach((chunk) => {
+      if (chunk.web?.uri && !seenUrls.has(chunk.web.uri)) {
+        seenUrls.add(chunk.web.uri);
+        verifiedLinks.push({
+          title: chunk.web.title || "Ressource documentaire",
+          uri: chunk.web.uri
+        });
+      }
+    });
+
+    customState = {};
+    renderCustomResults(customQuizData, verifiedLinks);
+    statusBox.classList.add("hidden");
+    resultsBox.classList.remove("hidden");
+  } catch (err) {
+    statusBox.classList.add("hidden");
+    alert(`Erreur lors de la génération : ${err.message}`);
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+function renderCustomResults(data, links) {
+  document.getElementById("custom-summary").textContent = data.synthese || "";
+
+  const linksContainer = document.getElementById("custom-links");
+  if (links.length === 0) {
+    linksContainer.innerHTML = `<p class="text-xs text-slate-400 col-span-2">Aucun lien externe retourné pour cette requête.</p>`;
+  } else {
+    linksContainer.innerHTML = links
+      .slice(0, 6)
+      .map(
+        (link) => `
+        <a href="${escapeHtml(link.uri)}" target="_blank" rel="noopener noreferrer"
+           class="flex items-center justify-between gap-3 bg-slate-950 hover:bg-slate-800/80 border border-slate-800 hover:border-indigo-500/50 p-3.5 rounded-xl transition group">
+          <div class="min-w-0">
+            <div class="text-sm font-semibold text-indigo-300 group-hover:text-indigo-200 truncate">${escapeHtml(link.title)}</div>
+            <div class="text-[11px] text-slate-500 truncate">${escapeHtml(link.uri)}</div>
+          </div>
+          <span class="text-slate-400 group-hover:text-white text-sm shrink-0">↗</span>
+        </a>
+      `
+      )
+      .join("");
+  }
+
+  renderCustomQuestions();
+}
+
+function renderCustomQuestions() {
+  const container = document.getElementById("custom-questions-list");
+  container.innerHTML = "";
+
+  (customQuizData.questions || []).forEach((item, idx) => {
+    const s = customState[idx] || { revealed: false, correct: null };
+    const card = document.createElement("div");
+    card.className = `border ${cardBorderClass(s.correct)} rounded-2xl p-5 transition-all`;
+
+    card.innerHTML = `
+      <div class="flex items-center justify-between mb-2.5">
+        <span class="text-xs font-bold uppercase tracking-wider text-indigo-400 bg-indigo-400/10 px-2.5 py-1 rounded-md">
+          Question ${idx + 1} / ${customQuizData.questions.length}
+        </span>
+      </div>
+      <p class="text-base font-medium text-slate-100 mb-4 leading-relaxed">${escapeHtml(item.question)}</p>
+      ${
+        !s.revealed
+          ? `<button onclick="revealCustom(${idx})" class="bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold px-4 py-2 rounded-xl transition">
+              Voir la réponse
+            </button>`
+          : `
+            <div class="mt-3 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+              <div class="text-base font-bold text-emerald-400">Réponse : ${escapeHtml(item.reponse)}</div>
+              <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(item.explication)}</p>
+              <div class="flex flex-wrap gap-2.5 pt-2">
+                <button onclick="scoreCustom(${idx}, true)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
+                  s.correct === true
+                    ? "bg-emerald-500 text-slate-950 border-emerald-500"
+                    : "bg-emerald-500/10 text-emerald-400 border-emerald-500/40 hover:bg-emerald-500/20"
+                }">
+                  ✓ J'avais juste
+                </button>
+                <button onclick="scoreCustom(${idx}, false)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
+                  s.correct === false
+                    ? "bg-rose-500 text-white border-rose-500"
+                    : "bg-rose-500/10 text-rose-400 border-rose-500/40 hover:bg-rose-500/20"
+                }">
+                  ✕ À revoir
+                </button>
+              </div>
+            </div>
+          `
+      }
+    `;
+    container.appendChild(card);
+  });
+}
+
+window.revealCustom = (idx) => {
+  customState[idx] = { revealed: true, correct: null };
+  renderCustomQuestions();
+};
+
+window.scoreCustom = (idx, isCorrect) => {
+  customState[idx] = { revealed: true, correct: isCorrect };
+  renderCustomQuestions();
+};
 
 function escapeHtml(str) {
   return String(str)
