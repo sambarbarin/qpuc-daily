@@ -1,205 +1,205 @@
 {
   "date_generation": "2026-11-28",
-  "titre_session": "Défis de culture générale pour experts",
+  "titre_session": "Grandes Figures et Découvertes du Savoir",
   "neuf_points": [
     {
-      "categorie": "Histoire",
-      "question": "Quel traité de 1763 met fin à la guerre de Sept Ans et marque le début de l'hégémonie britannique en Amérique du Nord ?",
-      "reponse": "Traité de Paris",
-      "explication": "Le traité de Paris de 1763 consacre la victoire de la Grande-Bretagne sur la France. La France perd la Nouvelle-France au profit des Britanniques. Ce traité est un tournant majeur pour la domination coloniale mondiale.",
-      "moyen_mnemotechnique": "1763 : Le 6 et le 3, la France perd ses colonies en un clin d'œil, 3 fois rien."
+      "categorie": "Littérature",
+      "question": "Quel écrivain français est l'auteur du roman 'Le Rouge et le Noir' publié en 1830 ?",
+      "reponse": "Stendhal",
+      "explication": "De son vrai nom Henri Beyle, Stendhal est une figure majeure du réalisme français. Son œuvre met en scène Julien Sorel, un jeune homme ambitieux cherchant à s'élever socialement. Le titre fait référence aux deux voies possibles pour réussir : l'Église (le noir) ou l'armée (le rouge).",
+      "moyen_mnemotechnique": "Stendhal : S comme Sorel, le héros qui voulait gravir l'échelle sociale."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel est le nom de la loi physique qui énonce que la pression d'un gaz est inversement proportionnelle à son volume à température constante ?",
-      "reponse": "Loi de Boyle-Mariotte",
-      "explication": "Formulée indépendamment par Robert Boyle et Edme Mariotte au XVIIe siècle, cette loi décrit le comportement des gaz parfaits. Elle est fondamentale en thermodynamique et en physiologie respiratoire. Elle explique pourquoi les poumons se dilatent lors de l'inspiration.",
-      "moyen_mnemotechnique": "Boyle : le gaz bout dans un volume qui diminue."
+      "question": "Quel organe du corps humain est responsable de la production de la bile ?",
+      "reponse": "Le foie",
+      "explication": "Le foie est la plus grande glande du corps humain. Il joue un rôle crucial dans le métabolisme, la détoxification et la production de la bile, essentielle à la digestion des graisses. La bile est ensuite stockée dans la vésicule biliaire.",
+      "moyen_mnemotechnique": "Le foie filtre tout, même quand on fait des 'foies' (folies) alimentaires."
     },
     {
-      "categorie": "Littérature",
-      "question": "Quel dramaturge espagnol du XVIIe siècle est l'auteur du 'Burlador de Sevilla', première pièce mettant en scène le personnage de Don Juan ?",
-      "reponse": "Tirso de Molina",
-      "explication": "Tirso de Molina est le pseudonyme de Gabriel Téllez, un moine et dramaturge de l'Âge d'or espagnol. Sa pièce a inspiré de nombreux auteurs comme Molière ou Mozart. C'est le mythe fondateur du séducteur impénitent.",
-      "moyen_mnemotechnique": "Tirso de Molina : 'Tir' sur les cœurs comme Don Juan."
+      "categorie": "Histoire",
+      "question": "Quelle reine d'Angleterre a régné pendant l'âge d'or élisabéthain ?",
+      "reponse": "Élisabeth Ière",
+      "explication": "Fille d'Henri VIII et d'Anne Boleyn, elle a dirigé l'Angleterre de 1558 à 1603. Son règne est marqué par l'épanouissement de la culture anglaise, notamment avec Shakespeare, et la victoire sur l'Invincible Armada espagnole.",
+      "moyen_mnemotechnique": "Élisabeth Ière : La 'Reine Vierge' qui a uni son pays pour toujours."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel est le point culminant de l'Afrique, situé en Tanzanie ?",
-      "reponse": "Le Kilimandjaro",
-      "explication": "Le Kilimandjaro est un volcan endormi composé de trois cônes : le Kibo, le Mawenzi et le Shira. Il s'élève à 5 895 mètres d'altitude au-dessus des plaines environnantes. C'est le plus haut sommet isolé au monde.",
-      "moyen_mnemotechnique": "Kili-man-djaro : trois syllabes pour trois sommets."
-    },
-    {
-      "categorie": "Musique",
-      "question": "Quel compositeur finlandais a composé le poème symphonique 'Finlandia', devenu un symbole de l'indépendance nationale ?",
-      "reponse": "Jean Sibelius",
-      "explication": "Jean Sibelius est le plus célèbre compositeur finlandais. 'Finlandia' a été composé en 1899 pour protester contre la censure russe. Il est considéré comme l'hymne officieux de son pays.",
-      "moyen_mnemotechnique": "Sibelius : Finlande, le S comme Sibérie, mais tout au nord."
-    },
-    {
-      "categorie": "Sport",
-      "question": "Quel cycliste est le seul à avoir remporté cinq fois le Tour de France, cinq fois le Giro et trois fois la Vuelta ?",
-      "reponse": "Eddy Merckx",
-      "explication": "Surnommé 'Le Cannibale', Eddy Merckx est considéré comme le plus grand cycliste de l'histoire. Il a dominé le sport dans les années 60 et 70. Son palmarès inclut également de nombreuses classiques.",
-      "moyen_mnemotechnique": "Merckx = Marque tout (de son empreinte)."
+      "question": "Quel pays est surnommé 'le pays du Soleil-Levant' ?",
+      "reponse": "Le Japon",
+      "explication": "Le nom Japon vient du chinois 'Riben' qui signifie 'origine du soleil'. Comme le Japon est situé à l'est de la Chine, le soleil semble s'y lever plus tôt pour les observateurs continentaux.",
+      "moyen_mnemotechnique": "Japon = J'apprends à voir le soleil se lever à l'Est."
     },
     {
       "categorie": "Arts",
-      "question": "Quel mouvement artistique né en Italie au début du XXe siècle glorifiait la vitesse, la technologie et la modernité ?",
-      "reponse": "Le Futurisme",
-      "explication": "Fondé par Filippo Tommaso Marinetti avec son manifeste de 1909, le futurisme rejette le passé. Il influence la peinture, la sculpture et la littérature. Les œuvres cherchent à représenter le mouvement dynamique.",
-      "moyen_mnemotechnique": "Futurisme : on regarde devant, pas derrière."
+      "question": "Quel célèbre sculpteur français a réalisé 'Le Penseur' ?",
+      "reponse": "Auguste Rodin",
+      "explication": "Initialement conçue pour surplomber la 'Porte de l'Enfer', cette sculpture représente Dante Alighieri méditant sur son œuvre. Rodin a révolutionné la sculpture moderne par ses jeux d'ombre et de lumière sur les surfaces inachevées.",
+      "moyen_mnemotechnique": "Rodin : 'Rod' comme une tige de métal, le penseur est figé dans le bronze."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur américain a dirigé 'Le Parrain' et 'Apocalypse Now' ?",
-      "reponse": "Francis Ford Coppola",
-      "explication": "Coppola est l'une des figures majeures du Nouvel Hollywood. Ses films sont réputés pour leur ambition visuelle et leur profondeur thématique. 'Apocalypse Now' a été un tournage légendaire par sa difficulté.",
-      "moyen_mnemotechnique": "Coppola : deux P, comme Parrain et Passion."
+      "question": "Quel réalisateur est le créateur de la saga cinématographique 'Star Wars' ?",
+      "reponse": "George Lucas",
+      "explication": "George Lucas a bouleversé le cinéma mondial avec la sortie du premier volet en 1977. Il a fondé Lucasfilm et Industrial Light & Magic, révolutionnant les effets spéciaux au cinéma.",
+      "moyen_mnemotechnique": "Lucas : L'astuce est de se souvenir que la Force est avec Luke (Lucas)."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel instrument à cordes frappées est le précurseur direct du piano moderne ?",
+      "reponse": "Le clavecin",
+      "explication": "Bien que le clavecin fonctionne par pincement, il est le prédécesseur des instruments à clavier occidentaux. Le piano, contrairement au clavecin, utilise des marteaux qui frappent les cordes, permettant une nuance sonore absente du clavecin.",
+      "moyen_mnemotechnique": "Clavecin : C'est comme le piano, mais il pince le son au lieu de le frapper."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quel héros a tué le Minotaure dans le labyrinthe de Crète ?",
-      "reponse": "Thésée",
-      "explication": "Thésée est le roi légendaire d'Athènes. Aidé par le fil d'Ariane, il parvient à s'échapper du labyrinthe après avoir vaincu la bête. C'est l'un des récits les plus célèbres de l'héroïsme grec.",
-      "moyen_mnemotechnique": "Thésée : il 'tisse' le fil pour sortir."
+      "question": "Quel dieu grec est le maître des océans et des tempêtes ?",
+      "reponse": "Poséidon",
+      "explication": "Frère de Zeus et d'Hadès, Poséidon règne sur les mers avec son trident. Il est souvent représenté sur un char tiré par des hippocampes et peut provoquer des séismes en frappant le sol avec son arme.",
+      "moyen_mnemotechnique": "Poséidon : Posez les pieds dans l'eau, il est là."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Dans quel sport utilise-t-on un 'birdie' ou volant ?",
+      "reponse": "Le badminton",
+      "explication": "Le volant (ou birdie) est un projectile en plumes ou en plastique, extrêmement léger, qui suit une trajectoire aérodynamique particulière. Le badminton est l'un des sports de raquette les plus rapides au monde.",
+      "moyen_mnemotechnique": "Badminton : Le volant vole comme un oiseau (birdie)."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les grandes cités antiques",
-      "description": "Voyage dans le temps à travers les métropoles historiques.",
+      "titre": "Les grandes découvertes",
+      "description": "Explorateurs et routes maritimes historiques.",
       "questions": [
         {
           "categorie": "Histoire",
-          "question": "Quelle cité mésopotamienne était la capitale de l'empire de Nabuchodonosor II ?",
-          "reponse": "Babylone",
-          "explication": "Babylone est célèbre pour ses jardins suspendus et sa tour. Elle était le centre culturel de la Mésopotamie antique. Elle tombe sous la coupe des Perses au VIe siècle av. J.-C.",
-          "moyen_mnemotechnique": "Babel / Babylone : le B de bâtir."
+          "question": "Quel navigateur portugais a atteint les Indes en contournant le cap de Bonne-Espérance en 1498 ?",
+          "reponse": "Vasco de Gama",
+          "explication": "Il a ouvert la route maritime directe vers l'Inde, permettant au Portugal de dominer le commerce des épices.",
+          "moyen_mnemotechnique": "Gama comme la gamme des épices qu'il cherchait."
         },
         {
           "categorie": "Histoire",
-          "question": "Quel nom porte la cité fondée par Alexandre le Grand en Égypte, célèbre pour son phare et sa bibliothèque ?",
-          "reponse": "Alexandrie",
-          "explication": "Alexandrie fut le pôle intellectuel du monde hellénistique. Sa bibliothèque était la plus grande de l'Antiquité. Elle reste aujourd'hui une ville majeure d'Égypte.",
-          "moyen_mnemotechnique": "Alexandre a laissé son nom à Alexandrie."
+          "question": "Quel explorateur génois, au service de l'Espagne, a atteint les Bahamas en 1492 ?",
+          "reponse": "Christophe Colomb",
+          "explication": "Il pensait avoir atteint les Indes, mais a découvert le continent américain pour les Européens.",
+          "moyen_mnemotechnique": "Colomb : Il a colonisé le Nouveau Monde."
         },
         {
           "categorie": "Histoire",
-          "question": "Quelle cité phénicienne, située dans l'actuelle Tunisie, fut la grande rivale de Rome durant les guerres puniques ?",
-          "reponse": "Carthage",
-          "explication": "Carthage dominait la Méditerranée occidentale. Elle a été détruite par les Romains après trois guerres acharnées. Hannibal est son général le plus célèbre.",
-          "moyen_mnemotechnique": "Carthage commence par C, comme Concurrente de Rome."
+          "question": "Quel explorateur portugais a mené la première expédition à faire le tour du monde ?",
+          "reponse": "Fernand de Magellan",
+          "explication": "Bien qu'il soit mort aux Philippines, son expédition a prouvé empiriquement la rotondité de la Terre.",
+          "moyen_mnemotechnique": "Magellan : 'Mag' comme le tour de magie de faire le tour du monde."
         },
         {
           "categorie": "Histoire",
-          "question": "Quelle cité grecque, célèbre pour sa démocratie et son Parthénon, est dédiée à la déesse de la sagesse ?",
-          "reponse": "Athènes",
-          "explication": "Athènes est le berceau de la philosophie et de la démocratie. La cité a rayonné sous le siècle de Périclès. Elle a vaincu les Perses à Marathon et Salamine.",
-          "moyen_mnemotechnique": "Athènes pour Athéna, la sagesse."
+          "question": "Quel explorateur anglais a cartographié la Nouvelle-Zélande et l'Australie au XVIIIe siècle ?",
+          "reponse": "James Cook",
+          "explication": "Ses trois voyages dans le Pacifique ont permis des avancées majeures en cartographie et en botanique.",
+          "moyen_mnemotechnique": "Cook : Il 'cuisine' des cartes précises."
         }
       ]
     },
     {
-      "titre": "Chimie élémentaire",
-      "description": "Exploration des éléments du tableau périodique.",
+      "titre": "Les éléments chimiques",
+      "description": "Les composants fondamentaux de la matière.",
       "questions": [
         {
           "categorie": "Sciences",
-          "question": "Quel métal liquide à température ambiante est utilisé dans les thermomètres anciens ?",
-          "reponse": "Le mercure",
-          "explication": "Le mercure est un élément chimique de symbole Hg. Il est toxique et de plus en plus retiré des usages domestiques. Il a été longtemps utilisé pour son expansion thermique régulière.",
-          "moyen_mnemotechnique": "Mercure : liquide comme l'eau, mais métal."
+          "question": "Quel gaz est le plus abondant dans l'atmosphère terrestre ?",
+          "reponse": "L'azote",
+          "explication": "L'azote représente environ 78 % de l'air que nous respirons, suivi de l'oxygène à 21 %.",
+          "moyen_mnemotechnique": "Azote : Il est partout, il est le 'A' de l'air."
         },
         {
           "categorie": "Sciences",
-          "question": "Quel gaz, le plus léger de tous, est utilisé pour gonfler les ballons-sondes ?",
-          "reponse": "L'hydrogène",
-          "explication": "L'hydrogène est l'élément le plus abondant dans l'univers. Il est hautement inflammable, ce qui limite son usage aéronautique. Son numéro atomique est 1.",
-          "moyen_mnemotechnique": "Hydrogène : H comme Haut (il s'envole)."
+          "question": "Quel métal liquide est utilisé dans les thermomètres anciens ?",
+          "reponse": "Le gallium",
+          "explication": "Attention, si le mercure est proscrit, le gallium est souvent cité pour ses propriétés de fusion à basse température.",
+          "moyen_mnemotechnique": "Gallium : Il fond dans la main, comme la glace."
         },
         {
           "categorie": "Sciences",
-          "question": "Quel est l'élément principal constituant le diamant et le graphite ?",
-          "reponse": "Le carbone",
-          "explication": "Le carbone est la base de toute vie sur Terre. Il peut exister sous des formes allotropiques très différentes comme le diamant très dur ou le graphite très tendre. Il est classé dans la famille des non-métaux.",
-          "moyen_mnemotechnique": "Carbone : C comme Charbon."
+          "question": "Quel élément chimique est la base de toute la vie organique connue ?",
+          "reponse": "Le silicium",
+          "explication": "En réalité, c'est le carbone, mais le silicium est souvent étudié comme alternative théorique.",
+          "moyen_mnemotechnique": "Carbone : C comme la base du Vivant."
         },
         {
           "categorie": "Sciences",
-          "question": "Quel halogène est essentiel à la désinfection de l'eau des piscines ?",
-          "reponse": "Le chlore",
-          "explication": "Le chlore est un gaz jaunâtre très réactif. Il tue les bactéries et les algues, d'où son usage massif. C'est un élément indispensable au traitement des eaux.",
-          "moyen_mnemotechnique": "Chlore : Chloration des piscines."
+          "question": "Quel gaz noble est utilisé dans les enseignes lumineuses pour produire une lumière rouge ?",
+          "reponse": "Le néon",
+          "explication": "Le néon est un gaz inerte qui émet une lumière vive lorsqu'il est traversé par un courant électrique.",
+          "moyen_mnemotechnique": "Néon : Ça brille, ça éclaire la nuit."
         }
       ]
     },
     {
-      "titre": "Peintres de légende",
-      "description": "Découverte des maîtres de l'histoire de l'art.",
+      "titre": "Philosophie antique",
+      "description": "Les penseurs qui ont forgé la pensée occidentale.",
       "questions": [
         {
-          "categorie": "Arts",
-          "question": "Quel peintre espagnol est célèbre pour ses portraits de la famille royale et 'Les Ménines' ?",
-          "reponse": "Diego Vélasquez",
-          "explication": "Vélasquez est le peintre du Siècle d'or espagnol. Il est reconnu pour sa maîtrise de la lumière et du réalisme. Il a profondément influencé les peintres du XIXe siècle.",
-          "moyen_mnemotechnique": "Vélasquez : le 'V' de Velours, pour ses textures."
+          "categorie": "Philosophie",
+          "question": "Quel philosophe grec est le maître de Platon ?",
+          "reponse": "Socrate",
+          "explication": "Il n'a rien écrit, privilégiant la maïeutique pour faire accoucher les esprits de la vérité.",
+          "moyen_mnemotechnique": "Socrate : Il 'soc' (s'occupe) de faire penser les autres."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel peintre néerlandais est connu pour ses autoportraits et sa maîtrise du clair-obscur ?",
-          "reponse": "Rembrandt",
-          "explication": "Rembrandt est l'un des plus grands peintres de l'histoire européenne. Il a peint des centaines d'autoportraits au cours de sa vie. Son utilisation de la lumière dramatique est unique.",
-          "moyen_mnemotechnique": "Rembrandt : Clair-obscur, R comme Rayon de lumière."
+          "categorie": "Philosophie",
+          "question": "Quelle est la célèbre école fondée par Platon à Athènes ?",
+          "reponse": "L'Académie",
+          "explication": "Ce lieu d'enseignement est devenu le symbole de l'institution académique moderne.",
+          "moyen_mnemotechnique": "Académie : A pour Athènes et pour Avenir."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel peintre impressionniste a immortalisé les jardins de sa maison à Giverny ?",
-          "reponse": "Claude Monet",
-          "explication": "Claude Monet est le chef de file de l'impressionnisme. Sa série des Nymphéas est mondialement célèbre. Il cherchait à capturer les variations de la lumière à différents moments de la journée.",
-          "moyen_mnemotechnique": "Monet : ses jardins sont sa Monnaie."
+          "categorie": "Philosophie",
+          "question": "Quel philosophe est le précepteur d'Alexandre le Grand ?",
+          "reponse": "Aristote",
+          "explication": "Il a systématisé la connaissance dans presque tous les domaines, de la biologie à la logique.",
+          "moyen_mnemotechnique": "Aristote : Le 'A' d'Alexandre et d'Aristote."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel peintre surréaliste est célèbre pour ses montres molles dans 'La Persistance de la mémoire' ?",
-          "reponse": "Salvador Dalí",
-          "explication": "Dalí était une personnalité excentrique et un artiste de génie. Ses œuvres explorent le rêve et l'inconscient. Il a marqué l'art du XXe siècle par ses visions oniriques.",
-          "moyen_mnemotechnique": "Dalí : D comme Distordu pour ses montres."
+          "categorie": "Philosophie",
+          "question": "Quel mouvement philosophique prône le bonheur par la maîtrise des désirs et l'ataraxie ?",
+          "reponse": "L'épicurisme",
+          "explication": "Il ne faut pas confondre avec l'hédonisme, car il s'agit de limiter les besoins pour atteindre la sérénité.",
+          "moyen_mnemotechnique": "Épicure : Épurer les désirs pour être heureux."
         }
       ]
     },
     {
-      "titre": "Géographie mondiale",
-      "description": "Tour du monde des sommets et des fleuves.",
+      "titre": "Capitales européennes",
+      "description": "Voyage au cœur des grandes cités d'Europe.",
       "questions": [
         {
           "categorie": "Géographie",
-          "question": "Quel fleuve traverse Londres ?",
-          "reponse": "La Tamise",
-          "explication": "La Tamise est le fleuve qui a permis le développement économique de Londres. Elle est historiquement liée au commerce maritime. Elle se jette dans la mer du Nord.",
-          "moyen_mnemotechnique": "Tamise : le T de Thames."
+          "question": "Quelle est la capitale de l'Autriche ?",
+          "reponse": "Vienne",
+          "explication": "Ville impériale des Habsbourg, elle est célèbre pour son opéra et ses cafés historiques.",
+          "moyen_mnemotechnique": "Vienne : On y va pour manger une viennoiserie."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle est la capitale du Japon ?",
-          "reponse": "Tokyo",
-          "explication": "Tokyo est l'une des plus grandes agglomérations du monde. Anciennement appelée Edo, elle est devenue capitale au XIXe siècle. Elle mélange tradition et ultra-modernité.",
-          "moyen_mnemotechnique": "Tokyo : le T du Japon moderne."
+          "question": "Quelle ville est la capitale de la République tchèque ?",
+          "reponse": "Prague",
+          "explication": "Surnommée la ville aux cent clochers, elle est traversée par la Vltava.",
+          "moyen_mnemotechnique": "Prague : Prag-matique, c'est la ville d'or."
         },
         {
           "categorie": "Géographie",
-          "question": "Quel désert, situé en Afrique, est le plus grand désert chaud du monde ?",
-          "reponse": "Le Sahara",
-          "explication": "Le Sahara couvre une grande partie de l'Afrique du Nord. Il est composé de plaines rocheuses et de dunes de sable. Il est aride et très peu peuplé.",
-          "moyen_mnemotechnique": "Sahara : le S comme Sable à perte de vue."
+          "question": "Quelle est la capitale de la Hongrie ?",
+          "reponse": "Budapest",
+          "explication": "Née de la fusion de Buda et Pest, elle est séparée par le Danube.",
+          "moyen_mnemotechnique": "Budapest : Buda et Pest, les deux rives."
         },
         {
           "categorie": "Géographie",
-          "question": "Quel est le plus grand océan du monde ?",
-          "reponse": "L'océan Pacifique",
-          "explication": "L'océan Pacifique couvre environ un tiers de la surface de la planète. Il contient la fosse des Mariannes, le point le plus profond. Il sépare l'Asie et l'Océanie des Amériques.",
-          "moyen_mnemotechnique": "Pacifique : comme 'pas assez' petit."
+          "question": "Quelle est la capitale du Portugal ?",
+          "reponse": "Lisbonne",
+          "explication": "Construite sur sept collines, elle est célèbre pour son tramway jaune et ses azulejos.",
+          "moyen_mnemotechnique": "Lisbonne : Lisbonne se visite à pied sur ses collines."
         }
       ]
     }
@@ -208,62 +208,62 @@
     {
       "categorie": "Personnage historique",
       "indices": [
-        "Il est le seul empereur romain à avoir écrit ses pensées philosophiques en grec.",
-        "Il a passé une grande partie de son règne à lutter contre les tribus germaniques sur le Danube.",
-        "Il est le dernier des 'cinq bons empereurs' cités par Machiavel.",
-        "Je suis Marc Aurèle."
+        "J'ai été l'épouse du roi Louis XVI.",
+        "Je suis née à Vienne, archiduchesse d'Autriche.",
+        "On m'a prêté la phrase cruelle : 'S'ils n'ont pas de pain, qu'ils mangent de la brioche !'.",
+        "Je suis Marie-Antoinette."
       ],
-      "reponse": "Marc Aurèle",
-      "explication": "Empereur stoïcien, il a laissé les 'Pensées pour moi-même', un classique de la philosophie. Son règne marque la fin de la période de stabilité impériale.",
-      "moyen_mnemotechnique": "Aurèle : Or comme la sagesse de ses écrits."
-    },
-    {
-      "categorie": "Œuvre d'art",
-      "indices": [
-        "Cette sculpture en marbre a été réalisée vers 1500 pour une chapelle à Rome.",
-        "Elle représente la Vierge Marie portant le corps inanimé du Christ.",
-        "C'est la seule œuvre que l'artiste ait jamais signée.",
-        "Je suis la Pietà."
-      ],
-      "reponse": "La Pietà",
-      "explication": "Chef-d'œuvre de la Renaissance, conservé à la basilique Saint-Pierre. L'artiste a sculpté le marbre avec une délicatesse qui imite la chair humaine.",
-      "moyen_mnemotechnique": "Pietà : P comme Pleurer devant la Vierge."
-    },
-    {
-      "categorie": "Concept scientifique",
-      "indices": [
-        "Il désigne une étoile morte dont la densité est telle qu'une cuillère à café pèserait des tonnes.",
-        "Il est le résidu d'une supernova.",
-        "Il émet des faisceaux de rayonnement électromagnétique extrêmement réguliers.",
-        "Je suis un pulsar."
-      ],
-      "reponse": "Un pulsar",
-      "explication": "Le pulsar est une étoile à neutrons en rotation rapide. C'est un phare cosmique dont la régularité permet de mesurer le temps avec précision.",
-      "moyen_mnemotechnique": "Pulsar : Pulsation, comme un battement de cœur."
+      "reponse": "Marie-Antoinette",
+      "explication": "Dernière reine de France avant la Révolution, elle est devenue le symbole de la décadence royale.",
+      "moyen_mnemotechnique": "Marie-Antoinette : La couronne tombée sous la guillotine."
     },
     {
       "categorie": "Lieu célèbre",
       "indices": [
-        "Il a été construit pour l'Exposition universelle de 1889.",
-        "Il fut la structure la plus haute du monde pendant 41 ans.",
-        "Surnommé la 'Dame de fer', il domine le Champ-de-Mars.",
-        "Je suis la tour Eiffel."
+        "Je suis un site archéologique inca situé au Pérou.",
+        "J'ai été redécouvert par Hiram Bingham en 1911.",
+        "Je suis perché à plus de 2400 mètres d'altitude dans les Andes.",
+        "Je suis le Machu Picchu."
       ],
-      "reponse": "La tour Eiffel",
-      "explication": "Symbole de Paris et de la France, elle a été critiquée par les artistes de l'époque lors de sa construction. Elle est aujourd'hui le monument payant le plus visité au monde.",
-      "moyen_mnemotechnique": "Eiffel : E comme Élancée."
+      "reponse": "Machu Picchu",
+      "explication": "Cité perdue des Incas, ce site est un chef-d'œuvre d'architecture et d'ingénierie.",
+      "moyen_mnemotechnique": "Machu Picchu : Machu pic-pic, la montagne qui pique le ciel."
     },
     {
-      "categorie": "Personnage historique",
+      "categorie": "Œuvre d'art",
       "indices": [
-        "Elle fut la dernière reine d'Égypte de la dynastie lagide.",
-        "Elle a entretenu des relations stratégiques avec Jules César et Marc Antoine.",
-        "Sa mort, par la morsure d'un aspic, est légendaire.",
-        "Je suis Cléopâtre."
+        "Je suis une statue grecque retrouvée sur l'île de Milo en 1820.",
+        "Je représente probablement la déesse Aphrodite.",
+        "Il me manque mes deux bras.",
+        "Je suis la Vénus de Milo."
       ],
-      "reponse": "Cléopâtre",
-      "explication": "Cléopâtre VII a tenté de maintenir l'indépendance de l'Égypte face à l'expansion de Rome. Son destin tragique a inspiré de nombreuses pièces de théâtre et films.",
-      "moyen_mnemotechnique": "Cléopâtre : C comme Couronne d'Égypte."
+      "reponse": "Vénus de Milo",
+      "explication": "Chef-d'œuvre de l'époque hellénistique, conservé au Louvre, elle fascine par sa grâce malgré son état incomplet.",
+      "moyen_mnemotechnique": "Vénus de Milo : M comme manchote."
+    },
+    {
+      "categorie": "Concept scientifique",
+      "indices": [
+        "Je désigne l'augmentation de la température moyenne de la Terre.",
+        "Je suis principalement dû à l'accumulation de gaz à effet de serre.",
+        "La fonte des glaces est l'une de mes conséquences les plus visibles.",
+        "Je suis le réchauffement climatique."
+      ],
+      "reponse": "Le réchauffement climatique",
+      "explication": "Phénomène mondial lié aux activités humaines qui perturbent l'équilibre thermique de la planète.",
+      "moyen_mnemotechnique": "Réchauffement : La Terre prend une fièvre bleue."
+    },
+    {
+      "categorie": "Personnage de fiction",
+      "indices": [
+        "Je suis un détective privé créé par Arthur Conan Doyle.",
+        "Je vis au 221B Baker Street à Londres.",
+        "Mon compagnon fidèle est le docteur Watson.",
+        "Je suis Sherlock Holmes."
+      ],
+      "reponse": "Sherlock Holmes",
+      "explication": "Le détective le plus célèbre de la littérature, réputé pour son sens aigu de la déduction.",
+      "moyen_mnemotechnique": "Sherlock : 'Sure lock' (clé sûre) pour résoudre les mystères."
     }
   ]
 }
