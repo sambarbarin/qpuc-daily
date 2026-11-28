@@ -1,205 +1,205 @@
 {
   "date_generation": "2026-11-28",
-  "titre_session": "Session d'entraînement d'élite - Questions pour un champion",
+  "titre_session": "Grand Chelem de Culture Générale - Session Magistrale",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "Quel souverain carolingien fut couronné empereur d'Occident par le pape Étienne IV à Reims en 816 ?",
-      "reponse": "Louis le Pieux",
-      "explication": "Fils et unique successeur survivant de Charlemagne, Louis Ier dit 'le Pieux' ou 'le Débonnaire' avait déjà été couronné par son père en 813 à Aix-la-Chapelle. Le sacre par le pape Étienne IV en 816 à Reims inaugure la tradition du couronnement des rois de France dans cette cathédrale. Son règne est marqué par de violentes luttes de succession entre ses fils.",
-      "moyen_mnemotechnique": "Pieux comme Reims : le fils de Charlemagne associe piété et onction papale à Reims."
-    },
-    {
-      "categorie": "Géographie",
-      "question": "Quelle est la capitale officielle et le siège du gouvernement des Pays-Bas ?",
-      "reponse": "Amsterdam",
-      "explication": "Bien que La Haye accueille le parlement, le gouvernement et les ambassades étrangères, la constitution néerlandaise désigne sans équivoque Amsterdam comme capitale officielle du royaume. Cette distinction bicéphale existe depuis le début du XIXe siècle. Amsterdam est également la ville la plus peuplée du pays.",
-      "moyen_mnemotechnique": "Amsterdam est la capitale sur le papier (titre), La Haye est la capitale par l'action (pouvoir)."
+      "question": "Quel traité signé en 1494 entre l'Espagne et le Portugal a divisé les terres nouvellement découvertes hors d'Europe le long d'un méridien ?",
+      "reponse": "Le traité de Tordesillas",
+      "explication": "Le traité de Tordesillas a été conclu le 7 juin 1494 sous la médiation du pape Alexandre VI. Il établit une ligne imaginaire de démarcation à 370 lieues à l'ouest des îles du Cap-Vert, attribuant les terres à l'est au Portugal et celles à l'ouest à la Castille. Cette partition explique notamment pourquoi le Brésil est devenu lusophone alors que le reste de l'Amérique du Sud est majoritairement hispanophone.",
+      "moyen_mnemotechnique": "Pensez à « Tordesillas » comme à une « corde qui cisaille » le globe entre Espagnols et Portugais."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel organite cellulaire assure la synthèse des protéines en traduisant l'ARN messager ?",
-      "reponse": "Le ribosome",
-      "explication": "Le ribosome est un complexe ribonucléoprotéique composé de deux sous-unités chez les procaryotes comme chez les eucaryotes. Il lit la séquence de nucléotides d'un ARNm et assemble les acides aminés apportés par les ARN de transfert. Découvert au milieu des années 1950 par George Palade, il est essentiel à la vie cellulaire.",
-      "moyen_mnemotechnique": "Ribo-some : 'ribo' comme ARN ribosomique, l'usine qui fabrique les 'sommes' de protéines."
+      "question": "Quelle constante physique universelle, notée c, équivaut exactement à 299 792 458 mètres par seconde dans le vide ?",
+      "reponse": "La vitesse de la lumière dans le vide (ou célérité de la lumière)",
+      "explication": "La célérité de la lumière dans le vide est une constante fondamentale invariante dans tout référentiel inertiel selon la théorie de la relativité restreinte. Depuis 1983, le mètre est défini par le Bureau international des poids et mesures à partir de cette vitesse exacte. Elle intervient également au cœur de la fameuse équivalence masse-énergie d'Einstein.",
+      "moyen_mnemotechnique": "Retenez l'approximation '300 000 km/s' ou la formule E = mc² où 'c' signifie 'célérité'."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel écrivain autrichien est l'auteur du roman 'Le Monde d'hier. Souvenirs d'un Européen' achevé peu avant son suicide en 1942 ?",
-      "reponse": "Stefan Zweig",
-      "explication": "Réfugié à Petrópolis au Brésil pour fuir le nazisme, Stefan Zweig rédige cette vibrante autobiographie nostalgique de la Vienne impériale d'avant 1914. L'ouvrage constitue un témoignage capital sur le naufrage intellectuel et moral de l'Europe de l'entre-deux-guerres. Zweig s'est suicidé avec son épouse Lotte le 22 février 1942.",
-      "moyen_mnemotechnique": "Zweig a regardé le monde d'hier disparaître à la fin de l'alphabet des empires."
+      "question": "Quel poète italien de la Renaissance a composé le célèbre poème épique chevaleresque « Roland furieux » publié en 1516 ?",
+      "reponse": "L'Arioste (ou Ludovico Ariosto)",
+      "explication": "Ludovico Ariosto, dit L'Arioste, a consacré plusieurs décennies à perfectionner les quarante-six chants en octaves de Roland furieux. Conçu comme une suite du Roland amoureux inachevé de Matteo Maria Boiardo, l'ouvrage mêle hauts faits guerriers, enchantements et folie amoureuse du paladin Roland pour Angélique. Il a exercé une immense influence sur la littérature européenne ultérieure.",
+      "moyen_mnemotechnique": "Pour relier Roland furieux à son auteur : L'Arioste rend Roland 'furioso' en l'arrosant de passion."
     },
     {
-      "categorie": "Cinéma",
-      "question": "Quel réalisateur suédois a mis en scène Max von Sydow jouant aux échecs avec la Mort dans 'Le Septième Sceau' en 1957 ?",
-      "reponse": "Ingmar Bergman",
-      "explication": "Sorti en 1957, 'Le Septième Sceau' est l'une des œuvres maîtresses d'Ingmar Bergman et lui a valu le Prix du jury au Festival de Cannes. L'histoire suit le chevalier Antonius Block de retour des croisades dans une Suède ravagée par la peste noire. La partie d'échecs sur la plage contre la Mort est devenue l'une des scènes les plus parodiées et célèbres du cinéma mondial.",
-      "moyen_mnemotechnique": "Berg-man : l'homme de la montagne nordique qui défie la Mort sur un échiquier."
-    },
-    {
-      "categorie": "Musique",
-      "question": "Dans quel opéra de Georges Bizet entend-on le célèbre air 'L'amour est un oiseau rebelle' ?",
-      "reponse": "Carmen",
-      "explication": "Créé en 1875 à l'Opéra-Comique de Paris sur un livret de Meilhac et Halévy d'après Prosper Mérimée, cet opéra raconte la passion fatale du brigadier Don José pour la bohémienne Carmen. L'air en question est une habanera chantée dès le premier acte pour définir le caractère libre et insoumis du personnage principal. Bizet mourut brutalement trois mois après la création de l'œuvre sans connaître son triomphe universel.",
-      "moyen_mnemotechnique": "Carmen chante l'amour oiseau pour charmer Don José."
-    },
-    {
-      "categorie": "Mythologie",
-      "question": "Quel héros scandinave et germanique forge l'épée Gram pour abattre le dragon Fáfnir ?",
-      "reponse": "Sigurd",
-      "explication": "Héros central de la Völsunga saga dans la tradition nordique, Sigurd est connu sous le nom de Siegfried dans la Chanson des Nibelungen. Conseillé par le forgeron Regin, il reconstitue l'épée brisée de son père Sigmund afin de terrasser le cupide Fáfnir. En goûtant le sang du monstre, Sigurd acquiert la capacité de comprendre le langage des oiseaux.",
-      "moyen_mnemotechnique": "Sigurd fend le dragon avec son épée Gram sans le moindre égard."
-    },
-    {
-      "categorie": "Sport",
-      "question": "Quel tenniste suédois a remporté 11 tournois du Grand Chelem en simple dont 6 Roland-Garros et 5 Wimbledon consécutifs entre 1974 et 1981 ?",
-      "reponse": "Björn Borg",
-      "explication": "Surnommé 'Ice Borg' en raison de son flegme olympien sur les courts, Björn Borg a révolutionné le tennis moderne par son lift puissant et son revers à deux mains. Il fut le premier joueur de l'ère Open à enchaîner le doublé Roland-Garros et Wimbledon trois années d'affilée. Il prit sa retraite sportive de façon précoce à seulement 26 ans.",
-      "moyen_mnemotechnique": "Borg le cyborg : 11 titres majeurs sans exprimer la moindre émotion."
+      "categorie": "Géographie",
+      "question": "Quelle est la plus grande île de la mer Méditerranée par sa superficie ?",
+      "reponse": "La Sicile",
+      "explication": "Avec une superficie d'environ 25 711 kilomètres carrés, la Sicile devance légèrement la Sardaigne qui arrive en deuxième position. Séparée de la péninsule italienne par le détroit de Messine, elle abrite le mont Etna, volcan le plus haut d'Europe occidentale. Elle a été un carrefour civilisationnel majeur entre Grecs, Romains, Arabes et Normands.",
+      "moyen_mnemotechnique": "Dans la botte italienne, la Sicile est le ballon géant que le pied s'apprête à frapper."
     },
     {
       "categorie": "Arts",
-      "question": "Quel peintre hollandais du XVIIe siècle a immortalisé sa ville natale dans 'La Ruelle' et 'Vue de Delft' ?",
-      "reponse": "Johannes Vermeer",
-      "explication": "Né et mort à Delft, Johannes Vermeer est l'un des plus grands maîtres de l'âge d'or hollandais, célèbre pour son traitement subtil de la lumière naturelle. 'Vue de Delft' est l'un de ses très rares paysages extérieurs, abondamment admiré et décrit par Marcel Proust dans 'À la recherche du temps perdu' avec le fameux 'petit pan de mur jaune'. L'artiste ne peignait que deux à trois toiles par an.",
-      "moyen_mnemotechnique": "Vermeer est le maître de la lumière intérieure, mais sa ville s'admire dans Delft."
+      "question": "Quel peintre néerlandais a réalisé en 1565 le tableau hivernal « Les Chasseurs dans la neige » conservé à Vienne ?",
+      "reponse": "Pieter Brueghel l'Ancien",
+      "explication": "Pieter Brueghel l'Ancien a peint Les Chasseurs dans la neige dans le cadre d'un cycle commandé sur les mois ou les saisons de l'année. Ce chef-d'œuvre montre des hommes harassés et leurs chiens revenant bredouilles vers un village animé par des patineurs sur glace. L'œuvre témoigne d'une maîtrise remarquable de la perspective atmosphérique et de la rudesse du petit âge glaciaire.",
+      "moyen_mnemotechnique": "Pensez à 'Brueghel' qui fait grelotter ses chasseurs sous la 'brume et la gelée'."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel cinéaste américain a réalisé le chef-d'œuvre de science-fiction « Blade Runner » en 1982 ?",
+      "reponse": "Ridley Scott",
+      "explication": "Ridley Scott a signé en 1982 cette adaptation libre de la nouvelle « Les androïdes rêvent-ils de moutons électriques ? » de Philip K. Dick. Porté par Harrison Ford et Rutger Hauer, le long métrage a posé les bases visuelles et thématiques du mouvement cyberpunk au cinéma. Malgré un échec initial au box-office américain, le film est devenu un classique culte indémodable.",
+      "moyen_mnemotechnique": "Associez les réplicants traqués au réalisateur d'Alien : deux monuments de science-fiction signés Ridley Scott."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie égyptienne, quelle déesse ailée incarne la vérité, la justice et l'ordre cosmique universel ?",
+      "reponse": "Maât",
+      "explication": "Maât est la divinité qui personnifie l'équilibre du monde créé face aux forces déstabilisatrices du chaos. Lors du jugement de l'âme dans l'au-delà, la plume d'autruche de Maât était placée sur l'un des plateaux de la balance divine en contrepoids du cœur du défunt. Si le cœur s'avérait plus lourd que la plume, l'âme était dévorée par la monstrueuse Ammout.",
+      "moyen_mnemotechnique": "Maât s'écrit avec deux 'a', comme l'alignement parfait de la plume sur la balance."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur romantique polonais a composé la marche funèbre de sa Sonate pour piano n° 2 en si bémol mineur ?",
+      "reponse": "Frédéric Chopin",
+      "explication": "Frédéric Chopin a composé le troisième mouvement de cette sonate dès 1837 avant d'achever l'œuvre complète en 1839 au château de Nohant. Devenue la marche funèbre la plus célèbre du répertoire classique, elle a été orchestrée et jouée lors d'innombrables obsèques nationales à travers le monde. Chopin lui-même souhaita qu'elle soit exécutée lors de ses propres funérailles en l'église de la Madeleine à Paris.",
+      "moyen_mnemotechnique": "Chopin est le poète suprême du piano : toute sonate endeuillée au clavier rappelle son génie."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Dans quel art martial japonais traditionnel les combattants vêtus de blanc et d'un hakama utilisent-ils des répliques de sabre en bambou appelées shinai ?",
+      "reponse": "Le kendo",
+      "explication": "Héritier direct des techniques de combat des samouraïs, le kendo ou 'voie du sabre' est une escrime japonaise de haute précision. Les pratiquants s'affrontent protégés par une armure complète comprenant un casque grillagé et un plastron rigide. Chaque frappe valide doit associer le cri de l'attaque, la justesse du coup et l'engagement total du corps.",
+      "moyen_mnemotechnique": "Ken signifie 'sabre' en japonais (comme dans Ken le survivant), d'où le kendo."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les grands fleuves d'Asie",
-      "description": "Quatre questions sur les artères fluviales majeures du continent asiatique.",
+      "titre": "Les Grandes Découvertes Géographiques",
+      "description": "Quatre étapes décisives de l'exploration des mers et des continents.",
       "questions": [
         {
-          "categorie": "Géographie",
-          "question": "Quel est le plus long fleuve d'Asie et le troisième du monde par sa longueur ?",
-          "reponse": "Le Yangzi Jiang",
-          "explication": "Long d'environ 6 300 kilomètres, le Yangzi Jiang traverse la Chine d'ouest en est depuis le plateau tibétain jusqu'à la mer de Chine orientale près de Shanghai. Il abrite notamment le barrage des Trois-Gorges, la plus grande centrale hydroélectrique de la planète. Son bassin hydrographique nourrit près d'un tiers de la population chinoise.",
-          "moyen_mnemotechnique": "Yangzi égale Yangtze, le géant d'Asie orientale."
-        },
-        {
-          "categorie": "Géographie",
-          "question": "Quel fleuve sacré d'Inde prend sa source dans l'Himalaya au glacier de Gangotri avant de former un immense delta avec le Brahmapoutre au Bangladesh ?",
-          "reponse": "Le Gange",
-          "explication": "Le Gange coule sur plus de 2 500 kilomètres à travers les plaines fertiles de l'Inde du Nord. Vénéré comme une déesse par les hindous, il est le théâtre de pèlerinages massifs comme la Kumbh Mela à Prayagraj et de bains rituels purificateurs à Varanasi. Il souffre aujourd'hui d'une pollution industrielle et urbaine critique.",
-          "moyen_mnemotechnique": "Gange vient de Gangotri : le fleuve sacré par excellence de l'Inde."
-        },
-        {
-          "categorie": "Géographie",
-          "question": "Quel fleuve transfrontalier d'Asie du Sud-Est traverse ou borde six pays : Chine, Birmanie, Laos, Thaïlande, Cambodge et Viêt Nam ?",
-          "reponse": "Le Mékong",
-          "explication": "Surnommé le 'fleuve aux neuf dragons' au Viêt Nam où il se jette par un vaste delta, le Mékong s'étire sur plus de 4 350 kilomètres. Il joue un rôle hydrologique crucial en alimentant le lac Tonlé Sap au Cambodge lors de crues inversées saisonnières. Son bassin est l'un des écosystèmes fluviaux les plus riches au monde en biodiversité piscicole.",
-          "moyen_mnemotechnique": "Mékong relie six pays comme un méga-pont aquatique en Indochine."
-        },
-        {
-          "categorie": "Géographie",
-          "question": "Quel fleuve russe de Sibérie orientale se jette dans l'océan Arctique par un gigantesque delta protégé après avoir arrosé la ville de Iakoutsk ?",
-          "reponse": "La Léna",
-          "explication": "Longue de 4 400 kilomètres, la Léna prend naissance dans les monts Baïkal et coule entièrement sur le territoire de la fédération de Russie. Elle est célèbre pour ses 'colonnes de la Léna', spectaculaires falaises de calcaire classées au patrimoine mondial de l'UNESCO. Elle reste gelée pendant près de sept mois de l'année.",
-          "moyen_mnemotechnique": "Léna passe à Iakoutsk avant de geler dans l'Arctique."
-        }
-      ]
-    },
-    {
-      "titre": "Les lauréats du prix Nobel de littérature",
-      "description": "Quatre questions sur de grandes plumes distinguées par l'Académie suédoise.",
-      "questions": [
-        {
-          "categorie": "Littérature",
-          "question": "Quel auteur français reçut le premier prix Nobel de littérature de l'histoire en 1901 ?",
-          "reponse": "Sully Prudhomme",
-          "explication": "Membre du mouvement parnassien, Sully Prudhomme fut couronné en 1901 pour son œuvre poétique marquée par un idéalisme élevé et une grande rigueur formelle. Ce choix suscita une vive controverse internationale, beaucoup estimant que Léon Tolstoï méritait ce premier sacre. Le poète utilisa l'argent du prix pour créer un concours de poésie à la Société des gens de lettres.",
-          "moyen_mnemotechnique": "Sully Prudhomme : le premier homme primé avec prudence par l'Académie."
-        },
-        {
-          "categorie": "Littérature",
-          "question": "Quel écrivain colombien, chef de file du réalisme magique et auteur de 'Cent ans de solitude', a reçu le prix Nobel en 1982 ?",
-          "reponse": "Gabriel García Márquez",
-          "explication": "Affectueusement surnommé 'Gabo', Gabriel García Márquez a immortalisé le village fictif de Macondo et la dynastie des Buendía dans 'Cent ans de solitude' en 1967. Son discours de réception à Stockholm, intitulé 'La Solitude de l'Amérique latine', a marqué l'histoire littéraire mondiale. Il est également l'auteur de 'Chronique d'une mort annoncée' et de 'L'Amour aux temps du choléra'.",
-          "moyen_mnemotechnique": "García Márquez a mis cent ans de solitude au sommet des Nobel."
-        },
-        {
-          "categorie": "Littérature",
-          "question": "Quelle autrice polonaise a reçu le prix Nobel de littérature 2018 pour des romans tels que 'Les Pérégrins' et 'Les Livres de Knorr' ?",
-          "reponse": "Olga Tokarczuk",
-          "explication": "Psychologue de formation, Olga Tokarczuk est saluée pour son imagination narrative et sa polyvalence encyclopédique qui franchit les frontières culturelles. Son roman 'Les Pérégrins' a également remporté le prestigieux Man Booker International Prize en 2018. Très engagée, elle dénonce fréquemment les dérives nationalistes et écologiques contemporaines.",
-          "moyen_mnemotechnique": "Tokarczuk : la plume voyageuse polonaise des Pérégrins."
-        },
-        {
-          "categorie": "Littérature",
-          "question": "Quel dramaturge et romancier irlandais, auteur d''En attendant Godot', reçut le prix Nobel en 1969 mais refusa de se rendre à la cérémonie ?",
-          "reponse": "Samuel Beckett",
-          "explication": "Figure majeure du théâtre de l'absurde, Samuel Beckett a rédigé l'essentiel de son œuvre en français avant de l'auto-traduire en anglais. Profondément discret et fuyant les mondanités, il laissa son éditeur Jérôme Lindon recevoir la récompense à Stockholm. Sa pièce 'Fin de partie' et sa trilogie romanesque ('Molloy', 'Malone meurt', 'L'Innommable') restent des jalons de la modernité.",
-          "moyen_mnemotechnique": "Godot n'est jamais venu, et Beckett n'est pas venu chercher son Nobel."
-        }
-      ]
-    },
-    {
-      "titre": "La conquête spatiale soviétique",
-      "description": "Quatre questions sur les grandes étapes du programme spatial de l'URSS.",
-      "questions": [
-        {
-          "categorie": "Sciences",
-          "question": "Quel ingénieur soviétique d'origine ukrainienne fut le 'constructeur en chef' secret des fusées R-7 et des premiers succès spatiaux de l'URSS ?",
-          "reponse": "Sergueï Korolev",
-          "explication": "Rescapé du Goulag, Sergueï Korolev est le cerveau technique derrière les premiers satellites, les sondes lunaires et les vols habités soviétiques. Son identité était un secret d'État absolu, et la presse officielle ne l'appelait que 'le Constructeur en chef'. Sa mort inattendue en janvier 1966 a porté un coup fatal aux ambitions lunaires de l'URSS.",
-          "moyen_mnemotechnique": "Korolev était le roi de la technologie spatiale rouge (Korol = roi en russe)."
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais a été le premier Européen à franchir le cap de Bonne-Espérance en 1488 ?",
+          "reponse": "Bartolomeu Dias",
+          "explication": "Bartolomeu Dias a dépassé la pointe sud de l'Afrique lors d'une expédition organisée par le roi Jean II de Portugal. Il avait initialement baptisé ce promontoire le 'cap des Tempêtes' en raison des violentes tempêtes essuyées lors de la traversée. Le monarque portugais l'a ensuite renommé cap de Bonne-Espérance pour marquer l'espoir d'ouvrir la route maritime directe vers les Indes.",
+          "moyen_mnemotechnique": "Dias passe le cap 'dix ans' avant que d'autres ne rejoignent directement Calicut."
         },
         {
           "categorie": "Histoire",
-          "question": "Quelle chienne errante de Moscou devint le 3 novembre 1957 le premier être vivant en orbite terrestre à bord de Spoutnik 2 ?",
-          "reponse": "Laïka",
-          "explication": "Sélectionnée pour son calme et sa petite taille, Laïka prit place dans une capsule non récupérable équipée d'un système de survie rudimentaire. Les données biomédicales transmises pendant quelques orbites prouvèrent qu'un vertébré supérieur pouvait tolérer la micropesanteur. Elle mourut après quelques heures de vol en raison d'une surchauffe thermique du module.",
-          "moyen_mnemotechnique": "Laïka aboie aux étoiles à bord de Spoutnik 2."
+          "question": "Quel explorateur malouin a pris possession du Canada au nom du roi François Ier en plantant une croix à Gaspé en 1534 ?",
+          "reponse": "Jacques Cartier",
+          "explication": "Jacques Cartier a exploré le golfe puis le fleuve Saint-Laurent lors de ses expéditions successives pour la couronne de France. Il a cartographié la région et baptisé la contrée du nom de Canada, d'après le mot iroquoien 'kanata' qui signifie village. Ses voyages ont posé les premiers jalons historiques de la présence française en Amérique du Nord.",
+          "moyen_mnemotechnique": "Jacques Cartier 'cartographie' le fleuve Saint-Laurent pour la France."
         },
         {
           "categorie": "Histoire",
-          "question": "Quelle cosmonaute soviétique devint en juin 1963 la toute première femme de l'histoire à voyager dans l'espace à bord de Vostok 6 ?",
-          "reponse": "Valentina Terechkova",
-          "explication": "Ouvrière du textile passionnée de parachutisme, Valentina Terechkova a bouclé 48 orbites autour de la Terre durant une mission de près de trois jours. Son indicatif radio était 'Tchaïka' (la mouette). Il fallut attendre dix-neuf ans avant qu'une deuxième femme, Svetlana Savitskaïa, ne rejoigne l'orbite terrestre en 1982.",
-          "moyen_mnemotechnique": "Valentina a été la première vaillante femme en orbite."
+          "question": "Quel navigateur danois au service de la Russie a prouvé la séparation entre l'Asie et l'Amérique du Nord au début du XVIIIe siècle ?",
+          "reponse": "Vitus Béring",
+          "explication": "Vitus Béring a dirigé la première et la seconde expédition du Kamtchatka sous les ordres de Pierre le Grand puis de la tsarine Anne. En 1728, il a navigué à travers le détroit qui porte désormais son nom sans toutefois apercevoir distinctement la côte de l'Alaska en raison du brouillard. C'est lors de son second voyage en 1741 qu'il a formellement abordé les côtes alaskiennes avant de mourir d'épuisement sur une île isolée.",
+          "moyen_mnemotechnique": "Le détroit de Béring sépare la Sibérie de l'Alaska : Béring a donné son nom à ce passage glacé."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quelle station spatiale modulaire soviétique puis russe fut en service en orbite basse de 1986 jusqu'à sa désorbitation contrôlée en 2001 ?",
-          "reponse": "Mir",
-          "explication": "Signifiant à la fois 'paix' et 'monde' en russe, Mir fut le précurseur direct de la Station spatiale internationale. Elle a accueilli plus de cent cosmonautes et astronautes internationaux et permis au médecin Valeri Poliakov de signer le record absolu du plus long séjour continu dans l'espace (437 jours). Elle fut volontairement désorbitée le 23 mars 2001 dans le Pacifique Sud.",
-          "moyen_mnemotechnique": "Mir a offert la paix scientifique en orbite pendant 15 ans."
+          "categorie": "Histoire",
+          "question": "Quel explorateur britannique a dirigé l'expédition 'Nimrod' en 1908 puis l'expédition 'Endurance' en Antarctique en 1914 ?",
+          "reponse": "Ernest Shackleton",
+          "explication": "Ernest Shackleton est resté célèbre pour son héroïsme lors du naufrage de l'Endurance, broyée par les glaces de la mer de Weddell en 1915. Il a réussi à maintenir l'ensemble de son équipage en vie pendant de longs mois d'hivernage précaire sur la banquise dérivante. Après un périple de 1 300 kilomètres en canot de sauvetage à travers l'océan Austral, il a secouru la totalité de ses hommes sans perdre une seule vie.",
+          "moyen_mnemotechnique": "Shackleton ne perd aucun homme : son endurance mentale dépasse la glace antarctique."
         }
       ]
     },
     {
-      "titre": "La musique baroque",
-      "description": "Quatre questions sur les compositeurs et œuvres de l'époque baroque.",
+      "titre": "Les Éléments Chimiques et leurs Secrets",
+      "description": "Quatre questions sur le tableau périodique et la matière fondamentale.",
       "questions": [
         {
-          "categorie": "Musique",
-          "question": "Quel compositeur vénitien surnommé 'le prêtre roux' est le célèbre auteur des concertos pour violon 'Les Quatre Saisons' ?",
-          "reponse": "Antonio Vivaldi",
-          "explication": "Ordonné prêtre en 1703 mais dispensé de messe pour raisons de santé, Vivaldi a enseigné la musique à l'Ospedale della Pietà de Venise pour jeunes filles orphelines. 'Les Quatre Saisons' font partie de son recueil opus 8 intitulé 'Il cimento dell'armonia e dell'inventione'. Il a composé plus de 500 concertos pour une grande variété d'instruments.",
-          "moyen_mnemotechnique": "Vivaldi : cheveux roux, violon fou et quatre saisons au goût du jour."
+          "categorie": "Sciences",
+          "question": "Quel métal de transition, de numéro atomique 79 et de symbole Au, est réputé pour sa remarquable inaltérabilité ?",
+          "reponse": "L'or",
+          "explication": "L'or est un métal noble résistant à la plupart des acides ordinaires, ne pouvant être dissous que par l'eau régale ou le cyanure. Son symbole Au provient du substantif latin 'aurum', qui signifie lueur naissante ou aurore. Extrêmement ductile et malléable, il a servi de réserve monétaire de référence pendant des siècles.",
+          "moyen_mnemotechnique": "Le symbole Au évoque l'Aurore dorée."
         },
         {
-          "categorie": "Musique",
-          "question": "Quel compositeur allemand naturalisé britannique a composé l'oratorio 'Le Messie' comprenant le retentissant chœur 'Alléluia' ?",
-          "reponse": "Georg Friedrich Haendel",
-          "explication": "Installé à Londres en 1712, Haendel composa 'Le Messie' en seulement 24 jours à l'été 1741 sur un livret biblique de Charles Jennens. L'oratorio fut créé à Dublin l'année suivante au bénéfice d'œuvres de bienfaisance. La tradition veut que le roi George II se soit levé lors du chœur 'Alléluia', créant une coutume perpétuée dans le monde anglo-saxon.",
-          "moyen_mnemotechnique": "Haendel a tendu les mains vers le ciel avec Le Messie."
+          "categorie": "Sciences",
+          "question": "Quel élément radioactif naturel, de numéro atomique 92, a été découvert par le chimiste Martin Heinrich Klaproth en 1789 ?",
+          "reponse": "L'uranium",
+          "explication": "Martin Heinrich Klaproth a isolé l'oxyde de cet élément à partir de la pechblende et l'a nommé d'après la planète Uranus découverte huit ans plus tôt par William Herschel. L'uranium possède plusieurs isotopes, dont l'uranium 235 qui est la seule matière fissile naturelle utilisée comme combustible nucléaire civil et militaire. Sa radioactivité n'a été mise en évidence qu'en 1896 par Henri Becquerel.",
+          "moyen_mnemotechnique": "La planète Uranus découverte en 1781 a directement donné son nom à l'uranium en 1789."
         },
         {
-          "categorie": "Musique",
-          "question": "Quel surintendant de la musique du roi Louis XIV composa avec Molière la comédie-ballet 'Le Bourgeois gentilhomme' ?",
-          "reponse": "Jean-Baptiste Lully",
-          "explication": "Né à Florence sous le nom de Giovanni Battista Lulli, il devint le maître incontesté de la musique à la cour de France grâce à la faveur du Roi-Soleil. Il créa la tragédie lyrique à la française avec le librettiste Philippe Quinault. Il mourut de la gangrène en 1687 après s'être blessé au pied avec sa lourde canne de direction en battant la mesure.",
-          "moyen_mnemotechnique": "Lully a lié sa vie au Roi-Soleil et son pied à sa canne."
+          "categorie": "Sciences",
+          "question": "Quel gaz noble le plus lourd chimiquement stable, de numéro atomique 54, est utilisé dans les phares automobiles et la propulsion spatiale ?",
+          "reponse": "Le xénon",
+          "explication": "Le xénon a été découvert en 1898 par William Ramsay et Morris Travers lors de la distillation fractionnée de l'air liquide. Son nom provient du mot grec 'xenos', signifiant étranger ou rare, en référence à son infime concentration atmosphérique. Il trouve un usage de premier plan dans les moteurs ioniques des sondes spatiales grâce à sa masse atomique élevée et son inertie chimique.",
+          "moyen_mnemotechnique": "Xénon commence par X comme xénophobe : il refuse de se mélanger aux autres atomes car c'est un gaz noble."
         },
         {
-          "categorie": "Musique",
-          "question": "Quel recueil en deux volumes de Jean-Sébastien Bach rassemble 48 préludes et fugues explorant toutes les tonalités majeures et mineures ?",
-          "reponse": "Le Clavier bien tempéré",
-          "explication": "Composé en 1722 puis 1744, ce monument pédagogique et musical visait à démontrer les avantages du tempérament égal permettant de jouer sans dissonance dans les 24 tonalités. Bach y explore toutes les ressources du contrepoint et de l'harmonie avec une rigueur inégalée. Hans von Bülow l'a qualifié 'd'Ancien Testament' des pianistes, par opposition aux sonates de Beethoven.",
-          "moyen_mnemotechnique": "Tempéré : Bach a équilibré la température de toutes les touches du clavier."
+          "categorie": "Sciences",
+          "question": "Quel élément chimique, de numéro atomique 84 et nommé en l'honneur de la patrie natale de Marie Curie, émet un puissant rayonnement alpha ?",
+          "reponse": "Le polonium",
+          "explication": "Le polonium a été isolé en juillet 1898 par Pierre et Marie Curie lors du traitement minutieux de tonnes de pechblende. C'était le tout premier élément chimique découvert par le couple au cours de leurs recherches sur la radioactivité spontanée de l'uranium. Marie Curie a choisi cette dénomination pour sensibiliser l'opinion publique internationale au sort de la Pologne, alors démembrée entre la Russie, la Prusse et l'Autriche.",
+          "moyen_mnemotechnique": "Polonium pour Pologne, la terre natale de Maria Skłodowska-Curie."
+        }
+      ]
+    },
+    {
+      "titre": "Les Figures de la Philosophie Antique",
+      "description": "Quatre jalons de la pensée grecque et romaine des origines.",
+      "questions": [
+        {
+          "categorie": "Philosophie",
+          "question": "Quel penseur présocratique de Milet est considéré comme le premier philosophe et mathématicien pour son théorème sur les triangles ?",
+          "reponse": "Thalès de Milet",
+          "explication": "Thalès de Milet est traditionnellement tenu pour le fondateur de la philosophie naturelle ionienne en cherchant à expliquer l'univers sans recourir aux mythes traditionnels. Il a posé l'eau comme principe primordial constitutif de toute matière existante. Les historiens des sciences lui attribuent également le célèbre théorème d'intersection de droites parallèles qui porte son nom.",
+          "moyen_mnemotechnique": "Thalès débute par T comme 'Triangle' et 'Théorème' d'interception."
+        },
+        {
+          "categorie": "Philosophie",
+          "question": "Quel philosophe d'Éphèse est célèbre pour sa formule du perpétuel devenir selon laquelle 'on ne se baigne jamais deux fois dans le même fleuve' ?",
+          "reponse": "Héraclite",
+          "explication": "Héraclite d'Éphèse, surnommé 'l'Obscur' en raison de son style aphoristique et énigmatique, a développé une métaphysique fondée sur le flux incessant des choses. Pour lui, le feu constitue l'élément originel et le monde résulte de la tension harmonieuse d'opposés perpétuels. Sa pensée a profondément inspiré les stoïciens ultérieurs ainsi que la dialectique de Hegel.",
+          "moyen_mnemotechnique": "Héraclite rime avec 'fuite' : chez lui, le temps et l'eau fuient sans fin."
+        },
+        {
+          "categorie": "Philosophie",
+          "question": "Quel philosophe provocateur de Sinope, chef de file du cynisme, vivait dépouillé dans une jarre de céramique dans les rues d'Athènes ?",
+          "reponse": "Diogène de Sinope",
+          "explication": "Diogène de Sinope rejetait les conventions sociales superflues, les honneurs et les biens matériels pour prôner une autarcie radicale conforme à la nature. Selon l'anecdote célèbre rapportée par Plutarque, il aurait demandé à Alexandre le Grand de s'écarter un peu de son soleil. Il parcourait également les rues en plein jour avec une lanterne allumée en prétendant chercher 'un homme véritable'.",
+          "moyen_mnemotechnique": "Diogène vivait dans sa 'gêne' matérielle choisie : un simple tonneau lui suffisait."
+        },
+        {
+          "categorie": "Philosophie",
+          "question": "Quel philosophe stoïcien romain, précepteur de l'empereur Néron, est l'auteur des « Lettres à Lucilius » et du traité « De la brièveté de la vie » ?",
+          "reponse": "Sénèque",
+          "explication": "Sénèque a exercé une influence politique considérable à Rome durant les premières années du règne de son élève Néron. Ses écrits moraux exhortent à la modération des passions, à l'acceptation sereine de la destinée et à la culture d'une âme inébranlable. Compromis malgré lui dans la conjuration de Pison en 65 après J.-C., il a reçu l'ordre de son ancien disciple de se donner la mort, acte qu'il a accompli avec un stoïcisme exemplaire.",
+          "moyen_mnemotechnique": "Sénèque écrit à Lucilius pour lui apprendre à rester sage face aux caprices du destin."
+        }
+      ]
+    },
+    {
+      "titre": "Les Capitales Traversées par un Fleuve Célèbre",
+      "description": "Quatre villes majeures du monde et leurs artères fluviales emblématiques.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale fédérale des États-Unis a été bâtie sur les rives du fleuve Potomac ?",
+          "reponse": "Washington (ou Washington D.C.)",
+          "explication": "Créée par une décision du Congrès américain en 1790, la capitale fédérale Washington s'étend le long du fleuve Potomac entre les États du Maryland et de la Virginie. Le plan urbain néoclassique monumental a été conçu par l'ingénieur français Pierre Charles L'Enfant. Le Potomac offre un débouché direct vers la vaste baie de Chesapeake et l'océan Atlantique.",
+          "moyen_mnemotechnique": "Le président Washington contemplait le Potomac depuis sa résidence de Mount Vernon."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale de la Pologne est traversée de part en part par les méandres de la Vistule ?",
+          "reponse": "Varsovie",
+          "explication": "Varsovie a succédé à Cracovie comme capitale du royaume de Pologne à la fin du XVIe siècle sous le règne de Sigismond III Vasa. La Vistule sépare le centre historique et royal de la ville sur la rive gauche du quartier populaire de Praga sur la rive droite. Entièrement détruite durant la Seconde Guerre mondiale, sa vieille ville a été minutieusement reconstruite à l'identique d'après les toiles de Bernardo Bellotto.",
+          "moyen_mnemotechnique": "La Vistule arrose Varsovie : les deux noms commencent par la lettre V."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale d'Égypte s'étend de part et d'autre des rives du Nil en amont immédiat de son vaste delta ?",
+          "reponse": "Le Caire",
+          "explication": "Fondée en 969 par la dynastie des califes fatimides, la ville du Caire est la plus grande métropole du monde arabe et d'Afrique du Nord. Elle intègre au sein de son tissu urbain les îles fluviales de Gezira et de Roda au milieu du fleuve Nil. La cité millénaire fait face sur la rive occidentale aux célèbres pyramides du plateau de Gizeh.",
+          "moyen_mnemotechnique": "Le Caire est le 'cœur' historique bâti sur le Nil."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale d'Italie est traversée du nord au sud par le Tibre, fleuve légendaire de sa fondation ?",
+          "reponse": "Rome",
+          "explication": "Rome doit son implantation antique au point de franchissement stratégique constitué par l'île Tibérine au milieu du Tibre. Selon la mythologie romaine, c'est dans les eaux en crue de ce même fleuve que le berceau des jumeaux Romulus et Rémus se serait échoué au pied du mont Palatin. Le Tibre prend sa source dans les Apennins en Émilie-Romagne avant de se jeter dans la mer Tyrrhénienne à Ostie.",
+          "moyen_mnemotechnique": "Le Tibre arrose la 'Ville Éternelle' aux sept collines."
         }
       ]
     }
@@ -208,62 +208,62 @@
     {
       "categorie": "Personnage historique",
       "indices": [
-        "J'accède au pouvoir après la mort mystérieuse de mon neveu et la déposition de mon beau-père, avant de sceller une alliance décisive avec la papauté en signant la donation de Quierzy en 754.",
-        "Maire du palais d'Austrasie et de Neustrie, j'envoie une ambassade au pape Zacharie pour savoir qui doit régner : celui qui porte le titre ou celui qui exerce le pouvoir effectif.",
-        "Après avoir déposé Childéric III, le dernier 'roi fainéant' mérovingien, je me fais sacrer roi des Francs à Soissons en 751 par saint Boniface, fondant ainsi une nouvelle dynastie.",
-        "Père de Charlemagne et de Carloman, mon surnom fait référence à ma petite taille. Je suis..."
+        "Vainqueur à la bataille d'Héraclée en 280 avant J.-C., j'ai inspiré une expression désignant un succès trop chèrement payé.",
+        "Roi des Molosses et souverain d'Épire, j'étais un parent lointain d'Alexandre le Grand et l'un des plus redoutables chefs de guerre hellénistiques.",
+        "Venu secourir la cité grecque de Tarente contre l'expansion de Rome, j'ai affronté les légions romaines avec mes phalanges et des éléphants de guerre.",
+        "Déplorant mes pertes colossales après la victoire d'Ausculum, j'ai laissé mon nom à une victoire au coût dévastateur. Je suis..."
       ],
-      "reponse": "Pépin le Bref",
-      "explication": "Pépin le Bref (vers 714-768) est le premier roi de la dynastie carolingienne. Fils de Charles Martel, il met fin au règne de la dynastie mérovingienne en enfermant Childéric III au monastère. En protégeant Rome contre les Lombards, il donne naissance aux États pontificaux.",
-      "moyen_mnemotechnique": "Bref par la taille, mais premier souverain de la lignée des Carolingiens."
-    },
-    {
-      "categorie": "Lieu célèbre",
-      "indices": [
-        "Inaugurée en 1436 par le pape Eugène IV sous le nom de Santa Maria del Fiore, mon chantier avait débuté à la fin du XIIIe siècle sous la direction de l'architecte Arnolfo di Cambio.",
-        "Pour surmonter le défi technique d'une baie octogonale de plus de 40 mètres de large sans échafaudage de soutien au sol, mon maître d'œuvre conçut une double calotte autoportante montée en arête de poisson.",
-        "Mon dôme en brique rouge domine le paysage toscan et s'accompagne d'un campanile élancé conçu par Giotto et d'un baptistère aux portes de bronze ciselées par Ghiberti.",
-        "Chef-d'œuvre de la Renaissance conçu par l'ingénieur et architecte Filippo Brunelleschi, je suis la cathédrale de..."
-      ],
-      "reponse": "La cathédrale de Florence (ou le Dôme de Florence / Santa Maria del Fiore)",
-      "explication": "La cathédrale Santa Maria del Fiore est l'emblème de la ville de Florence. Le dôme de Filippo Brunelleschi est une prouesse technique majeure qui marque la transition entre le gothique tardif et l'architecture de la Renaissance. Sa coupole reste la plus grande coupole en maçonnerie jamais construite.",
-      "moyen_mnemotechnique": "Brunelleschi a fait fleurir le Dôme au cœur de Florence (Fiore = fleur)."
-    },
-    {
-      "categorie": "Concept scientifique",
-      "indices": [
-        "Théorisée au XIXe siècle dans le cadre de la thermodynamique statistique par Ludwig Boltzmann, j'ai été introduite initialement par Rudolf Clausius en 1865.",
-        "Dans un système isolé, ma valeur ne peut que croître ou rester constante au cours d'une transformation spontanée, ce qui interdit les mouvements perpétuels de seconde espèce.",
-        "Souvent vulgarisée comme une mesure quantitative du désordre ou du manque d'information d'un système physique, je définis la flèche irréversible du temps.",
-        "Grandeur physique au cœur du deuxième principe de la thermodynamique notée généralement par la lettre S, je suis..."
-      ],
-      "reponse": "L'entropie",
-      "explication": "L'entropie est une fonction d'état fondamentale en physique. Elle mesure le nombre d'états microscopiques accessibles à un système macroscopique (formule de Boltzmann S = k ln W gravée sur sa tombe à Vienne). Le second principe stipule que l'entropie de l'Univers tend irrémédiablement vers un maximum.",
-      "moyen_mnemotechnique": "Entropie : quand il y a 'trop' de désordre dans la physique thermique."
-    },
-    {
-      "categorie": "Œuvre littéraire",
-      "indices": [
-        "Paru en 1818 anonymement à Londres chez Lackington, Hughes, Harding, Mavor & Jones, je porte pour sous-titre 'Le Prométhée moderne'.",
-        "Conçue sur les rives du lac Léman lors de la pluvieuse 'année sans été' de 1816 lors d'un concours d'histoires de fantômes avec Lord Byron et Percy Bysshe Shelley, mon intrigue se déroule à Ingolstadt.",
-        "Mon protagoniste, un jeune savant suisse obsédé par les secrets de la vie, assemble des fragments de cadavres pour fabriquer un être anonyme qui se révoltera contre son créateur.",
-        "Roman gothique et pionnier de la science-fiction écrit par Mary Shelley, je porte le nom du savant Victor..."
-      ],
-      "reponse": "Frankenstein (ou Le Prométhée moderne)",
-      "explication": "Écrit par Mary Shelley à seulement dix-neuf ans, 'Frankenstein' est considéré comme l'un des premiers véritables romans de science-fiction. Le roman est souvent confondu avec sa créature, qui ne porte aucun nom dans le texte originel et souffre d'un profond rejet social. L'œuvre questionne les limites de la science et la responsabilité éthique du créateur.",
-      "moyen_mnemotechnique": "Frankenstein est le docteur qui fabrique le monstre, pas le monstre lui-même."
+      "reponse": "Pyrrhus Ier (ou Pyrrhus d'Épire)",
+      "explication": "Pyrrhus Ier d'Épire (318-272 av. J.-C.) était l'un des plus brillants tacticiens militaires de son époque. Invité en Italie par Tarente pour contrer la République romaine, il a remporté plusieurs batailles acharnées au prix de pertes irremplaçables parmi ses vétérans. Selon Plutarque, il se serait exclamé : 'Si nous remportons encore une victoire sur les Romains, nous sommes totalement perdus'. C'est de cet épisode qu'est née la locution consacrée 'victoire à la Pyrrhus'.",
+      "moyen_mnemotechnique": "Une victoire à la Pyrrhus est une victoire qui coûte la peau des fesses : Pyrrhus ruine son armée pour triompher."
     },
     {
       "categorie": "Œuvre d'art",
       "indices": [
-        "Commandée en 1639 par le capitaine Frans Banninck Cocq et dix-sept membres de la milice des arquebusiers pour orner le grand salon de leur siège corporatif, je mesure près de 3,8 mètres sur 4,4 mètres.",
-        "Mon titre populaire actuel repose sur une méprise historique : un vernis obscurci par le temps et la suie a longtemps fait croire qu'il s'agissait d'une scène nocturne avant un nettoyage moderne en 1947.",
-        "Exposée au Rijksmuseum d'Amsterdam, je montre une troupe paramilitaire en mouvement au clair-jour, frappée par un puissant clair-obscur où émerge une fillette vêtue de jaune.",
-        "Chef-d'œuvre monumental achevé en 1642 par le maître néerlandais Rembrandt van Rijn, je suis..."
+        "Réalisée en chêne peint vers 1434, je figure deux époux aux vêtements cossus dans une chambre flamande baignée de symboles chrétiens.",
+        "Au centre de ma composition, un miroir convexe reflète deux témoins entrant dans la pièce sous une signature latine affirmant que le maître 'était là'.",
+        "Je montre un chien symbole de fidélité à leurs pieds, une seule bougie allumée au lustre et une femme vêtue d'une opulente robe verte.",
+        "Considéré comme l'un des plus illustres chefs-d'œuvre de Jan van Eyck et exposé à la National Gallery de Londres, je représente le mariage d'un riche marchand italien. Je suis..."
       ],
-      "reponse": "La Ronde de nuit",
-      "explication": "'La Ronde de nuit' (dont le vrai titre est 'La Compagnie de milice bourgeoise du capitaine Frans Banninck Cocq') révolutionne le portrait de groupe hollandais en remplaçant la pose statique par une action dynamique. Victime d'attaques au couteau et à l'acide au XXe siècle, elle a fait l'objet d'une restauration publique ultra-moderne dans une cage de verre au Rijksmuseum.",
-      "moyen_mnemotechnique": "La Ronde de nuit se déroule en fait de jour chez Rembrandt."
+      "reponse": "Les Époux Arnolfini (ou Le Portrait des époux Arnolfini)",
+      "explication": "Le Portrait des époux Arnolfini, peint à l'huile sur panneau en 1434 par le maître flamand Jan van Eyck, est une étape fondamentale de l'histoire de la peinture occidentale. L'œuvre frappe par son illusionnisme spatial, l'emploi virtuose des glacis à l'huile et la minutie des détails comme le reflet dans le miroir convexe où se distingue l'artiste lui-même. Elle immortalise Giovanni di Nicolao Arnolfini et son épouse au sein de la prospère communauté marchande de Bruges.",
+      "moyen_mnemotechnique": "Arnolfini s'associe au miroir 'infini' de Van Eyck qui reflète l'artiste et les témoins."
+    },
+    {
+      "categorie": "Lieu célèbre",
+      "indices": [
+        "Inscrit sur la liste du patrimoine mondial de l'UNESCO, je fus commandé par le pharaon Ramsès II pour commémorer sa vaillance face aux Hittites.",
+        "Sauvé de la montée des eaux du lac Nasser lors de la construction du haut barrage dans les années 1960, j'ai été découpé bloc par bloc pour être remonté 65 mètres plus haut.",
+        "Chaque année, aux solstices ou dates sacrées, les rayons du soleil pénètrent mon sanctuaire profond pour illuminer les statues des dieux assis au fond du naos.",
+        "Situé au sud de l'Égypte en Nubie, je suis célèbre pour les quatre statues colossales de vingt mètres de haut taillées à même la falaise représentant le pharaon régnant. Je suis..."
+      ],
+      "reponse": "Le temple d'Abou Simbel (ou les temples d'Abou Simbel)",
+      "explication": "Édifié au XIIIe siècle avant notre ère sur la rive occidentale du Nil en Basse-Nubie, Abou Simbel constituait un monument de propagande pharaonique face aux peuples du sud. Menacé de submersion par la mise en eau du barrage d'Assouan, il a fait l'objet d'un sauvetage international spectaculaire coordonné par l'UNESCO entre 1964 et 1968. Deux fois par an, le phénomène du soleil levant éclairant trois des quatre statues du sanctuaire continue d'attirer des foules du monde entier.",
+      "moyen_mnemotechnique": "Abou Simbel = 'Absolument Submergé' sauvé par l'UNESCO et ses 4 géants de Ramsès II."
+    },
+    {
+      "categorie": "Concept scientifique",
+      "indices": [
+        "Énoncé formellement en 1927 à l'issue des débats de l'école de Copenhague, je pose une borne intrinsèque à la précision des mesures quantiques.",
+        "J'exprime mathématiquement que le produit de l'incertitude sur la position et de l'incertitude sur la quantité de mouvement d'une particule est supérieur ou égal à la constante de Planck réduite divisée par deux.",
+        "Je brise définitivement le déterminisme absolu de la mécanique classique newtonienne en démontrant que l'observation perturbe l'état de l'objet observé.",
+        "Portant le nom du physicien théoricien allemand qui l'a formulé, je suis le principe selon lequel on ne peut mesurer simultanément avec exactitude la position et la vitesse d'une particule. Je suis..."
+      ],
+      "reponse": "Le principe d'incertitude de Heisenberg (ou principe d'indétermination de Heisenberg)",
+      "explication": "Le principe d'incertitude, formulé par Werner Heisenberg en 1927, stipule qu'il existe une limite fondamentale à la précision avec laquelle deux variables conjuguées (comme la position et l'impulsion) peuvent être simultanément connues. Cette limitation n'est pas due à une défaillance des appareils de mesure mais à la nature duale onde-corpuscule de la matière à l'échelle subatomique. Il constitue l'un des piliers majeurs de la physique quantique contemporaine.",
+      "moyen_mnemotechnique": "Heisenberg = Incertein-berg : la particule hésite sur son emplacement exact."
+    },
+    {
+      "categorie": "Personnage historique",
+      "indices": [
+        "Couronné en 1152 à Francfort puis empereur en 1155 par le pape Adrien IV, j'ai tenté d'imposer l'autorité impériale sur les riches communes d'Italie du Nord.",
+        "Battu par les cités unies de la Ligue lombarde à la bataille de Legnano en 1176, j'ai dû me réconcilier avec le pape Alexandre III lors de la paix de Venise.",
+        "Membre de la prestigieuse maison de Hohenstaufen, j'ai péri noyé en Anatolie dans les eaux du fleuve Saleph lors de la troisième croisade en 1190.",
+        "Surnommé en Italie en raison de la couleur rousse caractéristique de mes poils de menton, je suis l'empereur Frédéric Ier du Saint-Empire. Je suis..."
+      ],
+      "reponse": "Frédéric Barberousse (ou Frédéric Ier Barberousse)",
+      "explication": "Frédéric Ier Barberousse (1122-1190) fut l'un des plus puissants souverains médiévaux du Saint-Empire romain germanique. Il a passé l'essentiel de son long règne à combattre l'émancipation des villes lombardes et l'autorité temporelle papale dans le cadre de la querelle des Guelfes et des Gibelins. Parti en Terre sainte pour reprendre Jérusalem à Saladin lors de la troisième croisade, sa disparition accidentelle dans le fleuve Saleph provoqua la débandade de la plus grande partie de son armée.",
+      "moyen_mnemotechnique": "Barberousse = 'Barbe rousse' en italien : l'empereur flamboyant qui s'est noyé en croisade."
     }
   ]
 }
