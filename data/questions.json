@@ -1,120 +1,120 @@
 {
   "date_generation": "2026-11-28",
-  "titre_session": "Session d'entraînement complète - Culture générale exigeante",
+  "titre_session": "Grandes Figures et Découvertes du Savoir",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "Quel empereur romain fit édifier au IIe siècle un mur fortifié long de 117 kilomètres afin de protéger la province de Bretagne des tribus de Calédonie ?",
-      "reponse": "Hadrien",
-      "explication": "Lancé en 122 après J.-C. sur ordre de l'empereur Hadrien, ce limes marquait la frontière septentrionale de l'Empire romain dans l'actuel nord de l'Angleterre. Contrairement à son prédécesseur Trajan, Hadrien privilégia la consolidation et la défense des frontières existantes plutôt que de nouvelles conquêtes. Le mur d'Hadrien a été inscrit au patrimoine mondial de l'UNESCO en 1987."
+      "question": "Quel traité de 1648 met fin à la guerre de Trente Ans et à la guerre de Quatre-Vingts Ans ?",
+      "reponse": "Les traités de Westphalie",
+      "explication": "Signés à Münster et Osnabrück, ces traités marquent un tournant majeur dans les relations internationales en Europe. Ils instaurent le principe de souveraineté des États et l'équilibre des puissances. C'est l'acte de naissance du système international moderne fondé sur des États-nations indépendants."
     },
     {
-      "categorie": "Sciences",
-      "question": "Quel physicien et chimiste britannique isola l'hydrogène en 1766 en le baptisant alors « air inflammable » ?",
-      "reponse": "Henry Cavendish",
-      "explication": "En faisant réagir des métaux avec des acides, Henry Cavendish mit en évidence un gaz extrêmement léger et inflammable en 1766. Il démontra également en 1781 que la combustion de ce gaz avec l'oxygène produisait uniquement de l'eau, prouvant ainsi que l'eau n'est pas un élément simple. C'est Antoine Lavoisier qui nomma ce gaz hydrogène, signifiant « générateur d'eau », en 1787."
+      "categorie": "Astronomie",
+      "question": "Comment appelle-t-on la ligne imaginaire qui délimite la zone autour d'un trou noir d'où rien, pas même la lumière, ne peut s'échapper ?",
+      "reponse": "L'horizon des événements",
+      "explication": "L'horizon des événements est la frontière théorique autour d'une singularité gravitationnelle. Une fois franchie, la vitesse de libération nécessaire pour s'échapper dépasse celle de la lumière. Il ne s'agit pas d'une surface physique solide, mais d'une limite spatio-temporelle."
     },
     {
       "categorie": "Littérature",
-      "question": "Dans quel roman d'Émile Zola paru en 1885 suit-on la grande grève des mineurs de Montsou menée par Étienne Lantier ?",
-      "reponse": "Germinal",
-      "explication": "Treizième volume de la fresque des Rougon-Macquart, Germinal tire son titre du septième mois du calendrier républicain, symbole du printemps et d'un renouveau social espéré. Pour documenter son œuvre avec réalisme, Émile Zola se rendit dans le bassin minier d'Anzin lors de la grève de 1884 et descendit lui-même dans les fosses. Le roman demeure l'un des chefs-d'œuvre de la littérature naturaliste et sociale du XIXe siècle."
+      "question": "Quel écrivain français a écrit 'Les Fleurs du Mal', recueil publié en 1857 ?",
+      "reponse": "Charles Baudelaire",
+      "explication": "Ce recueil a révolutionné la poésie française par son exploration de la modernité et du 'spleen'. Lors de sa parution, il a fait l'objet d'un procès pour outrage à la morale publique, entraînant la condamnation et la censure de six poèmes. Baudelaire y exprime le tiraillement entre l'idéal et la déchéance."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel détroit marin sépare l'île du Nord de l'île du Sud en Nouvelle-Zélande ?",
-      "reponse": "Le détroit de Cook",
-      "explication": "Large d'environ 22 kilomètres à son point le plus resserré, ce détroit relie la mer de Tasman à l'océan Pacifique Sud et borde la capitale néo-zélandaise, Wellington. Il doit son nom au navigateur britannique James Cook, qui le traversa en 1770 lors de son premier voyage d'exploration, démontrant ainsi que la Nouvelle-Zélande était composée de deux îles principales. En langue maorie, il est appelé Te Moana-o-Raukawa."
-    },
-    {
-      "categorie": "Cinéma",
-      "question": "Quel cinéaste japonais a remporté la Palme d'or au Festival de Cannes en 1980 pour son film « Kagemusha, l'Ombre du guerrier » ?",
-      "reponse": "Akira Kurosawa",
-      "explication": "En 1980, la Palme d'or fut attribuée ex æquo à Kagemusha d'Akira Kurosawa et à Que le spectacle commence de Bob Fosse. Le film japonais raconte l'histoire d'un petit voleur choisi pour servir de sosie au puissant seigneur Takeda Shingen durant l'époque Sengoku, au XVIe siècle. Produit grâce au soutien de Francis Ford Coppola et George Lucas, ce long-métrage marqua le grand retour international de Kurosawa."
-    },
-    {
-      "categorie": "Musique",
-      "question": "Quel compositeur autrichien est l'auteur du célèbre oratorio « La Création », créé publiquement à Vienne en 1799 ?",
-      "reponse": "Joseph Haydn",
-      "explication": "Inspiré par les grands oratorios de Haendel qu'il avait découverts lors de ses séjours à Londres, Joseph Haydn composa La Création entre 1796 et 1798 sur un livret de Gottfried van Swieten. L'œuvre illustre la genèse du monde selon le livre de la Genèse et Le Paradis perdu de John Milton, s'ouvrant sur une représentation orchestrale saisissante du chaos originel. Elle connut un triomphe immédiat dans toute l'Europe."
+      "question": "Quel est le point culminant des Alpes, situé à la frontière entre la France et l'Italie ?",
+      "reponse": "Le mont Blanc",
+      "explication": "Culminant à environ 4 807 mètres, le mont Blanc est le sommet le plus élevé de l'Europe occidentale. Il est surnommé 'le toit de l'Europe' et attire de nombreux alpinistes depuis sa première ascension par Jacques Balmat et Michel Paccard en 1786. Sa hauteur varie légèrement en fonction de l'épaisseur de sa calotte glaciaire."
     },
     {
       "categorie": "Arts",
-      "question": "Quel maître flamand du XVIIe siècle a peint le monumental triptyque « La Descente de croix », conservé dans la cathédrale Notre-Dame d'Anvers ?",
-      "reponse": "Pierre Paul Rubens",
-      "explication": "Commandée en 1611 par la guilde des arquebusiers d'Anvers, cette œuvre achevée en 1614 constitue l'un des sommets de l'art baroque flamand. Pierre Paul Rubens y déploie une composition en diagonale d'une grande intensité dramatique, influencée par ses années d'étude en Italie et par le clair-obscur du Caravage. Ce triptyque forme avec L'Érection de la croix un ensemble emblématique de la Contre-Réforme catholique."
+      "question": "Quel artiste espagnol est célèbre pour avoir peint 'Guernica' en 1937 ?",
+      "reponse": "Pablo Picasso",
+      "explication": "Guernica est une huile sur toile monumentale peinte pour le pavillon espagnol lors de l'Exposition universelle de Paris. L'œuvre dénonce les horreurs du bombardement de la ville basque par l'aviation nazie durant la guerre civile espagnole. C'est l'un des tableaux les plus célèbres du XXe siècle, symbole mondial contre la violence guerrière."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur américain est l'auteur des films 'Taxi Driver', 'Raging Bull' et 'Les Affranchis' ?",
+      "reponse": "Martin Scorsese",
+      "explication": "Figure majeure du Nouvel Hollywood, Martin Scorsese est reconnu pour son style nerveux et sa maîtrise du montage. Ses films explorent souvent les thèmes de la culpabilité, de la rédemption et de la violence urbaine dans le contexte italo-américain. Il a remporté l'Oscar du meilleur réalisateur pour 'Les Infiltrés' en 2007."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur allemand du XIXe siècle est l'auteur du cycle d'opéras 'L'Anneau du Nibelung' ?",
+      "reponse": "Richard Wagner",
+      "explication": "Wagner a révolutionné l'opéra avec le concept de 'drame musical' et l'utilisation intensive du leitmotiv. 'L'Anneau du Nibelung', souvent appelé 'la Tétralogie', est une œuvre colossale inspirée de la mythologie germanique. Il a fait construire son propre théâtre à Bayreuth pour y faire représenter ses opéras selon ses exigences."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quelle nymphe fut punie par la déesse Héra en étant condamnée à ne pouvoir répéter que les derniers mots prononcés par autrui ?",
-      "reponse": "Écho",
-      "explication": "Selon les Métamorphoses d'Ovide, Héra infligea ce châtiment à Écho parce que la nymphe l'avait distraite par ses bavardages incessants pendant que Zeus courtisait d'autres nymphes. Éprise du jeune Narcisse qui la repoussa, Écho dépérit de chagrin jusqu'à ce que son corps s'efface, ne laissant subsister que sa voix. Ce mythe offre une explication poétique au phénomène acoustique de la réverbération du son."
+      "question": "Dans la mythologie grecque, quel héros est condamné à soutenir la voûte céleste sur ses épaules ?",
+      "reponse": "Atlas",
+      "explication": "Titan fils de Japet, Atlas a mené la lutte des Titans contre Zeus. Après leur défaite, Zeus l'a condamné à porter le poids du ciel pour l'éternité. Dans certaines versions, Héraclès le remplace temporairement pour lui permettre de cueillir des pommes d'or dans le jardin des Hespérides."
     },
     {
-      "categorie": "Philosophie",
-      "question": "Quel philosophe allemand né à Königsberg a publié en 1781 la « Critique de la raison pure » ?",
-      "reponse": "Emmanuel Kant",
-      "explication": "Dans cet ouvrage fondamental, Emmanuel Kant opère ce qu'il appelle une « révolution copernicienne » en philosophie en montrant que la connaissance dépend des structures a priori de notre esprit, telles que l'espace, le temps et les catégories de l'entendement. Il cherche ainsi à dépasser l'opposition entre le rationalisme de Descartes ou Leibniz et l'empirisme de Hume. Cette œuvre inaugure son triptyque critique, suivi par la Critique de la raison pratique et la Critique de la faculté de juger."
+      "categorie": "Sport",
+      "question": "Quel pays a remporté la première édition de la Coupe du monde de football en 1930 ?",
+      "reponse": "L'Uruguay",
+      "explication": "Organisée à Montevideo, la première Coupe du monde a vu l'Uruguay triompher en finale contre l'Argentine sur le score de 4 à 2. Ce pays était déjà double champion olympique en 1924 et 1928, ce qui faisait de lui la nation dominante du football mondial à cette époque. Le stade du Centenaire fut construit spécifiquement pour cet événement."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les grands fleuves à travers les âges",
-      "description": "Quatre questions pour remonter le cours de fleuves célèbres dans la géographie, l'histoire et la musique.",
+      "titre": "La conquête de l'espace",
+      "description": "Des premiers pas aux explorations lointaines, testez vos connaissances sur l'aventure spatiale.",
       "questions": [
         {
-          "categorie": "Géographie",
-          "question": "Quel fleuve d'Amérique du Sud possède le plus grand bassin versant du monde et se jette dans l'océan Atlantique au niveau de l'île de Marajó ?",
-          "reponse": "L'Amazone",
-          "explication": "Avec un débit moyen supérieur à 200 000 mètres cubes par seconde, l'Amazone représente à lui seul près d'un cinquième de l'eau douce fluviale déversée dans les océans. Son bassin hydrographique s'étend sur environ sept millions de kilomètres carrés, principalement au Brésil et au Pérou. Long d'environ 6 400 à 6 992 kilomètres selon les mesures, il rivalise avec le Nil pour le titre de plus long fleuve du monde."
+          "categorie": "Astronomie",
+          "question": "Quel est le nom du premier satellite artificiel lancé par l'URSS en 1957 ?",
+          "reponse": "Spoutnik 1",
+          "explication": "Ce lancement marque le début de la course à l'espace entre les États-Unis et l'URSS. Le satellite émettait un signal radio simple capté par les radioamateurs du monde entier."
         },
         {
           "categorie": "Histoire",
-          "question": "Quel petit fleuve côtier d'Italie Jules César franchit-il avec sa légion en janvier 49 av. J.-C., déclenchant la guerre civile contre Pompée ?",
-          "reponse": "Le Rubicon",
-          "explication": "À la fin de la République romaine, le Rubicon marquait la limite officielle entre la Gaule cisalpine et le territoire de Rome, qu'aucun général ne devait franchir en armes sans l'accord du Sénat. Selon l'historien Suétone, Jules César aurait alors prononcé la célèbre formule « Alea jacta est » (« Le sort en est jeté »). L'expression « franchir le Rubicon » signifie aujourd'hui prendre une décision irrévocable."
+          "question": "Quel cosmonaute soviétique est devenu le premier être humain à effectuer un vol dans l'espace en 1961 ?",
+          "reponse": "Youri Gagarine",
+          "explication": "À bord du vaisseau Vostok 1, il a effectué une orbite complète autour de la Terre. Son vol de 108 minutes a fait de lui une icône mondiale immédiate."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quel grand fleuve d'Afrique centrale est le seul fleuve majeur au monde à traverser deux fois la ligne de l'équateur ?",
-          "reponse": "Le Congo",
-          "explication": "Prenant sa source dans les hauts plateaux du Katanga sous le nom de Lualaba, le fleuve Congo s'écoule d'abord vers le nord et franchit une première fois l'équateur près de Kisangani. Il décrit ensuite une vaste courbe vers l'ouest puis le sud-ouest, recoupant l'équateur une seconde fois en amont de Mbandaka avant de rejoindre l'Atlantique. Ce tracé explique son débit remarquablement régulier tout au long de l'année, alimenté alternativement par les saisons des pluies des deux hémisphères."
+          "categorie": "Histoire",
+          "question": "Quel programme spatial américain avait pour objectif de faire atterrir des hommes sur la Lune ?",
+          "reponse": "Le programme Apollo",
+          "explication": "Lancé par Kennedy, ce programme a abouti à six alunissages réussis. La mission Apollo 11 reste la plus célèbre pour avoir déposé Neil Armstrong sur le sol lunaire."
         },
         {
-          "categorie": "Musique",
-          "question": "Comment se nomme en tchèque le fleuve qui traverse Prague et qui a donné son titre au célèbre poème symphonique de Bedřich Smetana composé en 1874 ?",
-          "reponse": "La Vltava",
-          "explication": "Souvent connue en français sous son nom allemand « La Moldau », la Vltava est le plus long fleuve de la République tchèque avec ses 430 kilomètres. Le poème symphonique éponyme constitue le deuxième volet du cycle « Ma patrie » (Má vlast) de Bedřich Smetana, chef-d'œuvre du romantisme national tchèque. La partition retrace musicalement le parcours du fleuve, depuis deux petites sources en forêt de Bohême jusqu'à sa majestueuse arrivée à Prague."
+          "categorie": "Astronomie",
+          "question": "Quelle est la planète la plus proche du Soleil dans notre système solaire ?",
+          "reponse": "Mercure",
+          "explication": "Mercure est une planète tellurique sans atmosphère significative. Malgré sa proximité avec le Soleil, elle présente des variations de température extrêmes entre le jour et la nuit."
         }
       ]
     },
     {
-      "titre": "Les lauréats et oubliés du prix Nobel",
-      "description": "Retour sur des découvertes majeures et des figures marquantes liées aux prestigieuses récompenses fondées par Alfred Nobel.",
+      "titre": "Les chefs-d'œuvre de la Renaissance",
+      "description": "Voyage au cœur de la période qui a redéfini l'art européen.",
       "questions": [
         {
-          "categorie": "Sciences",
-          "question": "Quel couple de physiciens partagea le prix Nobel de physique en 1903 avec Henri Becquerel pour ses recherches sur les phénomènes de radiation ?",
-          "reponse": "Pierre et Marie Curie",
-          "explication": "En étudiant la pechblende, Pierre et Marie Curie découvrirent deux nouveaux éléments chimiques en 1898 : le polonium et le radium, forgeant également le terme de « radioactivité ». Marie Curie devint ainsi la première femme lauréate d'un prix Nobel. Elle obtint en outre un second prix Nobel en 1911, cette fois en chimie, devenant la première personne récompensée dans deux disciplines scientifiques distinctes."
+          "categorie": "Arts",
+          "question": "Quel artiste italien a peint le plafond de la chapelle Sixtine au Vatican ?",
+          "reponse": "Michel-Ange",
+          "explication": "Michel-Ange a travaillé sur cette fresque colossale entre 1508 et 1512. Il y a représenté des scènes de la Genèse, dont la célèbre 'Création d'Adam'."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel bactériologiste écossais, co-lauréat du prix Nobel de physiologie ou médecine en 1945 avec Ernst Chain et Howard Florey, a découvert la pénicilline en 1928 ?",
-          "reponse": "Alexander Fleming",
-          "explication": "De retour dans son laboratoire du St Mary's Hospital de Londres en septembre 1928, Alexander Fleming observa qu'une moisissure, Penicillium notatum, avait contaminé une boîte de Petri et détruit les colonies de staphylocoques environnantes. Si Fleming identifia l'agent antibactérien qu'il baptisa pénicilline, ce sont les travaux d'Ernst Chain et Howard Florey à Oxford à partir de 1939 qui permirent sa purification et sa production de masse durant la Seconde Guerre mondiale."
+          "categorie": "Arts",
+          "question": "Quel célèbre portrait, peint par Léonard de Vinci, est conservé au musée du Louvre ?",
+          "reponse": "La Joconde",
+          "explication": "Également appelée 'Mona Lisa', cette œuvre est célèbre pour le mystère de son sourire et la technique du 'sfumato'. Elle est le tableau le plus visité au monde."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quel écrivain et philosophe français refusa le prix Nobel de littérature qui lui fut attribué en octobre 1964 ?",
-          "reponse": "Jean-Paul Sartre",
-          "explication": "Par une lettre adressée à l'Académie suédoise, Jean-Paul Sartre déclina la récompense pour des raisons à la fois personnelles et objectives, affirmant qu'un écrivain ne doit pas se laisser « transformer en institution ». Il craignait notamment que cette distinction ne limite son indépendance intellectuelle et politique durant la guerre froide. Il demeure à ce jour le seul lauréat du prix Nobel de littérature à avoir refusé volontairement le prix."
+          "categorie": "Histoire",
+          "question": "Quelle invention, attribuée à Johannes Gutenberg au XVe siècle, a facilité la diffusion des idées humanistes ?",
+          "reponse": "L'imprimerie à caractères mobiles",
+          "explication": "Cette innovation a permis de produire des livres en grande série, réduisant leur coût et favorisant l'alphabétisation. La Bible de Gutenberg est le premier grand livre imprimé avec cette technique."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quelle physico-chimiste et cristallographe britannique obtint en 1952 le célèbre « cliché 51 » par diffraction des rayons X, essentiel à la compréhension de la structure en double hélice de l'ADN ?",
-          "reponse": "Rosalind Franklin",
-          "explication": "Travaillant au King's College de Londres, Rosalind Franklin produisit des images d'une netteté exceptionnelle révélant l'organisation hélicoïdale de l'acide désoxyribonucléique. Ses données furent communiquées à James Watson et Francis Crick, qui publièrent le modèle de la double hélice en 1953 et reçurent le prix Nobel de médecine en 1962 avec Maurice Wilkins. Décédée prématurément d'un cancer en 1958 à l'âge de 37 ans, elle ne put être associée à ce prix qui n'est jamais décerné à titre posthume."
+          "categorie": "Arts",
+          "question": "Quel sculpteur florentin est l'auteur du 'David' en bronze, le premier nu masculin en pied depuis l'Antiquité ?",
+          "reponse": "Donatello",
+          "explication": "Cette sculpture, réalisée vers 1440, marque une rupture avec l'art médiéval. Elle témoigne d'un retour aux canons esthétiques de la sculpture grecque et romaine."
         }
       ]
     }
@@ -123,35 +123,35 @@
     {
       "categorie": "Personnage historique",
       "indices": [
-        "Né François-Marie Arouet à Paris en 1694, je fus embastillé à deux reprises dans ma jeunesse avant de connaître un exil formateur en Angleterre entre 1726 et 1728.",
-        "Protégé par la mathématicienne Émilie du Châtelet au château de Cirey, j'entretins par la suite une relation intellectuelle orageuse avec le roi de Prusse Frédéric II à Potsdam.",
-        "Engagé dans la réhabilitation des victimes d'erreurs judiciaires comme dans l'affaire Calas, j'ai publié le « Traité sur la tolérance » ainsi que les contes philosophiques « Zadig » et « Micromégas ».",
-        "Surnommé le patriarche de Ferney et figure emblématique des Lumières, je suis l'auteur de « Candide ou l'Optimisme ». Je suis..."
+        "Il a été le premier diplomate de l'histoire à être officiellement reçu en tant qu'ambassadeur au Japon.",
+        "Il est arrivé au Japon en 1600 après le naufrage de son navire, le 'Liefde', dans lequel il était pilote.",
+        "Il est devenu le conseiller privilégié du shogun Tokugawa Ieyasu, l'aidant à naviguer et à commercer.",
+        "Il a inspiré le célèbre personnage de John Blackthorne dans le roman 'Shogun' de James Clavell. Je suis..."
       ],
-      "reponse": "Voltaire",
-      "explication": "Repères clés pour Questions pour un champion : François-Marie Arouet dit Voltaire (1694-1778) incarne l'esprit critique des Lumières françaises. Retenez son séjour anglais qui inspire les Lettres philosophiques (1734), sa vie à Cirey avec Émilie du Châtelet, son séjour auprès de Frédéric II (1750-1753), son installation à Ferney dès 1759, son combat contre le fanatisme (affaires Calas et Sirven) et son célèbre conte Candide (1759) se terminant sur l'invitation à « cultiver notre jardin »."
-    },
-    {
-      "categorie": "Concept scientifique",
-      "indices": [
-        "Mon mécanisme biochimique comprend une phase photochimique dans la membrane des thylakoïdes et une phase d'assimilation du carbone appelée cycle de Calvin dans le stroma.",
-        "Élucidée progressivement entre le XVIIIe et le XXe siècle grâce aux travaux de savants tels que Jan Ingenhousz, Nicolas-Théodore de Saussure et Melvin Calvin, je convertis l'énergie lumineuse en énergie chimique.",
-        "Je m'accomplis grâce à des pigments spécialisés, au premier rang desquels la chlorophylle, en consommant du dioxyde de carbone et de l'eau tout en libérant du dioxygène.",
-        "Processus biologique fondamental permettant aux plantes vertes, aux algues et aux cyanobactéries de synthétiser leur matière organique à l'aide de la lumière du Soleil, je suis..."
-      ],
-      "reponse": "La photosynthèse",
-      "explication": "Repères clés : la photosynthèse oxygénique suit l'équation globale 6 CO2 + 6 H2O + lumière donne C6H12O6 (glucose) + 6 O2. Elle se déroule chez les végétaux au sein d'organites cellulaires appelés chloroplastes, où la chlorophylle absorbe surtout les longueurs d'onde bleues et rouges et réfléchit le vert. Ce processus est à la base de la majorité des chaînes alimentaires terrestres et est responsable de l'enrichissement de l'atmosphère terrestre en dioxygène."
+      "reponse": "William Adams",
+      "explication": "William Adams, également connu sous le nom de Miura Anjin, est un navigateur anglais qui a vécu la majeure partie de sa vie au Japon, devenant le premier samouraï étranger."
     },
     {
       "categorie": "Lieu célèbre",
       "indices": [
-        "Cité caravanière fondée vers le VIe siècle avant notre ère par les Nabatéens, je fus annexée par l'empereur romain Trajan en 106 pour former la province d'Arabie.",
-        "Longtemps oubliée du monde occidental jusqu'à sa redécouverte par l'explorateur suisse Jean Louis Burckhardt en 1812, on accède à mon cœur urbain par un étroit défilé rocheux nommé le Siq.",
-        "Mes façades monumentales, dont la plus célèbre est Al-Khazneh ou « le Trésor », ont été directement sculptées à même les falaises de grès rose.",
-        "Site archéologique majeur situé au sud de la Jordanie et classé au patrimoine mondial de l'UNESCO depuis 1985, je suis..."
+        "Il s'agit d'un archipel volcanique situé dans l'océan Pacifique, à environ 1 000 kilomètres des côtes sud-américaines.",
+        "Il a inspiré à Charles Darwin une partie de ses réflexions sur la théorie de l'évolution lors de son passage à bord du HMS Beagle.",
+        "C'est un parc national protégé célèbre pour sa faune unique, incluant les tortues géantes et les iguanes marins.",
+        "Il appartient administrativement à l'Équateur. Je suis..."
       ],
-      "reponse": "Pétra",
-      "explication": "Repères clés : Pétra signifie « rocher » en grec. Capitale du royaume nabatéen, elle prospéra grâce au contrôle des routes commerciales de l'encens et des épices et grâce à un ingénieux système hydraulique de canaux et de citernes en plein désert. Outre le Khazneh, son monument le plus élevé est le Monastère (Al-Deir). En 2007, Pétra a été désignée parmi les sept nouvelles merveilles du monde."
+      "reponse": "L'archipel des Galápagos",
+      "explication": "Les Galápagos sont un laboratoire naturel de l'évolution en raison de leur isolement géographique. La biodiversité endémique y est protégée par un statut de site du patrimoine mondial de l'UNESCO."
+    },
+    {
+      "categorie": "Concept scientifique",
+      "indices": [
+        "C'est un phénomène physique qui se produit lorsqu'une onde change de direction en traversant la frontière entre deux milieux de densité différente.",
+        "Elle est responsable de l'apparence 'brisée' d'un crayon plongé dans un verre d'eau.",
+        "Elle est quantifiée par un indice spécifique propre à chaque matériau transparent, comme le verre ou l'eau.",
+        "C'est le principe de base qui permet aux lentilles de nos lunettes de corriger la vision. Je suis..."
+      ],
+      "reponse": "La réfraction",
+      "explication": "La réfraction est régie par les lois de Snell-Descartes. Elle est fondamentale en optique pour expliquer le fonctionnement des prismes, des lentilles et des instruments comme le télescope."
     }
   ]
 }
