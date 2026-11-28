@@ -1,4 +1,7 @@
 let quizData = null;
+let currentSourceFile = "data/questions.json";
+let isViewingArchive = false;
+
 let state = {
   date: null,
   elapsedSeconds: 0,
@@ -7,22 +10,20 @@ let state = {
   m3: {}
 };
 
-// Profil persistant (Streak, points cumulés, carnet d'erreurs)
 let profile = {
   streak: 0,
   lastActiveDate: null,
   totalCareerPoints: 0,
-  dailyAwardedPoints: 0,
-  dailyAwardedDate: null,
+  awardedByDate: {}, // { "2026-11-28": 32 } -> permet de cumuler les points même sur les archives !
+  categoryStats: {}, // { "Histoire": { right: 5, total: 6 } }
   soundEnabled: true,
-  mistakeDeck: [] // [{ id, question, reponse, explication, mnemo, streakSuccess: 0, revealed: false }]
+  mistakeDeck: []
 };
 
 let customState = {};
 let customQuizData = null;
 let timerInterval = null;
 
-// Gestion du Buzzer Face-à-face
 let activeBuzzer = {
   idx: null,
   intervalId: null,
@@ -34,13 +35,33 @@ document.addEventListener("DOMContentLoaded", async () => {
   setupTabs();
   setupCustomTraining();
   setupKeyboardShortcuts();
+  setupArchiveControls();
+
   document.getElementById("reset-btn").addEventListener("click", resetSession);
   document.getElementById("sound-btn").addEventListener("click", toggleSound);
-  await loadQuiz();
+
+  await loadArchiveIndex();
+  await loadQuiz("data/questions.json", false);
   startTimer();
 });
 
-// --- EFFETS SONORES (WEB AUDIO API - ZERO FICHIER EXTERNE) ---
+// --- ICONES & BADGES VISUELS PAR CATEGORIE ---
+function getCategoryBadge(cat) {
+  const c = (cat || "").toLowerCase();
+  if (c.includes("hist")) return { icon: "🏛️", color: "text-amber-400 bg-amber-400/10 border-amber-400/20" };
+  if (c.includes("scien") || c.includes("anat") || c.includes("phys") || c.includes("chim")) return { icon: "🔬", color: "text-cyan-400 bg-cyan-400/10 border-cyan-400/20" };
+  if (c.includes("litt") || c.includes("écri") || c.includes("philo")) return { icon: "📖", color: "text-purple-400 bg-purple-400/10 border-purple-400/20" };
+  if (c.includes("géo")) return { icon: "🌍", color: "text-emerald-400 bg-emerald-400/10 border-emerald-400/20" };
+  if (c.includes("ciné") || c.includes("film")) return { icon: "🎬", color: "text-rose-400 bg-rose-400/10 border-rose-400/20" };
+  if (c.includes("musi")) return { icon: "🎼", color: "text-pink-400 bg-pink-400/10 border-pink-400/20" };
+  if (c.includes("art") || c.includes("arch")) return { icon: "🎨", color: "text-orange-400 bg-orange-400/10 border-orange-400/20" };
+  if (c.includes("myth")) return { icon: "⚡", color: "text-yellow-400 bg-yellow-400/10 border-yellow-400/20" };
+  if (c.includes("sport")) return { icon: "🏅", color: "text-lime-400 bg-lime-400/10 border-lime-400/20" };
+  if (c.includes("éco") || c.includes("cult")) return { icon: "🧭", color: "text-sky-400 bg-sky-400/10 border-sky-400/20" };
+  return { icon: "✨", color: "text-amber-400 bg-amber-400/10 border-amber-400/20" };
+}
+
+// --- EFFETS SONORES (WEB AUDIO API) ---
 const AudioEngine = {
   ctx: null,
   init() {
@@ -69,8 +90,8 @@ const AudioEngine = {
     setTimeout(() => this.playTone(110, "sawtooth", 0.3, 0.2), 80);
   },
   success() {
-    this.playTone(523.25, "sine", 0.15, 0.15); // Do
-    setTimeout(() => this.playTone(659.25, "sine", 0.25, 0.15), 110); // Mi
+    this.playTone(523.25, "sine", 0.15, 0.15);
+    setTimeout(() => this.playTone(659.25, "sine", 0.25, 0.15), 110);
   },
   fanfare() {
     this.playTone(523.25, "triangle", 0.15, 0.18);
@@ -90,12 +111,50 @@ function toggleSound() {
   updateProfileUI();
 }
 
+// --- GESTION DES ARCHIVES & SELECTEUR DE DATE ---
+function setupArchiveControls() {
+  const selector = document.getElementById("archive-selector");
+  selector.addEventListener("change", async (e) => {
+    const val = e.target.value;
+    if (val === "latest") {
+      await loadQuiz("data/questions.json", false);
+    } else {
+      await loadQuiz(val, true);
+    }
+  });
+
+  document.getElementById("back-to-latest-btn").addEventListener("click", async () => {
+    selector.value = "latest";
+    await loadQuiz("data/questions.json", false);
+  });
+}
+
+async function loadArchiveIndex() {
+  const selector = document.getElementById("archive-selector");
+  try {
+    const res = await fetch(`data/index.json?t=${Date.now()}`);
+    if (!res.ok) return; // Normal tant que la première archive cron n'a pas encore tourné
+    const data = await res.json();
+    const sessions = data.sessions || [];
+
+    selector.innerHTML = `<option value="latest">📅 Édition du jour</option>`;
+    sessions.forEach((s) => {
+      const opt = document.createElement("option");
+      opt.value = s.file;
+      opt.textContent = `📁 ${s.date} — ${s.titre}`;
+      selector.appendChild(opt);
+    });
+  } catch (_) {}
+}
+
 // --- PROFIL, STREAK & CARNET D'ERREURS ---
 function loadProfile() {
   const raw = localStorage.getItem("qpuc_user_profile");
   if (raw) {
     try {
       profile = { ...profile, ...JSON.parse(raw) };
+      if (!profile.awardedByDate) profile.awardedByDate = {};
+      if (!profile.categoryStats) profile.categoryStats = {};
     } catch (_) {}
   }
   updateProfileUI();
@@ -115,7 +174,7 @@ function updateProfileUI() {
   if (profile.totalCareerPoints >= 500) rank = "Super Champion";
   else if (profile.totalCareerPoints >= 200) rank = "Champion";
   else if (profile.totalCareerPoints >= 60) rank = "Finaliste";
-  document.getElementById("rank-badge").textContent = `${rank} (${profile.totalCareerPoints} pts)`;
+  document.getElementById("rank-badge").textContent = `${rank} • ${profile.totalCareerPoints} pts`;
 }
 
 function recordActivityForStreak() {
@@ -129,6 +188,16 @@ function recordActivityForStreak() {
     profile.streak = 1;
   }
   profile.lastActiveDate = today;
+  saveProfile();
+}
+
+function recordCategoryStat(category, isCorrect) {
+  const cat = category || "Culture Générale";
+  if (!profile.categoryStats[cat]) {
+    profile.categoryStats[cat] = { right: 0, total: 0 };
+  }
+  profile.categoryStats[cat].total += 1;
+  if (isCorrect) profile.categoryStats[cat].right += 1;
   saveProfile();
 }
 
@@ -152,9 +221,7 @@ function addToMistakeDeck(item) {
 // --- NAVIGATION & RACCOURCIS CLAVIER ---
 function setupTabs() {
   document.querySelectorAll(".tab").forEach((btn) => {
-    btn.addEventListener("click", () => {
-      switchTab(btn.dataset.tab);
-    });
+    btn.addEventListener("click", () => switchTab(btn.dataset.tab));
   });
 }
 
@@ -197,7 +264,6 @@ function setupKeyboardShortcuts() {
   });
 }
 
-// Pont direct : "Creuser ce sujet" -> bascule vers l'entraînement ciblé
 window.digDeeper = (topic) => {
   switchTab("custom");
   const input = document.getElementById("custom-topic");
@@ -209,47 +275,61 @@ window.digDeeper = (topic) => {
   }
 };
 
-// --- CHARGEMENT & ETAT DE LA SESSION ---
-async function loadQuiz() {
+// --- CHARGEMENT & ETAT PAR EDITION ---
+async function loadQuiz(sourcePath, archiveMode) {
+  stopActiveBuzzer();
+  currentSourceFile = sourcePath;
+  isViewingArchive = archiveMode;
+
+  const archiveNotice = document.getElementById("archive-notice");
+  if (isViewingArchive) {
+    archiveNotice.classList.remove("hidden");
+  } else {
+    archiveNotice.classList.add("hidden");
+  }
+
   try {
-    const res = await fetch(`data/questions.json?t=${Date.now()}`);
+    const res = await fetch(`${sourcePath}?t=${Date.now()}`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     quizData = await res.json();
 
     document.getElementById("session-meta").textContent =
-      `${quizData.titre_session} • Édition du ${quizData.date_generation}`;
+      `${quizData.titre_session} • ${quizData.date_generation}`;
 
-    loadSavedState(quizData.date_generation);
+    loadSavedStateForDate(quizData.date_generation);
     renderAll();
   } catch (err) {
     const banner = document.getElementById("error-banner");
-    banner.textContent = `Impossible de charger les questions du jour (${err.message}). Vérifie que data/questions.json est valide.`;
+    banner.textContent = `Impossible de charger l'édition sélectionnée (${err.message}).`;
     banner.classList.remove("hidden");
   }
 }
 
-function loadSavedState(currentDate) {
-  const raw = localStorage.getItem("qpuc_daily_state");
+// Sauvegarde indépendante par date (permet de rejouer n'importe quelle archive sans écraser le jour J)
+function getStorageKeyForDate(dateStr) {
+  return `qpuc_session_${dateStr}`;
+}
+
+function loadSavedStateForDate(dateStr) {
+  const raw = localStorage.getItem(getStorageKeyForDate(dateStr));
   if (raw) {
     try {
-      const parsed = JSON.parse(raw);
-      if (parsed.date === currentDate) {
-        state = parsed;
-        return;
-      }
+      state = JSON.parse(raw);
+      return;
     } catch (_) {}
   }
-  state = { date: currentDate, elapsedSeconds: 0, m1: {}, m2: {}, m3: {} };
+  state = { date: dateStr, elapsedSeconds: 0, m1: {}, m2: {}, m3: {} };
   saveState();
 }
 
 function saveState() {
-  localStorage.setItem("qpuc_daily_state", JSON.stringify(state));
+  if (!state.date) return;
+  localStorage.setItem(getStorageKeyForDate(state.date), JSON.stringify(state));
   updateScoreUI();
 }
 
 function resetSession() {
-  if (!confirm("Veux-tu réinitialiser ta progression et ton chronomètre pour cette session ?")) return;
+  if (!confirm(`Veux-tu réinitialiser ta progression pour l'édition du ${quizData.date_generation} ?`)) return;
   stopActiveBuzzer();
   state = { date: quizData.date_generation, elapsedSeconds: 0, m1: {}, m2: {}, m3: {} };
   saveState();
@@ -272,18 +352,22 @@ function renderAll() {
   renderManche2();
   renderManche3();
   updateScoreUI();
+  if (document.getElementById("bilan").classList.contains("block")) {
+    renderBilan();
+  }
 }
 
 function cardBorderClass(status) {
-  if (status === true) return "border-emerald-500/60 bg-emerald-950/10";
-  if (status === false) return "border-rose-500/60 bg-rose-950/10";
-  return "border-slate-800 bg-slate-900/70";
+  if (status === true) return "border-emerald-500/60 bg-emerald-950/15 shadow-lg shadow-emerald-950/20";
+  if (status === false) return "border-rose-500/60 bg-rose-950/15";
+  return "border-slate-800/90 bg-slate-900/65 hover:border-slate-700/90";
 }
 
 function renderMnemoAndDig(item) {
   const mnemoHtml = item.moyen_mnemotechnique
-    ? `<div class="bg-amber-500/10 border border-amber-500/30 rounded-lg px-3 py-2 text-xs text-amber-200">
-         <strong>💡 Astuce mémo :</strong> ${escapeHtml(item.moyen_mnemotechnique)}
+    ? `<div class="bg-amber-500/10 border border-amber-500/30 rounded-xl px-3.5 py-2.5 text-xs text-amber-200 flex items-start gap-2">
+         <span class="text-sm">💡</span>
+         <div><strong>Astuce mémo :</strong> ${escapeHtml(item.moyen_mnemotechnique)}</div>
        </div>`
     : "";
 
@@ -305,15 +389,17 @@ function renderManche1() {
 
   quizData.neuf_points.forEach((item, idx) => {
     const s = state.m1[idx] || { revealed: false, correct: null };
+    const badge = getCategoryBadge(item.categorie);
     const card = document.createElement("div");
-    card.className = `border ${cardBorderClass(s.correct)} rounded-2xl p-5 sm:p-6 transition-all shadow-sm`;
+    card.className = `border ${cardBorderClass(s.correct)} backdrop-blur-sm rounded-2xl p-5 sm:p-6 transition-all`;
 
     card.innerHTML = `
       <div class="flex items-center justify-between mb-3">
-        <span class="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-400/10 px-2.5 py-1 rounded-md">
-          Question ${idx + 1} • ${escapeHtml(item.categorie)}
+        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider border ${badge.color} px-2.5 py-1 rounded-lg">
+          <span>${badge.icon}</span>
+          <span>Q${idx + 1} • ${escapeHtml(item.categorie)}</span>
         </span>
-        <span class="text-xs font-semibold text-slate-400">1 pt</span>
+        <span class="text-xs font-bold text-slate-400 bg-slate-950/70 px-2.5 py-1 rounded-md border border-slate-800">1 pt</span>
       </div>
       <p class="text-base sm:text-lg font-medium text-slate-100 mb-4 leading-relaxed">${escapeHtml(item.question)}</p>
       ${
@@ -357,8 +443,12 @@ window.revealM1 = (idx) => {
 };
 
 window.scoreM1 = (idx, isCorrect) => {
+  const prev = state.m1[idx]?.correct;
   state.m1[idx] = { revealed: true, correct: isCorrect };
   recordActivityForStreak();
+  if (prev === null || prev === undefined) {
+    recordCategoryStat(quizData.neuf_points[idx].categorie, isCorrect);
+  }
   if (isCorrect) {
     AudioEngine.success();
   } else {
@@ -369,13 +459,12 @@ window.scoreM1 = (idx, isCorrect) => {
   renderManche1();
 };
 
-// --- MANCHE 2 : QUATRE À LA SUITE (4 THEMES) ---
+// --- MANCHE 2 : QUATRE À LA SUITE ---
 function renderManche2() {
   const container = document.getElementById("m2-list");
   container.innerHTML = "";
 
   quizData.quatre_a_la_suite.forEach((theme, tIdx) => {
-    // Calcul de la série consécutive sur ce thème
     let consecutive = 0;
     let maxStreak = 0;
     theme.questions.forEach((_, qIdx) => {
@@ -391,18 +480,18 @@ function renderManche2() {
     const block = document.createElement("div");
     block.className = "space-y-4";
     block.innerHTML = `
-      <div class="bg-slate-900 border-l-4 ${isFourInARow ? "border-emerald-400" : "border-amber-400"} rounded-r-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+      <div class="bg-slate-900/90 border-l-4 ${isFourInARow ? "border-emerald-400" : "border-amber-400"} rounded-r-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3 shadow-md">
         <div>
-          <h3 class="text-lg font-bold text-white">Thème ${tIdx + 1} : ${escapeHtml(theme.titre)}</h3>
+          <h3 class="text-lg font-extrabold text-white">Thème ${tIdx + 1} : ${escapeHtml(theme.titre)}</h3>
           <p class="text-sm text-slate-400 mt-0.5">${escapeHtml(theme.description)}</p>
         </div>
         <div class="flex items-center gap-1.5">
           ${[1, 2, 3, 4]
             .map(
               (step) => `
-            <span class="w-8 h-8 rounded-lg flex items-center justify-center font-extrabold text-xs border ${
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center font-extrabold text-xs border transition-all ${
               maxStreak >= step
-                ? "bg-amber-400 text-slate-950 border-amber-400 shadow-sm shadow-amber-400/30"
+                ? "bg-amber-400 text-slate-950 border-amber-400 scale-105 shadow-md shadow-amber-400/30"
                 : "bg-slate-950 text-slate-500 border-slate-800"
             }">${step}</span>
           `
@@ -418,13 +507,15 @@ function renderManche2() {
     theme.questions.forEach((q, qIdx) => {
       const key = `${tIdx}-${qIdx}`;
       const s = state.m2[key] || { revealed: false, correct: null };
+      const badge = getCategoryBadge(q.categorie);
       const card = document.createElement("div");
-      card.className = `border ${cardBorderClass(s.correct)} rounded-2xl p-5 transition-all`;
+      card.className = `border ${cardBorderClass(s.correct)} backdrop-blur-sm rounded-2xl p-5 transition-all`;
 
       card.innerHTML = `
         <div class="flex items-center justify-between mb-2.5">
-          <span class="text-xs font-bold uppercase tracking-wider text-blue-400">
-            Question ${qIdx + 1}/4 • ${escapeHtml(q.categorie)}
+          <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider border ${badge.color} px-2.5 py-0.5 rounded-md">
+            <span>${badge.icon}</span>
+            <span>Question ${qIdx + 1}/4 • ${escapeHtml(q.categorie)}</span>
           </span>
           <span class="text-xs font-semibold text-slate-400">1 pt</span>
         </div>
@@ -471,8 +562,16 @@ window.revealM2 = (key) => {
 };
 
 window.scoreM2 = (key, isCorrect, tIdx) => {
+  const prev = state.m2[key]?.correct;
   state.m2[key] = { revealed: true, correct: isCorrect };
   recordActivityForStreak();
+
+  const qIdx = Number(key.split("-")[1]);
+  const questionObj = quizData.quatre_a_la_suite[tIdx].questions[qIdx];
+
+  if (prev === null || prev === undefined) {
+    recordCategoryStat(questionObj.categorie, isCorrect);
+  }
 
   if (isCorrect) {
     const allFour = [0, 1, 2, 3].every((i) => state.m2[`${tIdx}-${i}`]?.correct === true);
@@ -486,14 +585,13 @@ window.scoreM2 = (key, isCorrect, tIdx) => {
     }
   } else {
     AudioEngine.wrong();
-    const qIdx = Number(key.split("-")[1]);
-    addToMistakeDeck(quizData.quatre_a_la_suite[tIdx].questions[qIdx]);
+    addToMistakeDeck(questionObj);
   }
   saveState();
   renderManche2();
 };
 
-// --- MANCHE 3 : FACE-À-FACE (MODE BUZZER & DEFILEMENT AUTO) ---
+// --- MANCHE 3 : FACE-À-FACE ---
 function stopActiveBuzzer() {
   if (activeBuzzer.intervalId) {
     clearInterval(activeBuzzer.intervalId);
@@ -512,7 +610,6 @@ window.startBuzzerM3 = (idx) => {
   activeBuzzer.progress = 100;
   renderManche3();
 
-  // Défilement automatique toutes les 6 secondes (60 ticks de 100ms)
   activeBuzzer.intervalId = setInterval(() => {
     activeBuzzer.progress -= 100 / 60;
     const bar = document.getElementById(`buzzer-bar-${idx}`);
@@ -528,7 +625,6 @@ window.startBuzzerM3 = (idx) => {
         saveState();
         renderManche3();
       } else {
-        // Fin des 4 indices -> arrêt auto
         stopActiveBuzzer();
         renderManche3();
       }
@@ -555,16 +651,17 @@ function renderManche3() {
     const currentPoints = 5 - s.cluesShown;
     const status = s.points > 0 ? true : s.points === 0 ? false : null;
     const isRunning = activeBuzzer.idx === idx;
+    const badge = getCategoryBadge(item.categorie);
 
     const card = document.createElement("div");
-    card.className = `border ${isRunning ? "border-amber-400 ring-2 ring-amber-400/20" : cardBorderClass(status)} rounded-2xl p-5 sm:p-6 transition-all`;
+    card.className = `border ${isRunning ? "border-amber-400 ring-2 ring-amber-400/20 bg-slate-900" : cardBorderClass(status)} backdrop-blur-sm rounded-2xl p-5 sm:p-6 transition-all`;
 
     let cluesHtml = "";
     for (let i = 0; i < s.cluesShown; i++) {
       const pts = 4 - i;
       cluesHtml += `
         <li class="flex items-start gap-3 bg-slate-950/90 border border-slate-800/90 p-3.5 rounded-xl">
-          <span class="bg-amber-400 text-slate-950 font-extrabold text-xs px-2.5 py-1 rounded-md shrink-0 mt-0.5">
+          <span class="bg-gradient-to-br from-amber-400 to-orange-500 text-slate-950 font-extrabold text-xs px-2.5 py-1 rounded-md shrink-0 mt-0.5 shadow-sm">
             ${pts} pt${pts > 1 ? "s" : ""}
           </span>
           <span class="text-sm sm:text-base text-slate-200 leading-relaxed">${escapeHtml(item.indices[i])}</span>
@@ -574,10 +671,11 @@ function renderManche3() {
 
     card.innerHTML = `
       <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-        <span class="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-400/10 px-2.5 py-1 rounded-md">
-          Face-à-face ${idx + 1}/5 • ${escapeHtml(item.categorie)}
+        <span class="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider border ${badge.color} px-2.5 py-1 rounded-lg">
+          <span>${badge.icon}</span>
+          <span>Face-à-face ${idx + 1}/5 • ${escapeHtml(item.categorie)}</span>
         </span>
-        <span class="text-xs font-semibold text-slate-300 bg-slate-800 px-3 py-1 rounded-full">
+        <span class="text-xs font-semibold text-slate-300 bg-slate-950 border border-slate-800 px-3 py-1 rounded-full">
           En jeu : <strong class="text-amber-400">${currentPoints} pt${currentPoints > 1 ? "s" : ""}</strong>
         </span>
       </div>
@@ -656,10 +754,16 @@ window.nextClueM3 = (idx) => {
 };
 
 window.scoreM3 = (idx, pts) => {
+  const prev = state.m3[idx]?.points;
   const s = state.m3[idx] || { cluesShown: 1, revealed: true, points: null };
   s.points = pts;
   state.m3[idx] = s;
   recordActivityForStreak();
+
+  const f = quizData.face_a_face[idx];
+  if (prev === null || prev === undefined) {
+    recordCategoryStat(f.categorie, pts > 0);
+  }
 
   if (pts > 0) {
     if (pts === 4) {
@@ -672,7 +776,6 @@ window.scoreM3 = (idx, pts) => {
     }
   } else {
     AudioEngine.wrong();
-    const f = quizData.face_a_face[idx];
     addToMistakeDeck({
       question: `[Face-à-face] ${f.indices[0]} / ${f.indices[3]}`,
       reponse: f.reponse,
@@ -684,40 +787,44 @@ window.scoreM3 = (idx, pts) => {
   renderManche3();
 };
 
-// --- SCORING & BILAN (SUR 45 POINTS) ---
+// --- SCORING, PROGRESSION & BILAN ANALYTIQUE ---
 function computeScores() {
   const m1Score = Object.values(state.m1).filter((v) => v.correct === true).length;
   const m2Score = Object.values(state.m2).filter((v) => v.correct === true).length;
   const m3Score = Object.values(state.m3).reduce((acc, v) => acc + (v.points || 0), 0);
   const total = m1Score + m2Score + m3Score;
 
-  // Synchronise les points gagnés aujourd'hui avec le score de carrière
-  if (quizData) {
-    if (profile.dailyAwardedDate !== quizData.date_generation) {
-      profile.dailyAwardedDate = quizData.date_generation;
-      profile.dailyAwardedPoints = 0;
-    }
-    const diff = total - profile.dailyAwardedPoints;
+  // Calcul du taux de complétion (sur 30 questions : 9 + 16 + 5)
+  const answeredM1 = Object.values(state.m1).filter((v) => v.correct !== null).length;
+  const answeredM2 = Object.values(state.m2).filter((v) => v.correct !== null).length;
+  const answeredM3 = Object.values(state.m3).filter((v) => v.points !== null).length;
+  const completionPct = Math.round(((answeredM1 + answeredM2 + answeredM3) / 30) * 100);
+
+  if (quizData && quizData.date_generation) {
+    const d = quizData.date_generation;
+    const prevAwarded = profile.awardedByDate[d] || 0;
+    const diff = total - prevAwarded;
     if (diff !== 0) {
       profile.totalCareerPoints = Math.max(0, profile.totalCareerPoints + diff);
-      profile.dailyAwardedPoints = total;
+      profile.awardedByDate[d] = total;
       saveProfile();
     }
   }
 
-  return { m1Score, m2Score, m3Score, total };
+  return { m1Score, m2Score, m3Score, total, completionPct };
 }
 
 function updateScoreUI() {
-  const { m1Score, m2Score, m3Score, total } = computeScores();
-  document.getElementById("score-display").textContent = `${total} / 45 pts`;
+  const { m1Score, m2Score, m3Score, total, completionPct } = computeScores();
+  document.getElementById("score-display").textContent = `${total} / 45`;
   document.getElementById("badge-m1").textContent = `${m1Score}/9`;
   document.getElementById("badge-m2").textContent = `${m2Score}/16`;
   document.getElementById("badge-m3").textContent = `${m3Score}/20`;
+  document.getElementById("global-progress-bar").style.width = `${completionPct}%`;
 }
 
 function renderBilan() {
-  const { m1Score, m2Score, m3Score, total } = computeScores();
+  const { m1Score, m2Score, m3Score, total, completionPct } = computeScores();
   const container = document.getElementById("bilan-content");
 
   const missed = [];
@@ -737,10 +844,43 @@ function renderBilan() {
     }
   });
 
+  // Barres de performance par catégorie
+  const catEntries = Object.entries(profile.categoryStats)
+    .map(([name, st]) => ({
+      name,
+      right: st.right,
+      total: st.total,
+      pct: Math.round((st.right / Math.max(1, st.total)) * 100)
+    }))
+    .sort((a, b) => b.pct - a.pct);
+
+  const catHtml = catEntries.length === 0
+    ? `<p class="text-xs text-slate-400">Réponds à quelques questions pour débloquer ton radar par matière.</p>`
+    : `<div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+        ${catEntries.map((c) => {
+          const badge = getCategoryBadge(c.name);
+          const barColor = c.pct >= 75 ? "bg-emerald-400" : c.pct >= 50 ? "bg-amber-400" : "bg-rose-400";
+          return `
+            <div class="bg-slate-950/90 border border-slate-800 p-3.5 rounded-xl space-y-2">
+              <div class="flex items-center justify-between text-xs font-bold">
+                <span class="text-slate-200">${badge.icon} ${escapeHtml(c.name)}</span>
+                <span class="text-slate-400">${c.right}/${c.total} (${c.pct}%)</span>
+              </div>
+              <div class="w-full h-1.5 bg-slate-800 rounded-full overflow-hidden">
+                <div class="h-full ${barColor} rounded-full" style="width: ${c.pct}%"></div>
+              </div>
+            </div>
+          `;
+        }).join("")}
+      </div>`;
+
   container.innerHTML = `
     <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-6">
       <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
-        <span class="text-slate-400 font-medium">Score total de la session</span>
+        <div>
+          <span class="text-slate-400 font-medium block">Édition du ${escapeHtml(quizData.date_generation)}</span>
+          <span class="text-xs text-slate-500">Progression : ${completionPct}% complété</span>
+        </div>
         <span class="text-2xl font-extrabold text-amber-400">${total} / 45 pts</span>
       </div>
 
@@ -750,17 +890,22 @@ function renderBilan() {
           <div class="text-xl font-bold text-white mt-1">${m1Score} / 9</div>
         </div>
         <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-center">
-          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">4 à la suite (4 thèmes)</div>
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">4 à la suite</div>
           <div class="text-xl font-bold text-white mt-1">${m2Score} / 16</div>
         </div>
         <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-center">
-          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Face-à-face (5 énigmes)</div>
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Face-à-face</div>
           <div class="text-xl font-bold text-white mt-1">${m3Score} / 20</div>
         </div>
       </div>
 
+      <div class="pt-2 space-y-3">
+        <h3 class="text-base font-bold text-white">📊 Taux de réussite cumulé par matière</h3>
+        ${catHtml}
+      </div>
+
       <div class="pt-2">
-        <h3 class="text-lg font-bold text-white mb-4">Erreurs de cette session (${missed.length})</h3>
+        <h3 class="text-base font-bold text-white mb-3">Erreurs de cette session (${missed.length})</h3>
         ${
           missed.length === 0
             ? `<p class="text-sm text-slate-400 bg-slate-950/60 border border-slate-800 p-4 rounded-xl">Aucune erreur enregistrée sur cette session.</p>`
@@ -785,7 +930,7 @@ function renderBilan() {
   `;
 }
 
-// --- CARNET D'ERREURS (REPETITION ESPACEE) ---
+// --- CARNET D'ERREURS ---
 function renderCarnet() {
   const container = document.getElementById("carnet-content");
   container.innerHTML = "";
@@ -853,7 +998,6 @@ window.gradeCarnet = (idx, remembered) => {
     item.streakSuccess += 1;
     item.revealed = false;
     if (item.streakSuccess >= 2) {
-      // Maîtrisé 2 fois de suite -> retiré du carnet + bonus points
       profile.mistakeDeck.splice(idx, 1);
       profile.totalCareerPoints += 2;
       if (typeof confetti === "function") {
@@ -869,7 +1013,7 @@ window.gradeCarnet = (idx, remembered) => {
   renderCarnet();
 };
 
-// --- MODE ENTRAINEMENT CIBLE (DÉCOUVERTE DYNAMIQUE + CASCADE DE FALLBACK) ---
+// --- MODE ENTRAINEMENT CIBLE ---
 function setupCustomTraining() {
   const savedKey = localStorage.getItem("qpuc_user_gemini_key");
   const keyInput = document.getElementById("user-api-key");

@@ -1,3 +1,4 @@
+import glob
 import json
 import os
 import re
@@ -11,7 +12,7 @@ from google.genai import types
 # --- Définition du schéma strict (Structured Outputs) ---
 
 class QuestionSimple(BaseModel):
-    categorie: str = Field(description="Catégorie courte (ex: Histoire, Sciences, Littérature, Géographie, Cinéma, Musique, Arts, Sport)")
+    categorie: str = Field(description="Catégorie courte (ex: Histoire, Sciences, Littérature, Géographie, Cinéma, Musique, Arts, Sport, Mythologie)")
     question: str = Field(description="Énoncé précis et sans ambiguïté")
     reponse: str = Field(description="Réponse exacte et concise")
     explication: str = Field(description="Explication détaillée, contexte historique ou scientifique (3-4 phrases)")
@@ -42,7 +43,6 @@ class SessionQPUC(BaseModel):
 
 
 def get_ranked_text_models(client: genai.Client) -> list[str]:
-    """Interroge l'API Gemini pour récupérer et trier les modèles de génération de texte."""
     excluded = ("embedding", "imagen", "veo", "aqa", "tts", "audio", "robotics", "computer-use", "deep-research")
     candidates = []
 
@@ -98,17 +98,43 @@ def save_history(history_path: str, existing: list[str], new_answers: list[str])
         json.dump({"recent_answers": combined}, f, ensure_ascii=False, indent=2)
 
 
+def update_archive_index(archives_dir: str, index_path: str) -> None:
+    """Scanne data/archives/*.json et génère data/index.json trié du plus récent au plus ancien."""
+    entries = []
+    for filepath in glob.glob(os.path.join(archives_dir, "*.json")):
+        try:
+            with open(filepath, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                date_str = data.get("date_generation") or os.path.splitext(os.path.basename(filepath))[0]
+                titre = data.get("titre_session", f"Édition du {date_str}")
+                entries.append({
+                    "date": date_str,
+                    "titre": titre,
+                    "file": f"data/archives/{date_str}.json"
+                })
+        except Exception as e:
+            print(f"Avertissement : fichier d'archive ignoré ({filepath}) : {e}", file=sys.stderr)
+
+    entries.sort(key=lambda x: x["date"], reverse=True)
+    with open(index_path, "w", encoding="utf-8") as f:
+        json.dump({"sessions": entries}, f, ensure_ascii=False, indent=2)
+
+
 def main():
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         print("Erreur : La variable d'environnement GEMINI_API_KEY est manquante.", file=sys.stderr)
         sys.exit(1)
 
-    os.makedirs("data", exist_ok=True)
+    archives_dir = os.path.join("data", "archives")
+    os.makedirs(archives_dir, exist_ok=True)
+
     questions_path = os.path.join("data", "questions.json")
     history_path = os.path.join("data", "history.json")
+    index_path = os.path.join("data", "index.json")
 
     today_paris = datetime.now(ZoneInfo("Europe/Paris")).strftime("%Y-%m-%d")
+    archive_file_path = os.path.join(archives_dir, f"{today_paris}.json")
     recent_answers = load_history(history_path)
 
     client = genai.Client(api_key=api_key)
@@ -163,9 +189,18 @@ def main():
     session_data = json.loads(response_text)
     session_data["date_generation"] = today_paris
 
+    # 1. Écriture du fichier courant (data/questions.json)
     with open(questions_path, "w", encoding="utf-8") as f:
         json.dump(session_data, f, ensure_ascii=False, indent=2)
 
+    # 2. Sauvegarde dans l'archive datée (data/archives/YYYY-MM-DD.json)
+    with open(archive_file_path, "w", encoding="utf-8") as f:
+        json.dump(session_data, f, ensure_ascii=False, indent=2)
+
+    # 3. Mise à jour de l'index des archives (data/index.json)
+    update_archive_index(archives_dir, index_path)
+
+    # 4. Mise à jour de l'historique anti-doublon
     new_answers = (
         [q["reponse"] for q in session_data["neuf_points"]]
         + [q["reponse"] for t in session_data["quatre_a_la_suite"] for q in t["questions"]]
@@ -173,7 +208,7 @@ def main():
     )
     save_history(history_path, recent_answers, new_answers)
 
-    print("Succès : data/questions.json généré et validé.")
+    print(f"Succès : Session sauvegardée dans {questions_path} et archivée dans {archive_file_path}.")
 
 
 if __name__ == "__main__":

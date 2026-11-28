@@ -2,9 +2,8 @@ name: 1. Génération des questions (Gemini)
 
 on:
   schedule:
-    # 04:00 UTC = 06:00 heure de Paris (été) / 05:00 (hiver)
     - cron: '0 4 * * *'
-  workflow_dispatch: # Déclenchement manuel
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -26,20 +25,20 @@ jobs:
           pip install --upgrade pip
           pip install google-genai pydantic
 
-      - name: Appel API Gemini
+      - name: Appel API Gemini & Archivage
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
           python scripts/generate_quiz.py
 
-      - name: Commit des nouvelles questions
+      - name: Commit des nouvelles questions et archives
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add data/questions.json data/history.json
+          git add data/
           if git diff --staged --quiet; then
             echo "Aucune modification."
           else
-            git commit -m "chore(data): questions du $(date +'%Y-%m-%d')"
+            git commit -m "chore(data): édition et archive du $(date +'%Y-%m-%d')"
             git push
           fi
