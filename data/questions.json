@@ -1,269 +1,326 @@
 {
   "date_generation": "2026-11-28",
-  "titre_session": "Grand Chelem de Culture Générale - Session Magistrale",
+  "titre_session": "Édition Prestige - Le Grand Jeu de la Culture Générale",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "Quel traité signé en 1494 entre l'Espagne et le Portugal a divisé les terres nouvellement découvertes hors d'Europe le long d'un méridien ?",
-      "reponse": "Le traité de Tordesillas",
-      "explication": "Le traité de Tordesillas a été conclu le 7 juin 1494 sous la médiation du pape Alexandre VI. Il établit une ligne imaginaire de démarcation à 370 lieues à l'ouest des îles du Cap-Vert, attribuant les terres à l'est au Portugal et celles à l'ouest à la Castille. Cette partition explique notamment pourquoi le Brésil est devenu lusophone alors que le reste de l'Amérique du Sud est majoritairement hispanophone.",
-      "moyen_mnemotechnique": "Pensez à « Tordesillas » comme à une « corde qui cisaille » le globe entre Espagnols et Portugais."
-    },
-    {
-      "categorie": "Sciences",
-      "question": "Quelle constante physique universelle, notée c, équivaut exactement à 299 792 458 mètres par seconde dans le vide ?",
-      "reponse": "La vitesse de la lumière dans le vide (ou célérité de la lumière)",
-      "explication": "La célérité de la lumière dans le vide est une constante fondamentale invariante dans tout référentiel inertiel selon la théorie de la relativité restreinte. Depuis 1983, le mètre est défini par le Bureau international des poids et mesures à partir de cette vitesse exacte. Elle intervient également au cœur de la fameuse équivalence masse-énergie d'Einstein.",
-      "moyen_mnemotechnique": "Retenez l'approximation '300 000 km/s' ou la formule E = mc² où 'c' signifie 'célérité'."
-    },
-    {
-      "categorie": "Littérature",
-      "question": "Quel poète italien de la Renaissance a composé le célèbre poème épique chevaleresque « Roland furieux » publié en 1516 ?",
-      "reponse": "L'Arioste (ou Ludovico Ariosto)",
-      "explication": "Ludovico Ariosto, dit L'Arioste, a consacré plusieurs décennies à perfectionner les quarante-six chants en octaves de Roland furieux. Conçu comme une suite du Roland amoureux inachevé de Matteo Maria Boiardo, l'ouvrage mêle hauts faits guerriers, enchantements et folie amoureuse du paladin Roland pour Angélique. Il a exercé une immense influence sur la littérature européenne ultérieure.",
-      "moyen_mnemotechnique": "Pour relier Roland furieux à son auteur : L'Arioste rend Roland 'furioso' en l'arrosant de passion."
+      "question": "Quel traité signé en 1648 dans deux villes de Westphalie a mis fin à la guerre de Trente Ans en Europe ?",
+      "reponse": "Le traité de Westphalie",
+      "explication": "Signés à Münster et Osnabrück, les traités de Westphalie ont instauré un nouvel ordre diplomatique européen fondé sur la souveraineté des États.",
+      "moyen_mnemotechnique": "Penser à Westphalie = Fin de la Guerre de 30 ans."
     },
     {
       "categorie": "Géographie",
-      "question": "Quelle est la plus grande île de la mer Méditerranée par sa superficie ?",
-      "reponse": "La Sicile",
-      "explication": "Avec une superficie d'environ 25 711 kilomètres carrés, la Sicile devance légèrement la Sardaigne qui arrive en deuxième position. Séparée de la péninsule italienne par le détroit de Messine, elle abrite le mont Etna, volcan le plus haut d'Europe occidentale. Elle a été un carrefour civilisationnel majeur entre Grecs, Romains, Arabes et Normands.",
-      "moyen_mnemotechnique": "Dans la botte italienne, la Sicile est le ballon géant que le pied s'apprête à frapper."
+      "question": "Situé en Sibérie orientale, quel lac constitue la plus grande réserve d'eau douce liquide de la surface terrestre ?",
+      "reponse": "Le lac Baïkal",
+      "explication": "Surnommé la Perle de Sibérie, le lac Baïkal atteint une profondeur maximale de 1 642 mètres et contient environ 20 % de l'eau douce liquide superficielle du globe.",
+      "moyen_mnemotechnique": "Baïkal commence par B comme Beaucoup d'eau (le plus profond du monde)."
     },
     {
-      "categorie": "Arts",
-      "question": "Quel peintre néerlandais a réalisé en 1565 le tableau hivernal « Les Chasseurs dans la neige » conservé à Vienne ?",
-      "reponse": "Pieter Brueghel l'Ancien",
-      "explication": "Pieter Brueghel l'Ancien a peint Les Chasseurs dans la neige dans le cadre d'un cycle commandé sur les mois ou les saisons de l'année. Ce chef-d'œuvre montre des hommes harassés et leurs chiens revenant bredouilles vers un village animé par des patineurs sur glace. L'œuvre témoigne d'une maîtrise remarquable de la perspective atmosphérique et de la rudesse du petit âge glaciaire.",
-      "moyen_mnemotechnique": "Pensez à 'Brueghel' qui fait grelotter ses chasseurs sous la 'brume et la gelée'."
+      "categorie": "Littérature",
+      "question": "Quel écrivain français a publié en 1857 le roman magistral \"Madame Bovary\", qui lui valut un procès pour outrage aux bonnes mœurs ?",
+      "reponse": "Gustave Flaubert",
+      "explication": "Chef-d'œuvre du réalisme, \"Madame Bovary\" retrace le destin tragique d'Emma Bovary, une femme au foyer provinciale cherchant à échapper à l'ennui.",
+      "moyen_mnemotechnique": "Flaubert = Flaubovary (association phonétique entre l'auteur et son œuvre maîtresse)."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quelle force inertielle, causée par la rotation terrestre, dévie les vents et les courants marins vers la droite dans l'hémisphère nord ?",
+      "reponse": "La force de Coriolis",
+      "explication": "Nommée d'après le scientifique français Gaspard-Gustave de Coriolis, cette force fictive agit sur tout corps en mouvement dans un référentiel en rotation.",
+      "moyen_mnemotechnique": "Coriolis = Courbure des mouvements tournants."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel cinéaste américain a réalisé le chef-d'œuvre de science-fiction « Blade Runner » en 1982 ?",
-      "reponse": "Ridley Scott",
-      "explication": "Ridley Scott a signé en 1982 cette adaptation libre de la nouvelle « Les androïdes rêvent-ils de moutons électriques ? » de Philip K. Dick. Porté par Harrison Ford et Rutger Hauer, le long métrage a posé les bases visuelles et thématiques du mouvement cyberpunk au cinéma. Malgré un échec initial au box-office américain, le film est devenu un classique culte indémodable.",
-      "moyen_mnemotechnique": "Associez les réplicants traqués au réalisateur d'Alien : deux monuments de science-fiction signés Ridley Scott."
-    },
-    {
-      "categorie": "Mythologie",
-      "question": "Dans la mythologie égyptienne, quelle déesse ailée incarne la vérité, la justice et l'ordre cosmique universel ?",
-      "reponse": "Maât",
-      "explication": "Maât est la divinité qui personnifie l'équilibre du monde créé face aux forces déstabilisatrices du chaos. Lors du jugement de l'âme dans l'au-delà, la plume d'autruche de Maât était placée sur l'un des plateaux de la balance divine en contrepoids du cœur du défunt. Si le cœur s'avérait plus lourd que la plume, l'âme était dévorée par la monstrueuse Ammout.",
-      "moyen_mnemotechnique": "Maât s'écrit avec deux 'a', comme l'alignement parfait de la plume sur la balance."
+      "question": "Quel réalisateur japonais est l'auteur des chefs-d'œuvre \"Les Sept Samouraïs\", \"Roshomon\" et \"Ran\" ?",
+      "reponse": "Akira Kurosawa",
+      "explication": "Surnommé l'Empereur du cinéma japonais, Akira Kurosawa a profondément influencé le cinéma mondial, notamment le western et la science-fiction américaine.",
+      "moyen_mnemotechnique": "Kurosawa = le Katanas du cinéma japonais."
     },
     {
       "categorie": "Musique",
-      "question": "Quel compositeur romantique polonais a composé la marche funèbre de sa Sonate pour piano n° 2 en si bémol mineur ?",
-      "reponse": "Frédéric Chopin",
-      "explication": "Frédéric Chopin a composé le troisième mouvement de cette sonate dès 1837 avant d'achever l'œuvre complète en 1839 au château de Nohant. Devenue la marche funèbre la plus célèbre du répertoire classique, elle a été orchestrée et jouée lors d'innombrables obsèques nationales à travers le monde. Chopin lui-même souhaita qu'elle soit exécutée lors de ses propres funérailles en l'église de la Madeleine à Paris.",
-      "moyen_mnemotechnique": "Chopin est le poète suprême du piano : toute sonate endeuillée au clavier rappelle son génie."
+      "question": "Quel compositeur russe a provoqué un immense scandale au Théâtre des Champs-Élysées en 1913 avec son ballet \"Le Sacre du printemps\" ?",
+      "reponse": "Igor Stravinsky",
+      "explication": "La modernité rythmique et harmonique de la musique de Stravinsky, alliée à la chorégraphie novatrice de Nijinski, déclencha une véritable émeute lors de la première.",
+      "moyen_mnemotechnique": "Sacre et Stravinsky commencent tous deux par la lettre S."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel sculpteur français du XIXe siècle est le créateur d'œuvres emblématiques telles que \"Le Penseur\" et \"Le Baiser\" ?",
+      "reponse": "Auguste Rodin",
+      "explication": "Considéré comme un des pères de la sculpture moderne, Auguste Rodin a conçu ces deux figures à l'origine pour son projet monumental \"La Porte de l'Enfer\".",
+      "moyen_mnemotechnique": "Rodin = Rêveur de bronze (Le Penseur)."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quelle déesse des moissons et de la fertilité est la mère de Perséphone ?",
+      "reponse": "Déméter",
+      "explication": "Assimilée à Cérès chez les Romains, Déméter laissa la terre stérile de chagrin lorsque sa fille Perséphone fut enlevée par Hadès aux Enfers.",
+      "moyen_mnemotechnique": "Déméter = Mère de la Terre et du blé."
     },
     {
       "categorie": "Sport",
-      "question": "Dans quel art martial japonais traditionnel les combattants vêtus de blanc et d'un hakama utilisent-ils des répliques de sabre en bambou appelées shinai ?",
-      "reponse": "Le kendo",
-      "explication": "Héritier direct des techniques de combat des samouraïs, le kendo ou 'voie du sabre' est une escrime japonaise de haute précision. Les pratiquants s'affrontent protégés par une armure complète comprenant un casque grillagé et un plastron rigide. Chaque frappe valide doit associer le cri de l'attaque, la justesse du coup et l'engagement total du corps.",
-      "moyen_mnemotechnique": "Ken signifie 'sabre' en japonais (comme dans Ken le survivant), d'où le kendo."
+      "question": "Quelle compétition internationale de rugby à quinze réunit chaque année l'Angleterre, l'Écosse, la France, le Pays de Galles, l'Irlande et l'Italie ?",
+      "reponse": "Le Tournoi des Six Nations",
+      "explication": "Né en 1883 sous la forme du Tournoi des Quatre Nations, il intégra la France en 1910 puis l'Italie en 2000 pour devenir le Tournoi des Six Nations.",
+      "moyen_mnemotechnique": "6 pays européens majeurs du rugby du Nord = 6 Nations."
+    },
+    {
+      "categorie": "Astronomie",
+      "question": "Quelle lune glacée de Saturne est célèbre pour ses géysers de vapeur d'eau éjectés depuis son océan sous-glaciaire au pôle Sud ?",
+      "reponse": "Encelade",
+      "explication": "Découverte en 1789 par William Herschel, Encelade est l'un des objets les plus réfléchissants du système solaire et un candidat majeur pour la recherche de vie extraterrestre.",
+      "moyen_mnemotechnique": "Encelade = Eau Glacée sous la glace de Saturne."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quelle figure du mouvement des droits civiques américains est devenue célèbre en refusant de céder sa place dans un bus à Montgomery en 1955 ?",
+      "reponse": "Rosa Parks",
+      "explication": "L'arrestation de Rosa Parks déclencha le boycott des bus de Montgomery mené par Martin Luther King, marquant une étape clé dans la lutte contre la ségrégation raciale.",
+      "moyen_mnemotechnique": "Parks = Se garer/s'asseoir dans le bus et ne pas se lever."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel maître argentin du conte fantastique a écrit les célèbres recueils \"Fictions\" et \"L'Aleph\" ?",
+      "reponse": "Jorge Luis Borges",
+      "explication": "Borges est réputé pour son érudition labyrinthique, explorant les thèmes du miroir, du temps, du labyrinthe et de la bibliothèque infinie.",
+      "moyen_mnemotechnique": "Borges = Labyrinthe et Fictions."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les Grandes Découvertes Géographiques",
-      "description": "Quatre étapes décisives de l'exploration des mers et des continents.",
+      "titre": "Les phares célèbres",
+      "description": "Questions sur la géographie et l'histoire des grands phares de la planète.",
       "questions": [
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur portugais a été le premier Européen à franchir le cap de Bonne-Espérance en 1488 ?",
-          "reponse": "Bartolomeu Dias",
-          "explication": "Bartolomeu Dias a dépassé la pointe sud de l'Afrique lors d'une expédition organisée par le roi Jean II de Portugal. Il avait initialement baptisé ce promontoire le 'cap des Tempêtes' en raison des violentes tempêtes essuyées lors de la traversée. Le monarque portugais l'a ensuite renommé cap de Bonne-Espérance pour marquer l'espoir d'ouvrir la route maritime directe vers les Indes.",
-          "moyen_mnemotechnique": "Dias passe le cap 'dix ans' avant que d'autres ne rejoignent directement Calicut."
+          "categorie": "Histoire antique",
+          "question": "Quel phare de l'Antiquité, construit sur une île face à l'Égypte, figurait parmi les Sept Merveilles du monde ?",
+          "reponse": "Le phare d'Alexandrie",
+          "explication": "Érigé au IIIe siècle av. J.-C. sous la dynastie ptolémaïque, il servit de guide aux marins pendant plus d'un millénaire avant d'être détruit par des séismes.",
+          "moyen_mnemotechnique": "Alexandrie = Égypte et 7e Merveille antique."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel explorateur malouin a pris possession du Canada au nom du roi François Ier en plantant une croix à Gaspé en 1534 ?",
-          "reponse": "Jacques Cartier",
-          "explication": "Jacques Cartier a exploré le golfe puis le fleuve Saint-Laurent lors de ses expéditions successives pour la couronne de France. Il a cartographié la région et baptisé la contrée du nom de Canada, d'après le mot iroquoien 'kanata' qui signifie village. Ses voyages ont posé les premiers jalons historiques de la présence française en Amérique du Nord.",
-          "moyen_mnemotechnique": "Jacques Cartier 'cartographie' le fleuve Saint-Laurent pour la France."
+          "categorie": "Géographie",
+          "question": "Sur quelle île bretonne du Finistère se situe le phare du Creac'h, l'un des plus puissants au monde ?",
+          "reponse": "L'île d'Ouessant",
+          "explication": "Le phare du Creac'h signale l'entrée de la Manche aux navires contournant la pointe occidentale de la Bretagne.",
+          "moyen_mnemotechnique": "Ouessant = Ouest extrême de la Bretagne."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur danois au service de la Russie a prouvé la séparation entre l'Asie et l'Amérique du Nord au début du XVIIIe siècle ?",
-          "reponse": "Vitus Béring",
-          "explication": "Vitus Béring a dirigé la première et la seconde expédition du Kamtchatka sous les ordres de Pierre le Grand puis de la tsarine Anne. En 1728, il a navigué à travers le détroit qui porte désormais son nom sans toutefois apercevoir distinctement la côte de l'Alaska en raison du brouillard. C'est lors de son second voyage en 1741 qu'il a formellement abordé les côtes alaskiennes avant de mourir d'épuisement sur une île isolée.",
-          "moyen_mnemotechnique": "Le détroit de Béring sépare la Sibérie de l'Alaska : Béring a donné son nom à ce passage glacé."
+          "categorie": "Patrimoine",
+          "question": "Quel phare situé à l'embouchure de la Gironde est le plus ancien de France encore en activité et est classé à l'UNESCO ?",
+          "reponse": "Le phare de Cordouan",
+          "explication": "Surnommé le Versailles des mers, le phare de Cordouan a été construit entre 1584 et 1611 à l'initiative d'Henri III puis d'Henri IV.",
+          "moyen_mnemotechnique": "Cordouan = Roi des phares (Versailles de la mer)."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel explorateur britannique a dirigé l'expédition 'Nimrod' en 1908 puis l'expédition 'Endurance' en Antarctique en 1914 ?",
-          "reponse": "Ernest Shackleton",
-          "explication": "Ernest Shackleton est resté célèbre pour son héroïsme lors du naufrage de l'Endurance, broyée par les glaces de la mer de Weddell en 1915. Il a réussi à maintenir l'ensemble de son équipage en vie pendant de longs mois d'hivernage précaire sur la banquise dérivante. Après un périple de 1 300 kilomètres en canot de sauvetage à travers l'océan Austral, il a secouru la totalité de ses hommes sans perdre une seule vie.",
-          "moyen_mnemotechnique": "Shackleton ne perd aucun homme : son endurance mentale dépasse la glace antarctique."
+          "categorie": "Histoire maritime",
+          "question": "Quel ingénieur britannique a conçu en 1698 la toute première tour en bois du célèbre phare d'Eddystone ?",
+          "reponse": "Henry Winstanley",
+          "explication": "Henry Winstanley périt tragiquement dans son propre phare lors de la Grande Tempête de 1703 qui détruisit entièrement la structure.",
+          "moyen_mnemotechnique": "Winstanley = Premier bâtisseur d'Eddystone."
         }
       ]
     },
     {
-      "titre": "Les Éléments Chimiques et leurs Secrets",
-      "description": "Quatre questions sur le tableau périodique et la matière fondamentale.",
+      "titre": "Les opéra italiens",
+      "description": "Questions sur le grand répertoire lyrique italien du XIXe et XXe siècle.",
       "questions": [
         {
-          "categorie": "Sciences",
-          "question": "Quel métal de transition, de numéro atomique 79 et de symbole Au, est réputé pour sa remarquable inaltérabilité ?",
-          "reponse": "L'or",
-          "explication": "L'or est un métal noble résistant à la plupart des acides ordinaires, ne pouvant être dissous que par l'eau régale ou le cyanure. Son symbole Au provient du substantif latin 'aurum', qui signifie lueur naissante ou aurore. Extrêmement ductile et malléable, il a servi de réserve monétaire de référence pendant des siècles.",
-          "moyen_mnemotechnique": "Le symbole Au évoque l'Aurore dorée."
+          "categorie": "Musique classique",
+          "question": "Quel compositeur romantique italien est l'auteur des opéras emblématiques \"La Traviata\" et \"Rigoletto\" ?",
+          "reponse": "Giuseppe Verdi",
+          "explication": "Verdi est la figure centrale de l'opéra italien du XIXe siècle, symbole culturel et politique du Risorgimento.",
+          "moyen_mnemotechnique": "Verdi = Viva V.E.R.D.I. (symbole de l'Italie)."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel élément radioactif naturel, de numéro atomique 92, a été découvert par le chimiste Martin Heinrich Klaproth en 1789 ?",
-          "reponse": "L'uranium",
-          "explication": "Martin Heinrich Klaproth a isolé l'oxyde de cet élément à partir de la pechblende et l'a nommé d'après la planète Uranus découverte huit ans plus tôt par William Herschel. L'uranium possède plusieurs isotopes, dont l'uranium 235 qui est la seule matière fissile naturelle utilisée comme combustible nucléaire civil et militaire. Sa radioactivité n'a été mise en évidence qu'en 1896 par Henri Becquerel.",
-          "moyen_mnemotechnique": "La planète Uranus découverte en 1781 a directement donné son nom à l'uranium en 1789."
+          "categorie": "Musique lyrique",
+          "question": "Dans quel opéra inachevé de Giacomo Puccini entend-on le célébrissime air pour ténor \"Nessun dorma\" ?",
+          "reponse": "Turandot",
+          "explication": "Se déroulant en Chine, cet opéra raconte l'histoire du prince Calaf cherchant à conquérir le cœur de la cruelle princesse Turandot.",
+          "moyen_mnemotechnique": "Turandot = Nessun dorma."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel gaz noble le plus lourd chimiquement stable, de numéro atomique 54, est utilisé dans les phares automobiles et la propulsion spatiale ?",
-          "reponse": "Le xénon",
-          "explication": "Le xénon a été découvert en 1898 par William Ramsay et Morris Travers lors de la distillation fractionnée de l'air liquide. Son nom provient du mot grec 'xenos', signifiant étranger ou rare, en référence à son infime concentration atmosphérique. Il trouve un usage de premier plan dans les moteurs ioniques des sondes spatiales grâce à sa masse atomique élevée et son inertie chimique.",
-          "moyen_mnemotechnique": "Xénon commence par X comme xénophobe : il refuse de se mélanger aux autres atomes car c'est un gaz noble."
+          "categorie": "Musique classique",
+          "question": "Quel malicieux personnage principal donne son nom à l'opéra \"Le Barbier de Séville\" de Gioachino Rossini ?",
+          "reponse": "Figaro",
+          "explication": "Valet rusé et inventif, Figaro aide le comte Almaviva à séduire la jeune Rosine malgré l'opposition du docteur Bartolo.",
+          "moyen_mnemotechnique": "Figaro = Le Barbier."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel élément chimique, de numéro atomique 84 et nommé en l'honneur de la patrie natale de Marie Curie, émet un puissant rayonnement alpha ?",
-          "reponse": "Le polonium",
-          "explication": "Le polonium a été isolé en juillet 1898 par Pierre et Marie Curie lors du traitement minutieux de tonnes de pechblende. C'était le tout premier élément chimique découvert par le couple au cours de leurs recherches sur la radioactivité spontanée de l'uranium. Marie Curie a choisi cette dénomination pour sensibiliser l'opinion publique internationale au sort de la Pologne, alors démembrée entre la Russie, la Prusse et l'Autriche.",
-          "moyen_mnemotechnique": "Polonium pour Pologne, la terre natale de Maria Skłodowska-Curie."
+          "categorie": "Musique lyrique",
+          "question": "Quel opéra bel cantiste tragique composé par Vincenzo Bellini en 1831 contient la célèbre prière \"Casta Diva\" ?",
+          "reponse": "Norma",
+          "explication": "Norma retrace l'histoire d'une grande prêtresse druidique en Gaule romaine déchirée entre son devoir et son amour secret pour un Romain.",
+          "moyen_mnemotechnique": "Norma = Casta Diva."
         }
       ]
     },
     {
-      "titre": "Les Figures de la Philosophie Antique",
-      "description": "Quatre jalons de la pensée grecque et romaine des origines.",
+      "titre": "Les grands fleuves d'Amérique du Sud",
+      "description": "Questions consacrées à l'hydrographie du continent sud-américain.",
       "questions": [
         {
-          "categorie": "Philosophie",
-          "question": "Quel penseur présocratique de Milet est considéré comme le premier philosophe et mathématicien pour son théorème sur les triangles ?",
-          "reponse": "Thalès de Milet",
-          "explication": "Thalès de Milet est traditionnellement tenu pour le fondateur de la philosophie naturelle ionienne en cherchant à expliquer l'univers sans recourir aux mythes traditionnels. Il a posé l'eau comme principe primordial constitutif de toute matière existante. Les historiens des sciences lui attribuent également le célèbre théorème d'intersection de droites parallèles qui porte son nom.",
-          "moyen_mnemotechnique": "Thalès débute par T comme 'Triangle' et 'Théorème' d'interception."
+          "categorie": "Géographie",
+          "question": "Quel fleuve géant possède le débit le plus élevé de la planète et traverse le Nord du Brésil ?",
+          "reponse": "L'Amazone",
+          "explication": "L'Amazone déverse à lui seul environ 20 % de l'eau douce rejetée dans les océans de la planète.",
+          "moyen_mnemotechnique": "Amazone = Plus grand débit mondial."
         },
         {
-          "categorie": "Philosophie",
-          "question": "Quel philosophe d'Éphèse est célèbre pour sa formule du perpétuel devenir selon laquelle 'on ne se baigne jamais deux fois dans le même fleuve' ?",
-          "reponse": "Héraclite",
-          "explication": "Héraclite d'Éphèse, surnommé 'l'Obscur' en raison de son style aphoristique et énigmatique, a développé une métaphysique fondée sur le flux incessant des choses. Pour lui, le feu constitue l'élément originel et le monde résulte de la tension harmonieuse d'opposés perpétuels. Sa pensée a profondément inspiré les stoïciens ultérieurs ainsi que la dialectique de Hegel.",
-          "moyen_mnemotechnique": "Héraclite rime avec 'fuite' : chez lui, le temps et l'eau fuient sans fin."
+          "categorie": "Géographie",
+          "question": "Quel fleuve majeur du Venezuela se jette dans l'océan Atlantique par un immense delta en face de Trinidad ?",
+          "reponse": "L'Orénoque",
+          "explication": "Long de plus de 2 100 kilomètres, l'Orénoque est l'un des fleuves principaux du nord de l'Amérique du Sud.",
+          "moyen_mnemotechnique": "Orénoque = Fleuve emblématique du Venezuela."
         },
         {
-          "categorie": "Philosophie",
-          "question": "Quel philosophe provocateur de Sinope, chef de file du cynisme, vivait dépouillé dans une jarre de céramique dans les rues d'Athènes ?",
-          "reponse": "Diogène de Sinope",
-          "explication": "Diogène de Sinope rejetait les conventions sociales superflues, les honneurs et les biens matériels pour prôner une autarcie radicale conforme à la nature. Selon l'anecdote célèbre rapportée par Plutarque, il aurait demandé à Alexandre le Grand de s'écarter un peu de son soleil. Il parcourait également les rues en plein jour avec une lanterne allumée en prétendant chercher 'un homme véritable'.",
-          "moyen_mnemotechnique": "Diogène vivait dans sa 'gêne' matérielle choisie : un simple tonneau lui suffisait."
+          "categorie": "Géographie",
+          "question": "Quel fleuve naît au Brésil et rejoint le fleuve Uruguay pour former l'estuaire du Río de la Plata ?",
+          "reponse": "Le Paraná",
+          "explication": "Le Paraná traverse le Brésil, le Paraguay et l'Argentine et alimente la célèbre centrale hydroélectrique d'Itaipu.",
+          "moyen_mnemotechnique": "Paraná = Forme le Río de la Plata avec l'Uruguay."
         },
         {
-          "categorie": "Philosophie",
-          "question": "Quel philosophe stoïcien romain, précepteur de l'empereur Néron, est l'auteur des « Lettres à Lucilius » et du traité « De la brièveté de la vie » ?",
-          "reponse": "Sénèque",
-          "explication": "Sénèque a exercé une influence politique considérable à Rome durant les premières années du règne de son élève Néron. Ses écrits moraux exhortent à la modération des passions, à l'acceptation sereine de la destinée et à la culture d'une âme inébranlable. Compromis malgré lui dans la conjuration de Pison en 65 après J.-C., il a reçu l'ordre de son ancien disciple de se donner la mort, acte qu'il a accompli avec un stoïcisme exemplaire.",
-          "moyen_mnemotechnique": "Sénèque écrit à Lucilius pour lui apprendre à rester sage face aux caprices du destin."
+          "categorie": "Géographie",
+          "question": "Quel est le principal fleuve de Colombie qui coule du sud vers le nord entre les cordillères centrale et orientale ?",
+          "reponse": "Le Magdalena",
+          "explication": "Arstère vitale de la Colombie sur plus de 1 500 kilomètres, le Magdalena se jette dans la mer des Caraïbes à Barranquilla.",
+          "moyen_mnemotechnique": "Magdalena = Arterie fluviale de la Colombie."
         }
       ]
     },
     {
-      "titre": "Les Capitales Traversées par un Fleuve Célèbre",
-      "description": "Quatre villes majeures du monde et leurs artères fluviales emblématiques.",
+      "titre": "Découvertes en chimie",
+      "description": "Questions relatives à l'identification des éléments chimiques et des pionniers de la matière.",
       "questions": [
         {
-          "categorie": "Géographie",
-          "question": "Quelle capitale fédérale des États-Unis a été bâtie sur les rives du fleuve Potomac ?",
-          "reponse": "Washington (ou Washington D.C.)",
-          "explication": "Créée par une décision du Congrès américain en 1790, la capitale fédérale Washington s'étend le long du fleuve Potomac entre les États du Maryland et de la Virginie. Le plan urbain néoclassique monumental a été conçu par l'ingénieur français Pierre Charles L'Enfant. Le Potomac offre un débouché direct vers la vaste baie de Chesapeake et l'océan Atlantique.",
-          "moyen_mnemotechnique": "Le président Washington contemplait le Potomac depuis sa résidence de Mount Vernon."
+          "categorie": "Chimie",
+          "question": "Quel gas noble ultra-léger, identifié d'abord dans le spectre du Soleil en 1868, porte le symbole He ?",
+          "reponse": "L'hélium",
+          "explication": "L'hélium a été détecté par l'astronome Jules Janssen lors d'une éclipse solaire avant d'être isolé sur Terre par William Ramsay.",
+          "moyen_mnemotechnique": "Hélium vient du grec Hélios (le Soleil)."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quelle capitale de la Pologne est traversée de part en part par les méandres de la Vistule ?",
-          "reponse": "Varsovie",
-          "explication": "Varsovie a succédé à Cracovie comme capitale du royaume de Pologne à la fin du XVIe siècle sous le règne de Sigismond III Vasa. La Vistule sépare le centre historique et royal de la ville sur la rive gauche du quartier populaire de Praga sur la rive droite. Entièrement détruite durant la Seconde Guerre mondiale, sa vieille ville a été minutieusement reconstruite à l'identique d'après les toiles de Bernardo Bellotto.",
-          "moyen_mnemotechnique": "La Vistule arrose Varsovie : les deux noms commencent par la lettre V."
+          "categorie": "Sciences",
+          "question": "Quel savant français guillotiné en 1794 a établi la loi de conservation de la masse et nommé l'oxygène ?",
+          "reponse": "Antoine Lavoisier",
+          "explication": "Auteur de la célèbre maxime « Rien ne se perd, rien ne se crée, tout se transforme », Lavoisier est le père de la chimie moderne.",
+          "moyen_mnemotechnique": "Lavoisier = Rien ne se perd, tout se transforme."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quelle capitale d'Égypte s'étend de part et d'autre des rives du Nil en amont immédiat de son vaste delta ?",
-          "reponse": "Le Caire",
-          "explication": "Fondée en 969 par la dynastie des califes fatimides, la ville du Caire est la plus grande métropole du monde arabe et d'Afrique du Nord. Elle intègre au sein de son tissu urbain les îles fluviales de Gezira et de Roda au milieu du fleuve Nil. La cité millénaire fait face sur la rive occidentale aux célèbres pyramides du plateau de Gizeh.",
-          "moyen_mnemotechnique": "Le Caire est le 'cœur' historique bâti sur le Nil."
+          "categorie": "Histoire des sciences",
+          "question": "Quel physicien britannique a identifié en 1766 l'élément hydrogène, qu'il appelait alors « air inflammable » ?",
+          "reponse": "Henry Cavendish",
+          "explication": "Cavendish est également resté célèbre pour son expérience de 1798 ayant permis de mesurer la masse volumique moyenne de la Terre.",
+          "moyen_mnemotechnique": "Cavendish = Air inflammable (Hydrogène)."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quelle capitale d'Italie est traversée du nord au sud par le Tibre, fleuve légendaire de sa fondation ?",
-          "reponse": "Rome",
-          "explication": "Rome doit son implantation antique au point de franchissement stratégique constitué par l'île Tibérine au milieu du Tibre. Selon la mythologie romaine, c'est dans les eaux en crue de ce même fleuve que le berceau des jumeaux Romulus et Rémus se serait échoué au pied du mont Palatin. Le Tibre prend sa source dans les Apennins en Émilie-Romagne avant de se jeter dans la mer Tyrrhénienne à Ostie.",
-          "moyen_mnemotechnique": "Le Tibre arrose la 'Ville Éternelle' aux sept collines."
+          "categorie": "Chimie",
+          "question": "Quel métalloïde toxique de numéro atomique 33 a été isolé vers 1250 par le savant médiéval Albert le Grand ?",
+          "reponse": "L'arsenic",
+          "explication": "Longtemps utilisé comme poison redoutable (« la poudre de succession »), l'arsenic possède le symbole chimique As.",
+          "moyen_mnemotechnique": "Arsenic = Poison historique isolé par Albert le Grand."
         }
       ]
     }
   ],
   "face_a_face": [
     {
-      "categorie": "Personnage historique",
+      "categorie": "Personnalité scientifique",
       "indices": [
-        "Vainqueur à la bataille d'Héraclée en 280 avant J.-C., j'ai inspiré une expression désignant un succès trop chèrement payé.",
-        "Roi des Molosses et souverain d'Épire, j'étais un parent lointain d'Alexandre le Grand et l'un des plus redoutables chefs de guerre hellénistiques.",
-        "Venu secourir la cité grecque de Tarente contre l'expansion de Rome, j'ai affronté les légions romaines avec mes phalanges et des éléphants de guerre.",
-        "Déplorant mes pertes colossales après la victoire d'Ausculum, j'ai laissé mon nom à une victoire au coût dévastateur. Je suis..."
+        "J'ai reçu le prix Nobel de physique en 1903 conjointement avec mon époux et Henri Becquerel.",
+        "D'origine polonaise, j'ai mené la majeure partie de mes travaux de recherche en France à la Sorbonne.",
+        "J'ai obtenu un second prix Nobel, en chimie cette fois, en 1911 pour la découverte du radium et du polonium.",
+        "Première femme à entrer au Panthéon pour ses propres mérites, je suis la célèbre physicienne née Maria Skłodowska."
       ],
-      "reponse": "Pyrrhus Ier (ou Pyrrhus d'Épire)",
-      "explication": "Pyrrhus Ier d'Épire (318-272 av. J.-C.) était l'un des plus brillants tacticiens militaires de son époque. Invité en Italie par Tarente pour contrer la République romaine, il a remporté plusieurs batailles acharnées au prix de pertes irremplaçables parmi ses vétérans. Selon Plutarque, il se serait exclamé : 'Si nous remportons encore une victoire sur les Romains, nous sommes totalement perdus'. C'est de cet épisode qu'est née la locution consacrée 'victoire à la Pyrrhus'.",
-      "moyen_mnemotechnique": "Une victoire à la Pyrrhus est une victoire qui coûte la peau des fesses : Pyrrhus ruine son armée pour triompher."
+      "reponse": "Marie Curie",
+      "explication": "Marie Curie reste la seule personne à avoir reçu deux prix Nobel dans deux disciplines scientifiques distinctes.",
+      "moyen_mnemotechnique": "Marie Curie = Radium + Double Prix Nobel."
     },
     {
-      "categorie": "Œuvre d'art",
+      "categorie": "Patrimoine mondial",
       "indices": [
-        "Réalisée en chêne peint vers 1434, je figure deux époux aux vêtements cossus dans une chambre flamande baignée de symboles chrétiens.",
-        "Au centre de ma composition, un miroir convexe reflète deux témoins entrant dans la pièce sous une signature latine affirmant que le maître 'était là'.",
-        "Je montre un chien symbole de fidélité à leurs pieds, une seule bougie allumée au lustre et une femme vêtue d'une opulente robe verte.",
-        "Considéré comme l'un des plus illustres chefs-d'œuvre de Jan van Eyck et exposé à la National Gallery de Londres, je représente le mariage d'un riche marchand italien. Je suis..."
+        "Construite au XVe siècle sous le règne de l'empereur Pachacútec, je suis perchée à 2 430 mètres d'altitude.",
+        "Mes vestiges archéologiques ont été révélés au monde occidental en 1911 par l'explorateur américain Hiram Bingham.",
+        "Dominée par le sommet du Huayna Picchu, je suis située au Pérou au-dessus de la vallée de l'Urubamba.",
+        "Je suis la plus célèbre des citadelles incas préservées dans les Andes."
       ],
-      "reponse": "Les Époux Arnolfini (ou Le Portrait des époux Arnolfini)",
-      "explication": "Le Portrait des époux Arnolfini, peint à l'huile sur panneau en 1434 par le maître flamand Jan van Eyck, est une étape fondamentale de l'histoire de la peinture occidentale. L'œuvre frappe par son illusionnisme spatial, l'emploi virtuose des glacis à l'huile et la minutie des détails comme le reflet dans le miroir convexe où se distingue l'artiste lui-même. Elle immortalise Giovanni di Nicolao Arnolfini et son épouse au sein de la prospère communauté marchande de Bruges.",
-      "moyen_mnemotechnique": "Arnolfini s'associe au miroir 'infini' de Van Eyck qui reflète l'artiste et les témoins."
+      "reponse": "Le Machu Picchu",
+      "explication": "Inscrit au patrimoine mondial de l'UNESCO, le Machu Picchu est l'un des témoignages les plus impressionnants de l'architecture inca.",
+      "moyen_mnemotechnique": "Machu Picchu = Cité inca au Pérou."
     },
     {
-      "categorie": "Lieu célèbre",
+      "categorie": "Littérature jeunesse",
       "indices": [
-        "Inscrit sur la liste du patrimoine mondial de l'UNESCO, je fus commandé par le pharaon Ramsès II pour commémorer sa vaillance face aux Hittites.",
-        "Sauvé de la montée des eaux du lac Nasser lors de la construction du haut barrage dans les années 1960, j'ai été découpé bloc par bloc pour être remonté 65 mètres plus haut.",
-        "Chaque année, aux solstices ou dates sacrées, les rayons du soleil pénètrent mon sanctuaire profond pour illuminer les statues des dieux assis au fond du naos.",
-        "Situé au sud de l'Égypte en Nubie, je suis célèbre pour les quatre statues colossales de vingt mètres de haut taillées à même la falaise représentant le pharaon régnant. Je suis..."
+        "Mon récit débute par un dessin de serpent boa ayant avalé un éléphant, que les adultes prennent pour un chapeau.",
+        "Publié à New York en 1943, mon livre a été traduit dans plus de 500 langues et dialectes à travers le monde.",
+        "Sur mon astéroïde B 612, je prends soin d'une rose unique avant de parcourir le monde et de rencontrer un renard.",
+        "Je suis le héros éponyme du chef-d'œuvre illustré écrit par l'aviateur Antoine de Saint-Exupéry."
       ],
-      "reponse": "Le temple d'Abou Simbel (ou les temples d'Abou Simbel)",
-      "explication": "Édifié au XIIIe siècle avant notre ère sur la rive occidentale du Nil en Basse-Nubie, Abou Simbel constituait un monument de propagande pharaonique face aux peuples du sud. Menacé de submersion par la mise en eau du barrage d'Assouan, il a fait l'objet d'un sauvetage international spectaculaire coordonné par l'UNESCO entre 1964 et 1968. Deux fois par an, le phénomène du soleil levant éclairant trois des quatre statues du sanctuaire continue d'attirer des foules du monde entier.",
-      "moyen_mnemotechnique": "Abou Simbel = 'Absolument Submergé' sauvé par l'UNESCO et ses 4 géants de Ramsès II."
+      "reponse": "Le Petit Prince",
+      "explication": "Deuxième ouvrage le plus traduit au monde après la Bible, ce conte philosophique séduit toutes les générations.",
+      "moyen_mnemotechnique": "Petit Prince = Astéroïde B 612 et Saint-Exupéry."
     },
     {
-      "categorie": "Concept scientifique",
+      "categorie": "Histoire contemporaine",
       "indices": [
-        "Énoncé formellement en 1927 à l'issue des débats de l'école de Copenhague, je pose une borne intrinsèque à la précision des mesures quantiques.",
-        "J'exprime mathématiquement que le produit de l'incertitude sur la position et de l'incertitude sur la quantité de mouvement d'une particule est supérieur ou égal à la constante de Planck réduite divisée par deux.",
-        "Je brise définitivement le déterminisme absolu de la mécanique classique newtonienne en démontrant que l'observation perturbe l'état de l'objet observé.",
-        "Portant le nom du physicien théoricien allemand qui l'a formulé, je suis le principe selon lequel on ne peut mesurer simultanément avec exactitude la position et la vitesse d'une particule. Je suis..."
+        "J'ai pris un tournant décisif dans la nuit du 9 au 10 novembre 1989 à la suite d'une annonce du porte-parole Günter Schabowski.",
+        "Mon élément central était une fortification de 155 kilomètres de long érigée à partir d'août 1961.",
+        "Surnommé le « Mur de la honte », mon effondrement a symbolisé la fin de la Guerre froide en Europe.",
+        "Je suis l'événement historique correspondant à la destruction de la séparation matérielle entre l'Est et l'Ouest d'une capitale allemande."
       ],
-      "reponse": "Le principe d'incertitude de Heisenberg (ou principe d'indétermination de Heisenberg)",
-      "explication": "Le principe d'incertitude, formulé par Werner Heisenberg en 1927, stipule qu'il existe une limite fondamentale à la précision avec laquelle deux variables conjuguées (comme la position et l'impulsion) peuvent être simultanément connues. Cette limitation n'est pas due à une défaillance des appareils de mesure mais à la nature duale onde-corpuscule de la matière à l'échelle subatomique. Il constitue l'un des piliers majeurs de la physique quantique contemporaine.",
-      "moyen_mnemotechnique": "Heisenberg = Incertein-berg : la particule hésite sur son emplacement exact."
+      "reponse": "La chute du mur de Berlin",
+      "explication": "La chute du mur de Berlin a ouvert la voie à la réunification de l'Allemagne actée le 3 octobre 1990.",
+      "moyen_mnemotechnique": "Chute du mur = Berlin 1989."
     },
     {
-      "categorie": "Personnage historique",
+      "categorie": "Peinture",
       "indices": [
-        "Couronné en 1152 à Francfort puis empereur en 1155 par le pape Adrien IV, j'ai tenté d'imposer l'autorité impériale sur les riches communes d'Italie du Nord.",
-        "Battu par les cités unies de la Ligue lombarde à la bataille de Legnano en 1176, j'ai dû me réconcilier avec le pape Alexandre III lors de la paix de Venise.",
-        "Membre de la prestigieuse maison de Hohenstaufen, j'ai péri noyé en Anatolie dans les eaux du fleuve Saleph lors de la troisième croisade en 1190.",
-        "Surnommé en Italie en raison de la couleur rousse caractéristique de mes poils de menton, je suis l'empereur Frédéric Ier du Saint-Empire. Je suis..."
+        "Conservée au musée du Mauritshuis à La Haye, cette peinture à l'huile sur toile date d'environ 1665.",
+        "Surnommée parfois « La Joconde du Nord », cette œuvre est un tronie représentant une jeune femme coiffée d'un turban oriental.",
+        "Je suis le tableau le plus célèbre du peintre hollandais de Delft, Johannes Vermeer.",
+        "Mon titre fait référence au bijou accroché à l'oreille du modèle qui capte magnifiquement la lumière."
       ],
-      "reponse": "Frédéric Barberousse (ou Frédéric Ier Barberousse)",
-      "explication": "Frédéric Ier Barberousse (1122-1190) fut l'un des plus puissants souverains médiévaux du Saint-Empire romain germanique. Il a passé l'essentiel de son long règne à combattre l'émancipation des villes lombardes et l'autorité temporelle papale dans le cadre de la querelle des Guelfes et des Gibelins. Parti en Terre sainte pour reprendre Jérusalem à Saladin lors de la troisième croisade, sa disparition accidentelle dans le fleuve Saleph provoqua la débandade de la plus grande partie de son armée.",
-      "moyen_mnemotechnique": "Barberousse = 'Barbe rousse' en italien : l'empereur flamboyant qui s'est noyé en croisade."
+      "reponse": "La Jeune Fille à la perle",
+      "explication": "Ce chef-d'œuvre du Siècle d'or néerlandais captive par le regard du modèle et la maîtrise exceptionnelle du clair-obscur.",
+      "moyen_mnemotechnique": "Jeune Fille à la perle = Vermeer et La Haye."
+    },
+    {
+      "categorie": "Musique et Instruments",
+      "indices": [
+        "Descendant de la chalemie médiévale, je suis un instrument à vent de la famille des bois à perce conique.",
+        "Dans le conte musical \"Pierre et le Loup\" de Sergueï Prokofiev, mon timbre incarne le personnage du Canard.",
+        "C'est moi qui donne la note « la » de référence pour accorder l'ensemble des musiciens de l'orchestre symphonique.",
+        "Je suis un instrument à anche double, cousin plus aigu du basson et du cor anglais."
+      ],
+      "reponse": "Le hautbois",
+      "explication": "Grâce à son timbre clair, perçant et stable, le hautbois est traditionnellement chargé de donner le la dans les orchestres.",
+      "moyen_mnemotechnique": "Hautbois = Donneur du \"La\" et timbre du Canard."
+    },
+    {
+      "categorie": "Zoologie",
+      "indices": [
+        "Possédant le plus gros cerveau de tout le règne animal, je suis le plus grand prédateur à dents vivant sur Terre.",
+        "Je suis capable d'effectuer des plongées apnéiques à plus de 2 000 mètres de profondeur pour chasser des calamars géants.",
+        "J'ai inspiré le roman d'Herman Melville paru en 1851 à travers le personnage mythique de Moby Dick.",
+        "Je suis un grand cétacé odontocète reconnaissable à mon énorme tête rectangulaire contenant du spermaceti."
+      ],
+      "reponse": "Le cachalot",
+      "explication": "Le cachalot (Physeter macrocephalus) est célèbre pour sa tête disproportionnée remplie d'une huile appelée spermaceti qui l'aide dans ses plongées extrêmes.",
+      "moyen_mnemotechnique": "Cachalot = Moby Dick et plongeur profond."
+    },
+    {
+      "categorie": "Mythologie grecque",
+      "indices": [
+        "Fils du Titan Japet et de l'Océanide Clymène, mon nom grec signifie « celui qui réfléchit à l'avance ».",
+        "Pour avoir trompé Zeus lors du partage du sacrifice de Mékoné, j'ai subi le châtiment du mont Caucase.",
+        "Attaché à un rocher, un aigle venait me dévorer le foie chaque jour jusqu'à ma délivrance par Héraclès.",
+        "Je suis le Titan héroïque qui a dérobé le feu sacré de l'Olympe dans une tige de férule pour l'offrir aux hommes."
+      ],
+      "reponse": "Prométhée",
+      "explication": "Figure majeure du mythe fondateur de la civilisation humaine dans la Grèce antique, Prométhée incarne la connaissance apportée aux hommes.",
+      "moyen_mnemotechnique": "Prométhée = Voleur du feu divin et aigle sur le foie."
     }
   ]
 }
