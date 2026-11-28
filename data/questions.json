@@ -1,205 +1,205 @@
 {
   "date_generation": "2026-11-28",
-  "titre_session": "Grandes Figures et Découvertes du Savoir",
+  "titre_session": "Session d'entraînement d'élite - Questions pour un champion",
   "neuf_points": [
     {
-      "categorie": "Littérature",
-      "question": "Quel écrivain français est l'auteur du roman 'Le Rouge et le Noir' publié en 1830 ?",
-      "reponse": "Stendhal",
-      "explication": "De son vrai nom Henri Beyle, Stendhal est une figure majeure du réalisme français. Son œuvre met en scène Julien Sorel, un jeune homme ambitieux cherchant à s'élever socialement. Le titre fait référence aux deux voies possibles pour réussir : l'Église (le noir) ou l'armée (le rouge).",
-      "moyen_mnemotechnique": "Stendhal : S comme Sorel, le héros qui voulait gravir l'échelle sociale."
-    },
-    {
-      "categorie": "Sciences",
-      "question": "Quel organe du corps humain est responsable de la production de la bile ?",
-      "reponse": "Le foie",
-      "explication": "Le foie est la plus grande glande du corps humain. Il joue un rôle crucial dans le métabolisme, la détoxification et la production de la bile, essentielle à la digestion des graisses. La bile est ensuite stockée dans la vésicule biliaire.",
-      "moyen_mnemotechnique": "Le foie filtre tout, même quand on fait des 'foies' (folies) alimentaires."
-    },
-    {
       "categorie": "Histoire",
-      "question": "Quelle reine d'Angleterre a régné pendant l'âge d'or élisabéthain ?",
-      "reponse": "Élisabeth Ière",
-      "explication": "Fille d'Henri VIII et d'Anne Boleyn, elle a dirigé l'Angleterre de 1558 à 1603. Son règne est marqué par l'épanouissement de la culture anglaise, notamment avec Shakespeare, et la victoire sur l'Invincible Armada espagnole.",
-      "moyen_mnemotechnique": "Élisabeth Ière : La 'Reine Vierge' qui a uni son pays pour toujours."
+      "question": "Quel souverain carolingien fut couronné empereur d'Occident par le pape Étienne IV à Reims en 816 ?",
+      "reponse": "Louis le Pieux",
+      "explication": "Fils et unique successeur survivant de Charlemagne, Louis Ier dit 'le Pieux' ou 'le Débonnaire' avait déjà été couronné par son père en 813 à Aix-la-Chapelle. Le sacre par le pape Étienne IV en 816 à Reims inaugure la tradition du couronnement des rois de France dans cette cathédrale. Son règne est marqué par de violentes luttes de succession entre ses fils.",
+      "moyen_mnemotechnique": "Pieux comme Reims : le fils de Charlemagne associe piété et onction papale à Reims."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel pays est surnommé 'le pays du Soleil-Levant' ?",
-      "reponse": "Le Japon",
-      "explication": "Le nom Japon vient du chinois 'Riben' qui signifie 'origine du soleil'. Comme le Japon est situé à l'est de la Chine, le soleil semble s'y lever plus tôt pour les observateurs continentaux.",
-      "moyen_mnemotechnique": "Japon = J'apprends à voir le soleil se lever à l'Est."
+      "question": "Quelle est la capitale officielle et le siège du gouvernement des Pays-Bas ?",
+      "reponse": "Amsterdam",
+      "explication": "Bien que La Haye accueille le parlement, le gouvernement et les ambassades étrangères, la constitution néerlandaise désigne sans équivoque Amsterdam comme capitale officielle du royaume. Cette distinction bicéphale existe depuis le début du XIXe siècle. Amsterdam est également la ville la plus peuplée du pays.",
+      "moyen_mnemotechnique": "Amsterdam est la capitale sur le papier (titre), La Haye est la capitale par l'action (pouvoir)."
     },
     {
-      "categorie": "Arts",
-      "question": "Quel célèbre sculpteur français a réalisé 'Le Penseur' ?",
-      "reponse": "Auguste Rodin",
-      "explication": "Initialement conçue pour surplomber la 'Porte de l'Enfer', cette sculpture représente Dante Alighieri méditant sur son œuvre. Rodin a révolutionné la sculpture moderne par ses jeux d'ombre et de lumière sur les surfaces inachevées.",
-      "moyen_mnemotechnique": "Rodin : 'Rod' comme une tige de métal, le penseur est figé dans le bronze."
+      "categorie": "Sciences",
+      "question": "Quel organite cellulaire assure la synthèse des protéines en traduisant l'ARN messager ?",
+      "reponse": "Le ribosome",
+      "explication": "Le ribosome est un complexe ribonucléoprotéique composé de deux sous-unités chez les procaryotes comme chez les eucaryotes. Il lit la séquence de nucléotides d'un ARNm et assemble les acides aminés apportés par les ARN de transfert. Découvert au milieu des années 1950 par George Palade, il est essentiel à la vie cellulaire.",
+      "moyen_mnemotechnique": "Ribo-some : 'ribo' comme ARN ribosomique, l'usine qui fabrique les 'sommes' de protéines."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel écrivain autrichien est l'auteur du roman 'Le Monde d'hier. Souvenirs d'un Européen' achevé peu avant son suicide en 1942 ?",
+      "reponse": "Stefan Zweig",
+      "explication": "Réfugié à Petrópolis au Brésil pour fuir le nazisme, Stefan Zweig rédige cette vibrante autobiographie nostalgique de la Vienne impériale d'avant 1914. L'ouvrage constitue un témoignage capital sur le naufrage intellectuel et moral de l'Europe de l'entre-deux-guerres. Zweig s'est suicidé avec son épouse Lotte le 22 février 1942.",
+      "moyen_mnemotechnique": "Zweig a regardé le monde d'hier disparaître à la fin de l'alphabet des empires."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur est le créateur de la saga cinématographique 'Star Wars' ?",
-      "reponse": "George Lucas",
-      "explication": "George Lucas a bouleversé le cinéma mondial avec la sortie du premier volet en 1977. Il a fondé Lucasfilm et Industrial Light & Magic, révolutionnant les effets spéciaux au cinéma.",
-      "moyen_mnemotechnique": "Lucas : L'astuce est de se souvenir que la Force est avec Luke (Lucas)."
+      "question": "Quel réalisateur suédois a mis en scène Max von Sydow jouant aux échecs avec la Mort dans 'Le Septième Sceau' en 1957 ?",
+      "reponse": "Ingmar Bergman",
+      "explication": "Sorti en 1957, 'Le Septième Sceau' est l'une des œuvres maîtresses d'Ingmar Bergman et lui a valu le Prix du jury au Festival de Cannes. L'histoire suit le chevalier Antonius Block de retour des croisades dans une Suède ravagée par la peste noire. La partie d'échecs sur la plage contre la Mort est devenue l'une des scènes les plus parodiées et célèbres du cinéma mondial.",
+      "moyen_mnemotechnique": "Berg-man : l'homme de la montagne nordique qui défie la Mort sur un échiquier."
     },
     {
       "categorie": "Musique",
-      "question": "Quel instrument à cordes frappées est le précurseur direct du piano moderne ?",
-      "reponse": "Le clavecin",
-      "explication": "Bien que le clavecin fonctionne par pincement, il est le prédécesseur des instruments à clavier occidentaux. Le piano, contrairement au clavecin, utilise des marteaux qui frappent les cordes, permettant une nuance sonore absente du clavecin.",
-      "moyen_mnemotechnique": "Clavecin : C'est comme le piano, mais il pince le son au lieu de le frapper."
+      "question": "Dans quel opéra de Georges Bizet entend-on le célèbre air 'L'amour est un oiseau rebelle' ?",
+      "reponse": "Carmen",
+      "explication": "Créé en 1875 à l'Opéra-Comique de Paris sur un livret de Meilhac et Halévy d'après Prosper Mérimée, cet opéra raconte la passion fatale du brigadier Don José pour la bohémienne Carmen. L'air en question est une habanera chantée dès le premier acte pour définir le caractère libre et insoumis du personnage principal. Bizet mourut brutalement trois mois après la création de l'œuvre sans connaître son triomphe universel.",
+      "moyen_mnemotechnique": "Carmen chante l'amour oiseau pour charmer Don José."
     },
     {
       "categorie": "Mythologie",
-      "question": "Quel dieu grec est le maître des océans et des tempêtes ?",
-      "reponse": "Poséidon",
-      "explication": "Frère de Zeus et d'Hadès, Poséidon règne sur les mers avec son trident. Il est souvent représenté sur un char tiré par des hippocampes et peut provoquer des séismes en frappant le sol avec son arme.",
-      "moyen_mnemotechnique": "Poséidon : Posez les pieds dans l'eau, il est là."
+      "question": "Quel héros scandinave et germanique forge l'épée Gram pour abattre le dragon Fáfnir ?",
+      "reponse": "Sigurd",
+      "explication": "Héros central de la Völsunga saga dans la tradition nordique, Sigurd est connu sous le nom de Siegfried dans la Chanson des Nibelungen. Conseillé par le forgeron Regin, il reconstitue l'épée brisée de son père Sigmund afin de terrasser le cupide Fáfnir. En goûtant le sang du monstre, Sigurd acquiert la capacité de comprendre le langage des oiseaux.",
+      "moyen_mnemotechnique": "Sigurd fend le dragon avec son épée Gram sans le moindre égard."
     },
     {
       "categorie": "Sport",
-      "question": "Dans quel sport utilise-t-on un 'birdie' ou volant ?",
-      "reponse": "Le badminton",
-      "explication": "Le volant (ou birdie) est un projectile en plumes ou en plastique, extrêmement léger, qui suit une trajectoire aérodynamique particulière. Le badminton est l'un des sports de raquette les plus rapides au monde.",
-      "moyen_mnemotechnique": "Badminton : Le volant vole comme un oiseau (birdie)."
+      "question": "Quel tenniste suédois a remporté 11 tournois du Grand Chelem en simple dont 6 Roland-Garros et 5 Wimbledon consécutifs entre 1974 et 1981 ?",
+      "reponse": "Björn Borg",
+      "explication": "Surnommé 'Ice Borg' en raison de son flegme olympien sur les courts, Björn Borg a révolutionné le tennis moderne par son lift puissant et son revers à deux mains. Il fut le premier joueur de l'ère Open à enchaîner le doublé Roland-Garros et Wimbledon trois années d'affilée. Il prit sa retraite sportive de façon précoce à seulement 26 ans.",
+      "moyen_mnemotechnique": "Borg le cyborg : 11 titres majeurs sans exprimer la moindre émotion."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel peintre hollandais du XVIIe siècle a immortalisé sa ville natale dans 'La Ruelle' et 'Vue de Delft' ?",
+      "reponse": "Johannes Vermeer",
+      "explication": "Né et mort à Delft, Johannes Vermeer est l'un des plus grands maîtres de l'âge d'or hollandais, célèbre pour son traitement subtil de la lumière naturelle. 'Vue de Delft' est l'un de ses très rares paysages extérieurs, abondamment admiré et décrit par Marcel Proust dans 'À la recherche du temps perdu' avec le fameux 'petit pan de mur jaune'. L'artiste ne peignait que deux à trois toiles par an.",
+      "moyen_mnemotechnique": "Vermeer est le maître de la lumière intérieure, mais sa ville s'admire dans Delft."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les grandes découvertes",
-      "description": "Explorateurs et routes maritimes historiques.",
+      "titre": "Les grands fleuves d'Asie",
+      "description": "Quatre questions sur les artères fluviales majeures du continent asiatique.",
       "questions": [
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur portugais a atteint les Indes en contournant le cap de Bonne-Espérance en 1498 ?",
-          "reponse": "Vasco de Gama",
-          "explication": "Il a ouvert la route maritime directe vers l'Inde, permettant au Portugal de dominer le commerce des épices.",
-          "moyen_mnemotechnique": "Gama comme la gamme des épices qu'il cherchait."
+          "categorie": "Géographie",
+          "question": "Quel est le plus long fleuve d'Asie et le troisième du monde par sa longueur ?",
+          "reponse": "Le Yangzi Jiang",
+          "explication": "Long d'environ 6 300 kilomètres, le Yangzi Jiang traverse la Chine d'ouest en est depuis le plateau tibétain jusqu'à la mer de Chine orientale près de Shanghai. Il abrite notamment le barrage des Trois-Gorges, la plus grande centrale hydroélectrique de la planète. Son bassin hydrographique nourrit près d'un tiers de la population chinoise.",
+          "moyen_mnemotechnique": "Yangzi égale Yangtze, le géant d'Asie orientale."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel explorateur génois, au service de l'Espagne, a atteint les Bahamas en 1492 ?",
-          "reponse": "Christophe Colomb",
-          "explication": "Il pensait avoir atteint les Indes, mais a découvert le continent américain pour les Européens.",
-          "moyen_mnemotechnique": "Colomb : Il a colonisé le Nouveau Monde."
+          "categorie": "Géographie",
+          "question": "Quel fleuve sacré d'Inde prend sa source dans l'Himalaya au glacier de Gangotri avant de former un immense delta avec le Brahmapoutre au Bangladesh ?",
+          "reponse": "Le Gange",
+          "explication": "Le Gange coule sur plus de 2 500 kilomètres à travers les plaines fertiles de l'Inde du Nord. Vénéré comme une déesse par les hindous, il est le théâtre de pèlerinages massifs comme la Kumbh Mela à Prayagraj et de bains rituels purificateurs à Varanasi. Il souffre aujourd'hui d'une pollution industrielle et urbaine critique.",
+          "moyen_mnemotechnique": "Gange vient de Gangotri : le fleuve sacré par excellence de l'Inde."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel explorateur portugais a mené la première expédition à faire le tour du monde ?",
-          "reponse": "Fernand de Magellan",
-          "explication": "Bien qu'il soit mort aux Philippines, son expédition a prouvé empiriquement la rotondité de la Terre.",
-          "moyen_mnemotechnique": "Magellan : 'Mag' comme le tour de magie de faire le tour du monde."
+          "categorie": "Géographie",
+          "question": "Quel fleuve transfrontalier d'Asie du Sud-Est traverse ou borde six pays : Chine, Birmanie, Laos, Thaïlande, Cambodge et Viêt Nam ?",
+          "reponse": "Le Mékong",
+          "explication": "Surnommé le 'fleuve aux neuf dragons' au Viêt Nam où il se jette par un vaste delta, le Mékong s'étire sur plus de 4 350 kilomètres. Il joue un rôle hydrologique crucial en alimentant le lac Tonlé Sap au Cambodge lors de crues inversées saisonnières. Son bassin est l'un des écosystèmes fluviaux les plus riches au monde en biodiversité piscicole.",
+          "moyen_mnemotechnique": "Mékong relie six pays comme un méga-pont aquatique en Indochine."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel explorateur anglais a cartographié la Nouvelle-Zélande et l'Australie au XVIIIe siècle ?",
-          "reponse": "James Cook",
-          "explication": "Ses trois voyages dans le Pacifique ont permis des avancées majeures en cartographie et en botanique.",
-          "moyen_mnemotechnique": "Cook : Il 'cuisine' des cartes précises."
+          "categorie": "Géographie",
+          "question": "Quel fleuve russe de Sibérie orientale se jette dans l'océan Arctique par un gigantesque delta protégé après avoir arrosé la ville de Iakoutsk ?",
+          "reponse": "La Léna",
+          "explication": "Longue de 4 400 kilomètres, la Léna prend naissance dans les monts Baïkal et coule entièrement sur le territoire de la fédération de Russie. Elle est célèbre pour ses 'colonnes de la Léna', spectaculaires falaises de calcaire classées au patrimoine mondial de l'UNESCO. Elle reste gelée pendant près de sept mois de l'année.",
+          "moyen_mnemotechnique": "Léna passe à Iakoutsk avant de geler dans l'Arctique."
         }
       ]
     },
     {
-      "titre": "Les éléments chimiques",
-      "description": "Les composants fondamentaux de la matière.",
+      "titre": "Les lauréats du prix Nobel de littérature",
+      "description": "Quatre questions sur de grandes plumes distinguées par l'Académie suédoise.",
       "questions": [
         {
-          "categorie": "Sciences",
-          "question": "Quel gaz est le plus abondant dans l'atmosphère terrestre ?",
-          "reponse": "L'azote",
-          "explication": "L'azote représente environ 78 % de l'air que nous respirons, suivi de l'oxygène à 21 %.",
-          "moyen_mnemotechnique": "Azote : Il est partout, il est le 'A' de l'air."
+          "categorie": "Littérature",
+          "question": "Quel auteur français reçut le premier prix Nobel de littérature de l'histoire en 1901 ?",
+          "reponse": "Sully Prudhomme",
+          "explication": "Membre du mouvement parnassien, Sully Prudhomme fut couronné en 1901 pour son œuvre poétique marquée par un idéalisme élevé et une grande rigueur formelle. Ce choix suscita une vive controverse internationale, beaucoup estimant que Léon Tolstoï méritait ce premier sacre. Le poète utilisa l'argent du prix pour créer un concours de poésie à la Société des gens de lettres.",
+          "moyen_mnemotechnique": "Sully Prudhomme : le premier homme primé avec prudence par l'Académie."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel métal liquide est utilisé dans les thermomètres anciens ?",
-          "reponse": "Le gallium",
-          "explication": "Attention, si le mercure est proscrit, le gallium est souvent cité pour ses propriétés de fusion à basse température.",
-          "moyen_mnemotechnique": "Gallium : Il fond dans la main, comme la glace."
+          "categorie": "Littérature",
+          "question": "Quel écrivain colombien, chef de file du réalisme magique et auteur de 'Cent ans de solitude', a reçu le prix Nobel en 1982 ?",
+          "reponse": "Gabriel García Márquez",
+          "explication": "Affectueusement surnommé 'Gabo', Gabriel García Márquez a immortalisé le village fictif de Macondo et la dynastie des Buendía dans 'Cent ans de solitude' en 1967. Son discours de réception à Stockholm, intitulé 'La Solitude de l'Amérique latine', a marqué l'histoire littéraire mondiale. Il est également l'auteur de 'Chronique d'une mort annoncée' et de 'L'Amour aux temps du choléra'.",
+          "moyen_mnemotechnique": "García Márquez a mis cent ans de solitude au sommet des Nobel."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel élément chimique est la base de toute la vie organique connue ?",
-          "reponse": "Le silicium",
-          "explication": "En réalité, c'est le carbone, mais le silicium est souvent étudié comme alternative théorique.",
-          "moyen_mnemotechnique": "Carbone : C comme la base du Vivant."
+          "categorie": "Littérature",
+          "question": "Quelle autrice polonaise a reçu le prix Nobel de littérature 2018 pour des romans tels que 'Les Pérégrins' et 'Les Livres de Knorr' ?",
+          "reponse": "Olga Tokarczuk",
+          "explication": "Psychologue de formation, Olga Tokarczuk est saluée pour son imagination narrative et sa polyvalence encyclopédique qui franchit les frontières culturelles. Son roman 'Les Pérégrins' a également remporté le prestigieux Man Booker International Prize en 2018. Très engagée, elle dénonce fréquemment les dérives nationalistes et écologiques contemporaines.",
+          "moyen_mnemotechnique": "Tokarczuk : la plume voyageuse polonaise des Pérégrins."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel gaz noble est utilisé dans les enseignes lumineuses pour produire une lumière rouge ?",
-          "reponse": "Le néon",
-          "explication": "Le néon est un gaz inerte qui émet une lumière vive lorsqu'il est traversé par un courant électrique.",
-          "moyen_mnemotechnique": "Néon : Ça brille, ça éclaire la nuit."
+          "categorie": "Littérature",
+          "question": "Quel dramaturge et romancier irlandais, auteur d''En attendant Godot', reçut le prix Nobel en 1969 mais refusa de se rendre à la cérémonie ?",
+          "reponse": "Samuel Beckett",
+          "explication": "Figure majeure du théâtre de l'absurde, Samuel Beckett a rédigé l'essentiel de son œuvre en français avant de l'auto-traduire en anglais. Profondément discret et fuyant les mondanités, il laissa son éditeur Jérôme Lindon recevoir la récompense à Stockholm. Sa pièce 'Fin de partie' et sa trilogie romanesque ('Molloy', 'Malone meurt', 'L'Innommable') restent des jalons de la modernité.",
+          "moyen_mnemotechnique": "Godot n'est jamais venu, et Beckett n'est pas venu chercher son Nobel."
         }
       ]
     },
     {
-      "titre": "Philosophie antique",
-      "description": "Les penseurs qui ont forgé la pensée occidentale.",
+      "titre": "La conquête spatiale soviétique",
+      "description": "Quatre questions sur les grandes étapes du programme spatial de l'URSS.",
       "questions": [
         {
-          "categorie": "Philosophie",
-          "question": "Quel philosophe grec est le maître de Platon ?",
-          "reponse": "Socrate",
-          "explication": "Il n'a rien écrit, privilégiant la maïeutique pour faire accoucher les esprits de la vérité.",
-          "moyen_mnemotechnique": "Socrate : Il 'soc' (s'occupe) de faire penser les autres."
+          "categorie": "Sciences",
+          "question": "Quel ingénieur soviétique d'origine ukrainienne fut le 'constructeur en chef' secret des fusées R-7 et des premiers succès spatiaux de l'URSS ?",
+          "reponse": "Sergueï Korolev",
+          "explication": "Rescapé du Goulag, Sergueï Korolev est le cerveau technique derrière les premiers satellites, les sondes lunaires et les vols habités soviétiques. Son identité était un secret d'État absolu, et la presse officielle ne l'appelait que 'le Constructeur en chef'. Sa mort inattendue en janvier 1966 a porté un coup fatal aux ambitions lunaires de l'URSS.",
+          "moyen_mnemotechnique": "Korolev était le roi de la technologie spatiale rouge (Korol = roi en russe)."
         },
         {
-          "categorie": "Philosophie",
-          "question": "Quelle est la célèbre école fondée par Platon à Athènes ?",
-          "reponse": "L'Académie",
-          "explication": "Ce lieu d'enseignement est devenu le symbole de l'institution académique moderne.",
-          "moyen_mnemotechnique": "Académie : A pour Athènes et pour Avenir."
+          "categorie": "Histoire",
+          "question": "Quelle chienne errante de Moscou devint le 3 novembre 1957 le premier être vivant en orbite terrestre à bord de Spoutnik 2 ?",
+          "reponse": "Laïka",
+          "explication": "Sélectionnée pour son calme et sa petite taille, Laïka prit place dans une capsule non récupérable équipée d'un système de survie rudimentaire. Les données biomédicales transmises pendant quelques orbites prouvèrent qu'un vertébré supérieur pouvait tolérer la micropesanteur. Elle mourut après quelques heures de vol en raison d'une surchauffe thermique du module.",
+          "moyen_mnemotechnique": "Laïka aboie aux étoiles à bord de Spoutnik 2."
         },
         {
-          "categorie": "Philosophie",
-          "question": "Quel philosophe est le précepteur d'Alexandre le Grand ?",
-          "reponse": "Aristote",
-          "explication": "Il a systématisé la connaissance dans presque tous les domaines, de la biologie à la logique.",
-          "moyen_mnemotechnique": "Aristote : Le 'A' d'Alexandre et d'Aristote."
+          "categorie": "Histoire",
+          "question": "Quelle cosmonaute soviétique devint en juin 1963 la toute première femme de l'histoire à voyager dans l'espace à bord de Vostok 6 ?",
+          "reponse": "Valentina Terechkova",
+          "explication": "Ouvrière du textile passionnée de parachutisme, Valentina Terechkova a bouclé 48 orbites autour de la Terre durant une mission de près de trois jours. Son indicatif radio était 'Tchaïka' (la mouette). Il fallut attendre dix-neuf ans avant qu'une deuxième femme, Svetlana Savitskaïa, ne rejoigne l'orbite terrestre en 1982.",
+          "moyen_mnemotechnique": "Valentina a été la première vaillante femme en orbite."
         },
         {
-          "categorie": "Philosophie",
-          "question": "Quel mouvement philosophique prône le bonheur par la maîtrise des désirs et l'ataraxie ?",
-          "reponse": "L'épicurisme",
-          "explication": "Il ne faut pas confondre avec l'hédonisme, car il s'agit de limiter les besoins pour atteindre la sérénité.",
-          "moyen_mnemotechnique": "Épicure : Épurer les désirs pour être heureux."
+          "categorie": "Sciences",
+          "question": "Quelle station spatiale modulaire soviétique puis russe fut en service en orbite basse de 1986 jusqu'à sa désorbitation contrôlée en 2001 ?",
+          "reponse": "Mir",
+          "explication": "Signifiant à la fois 'paix' et 'monde' en russe, Mir fut le précurseur direct de la Station spatiale internationale. Elle a accueilli plus de cent cosmonautes et astronautes internationaux et permis au médecin Valeri Poliakov de signer le record absolu du plus long séjour continu dans l'espace (437 jours). Elle fut volontairement désorbitée le 23 mars 2001 dans le Pacifique Sud.",
+          "moyen_mnemotechnique": "Mir a offert la paix scientifique en orbite pendant 15 ans."
         }
       ]
     },
     {
-      "titre": "Capitales européennes",
-      "description": "Voyage au cœur des grandes cités d'Europe.",
+      "titre": "La musique baroque",
+      "description": "Quatre questions sur les compositeurs et œuvres de l'époque baroque.",
       "questions": [
         {
-          "categorie": "Géographie",
-          "question": "Quelle est la capitale de l'Autriche ?",
-          "reponse": "Vienne",
-          "explication": "Ville impériale des Habsbourg, elle est célèbre pour son opéra et ses cafés historiques.",
-          "moyen_mnemotechnique": "Vienne : On y va pour manger une viennoiserie."
+          "categorie": "Musique",
+          "question": "Quel compositeur vénitien surnommé 'le prêtre roux' est le célèbre auteur des concertos pour violon 'Les Quatre Saisons' ?",
+          "reponse": "Antonio Vivaldi",
+          "explication": "Ordonné prêtre en 1703 mais dispensé de messe pour raisons de santé, Vivaldi a enseigné la musique à l'Ospedale della Pietà de Venise pour jeunes filles orphelines. 'Les Quatre Saisons' font partie de son recueil opus 8 intitulé 'Il cimento dell'armonia e dell'inventione'. Il a composé plus de 500 concertos pour une grande variété d'instruments.",
+          "moyen_mnemotechnique": "Vivaldi : cheveux roux, violon fou et quatre saisons au goût du jour."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quelle ville est la capitale de la République tchèque ?",
-          "reponse": "Prague",
-          "explication": "Surnommée la ville aux cent clochers, elle est traversée par la Vltava.",
-          "moyen_mnemotechnique": "Prague : Prag-matique, c'est la ville d'or."
+          "categorie": "Musique",
+          "question": "Quel compositeur allemand naturalisé britannique a composé l'oratorio 'Le Messie' comprenant le retentissant chœur 'Alléluia' ?",
+          "reponse": "Georg Friedrich Haendel",
+          "explication": "Installé à Londres en 1712, Haendel composa 'Le Messie' en seulement 24 jours à l'été 1741 sur un livret biblique de Charles Jennens. L'oratorio fut créé à Dublin l'année suivante au bénéfice d'œuvres de bienfaisance. La tradition veut que le roi George II se soit levé lors du chœur 'Alléluia', créant une coutume perpétuée dans le monde anglo-saxon.",
+          "moyen_mnemotechnique": "Haendel a tendu les mains vers le ciel avec Le Messie."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quelle est la capitale de la Hongrie ?",
-          "reponse": "Budapest",
-          "explication": "Née de la fusion de Buda et Pest, elle est séparée par le Danube.",
-          "moyen_mnemotechnique": "Budapest : Buda et Pest, les deux rives."
+          "categorie": "Musique",
+          "question": "Quel surintendant de la musique du roi Louis XIV composa avec Molière la comédie-ballet 'Le Bourgeois gentilhomme' ?",
+          "reponse": "Jean-Baptiste Lully",
+          "explication": "Né à Florence sous le nom de Giovanni Battista Lulli, il devint le maître incontesté de la musique à la cour de France grâce à la faveur du Roi-Soleil. Il créa la tragédie lyrique à la française avec le librettiste Philippe Quinault. Il mourut de la gangrène en 1687 après s'être blessé au pied avec sa lourde canne de direction en battant la mesure.",
+          "moyen_mnemotechnique": "Lully a lié sa vie au Roi-Soleil et son pied à sa canne."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quelle est la capitale du Portugal ?",
-          "reponse": "Lisbonne",
-          "explication": "Construite sur sept collines, elle est célèbre pour son tramway jaune et ses azulejos.",
-          "moyen_mnemotechnique": "Lisbonne : Lisbonne se visite à pied sur ses collines."
+          "categorie": "Musique",
+          "question": "Quel recueil en deux volumes de Jean-Sébastien Bach rassemble 48 préludes et fugues explorant toutes les tonalités majeures et mineures ?",
+          "reponse": "Le Clavier bien tempéré",
+          "explication": "Composé en 1722 puis 1744, ce monument pédagogique et musical visait à démontrer les avantages du tempérament égal permettant de jouer sans dissonance dans les 24 tonalités. Bach y explore toutes les ressources du contrepoint et de l'harmonie avec une rigueur inégalée. Hans von Bülow l'a qualifié 'd'Ancien Testament' des pianistes, par opposition aux sonates de Beethoven.",
+          "moyen_mnemotechnique": "Tempéré : Bach a équilibré la température de toutes les touches du clavier."
         }
       ]
     }
@@ -208,62 +208,62 @@
     {
       "categorie": "Personnage historique",
       "indices": [
-        "J'ai été l'épouse du roi Louis XVI.",
-        "Je suis née à Vienne, archiduchesse d'Autriche.",
-        "On m'a prêté la phrase cruelle : 'S'ils n'ont pas de pain, qu'ils mangent de la brioche !'.",
-        "Je suis Marie-Antoinette."
+        "J'accède au pouvoir après la mort mystérieuse de mon neveu et la déposition de mon beau-père, avant de sceller une alliance décisive avec la papauté en signant la donation de Quierzy en 754.",
+        "Maire du palais d'Austrasie et de Neustrie, j'envoie une ambassade au pape Zacharie pour savoir qui doit régner : celui qui porte le titre ou celui qui exerce le pouvoir effectif.",
+        "Après avoir déposé Childéric III, le dernier 'roi fainéant' mérovingien, je me fais sacrer roi des Francs à Soissons en 751 par saint Boniface, fondant ainsi une nouvelle dynastie.",
+        "Père de Charlemagne et de Carloman, mon surnom fait référence à ma petite taille. Je suis..."
       ],
-      "reponse": "Marie-Antoinette",
-      "explication": "Dernière reine de France avant la Révolution, elle est devenue le symbole de la décadence royale.",
-      "moyen_mnemotechnique": "Marie-Antoinette : La couronne tombée sous la guillotine."
+      "reponse": "Pépin le Bref",
+      "explication": "Pépin le Bref (vers 714-768) est le premier roi de la dynastie carolingienne. Fils de Charles Martel, il met fin au règne de la dynastie mérovingienne en enfermant Childéric III au monastère. En protégeant Rome contre les Lombards, il donne naissance aux États pontificaux.",
+      "moyen_mnemotechnique": "Bref par la taille, mais premier souverain de la lignée des Carolingiens."
     },
     {
       "categorie": "Lieu célèbre",
       "indices": [
-        "Je suis un site archéologique inca situé au Pérou.",
-        "J'ai été redécouvert par Hiram Bingham en 1911.",
-        "Je suis perché à plus de 2400 mètres d'altitude dans les Andes.",
-        "Je suis le Machu Picchu."
+        "Inaugurée en 1436 par le pape Eugène IV sous le nom de Santa Maria del Fiore, mon chantier avait débuté à la fin du XIIIe siècle sous la direction de l'architecte Arnolfo di Cambio.",
+        "Pour surmonter le défi technique d'une baie octogonale de plus de 40 mètres de large sans échafaudage de soutien au sol, mon maître d'œuvre conçut une double calotte autoportante montée en arête de poisson.",
+        "Mon dôme en brique rouge domine le paysage toscan et s'accompagne d'un campanile élancé conçu par Giotto et d'un baptistère aux portes de bronze ciselées par Ghiberti.",
+        "Chef-d'œuvre de la Renaissance conçu par l'ingénieur et architecte Filippo Brunelleschi, je suis la cathédrale de..."
       ],
-      "reponse": "Machu Picchu",
-      "explication": "Cité perdue des Incas, ce site est un chef-d'œuvre d'architecture et d'ingénierie.",
-      "moyen_mnemotechnique": "Machu Picchu : Machu pic-pic, la montagne qui pique le ciel."
-    },
-    {
-      "categorie": "Œuvre d'art",
-      "indices": [
-        "Je suis une statue grecque retrouvée sur l'île de Milo en 1820.",
-        "Je représente probablement la déesse Aphrodite.",
-        "Il me manque mes deux bras.",
-        "Je suis la Vénus de Milo."
-      ],
-      "reponse": "Vénus de Milo",
-      "explication": "Chef-d'œuvre de l'époque hellénistique, conservé au Louvre, elle fascine par sa grâce malgré son état incomplet.",
-      "moyen_mnemotechnique": "Vénus de Milo : M comme manchote."
+      "reponse": "La cathédrale de Florence (ou le Dôme de Florence / Santa Maria del Fiore)",
+      "explication": "La cathédrale Santa Maria del Fiore est l'emblème de la ville de Florence. Le dôme de Filippo Brunelleschi est une prouesse technique majeure qui marque la transition entre le gothique tardif et l'architecture de la Renaissance. Sa coupole reste la plus grande coupole en maçonnerie jamais construite.",
+      "moyen_mnemotechnique": "Brunelleschi a fait fleurir le Dôme au cœur de Florence (Fiore = fleur)."
     },
     {
       "categorie": "Concept scientifique",
       "indices": [
-        "Je désigne l'augmentation de la température moyenne de la Terre.",
-        "Je suis principalement dû à l'accumulation de gaz à effet de serre.",
-        "La fonte des glaces est l'une de mes conséquences les plus visibles.",
-        "Je suis le réchauffement climatique."
+        "Théorisée au XIXe siècle dans le cadre de la thermodynamique statistique par Ludwig Boltzmann, j'ai été introduite initialement par Rudolf Clausius en 1865.",
+        "Dans un système isolé, ma valeur ne peut que croître ou rester constante au cours d'une transformation spontanée, ce qui interdit les mouvements perpétuels de seconde espèce.",
+        "Souvent vulgarisée comme une mesure quantitative du désordre ou du manque d'information d'un système physique, je définis la flèche irréversible du temps.",
+        "Grandeur physique au cœur du deuxième principe de la thermodynamique notée généralement par la lettre S, je suis..."
       ],
-      "reponse": "Le réchauffement climatique",
-      "explication": "Phénomène mondial lié aux activités humaines qui perturbent l'équilibre thermique de la planète.",
-      "moyen_mnemotechnique": "Réchauffement : La Terre prend une fièvre bleue."
+      "reponse": "L'entropie",
+      "explication": "L'entropie est une fonction d'état fondamentale en physique. Elle mesure le nombre d'états microscopiques accessibles à un système macroscopique (formule de Boltzmann S = k ln W gravée sur sa tombe à Vienne). Le second principe stipule que l'entropie de l'Univers tend irrémédiablement vers un maximum.",
+      "moyen_mnemotechnique": "Entropie : quand il y a 'trop' de désordre dans la physique thermique."
     },
     {
-      "categorie": "Personnage de fiction",
+      "categorie": "Œuvre littéraire",
       "indices": [
-        "Je suis un détective privé créé par Arthur Conan Doyle.",
-        "Je vis au 221B Baker Street à Londres.",
-        "Mon compagnon fidèle est le docteur Watson.",
-        "Je suis Sherlock Holmes."
+        "Paru en 1818 anonymement à Londres chez Lackington, Hughes, Harding, Mavor & Jones, je porte pour sous-titre 'Le Prométhée moderne'.",
+        "Conçue sur les rives du lac Léman lors de la pluvieuse 'année sans été' de 1816 lors d'un concours d'histoires de fantômes avec Lord Byron et Percy Bysshe Shelley, mon intrigue se déroule à Ingolstadt.",
+        "Mon protagoniste, un jeune savant suisse obsédé par les secrets de la vie, assemble des fragments de cadavres pour fabriquer un être anonyme qui se révoltera contre son créateur.",
+        "Roman gothique et pionnier de la science-fiction écrit par Mary Shelley, je porte le nom du savant Victor..."
       ],
-      "reponse": "Sherlock Holmes",
-      "explication": "Le détective le plus célèbre de la littérature, réputé pour son sens aigu de la déduction.",
-      "moyen_mnemotechnique": "Sherlock : 'Sure lock' (clé sûre) pour résoudre les mystères."
+      "reponse": "Frankenstein (ou Le Prométhée moderne)",
+      "explication": "Écrit par Mary Shelley à seulement dix-neuf ans, 'Frankenstein' est considéré comme l'un des premiers véritables romans de science-fiction. Le roman est souvent confondu avec sa créature, qui ne porte aucun nom dans le texte originel et souffre d'un profond rejet social. L'œuvre questionne les limites de la science et la responsabilité éthique du créateur.",
+      "moyen_mnemotechnique": "Frankenstein est le docteur qui fabrique le monstre, pas le monstre lui-même."
+    },
+    {
+      "categorie": "Œuvre d'art",
+      "indices": [
+        "Commandée en 1639 par le capitaine Frans Banninck Cocq et dix-sept membres de la milice des arquebusiers pour orner le grand salon de leur siège corporatif, je mesure près de 3,8 mètres sur 4,4 mètres.",
+        "Mon titre populaire actuel repose sur une méprise historique : un vernis obscurci par le temps et la suie a longtemps fait croire qu'il s'agissait d'une scène nocturne avant un nettoyage moderne en 1947.",
+        "Exposée au Rijksmuseum d'Amsterdam, je montre une troupe paramilitaire en mouvement au clair-jour, frappée par un puissant clair-obscur où émerge une fillette vêtue de jaune.",
+        "Chef-d'œuvre monumental achevé en 1642 par le maître néerlandais Rembrandt van Rijn, je suis..."
+      ],
+      "reponse": "La Ronde de nuit",
+      "explication": "'La Ronde de nuit' (dont le vrai titre est 'La Compagnie de milice bourgeoise du capitaine Frans Banninck Cocq') révolutionne le portrait de groupe hollandais en remplaçant la pose statique par une action dynamique. Victime d'attaques au couteau et à l'acide au XXe siècle, elle a fait l'objet d'une restauration publique ultra-moderne dans une cage de verre au Rijksmuseum.",
+      "moyen_mnemotechnique": "La Ronde de nuit se déroule en fait de jour chez Rembrandt."
     }
   ]
 }
