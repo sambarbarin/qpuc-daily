@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>QPUC Daily — Entraînement Culture Générale</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -21,61 +22,80 @@
     }
   </script>
 </head>
-<body class="bg-slate-950 text-slate-100 min-h-screen antialiased selection:bg-amber-500 selection:text-slate-950 pb-20">
+<body class="bg-slate-950 text-slate-100 min-h-screen antialiased selection:bg-amber-500 selection:text-slate-950 pb-24">
 
   <!-- Topbar Sticky -->
-  <header class="sticky top-0 z-50 bg-slate-900/85 backdrop-blur-md border-b border-slate-800">
-    <div class="max-w-4xl mx-auto px-4 py-3.5 flex flex-wrap items-center justify-between gap-4">
-      <div class="flex items-center gap-3.5">
+  <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800">
+    <div class="max-w-5xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
         <div class="bg-gradient-to-br from-amber-400 to-orange-600 text-slate-950 font-extrabold px-3 py-1.5 rounded-lg tracking-wider text-sm shadow-lg shadow-amber-500/20">
           QPUC
         </div>
         <div>
-          <h1 class="font-bold text-base sm:text-lg leading-tight text-white">Entraînement Quotidien</h1>
+          <div class="flex items-center gap-2">
+            <h1 class="font-bold text-base sm:text-lg leading-tight text-white">Entraînement Quotidien</h1>
+            <span id="rank-badge" class="text-[11px] font-bold bg-amber-500/15 text-amber-300 border border-amber-500/30 px-2 py-0.5 rounded-full">Candidat</span>
+          </div>
           <p id="session-meta" class="text-xs text-slate-400">Chargement de la session...</p>
         </div>
       </div>
 
-      <div class="flex items-center gap-2.5 sm:gap-3">
-        <div class="bg-slate-950/80 border border-slate-800 px-3 py-1.5 rounded-xl text-center">
-          <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Chrono</span>
-          <span id="timer" class="font-mono font-bold text-sm sm:text-base text-slate-200">00:00</span>
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <!-- Streak -->
+        <div class="bg-slate-950/80 border border-slate-800 px-2.5 py-1.5 rounded-xl text-center" title="Jours consécutifs d'entraînement">
+          <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Série</span>
+          <span id="streak-display" class="font-bold text-xs sm:text-sm text-orange-400">🔥 0j</span>
         </div>
+        <!-- Chrono -->
+        <div class="bg-slate-950/80 border border-slate-800 px-2.5 py-1.5 rounded-xl text-center">
+          <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Chrono</span>
+          <span id="timer" class="font-mono font-bold text-xs sm:text-sm text-slate-200">00:00</span>
+        </div>
+        <!-- Score -->
         <div class="bg-slate-950/80 border border-slate-800 px-3 py-1.5 rounded-xl text-center">
           <span class="block text-[10px] uppercase tracking-wider text-slate-400 font-semibold">Score</span>
-          <span id="score-display" class="font-bold text-sm sm:text-base text-amber-400">0 / 29 pts</span>
+          <span id="score-display" class="font-bold text-xs sm:text-sm text-amber-400">0 / 45 pts</span>
         </div>
-        <button id="reset-btn" class="text-xs font-semibold text-slate-400 hover:text-white border border-slate-800 hover:border-slate-600 bg-slate-900 px-3 py-2.5 rounded-xl transition">
+        <!-- Audio Toggle -->
+        <button id="sound-btn" class="text-xs font-semibold text-slate-300 hover:text-white border border-slate-800 hover:border-slate-600 bg-slate-900 px-2.5 py-2 rounded-xl transition" title="Activer/Couper les effets sonores">
+          🔊
+        </button>
+        <!-- Reset -->
+        <button id="reset-btn" class="text-xs font-semibold text-slate-400 hover:text-white border border-slate-800 hover:border-slate-600 bg-slate-900 px-2.5 py-2 rounded-xl transition" title="Réinitialiser la session du jour">
           Reset
         </button>
       </div>
     </div>
 
     <!-- Navigation Tabs -->
-    <nav class="max-w-4xl mx-auto px-4 flex gap-2 overflow-x-auto no-scrollbar border-t border-slate-800/60" role="tablist">
-      <button class="tab active group flex items-center gap-2 py-3 px-3 text-sm font-semibold border-b-2 border-amber-400 text-white whitespace-nowrap transition" data-tab="manche1">
+    <nav class="max-w-5xl mx-auto px-4 flex gap-1 sm:gap-2 overflow-x-auto no-scrollbar border-t border-slate-800/60" role="tablist">
+      <button class="tab active flex items-center gap-2 py-3 px-3 text-xs sm:text-sm font-semibold border-b-2 border-amber-400 text-white whitespace-nowrap transition" data-tab="manche1">
         <span>1. Neuf points</span>
         <span id="badge-m1" class="bg-slate-800 text-slate-300 text-xs px-2 py-0.5 rounded-full">0/9</span>
       </button>
-      <button class="tab group flex items-center gap-2 py-3 px-3 text-sm font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap transition" data-tab="manche2">
+      <button class="tab flex items-center gap-2 py-3 px-3 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap transition" data-tab="manche2">
         <span>2. Quatre à la suite</span>
-        <span id="badge-m2" class="bg-slate-800 text-slate-300 text-xs px-2 py-0.5 rounded-full">0/8</span>
+        <span id="badge-m2" class="bg-slate-800 text-slate-300 text-xs px-2 py-0.5 rounded-full">0/16</span>
       </button>
-      <button class="tab group flex items-center gap-2 py-3 px-3 text-sm font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap transition" data-tab="manche3">
+      <button class="tab flex items-center gap-2 py-3 px-3 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap transition" data-tab="manche3">
         <span>3. Face-à-face</span>
-        <span id="badge-m3" class="bg-slate-800 text-slate-300 text-xs px-2 py-0.5 rounded-full">0/12</span>
+        <span id="badge-m3" class="bg-slate-800 text-slate-300 text-xs px-2 py-0.5 rounded-full">0/20</span>
       </button>
-      <button class="tab group flex items-center gap-2 py-3 px-3 text-sm font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap transition" data-tab="bilan">
-        <span>Bilan & Révisions</span>
+      <button class="tab flex items-center gap-2 py-3 px-3 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-slate-400 hover:text-slate-200 whitespace-nowrap transition" data-tab="bilan">
+        <span>Bilan</span>
       </button>
-      <button class="tab group flex items-center gap-2 py-3 px-3 text-sm font-semibold border-b-2 border-transparent text-indigo-400 hover:text-indigo-300 whitespace-nowrap transition" data-tab="custom">
+      <button class="tab flex items-center gap-2 py-3 px-3 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-rose-400 hover:text-rose-300 whitespace-nowrap transition" data-tab="carnet">
+        <span>Carnet d'erreurs</span>
+        <span id="badge-carnet" class="bg-rose-950 text-rose-300 border border-rose-500/30 text-xs px-2 py-0.5 rounded-full">0</span>
+      </button>
+      <button class="tab flex items-center gap-2 py-3 px-3 text-xs sm:text-sm font-semibold border-b-2 border-transparent text-indigo-400 hover:text-indigo-300 whitespace-nowrap transition" data-tab="custom">
         <span>✦ Entraînement ciblé</span>
       </button>
     </nav>
   </header>
 
   <!-- Main Content -->
-  <main class="max-w-4xl mx-auto px-4 pt-8">
+  <main class="max-w-5xl mx-auto px-4 pt-8">
     <div id="error-banner" class="hidden bg-red-950/60 border border-red-500/50 text-red-200 p-4 rounded-xl mb-6 text-sm"></div>
 
     <!-- MANCHE 1 -->
@@ -91,43 +111,53 @@
     <section id="manche2" class="tab-panel hidden space-y-6">
       <div class="bg-gradient-to-r from-slate-900 to-slate-900/40 border border-slate-800 rounded-2xl p-5">
         <h2 class="text-xl font-bold text-white">Manche 2 : Le « Quatre à la suite »</h2>
-        <p class="text-sm text-slate-400 mt-1">2 thèmes de 4 questions (1 point par question). Enchaîne les réponses sans t'interrompre.</p>
+        <p class="text-sm text-slate-400 mt-1">4 thèmes de 4 questions (16 points au total). Enchaîne 4 bonnes réponses d'affilée sur un thème pour décrocher le bonus visuel !</p>
       </div>
-      <div id="m2-list" class="space-y-8"></div>
+      <div id="m2-list" class="space-y-10"></div>
     </section>
 
     <!-- MANCHE 3 -->
     <section id="manche3" class="tab-panel hidden space-y-6">
-      <div class="bg-gradient-to-r from-slate-900 to-slate-900/40 border border-slate-800 rounded-2xl p-5">
-        <h2 class="text-xl font-bold text-white">Manche 3 : Le « Face-à-face »</h2>
-        <p class="text-sm text-slate-400 mt-1">Affiche les indices un par un. Plus tu trouves tôt, plus tu gagnes de points (4, 3, 2 ou 1 pt).</p>
+      <div class="bg-gradient-to-r from-slate-900 to-slate-900/40 border border-slate-800 rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
+        <div>
+          <h2 class="text-xl font-bold text-white">Manche 3 : Le « Face-à-face » (Mode Buzzer)</h2>
+          <p class="text-sm text-slate-400 mt-1">5 énigmes (20 points max). Lance le chrono : les indices défilent toutes les 6 secondes. Appuie sur <kbd class="bg-slate-800 border border-slate-700 px-1.5 py-0.5 rounded text-xs text-slate-200">Espace</kbd> ou clique sur le Buzzer dès que tu as la réponse !</p>
+        </div>
       </div>
-      <div id="m3-list" class="space-y-5"></div>
+      <div id="m3-list" class="space-y-6"></div>
     </section>
 
     <!-- BILAN -->
     <section id="bilan" class="tab-panel hidden space-y-6">
       <div class="bg-gradient-to-r from-slate-900 to-slate-900/40 border border-slate-800 rounded-2xl p-5">
-        <h2 class="text-xl font-bold text-white">Bilan de la session</h2>
-        <p class="text-sm text-slate-400 mt-1">Synthèse de tes résultats et fiches de révision personnalisées du jour.</p>
+        <h2 class="text-xl font-bold text-white">Bilan de la session du jour</h2>
+        <p class="text-sm text-slate-400 mt-1">Synthèse de tes performances et de ta progression globale.</p>
       </div>
       <div id="bilan-content"></div>
     </section>
 
-    <!-- ENTRAINEMENT CIBLE (THEME SUR-MESURE + RESSOURCES WEB) -->
+    <!-- CARNET D'ERREURS (REPETITION ESPACEE) -->
+    <section id="carnet" class="tab-panel hidden space-y-6">
+      <div class="bg-gradient-to-r from-rose-950/40 via-slate-900 to-slate-900 border border-rose-500/30 rounded-2xl p-5">
+        <h2 class="text-xl font-bold text-white">Carnet d'erreurs & Répétition espacée</h2>
+        <p class="text-sm text-slate-400 mt-1">Toutes les questions que tu as manquées lors de tes sessions sont conservées ici. Valide-les <strong>2 fois de suite</strong> pour les sortir définitivement du carnet.</p>
+      </div>
+      <div id="carnet-content" class="space-y-4"></div>
+    </section>
+
+    <!-- ENTRAINEMENT CIBLE -->
     <section id="custom" class="tab-panel hidden space-y-6">
       <div class="bg-gradient-to-r from-indigo-950/60 via-slate-900 to-slate-900 border border-indigo-500/30 rounded-2xl p-5 sm:p-6 space-y-4">
         <div class="flex flex-wrap items-center justify-between gap-2">
           <div>
             <h2 class="text-xl font-bold text-white">Entraînement ciblé & Ressources IA</h2>
-            <p class="text-sm text-slate-400 mt-1">Saisis n'importe quel sujet : l'IA génère un quiz dédié et recherche de vraies ressources web pour approfondir.</p>
+            <p class="text-sm text-slate-400 mt-1">Saisis n'importe quel sujet : l'IA sélectionne automatiquement le meilleur modèle disponible sur ta clé et génère un cours + 6 questions.</p>
           </div>
           <button id="toggle-api-config" class="text-xs font-semibold text-indigo-300 hover:text-white bg-indigo-950/80 border border-indigo-500/40 px-3 py-1.5 rounded-lg transition">
             ⚙ Clé API Gemini
           </button>
         </div>
 
-        <!-- Panneau Clé API (LocalStorage uniquement) -->
         <div id="api-key-panel" class="hidden bg-slate-950/90 border border-slate-800 rounded-xl p-4 space-y-2.5">
           <label for="user-api-key" class="block text-xs font-semibold text-slate-300">
             Clé API Google Gemini (stockée uniquement en local dans ton navigateur)
@@ -138,10 +168,8 @@
               Enregistrer
             </button>
           </div>
-          <p class="text-[11px] text-slate-500">Cette clé n'est jamais envoyée sur GitHub ; elle sert uniquement à interroger Gemini depuis ton navigateur.</p>
         </div>
 
-        <!-- Formulaire de génération -->
         <form id="custom-quiz-form" class="grid grid-cols-1 sm:grid-cols-12 gap-3 pt-1">
           <div class="sm:col-span-6">
             <input type="text" id="custom-topic" required placeholder="Ex: La Renaissance italienne, L'astronomie, Le cinéma japonais..." class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-indigo-500" />
@@ -161,25 +189,21 @@
         </form>
       </div>
 
-      <!-- Zone de chargement / erreur -->
       <div id="custom-status" class="hidden text-center py-10 bg-slate-900/50 border border-slate-800 rounded-2xl">
         <div class="inline-block w-7 h-7 border-4 border-indigo-500 border-t-transparent rounded-full animate-spin mb-3"></div>
         <p id="custom-status-text" class="text-sm text-slate-300 font-medium">Recherche des ressources et rédaction des questions...</p>
       </div>
 
-      <!-- Résultats : Ressources + Quiz -->
       <div id="custom-results" class="hidden space-y-8">
-        <!-- Ressources & Liens -->
         <div class="bg-slate-900/80 border border-slate-800 rounded-2xl p-5 sm:p-6 space-y-4">
-          <div class="flex items-center justify-between">
-            <h3 class="text-lg font-bold text-white">📚 Ressources & Liens recommandés</h3>
-            <span class="text-xs text-indigo-400 bg-indigo-500/10 border border-indigo-500/30 px-2.5 py-1 rounded-full">Sources vérifiées via Google Search</span>
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <h3 class="text-lg font-bold text-white">📚 Ressources & Synthèse</h3>
+            <span id="custom-model-badge" class="text-xs text-indigo-300 bg-indigo-500/10 border border-indigo-500/30 px-2.5 py-1 rounded-full"></span>
           </div>
           <p id="custom-summary" class="text-sm text-slate-300 leading-relaxed"></p>
           <div id="custom-links" class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1"></div>
         </div>
 
-        <!-- Questions d'entraînement -->
         <div class="space-y-4">
           <h3 class="text-lg font-bold text-white">🎯 Questions d'entraînement sur le thème</h3>
           <div id="custom-questions-list" class="space-y-4"></div>

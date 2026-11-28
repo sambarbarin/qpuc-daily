@@ -14,7 +14,8 @@ class QuestionSimple(BaseModel):
     categorie: str = Field(description="Catégorie courte (ex: Histoire, Sciences, Littérature, Géographie, Cinéma, Musique, Arts, Sport)")
     question: str = Field(description="Énoncé précis et sans ambiguïté")
     reponse: str = Field(description="Réponse exacte et concise")
-    explication: str = Field(description="Explication détaillée, contexte historique ou scientifique, anecdote mémorable (3-4 phrases)")
+    explication: str = Field(description="Explication détaillée, contexte historique ou scientifique (3-4 phrases)")
+    moyen_mnemotechnique: str = Field(description="Une astuce courte, un repère visuel ou un moyen mnémotechnique percutant pour ne jamais oublier cette réponse")
 
 class ThemeQuatreALaSuite(BaseModel):
     titre: str = Field(description="Titre accrocheur du thème")
@@ -30,13 +31,14 @@ class QuestionFaceAFace(BaseModel):
     )
     reponse: str = Field(description="La réponse attendue")
     explication: str = Field(description="Synthèse des points clés à retenir pour Questions pour un champion")
+    moyen_mnemotechnique: str = Field(description="Astuce courte ou repère chronologique pour mémoriser durablement le sujet")
 
 class SessionQPUC(BaseModel):
     date_generation: str = Field(description="Date au format YYYY-MM-DD")
     titre_session: str = Field(description="Titre général de la session du jour")
     neuf_points: list[QuestionSimple] = Field(min_length=9, max_length=9, description="9 questions de rapidité sur des domaines variés")
-    quatre_a_la_suite: list[ThemeQuatreALaSuite] = Field(min_length=2, max_length=2, description="2 thèmes distincts de 4 questions chacun")
-    face_a_face: list[QuestionFaceAFace] = Field(min_length=3, max_length=3, description="3 énigmes progressives à 4 indices")
+    quatre_a_la_suite: list[ThemeQuatreALaSuite] = Field(min_length=4, max_length=4, description="4 thèmes distincts et variés de 4 questions chacun")
+    face_a_face: list[QuestionFaceAFace] = Field(min_length=5, max_length=5, description="5 énigmes progressives à 4 indices sur des domaines variés")
 
 
 def get_ranked_text_models(client: genai.Client) -> list[str]:
@@ -91,7 +93,7 @@ def load_history(history_path: str) -> list[str]:
 
 
 def save_history(history_path: str, existing: list[str], new_answers: list[str]) -> None:
-    combined = (existing + new_answers)[-150:]
+    combined = (existing + new_answers)[-200:]
     with open(history_path, "w", encoding="utf-8") as f:
         json.dump({"recent_answers": combined}, f, ensure_ascii=False, indent=2)
 
@@ -117,11 +119,17 @@ def main():
     Tu es le rédacteur en chef des questions de l'émission télévisée 'Questions pour un champion'.
     Génère une session d'entraînement complète et exigeante de culture générale pour la date du {today_paris}.
 
+    Structure obligatoire :
+    - 9 questions de rapidité (Neuf points gagnants)
+    - 4 thèmes distincts de 4 questions chacun (Quatre à la suite — 16 questions au total)
+    - 5 énigmes progressives à 4 indices (Face-à-face)
+
     Règles de qualité impératives :
-    1. Variété : Couvre des domaines équilibrés (Histoire, Géographie, Sciences, Littérature, Arts, Cinéma, Musique, Mythologie, Philosophie).
-    2. Précision : Aucune ambiguïté dans les formulations. Les explications doivent être riches, pédagogiques et permettre de retenir des repères clés (dates, œuvres, mécanismes).
-    3. Face-à-face : L'indice 1 (4 pts) doit être pointu mais exact ; l'indice 2 (3 pts) précise le contexte ; l'indice 3 (2 pts) donne un élément célèbre ; l'indice 4 (1 pt) rend la réponse quasi évidente et se termine par 'Je suis...'.
-    4. Évite absolument d'utiliser les sujets ou réponses suivants déjà tombés récemment :
+    1. Variété : Couvre des domaines équilibrés (Histoire, Géographie, Sciences, Littérature, Arts, Cinéma, Musique, Mythologie, Philosophie, Sport).
+    2. Précision : Aucune ambiguïté dans les formulations. Les explications doivent être riches et pédagogiques.
+    3. Moyen mnémotechnique : Fournis systématiquement une astuce courte et maligne pour ancrer la réponse en mémoire.
+    4. Face-à-face : L'indice 1 (4 pts) est pointu mais exact ; l'indice 2 (3 pts) précise le contexte ; l'indice 3 (2 pts) donne un élément célèbre ; l'indice 4 (1 pt) rend la réponse quasi évidente et se termine par 'Je suis...'.
+    5. Évite absolument d'utiliser les sujets ou réponses suivants déjà tombés récemment :
        {", ".join(recent_answers) if recent_answers else "Aucun historique pour le moment."}
     """
 

@@ -7,44 +7,209 @@ let state = {
   m3: {}
 };
 
-let customState = {}; // index -> { revealed: bool, correct: bool|null }
+// Profil persistant (Streak, points cumulés, carnet d'erreurs)
+let profile = {
+  streak: 0,
+  lastActiveDate: null,
+  totalCareerPoints: 0,
+  dailyAwardedPoints: 0,
+  dailyAwardedDate: null,
+  soundEnabled: true,
+  mistakeDeck: [] // [{ id, question, reponse, explication, mnemo, streakSuccess: 0, revealed: false }]
+};
+
+let customState = {};
 let customQuizData = null;
 let timerInterval = null;
 
+// Gestion du Buzzer Face-à-face
+let activeBuzzer = {
+  idx: null,
+  intervalId: null,
+  progress: 100
+};
+
 document.addEventListener("DOMContentLoaded", async () => {
+  loadProfile();
   setupTabs();
   setupCustomTraining();
+  setupKeyboardShortcuts();
   document.getElementById("reset-btn").addEventListener("click", resetSession);
+  document.getElementById("sound-btn").addEventListener("click", toggleSound);
   await loadQuiz();
   startTimer();
 });
 
+// --- EFFETS SONORES (WEB AUDIO API - ZERO FICHIER EXTERNE) ---
+const AudioEngine = {
+  ctx: null,
+  init() {
+    if (!this.ctx) {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (AudioCtx) this.ctx = new AudioCtx();
+    }
+  },
+  playTone(freq, type, duration, vol = 0.15) {
+    if (!profile.soundEnabled) return;
+    this.init();
+    if (!this.ctx) return;
+    const osc = this.ctx.createOscillator();
+    const gain = this.ctx.createGain();
+    osc.type = type;
+    osc.frequency.setValueAtTime(freq, this.ctx.currentTime);
+    gain.gain.setValueAtTime(vol, this.ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, this.ctx.currentTime + duration);
+    osc.connect(gain);
+    gain.connect(this.ctx.destination);
+    osc.start();
+    osc.stop(this.ctx.currentTime + duration);
+  },
+  buzz() {
+    this.playTone(150, "sawtooth", 0.35, 0.25);
+    setTimeout(() => this.playTone(110, "sawtooth", 0.3, 0.2), 80);
+  },
+  success() {
+    this.playTone(523.25, "sine", 0.15, 0.15); // Do
+    setTimeout(() => this.playTone(659.25, "sine", 0.25, 0.15), 110); // Mi
+  },
+  fanfare() {
+    this.playTone(523.25, "triangle", 0.15, 0.18);
+    setTimeout(() => this.playTone(659.25, "triangle", 0.15, 0.18), 120);
+    setTimeout(() => this.playTone(783.99, "triangle", 0.15, 0.18), 240);
+    setTimeout(() => this.playTone(1046.5, "triangle", 0.4, 0.2), 360);
+  },
+  wrong() {
+    this.playTone(220, "triangle", 0.25, 0.15);
+    setTimeout(() => this.playTone(175, "triangle", 0.35, 0.15), 160);
+  }
+};
+
+function toggleSound() {
+  profile.soundEnabled = !profile.soundEnabled;
+  saveProfile();
+  updateProfileUI();
+}
+
+// --- PROFIL, STREAK & CARNET D'ERREURS ---
+function loadProfile() {
+  const raw = localStorage.getItem("qpuc_user_profile");
+  if (raw) {
+    try {
+      profile = { ...profile, ...JSON.parse(raw) };
+    } catch (_) {}
+  }
+  updateProfileUI();
+}
+
+function saveProfile() {
+  localStorage.setItem("qpuc_user_profile", JSON.stringify(profile));
+  updateProfileUI();
+}
+
+function updateProfileUI() {
+  document.getElementById("sound-btn").textContent = profile.soundEnabled ? "🔊" : "🔇";
+  document.getElementById("streak-display").textContent = `🔥 ${profile.streak}j`;
+  document.getElementById("badge-carnet").textContent = profile.mistakeDeck.length;
+
+  let rank = "Candidat";
+  if (profile.totalCareerPoints >= 500) rank = "Super Champion";
+  else if (profile.totalCareerPoints >= 200) rank = "Champion";
+  else if (profile.totalCareerPoints >= 60) rank = "Finaliste";
+  document.getElementById("rank-badge").textContent = `${rank} (${profile.totalCareerPoints} pts)`;
+}
+
+function recordActivityForStreak() {
+  const today = new Date().toISOString().slice(0, 10);
+  if (profile.lastActiveDate === today) return;
+
+  const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+  if (profile.lastActiveDate === yesterday) {
+    profile.streak += 1;
+  } else {
+    profile.streak = 1;
+  }
+  profile.lastActiveDate = today;
+  saveProfile();
+}
+
+function addToMistakeDeck(item) {
+  const id = item.question.slice(0, 60);
+  const exists = profile.mistakeDeck.some((m) => m.id === id);
+  if (!exists) {
+    profile.mistakeDeck.push({
+      id,
+      question: item.question,
+      reponse: item.reponse,
+      explication: item.explication,
+      mnemo: item.moyen_mnemotechnique || "",
+      streakSuccess: 0,
+      revealed: false
+    });
+    saveProfile();
+  }
+}
+
+// --- NAVIGATION & RACCOURCIS CLAVIER ---
 function setupTabs() {
   document.querySelectorAll(".tab").forEach((btn) => {
     btn.addEventListener("click", () => {
-      document.querySelectorAll(".tab").forEach((b) => {
-        b.classList.remove("active", "border-amber-400", "border-indigo-400", "text-white");
-        b.classList.add("border-transparent", b.dataset.tab === "custom" ? "text-indigo-400" : "text-slate-400");
-      });
-      document.querySelectorAll(".tab-panel").forEach((p) => {
-        p.classList.add("hidden");
-        p.classList.remove("block");
-      });
-
-      const isCustom = btn.dataset.tab === "custom";
-      btn.classList.add("active", isCustom ? "border-indigo-400" : "border-amber-400", "text-white");
-      btn.classList.remove("border-transparent", "text-slate-400", "text-indigo-400");
-
-      const target = btn.dataset.tab;
-      const panel = document.getElementById(target);
-      panel.classList.remove("hidden");
-      panel.classList.add("block");
-
-      if (target === "bilan") renderBilan();
+      switchTab(btn.dataset.tab);
     });
   });
 }
 
+function switchTab(target) {
+  stopActiveBuzzer();
+  document.querySelectorAll(".tab").forEach((b) => {
+    b.classList.remove("active", "border-amber-400", "border-indigo-400", "border-rose-400", "text-white");
+    const defaultColor = b.dataset.tab === "custom" ? "text-indigo-400" : b.dataset.tab === "carnet" ? "text-rose-400" : "text-slate-400";
+    b.classList.add("border-transparent", defaultColor);
+  });
+  document.querySelectorAll(".tab-panel").forEach((p) => {
+    p.classList.add("hidden");
+    p.classList.remove("block");
+  });
+
+  const activeBtn = document.querySelector(`.tab[data-tab="${target}"]`);
+  if (activeBtn) {
+    const borderCol = target === "custom" ? "border-indigo-400" : target === "carnet" ? "border-rose-400" : "border-amber-400";
+    activeBtn.classList.add("active", borderCol, "text-white");
+    activeBtn.classList.remove("border-transparent", "text-slate-400", "text-indigo-400", "text-rose-400");
+  }
+
+  const panel = document.getElementById(target);
+  if (panel) {
+    panel.classList.remove("hidden");
+    panel.classList.add("block");
+  }
+
+  if (target === "bilan") renderBilan();
+  if (target === "carnet") renderCarnet();
+}
+
+function setupKeyboardShortcuts() {
+  document.addEventListener("keydown", (e) => {
+    if (e.code === "Space" && activeBuzzer.idx !== null) {
+      if (["INPUT", "TEXTAREA", "SELECT"].includes(document.activeElement?.tagName)) return;
+      e.preventDefault();
+      buzzM3(activeBuzzer.idx);
+    }
+  });
+}
+
+// Pont direct : "Creuser ce sujet" -> bascule vers l'entraînement ciblé
+window.digDeeper = (topic) => {
+  switchTab("custom");
+  const input = document.getElementById("custom-topic");
+  input.value = topic;
+  input.focus();
+  const apiKey = localStorage.getItem("qpuc_user_gemini_key");
+  if (apiKey) {
+    generateCustomSession(apiKey, topic, document.getElementById("custom-level").value);
+  }
+};
+
+// --- CHARGEMENT & ETAT DE LA SESSION ---
 async function loadQuiz() {
   try {
     const res = await fetch(`data/questions.json?t=${Date.now()}`);
@@ -85,6 +250,7 @@ function saveState() {
 
 function resetSession() {
   if (!confirm("Veux-tu réinitialiser ta progression et ton chronomètre pour cette session ?")) return;
+  stopActiveBuzzer();
   state = { date: quizData.date_generation, elapsedSeconds: 0, m1: {}, m2: {}, m3: {} };
   saveState();
   renderAll();
@@ -114,6 +280,24 @@ function cardBorderClass(status) {
   return "border-slate-800 bg-slate-900/70";
 }
 
+function renderMnemoAndDig(item) {
+  const mnemoHtml = item.moyen_mnemotechnique
+    ? `<div class="bg-amber-500/10 border border-amber-500/30 rounded-lg px-3 py-2 text-xs text-amber-200">
+         <strong>💡 Astuce mémo :</strong> ${escapeHtml(item.moyen_mnemotechnique)}
+       </div>`
+    : "";
+
+  const cleanTopic = escapeHtml(item.reponse).replace(/'/g, "\\'");
+  return `
+    ${mnemoHtml}
+    <div class="pt-1">
+      <button onclick="digDeeper('${cleanTopic}')" class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 underline underline-offset-4">
+        ✦ Approfondir « ${escapeHtml(item.reponse)} » en entraînement ciblé →
+      </button>
+    </div>
+  `;
+}
+
 // --- MANCHE 1 : NEUF POINTS GAGNANTS ---
 function renderManche1() {
   const container = document.getElementById("m1-list");
@@ -138,10 +322,11 @@ function renderManche1() {
               Voir la réponse
             </button>`
           : `
-            <div class="mt-4 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+            <div class="mt-4 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-3">
               <div class="text-base font-bold text-emerald-400">Réponse : ${escapeHtml(item.reponse)}</div>
               <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(item.explication)}</p>
-              <div class="flex flex-wrap gap-2.5 pt-2">
+              ${renderMnemoAndDig(item)}
+              <div class="flex flex-wrap gap-2.5 pt-2 border-t border-slate-800/80">
                 <button onclick="scoreM1(${idx}, true)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
                   s.correct === true
                     ? "bg-emerald-500 text-slate-950 border-emerald-500"
@@ -173,22 +358,57 @@ window.revealM1 = (idx) => {
 
 window.scoreM1 = (idx, isCorrect) => {
   state.m1[idx] = { revealed: true, correct: isCorrect };
+  recordActivityForStreak();
+  if (isCorrect) {
+    AudioEngine.success();
+  } else {
+    AudioEngine.wrong();
+    addToMistakeDeck(quizData.neuf_points[idx]);
+  }
   saveState();
   renderManche1();
 };
 
-// --- MANCHE 2 : QUATRE À LA SUITE ---
+// --- MANCHE 2 : QUATRE À LA SUITE (4 THEMES) ---
 function renderManche2() {
   const container = document.getElementById("m2-list");
   container.innerHTML = "";
 
   quizData.quatre_a_la_suite.forEach((theme, tIdx) => {
+    // Calcul de la série consécutive sur ce thème
+    let consecutive = 0;
+    let maxStreak = 0;
+    theme.questions.forEach((_, qIdx) => {
+      if (state.m2[`${tIdx}-${qIdx}`]?.correct === true) {
+        consecutive += 1;
+        if (consecutive > maxStreak) maxStreak = consecutive;
+      } else {
+        consecutive = 0;
+      }
+    });
+
+    const isFourInARow = maxStreak === 4;
     const block = document.createElement("div");
     block.className = "space-y-4";
     block.innerHTML = `
-      <div class="bg-slate-900 border-l-4 border-amber-400 rounded-r-2xl p-4 sm:p-5">
-        <h3 class="text-lg font-bold text-white">Thème ${tIdx + 1} : ${escapeHtml(theme.titre)}</h3>
-        <p class="text-sm text-slate-400 mt-0.5">${escapeHtml(theme.description)}</p>
+      <div class="bg-slate-900 border-l-4 ${isFourInARow ? "border-emerald-400" : "border-amber-400"} rounded-r-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h3 class="text-lg font-bold text-white">Thème ${tIdx + 1} : ${escapeHtml(theme.titre)}</h3>
+          <p class="text-sm text-slate-400 mt-0.5">${escapeHtml(theme.description)}</p>
+        </div>
+        <div class="flex items-center gap-1.5">
+          ${[1, 2, 3, 4]
+            .map(
+              (step) => `
+            <span class="w-8 h-8 rounded-lg flex items-center justify-center font-extrabold text-xs border ${
+              maxStreak >= step
+                ? "bg-amber-400 text-slate-950 border-amber-400 shadow-sm shadow-amber-400/30"
+                : "bg-slate-950 text-slate-500 border-slate-800"
+            }">${step}</span>
+          `
+            )
+            .join("")}
+        </div>
       </div>
       <div class="space-y-3" id="m2-theme-${tIdx}"></div>
     `;
@@ -215,18 +435,19 @@ function renderManche2() {
                 Voir la réponse
               </button>`
             : `
-              <div class="mt-3 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2">
+              <div class="mt-3 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-3">
                 <div class="text-base font-bold text-emerald-400">Réponse : ${escapeHtml(q.reponse)}</div>
                 <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(q.explication)}</p>
-                <div class="flex flex-wrap gap-2.5 pt-2">
-                  <button onclick="scoreM2('${key}', true)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
+                ${renderMnemoAndDig(q)}
+                <div class="flex flex-wrap gap-2.5 pt-2 border-t border-slate-800/80">
+                  <button onclick="scoreM2('${key}', true, ${tIdx})" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
                     s.correct === true
                       ? "bg-emerald-500 text-slate-950 border-emerald-500"
                       : "bg-emerald-500/10 text-emerald-400 border-emerald-500/40 hover:bg-emerald-500/20"
                   }">
                     ✓ J'avais juste (+1 pt)
                   </button>
-                  <button onclick="scoreM2('${key}', false)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
+                  <button onclick="scoreM2('${key}', false, ${tIdx})" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
                     s.correct === false
                       ? "bg-rose-500 text-white border-rose-500"
                       : "bg-rose-500/10 text-rose-400 border-rose-500/40 hover:bg-rose-500/20"
@@ -249,13 +470,82 @@ window.revealM2 = (key) => {
   renderManche2();
 };
 
-window.scoreM2 = (key, isCorrect) => {
+window.scoreM2 = (key, isCorrect, tIdx) => {
   state.m2[key] = { revealed: true, correct: isCorrect };
+  recordActivityForStreak();
+
+  if (isCorrect) {
+    const allFour = [0, 1, 2, 3].every((i) => state.m2[`${tIdx}-${i}`]?.correct === true);
+    if (allFour) {
+      AudioEngine.fanfare();
+      if (typeof confetti === "function") {
+        confetti({ particleCount: 70, spread: 60, origin: { y: 0.7 } });
+      }
+    } else {
+      AudioEngine.success();
+    }
+  } else {
+    AudioEngine.wrong();
+    const qIdx = Number(key.split("-")[1]);
+    addToMistakeDeck(quizData.quatre_a_la_suite[tIdx].questions[qIdx]);
+  }
   saveState();
   renderManche2();
 };
 
-// --- MANCHE 3 : FACE-À-FACE ---
+// --- MANCHE 3 : FACE-À-FACE (MODE BUZZER & DEFILEMENT AUTO) ---
+function stopActiveBuzzer() {
+  if (activeBuzzer.intervalId) {
+    clearInterval(activeBuzzer.intervalId);
+    activeBuzzer.intervalId = null;
+  }
+  activeBuzzer.idx = null;
+  activeBuzzer.progress = 100;
+}
+
+window.startBuzzerM3 = (idx) => {
+  stopActiveBuzzer();
+  const s = state.m3[idx] || { cluesShown: 1, revealed: false, points: null };
+  if (s.revealed) return;
+
+  activeBuzzer.idx = idx;
+  activeBuzzer.progress = 100;
+  renderManche3();
+
+  // Défilement automatique toutes les 6 secondes (60 ticks de 100ms)
+  activeBuzzer.intervalId = setInterval(() => {
+    activeBuzzer.progress -= 100 / 60;
+    const bar = document.getElementById(`buzzer-bar-${idx}`);
+    if (bar) bar.style.width = `${Math.max(0, activeBuzzer.progress)}%`;
+
+    if (activeBuzzer.progress <= 0) {
+      const current = state.m3[idx] || { cluesShown: 1, revealed: false, points: null };
+      if (current.cluesShown < 4) {
+        current.cluesShown += 1;
+        state.m3[idx] = current;
+        activeBuzzer.progress = 100;
+        AudioEngine.playTone(330, "sine", 0.1, 0.08);
+        saveState();
+        renderManche3();
+      } else {
+        // Fin des 4 indices -> arrêt auto
+        stopActiveBuzzer();
+        renderManche3();
+      }
+    }
+  }, 100);
+};
+
+window.buzzM3 = (idx) => {
+  stopActiveBuzzer();
+  AudioEngine.buzz();
+  const s = state.m3[idx] || { cluesShown: 1, revealed: false, points: null };
+  s.revealed = true;
+  state.m3[idx] = s;
+  saveState();
+  renderManche3();
+};
+
 function renderManche3() {
   const container = document.getElementById("m3-list");
   container.innerHTML = "";
@@ -264,9 +554,10 @@ function renderManche3() {
     const s = state.m3[idx] || { cluesShown: 1, revealed: false, points: null };
     const currentPoints = 5 - s.cluesShown;
     const status = s.points > 0 ? true : s.points === 0 ? false : null;
+    const isRunning = activeBuzzer.idx === idx;
 
     const card = document.createElement("div");
-    card.className = `border ${cardBorderClass(status)} rounded-2xl p-5 sm:p-6 transition-all`;
+    card.className = `border ${isRunning ? "border-amber-400 ring-2 ring-amber-400/20" : cardBorderClass(status)} rounded-2xl p-5 sm:p-6 transition-all`;
 
     let cluesHtml = "";
     for (let i = 0; i < s.cluesShown; i++) {
@@ -282,36 +573,54 @@ function renderManche3() {
     }
 
     card.innerHTML = `
-      <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
         <span class="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-400/10 px-2.5 py-1 rounded-md">
-          Face-à-face ${idx + 1} • ${escapeHtml(item.categorie)}
+          Face-à-face ${idx + 1}/5 • ${escapeHtml(item.categorie)}
         </span>
         <span class="text-xs font-semibold text-slate-300 bg-slate-800 px-3 py-1 rounded-full">
           En jeu : <strong class="text-amber-400">${currentPoints} pt${currentPoints > 1 ? "s" : ""}</strong>
         </span>
       </div>
+
+      ${
+        isRunning
+          ? `<div class="w-full h-2 bg-slate-800 rounded-full overflow-hidden mb-4">
+               <div id="buzzer-bar-${idx}" class="h-full bg-gradient-to-r from-amber-400 to-orange-500 transition-all duration-100" style="width: ${activeBuzzer.progress}%"></div>
+             </div>`
+          : ""
+      }
+
       <ul class="space-y-2.5 mb-4">${cluesHtml}</ul>
+
       ${
         !s.revealed
           ? `
-            <div class="flex flex-wrap gap-3">
+            <div class="flex flex-wrap items-center gap-3">
+              ${
+                !isRunning
+                  ? `<button onclick="startBuzzerM3(${idx})" class="bg-blue-600 hover:bg-blue-500 text-white text-sm font-bold px-4 py-2.5 rounded-xl transition">
+                      ▶ Lancer le défilement (6s/indice)
+                    </button>`
+                  : ""
+              }
+              <button onclick="buzzM3(${idx})" class="bg-gradient-to-r from-amber-500 to-orange-600 hover:from-amber-400 hover:to-orange-500 text-slate-950 text-sm font-extrabold px-5 py-2.5 rounded-xl transition shadow-lg shadow-amber-500/25">
+                🔔 BUZZER ! (Espace)
+              </button>
               ${
                 s.cluesShown < 4
-                  ? `<button onclick="nextClueM3(${idx})" class="bg-slate-800 hover:bg-slate-700 text-slate-200 text-sm font-semibold px-4 py-2.5 rounded-xl border border-slate-700 transition">
+                  ? `<button onclick="nextClueM3(${idx})" class="bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs sm:text-sm font-semibold px-3.5 py-2.5 rounded-xl border border-slate-700 transition">
                       Indice suivant (${currentPoints - 1} pt${currentPoints - 1 > 1 ? "s" : ""})
                     </button>`
                   : ""
               }
-              <button onclick="revealM3(${idx})" class="bg-amber-500 hover:bg-amber-400 text-slate-950 text-sm font-bold px-4 py-2.5 rounded-xl transition shadow-md shadow-amber-500/20">
-                J'ai trouvé ! Voir la réponse
-              </button>
             </div>
           `
           : `
-            <div class="mt-4 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+            <div class="mt-4 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-3">
               <div class="text-base font-bold text-emerald-400">Réponse : ${escapeHtml(item.reponse)}</div>
               <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(item.explication)}</p>
-              <div class="flex flex-wrap gap-2.5 pt-2">
+              ${renderMnemoAndDig(item)}
+              <div class="flex flex-wrap gap-2.5 pt-2 border-t border-slate-800/80">
                 <button onclick="scoreM3(${idx}, ${currentPoints})" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
                   s.points === currentPoints
                     ? "bg-emerald-500 text-slate-950 border-emerald-500"
@@ -340,41 +649,71 @@ window.nextClueM3 = (idx) => {
   if (s.cluesShown < 4) {
     s.cluesShown += 1;
     state.m3[idx] = s;
+    activeBuzzer.progress = 100;
     saveState();
     renderManche3();
   }
-};
-
-window.revealM3 = (idx) => {
-  const s = state.m3[idx] || { cluesShown: 1, revealed: false, points: null };
-  s.revealed = true;
-  state.m3[idx] = s;
-  saveState();
-  renderManche3();
 };
 
 window.scoreM3 = (idx, pts) => {
   const s = state.m3[idx] || { cluesShown: 1, revealed: true, points: null };
   s.points = pts;
   state.m3[idx] = s;
+  recordActivityForStreak();
+
+  if (pts > 0) {
+    if (pts === 4) {
+      AudioEngine.fanfare();
+      if (typeof confetti === "function") {
+        confetti({ particleCount: 50, spread: 50, origin: { y: 0.7 } });
+      }
+    } else {
+      AudioEngine.success();
+    }
+  } else {
+    AudioEngine.wrong();
+    const f = quizData.face_a_face[idx];
+    addToMistakeDeck({
+      question: `[Face-à-face] ${f.indices[0]} / ${f.indices[3]}`,
+      reponse: f.reponse,
+      explication: f.explication,
+      moyen_mnemotechnique: f.moyen_mnemotechnique
+    });
+  }
   saveState();
   renderManche3();
 };
 
-// --- SCORING & BILAN ---
+// --- SCORING & BILAN (SUR 45 POINTS) ---
 function computeScores() {
   const m1Score = Object.values(state.m1).filter((v) => v.correct === true).length;
   const m2Score = Object.values(state.m2).filter((v) => v.correct === true).length;
   const m3Score = Object.values(state.m3).reduce((acc, v) => acc + (v.points || 0), 0);
-  return { m1Score, m2Score, m3Score, total: m1Score + m2Score + m3Score };
+  const total = m1Score + m2Score + m3Score;
+
+  // Synchronise les points gagnés aujourd'hui avec le score de carrière
+  if (quizData) {
+    if (profile.dailyAwardedDate !== quizData.date_generation) {
+      profile.dailyAwardedDate = quizData.date_generation;
+      profile.dailyAwardedPoints = 0;
+    }
+    const diff = total - profile.dailyAwardedPoints;
+    if (diff !== 0) {
+      profile.totalCareerPoints = Math.max(0, profile.totalCareerPoints + diff);
+      profile.dailyAwardedPoints = total;
+      saveProfile();
+    }
+  }
+
+  return { m1Score, m2Score, m3Score, total };
 }
 
 function updateScoreUI() {
   const { m1Score, m2Score, m3Score, total } = computeScores();
-  document.getElementById("score-display").textContent = `${total} / 29 pts`;
+  document.getElementById("score-display").textContent = `${total} / 45 pts`;
   document.getElementById("badge-m1").textContent = `${m1Score}/9`;
-  document.getElementById("badge-m2").textContent = `${m2Score}/8`;
-  document.getElementById("badge-m3").textContent = `${m3Score}/12`;
+  document.getElementById("badge-m2").textContent = `${m2Score}/16`;
+  document.getElementById("badge-m3").textContent = `${m3Score}/20`;
 }
 
 function renderBilan() {
@@ -394,15 +733,15 @@ function renderBilan() {
   });
   quizData.face_a_face.forEach((f, idx) => {
     if (state.m3[idx]?.points === 0) {
-      missed.push({ manche: "Face-à-face", question: f.indices[3], reponse: f.reponse, explication: f.explication });
+      missed.push({ manche: "Face-à-face", question: f.indices[3], reponse: f.reponse, explication: f.explication, moyen_mnemotechnique: f.moyen_mnemotechnique });
     }
   });
 
   container.innerHTML = `
     <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-6">
-      <div class="flex items-center justify-between border-b border-slate-800 pb-4">
+      <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
         <span class="text-slate-400 font-medium">Score total de la session</span>
-        <span class="text-2xl font-extrabold text-amber-400">${total} / 29 pts</span>
+        <span class="text-2xl font-extrabold text-amber-400">${total} / 45 pts</span>
       </div>
 
       <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
@@ -411,29 +750,30 @@ function renderBilan() {
           <div class="text-xl font-bold text-white mt-1">${m1Score} / 9</div>
         </div>
         <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-center">
-          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">4 à la suite</div>
-          <div class="text-xl font-bold text-white mt-1">${m2Score} / 8</div>
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">4 à la suite (4 thèmes)</div>
+          <div class="text-xl font-bold text-white mt-1">${m2Score} / 16</div>
         </div>
         <div class="bg-slate-950 border border-slate-800 p-4 rounded-xl text-center">
-          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Face-à-face</div>
-          <div class="text-xl font-bold text-white mt-1">${m3Score} / 12</div>
+          <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Face-à-face (5 énigmes)</div>
+          <div class="text-xl font-bold text-white mt-1">${m3Score} / 20</div>
         </div>
       </div>
 
       <div class="pt-2">
-        <h3 class="text-lg font-bold text-white mb-4">Fiches de révision du jour (${missed.length})</h3>
+        <h3 class="text-lg font-bold text-white mb-4">Erreurs de cette session (${missed.length})</h3>
         ${
           missed.length === 0
-            ? `<p class="text-sm text-slate-400 bg-slate-950/60 border border-slate-800 p-4 rounded-xl">Aucune erreur enregistrée pour le moment. Termine les manches ou évalue tes réponses pour voir apparaître tes fiches de révision ici.</p>`
+            ? `<p class="text-sm text-slate-400 bg-slate-950/60 border border-slate-800 p-4 rounded-xl">Aucune erreur enregistrée sur cette session.</p>`
             : `<div class="space-y-3">
                 ${missed
                   .map(
                     (m) => `
-                  <div class="bg-slate-950 border border-rose-500/40 rounded-xl p-4 space-y-1.5">
+                  <div class="bg-slate-950 border border-rose-500/40 rounded-xl p-4 space-y-2">
                     <span class="text-xs font-bold uppercase tracking-wider text-rose-400">${escapeHtml(m.manche)}</span>
                     <p class="text-sm font-semibold text-slate-100">${escapeHtml(m.question)}</p>
                     <p class="text-sm font-bold text-emerald-400">Réponse : ${escapeHtml(m.reponse)}</p>
                     <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">${escapeHtml(m.explication)}</p>
+                    ${renderMnemoAndDig(m)}
                   </div>
                 `
                   )
@@ -444,6 +784,90 @@ function renderBilan() {
     </div>
   `;
 }
+
+// --- CARNET D'ERREURS (REPETITION ESPACEE) ---
+function renderCarnet() {
+  const container = document.getElementById("carnet-content");
+  container.innerHTML = "";
+
+  if (profile.mistakeDeck.length === 0) {
+    container.innerHTML = `
+      <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-8 text-center space-y-2">
+        <div class="text-2xl">🏆</div>
+        <h3 class="text-base font-bold text-white">Ton carnet d'erreurs est vide !</h3>
+        <p class="text-sm text-slate-400">Toutes les questions que tu rateras lors de tes entraînements apparaîtront ici pour être révisées.</p>
+      </div>
+    `;
+    return;
+  }
+
+  profile.mistakeDeck.forEach((item, idx) => {
+    const card = document.createElement("div");
+    card.className = "bg-slate-900/80 border border-rose-500/30 rounded-2xl p-5 space-y-3";
+
+    card.innerHTML = `
+      <div class="flex items-center justify-between">
+        <span class="text-xs font-bold uppercase tracking-wider text-rose-400">À maîtriser</span>
+        <span class="text-xs font-semibold text-slate-300 bg-slate-950 border border-slate-800 px-2.5 py-1 rounded-full">
+          Validations consécutives : <strong class="text-emerald-400">${item.streakSuccess} / 2</strong>
+        </span>
+      </div>
+      <p class="text-base font-medium text-slate-100">${escapeHtml(item.question)}</p>
+      ${
+        !item.revealed
+          ? `<button onclick="revealCarnet(${idx})" class="bg-rose-600 hover:bg-rose-500 text-white text-sm font-semibold px-4 py-2 rounded-xl transition">
+              Tester ma mémoire
+            </button>`
+          : `
+            <div class="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-2.5">
+              <div class="text-base font-bold text-emerald-400">Réponse : ${escapeHtml(item.reponse)}</div>
+              <p class="text-sm text-slate-300">${escapeHtml(item.explication)}</p>
+              ${item.mnemo ? `<div class="bg-amber-500/10 border border-amber-500/30 rounded-lg px-3 py-2 text-xs text-amber-200"><strong>💡 Astuce mémo :</strong> ${escapeHtml(item.mnemo)}</div>` : ""}
+              <div class="flex flex-wrap gap-2.5 pt-2">
+                <button onclick="gradeCarnet(${idx}, true)" class="bg-emerald-500/15 hover:bg-emerald-500 text-emerald-400 hover:text-slate-950 border border-emerald-500/40 text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl transition">
+                  ✓ Je m'en souvenais (+1 validation)
+                </button>
+                <button onclick="gradeCarnet(${idx}, false)" class="bg-rose-500/15 hover:bg-rose-500 text-rose-400 hover:text-white border border-rose-500/40 text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl transition">
+                  ✕ Encore oublié (reset à 0/2)
+                </button>
+              </div>
+            </div>
+          `
+      }
+    `;
+    container.appendChild(card);
+  });
+}
+
+window.revealCarnet = (idx) => {
+  profile.mistakeDeck[idx].revealed = true;
+  renderCarnet();
+};
+
+window.gradeCarnet = (idx, remembered) => {
+  const item = profile.mistakeDeck[idx];
+  if (!item) return;
+
+  if (remembered) {
+    AudioEngine.success();
+    item.streakSuccess += 1;
+    item.revealed = false;
+    if (item.streakSuccess >= 2) {
+      // Maîtrisé 2 fois de suite -> retiré du carnet + bonus points
+      profile.mistakeDeck.splice(idx, 1);
+      profile.totalCareerPoints += 2;
+      if (typeof confetti === "function") {
+        confetti({ particleCount: 40, spread: 45, origin: { y: 0.7 } });
+      }
+    }
+  } else {
+    AudioEngine.wrong();
+    item.streakSuccess = 0;
+    item.revealed = false;
+  }
+  saveProfile();
+  renderCarnet();
+};
 
 // --- MODE ENTRAINEMENT CIBLE (DÉCOUVERTE DYNAMIQUE + CASCADE DE FALLBACK) ---
 function setupCustomTraining() {
@@ -465,7 +889,6 @@ function setupCustomTraining() {
     const val = keyInput.value.trim();
     if (!val) return alert("Veuillez saisir une clé API valide.");
     localStorage.setItem("qpuc_user_gemini_key", val);
-    // Réinitialise le cache des modèles découverts si la clé change
     sessionStorage.removeItem("qpuc_ranked_models");
     keyPanel.classList.add("hidden");
     alert("Clé API enregistrée localement !");
@@ -487,7 +910,6 @@ function setupCustomTraining() {
   });
 }
 
-// Interroge l'API pour lister et classer les meilleurs modèles texte disponibles
 async function getRankedTextModels(apiKey) {
   const cached = sessionStorage.getItem("qpuc_ranked_models");
   if (cached) {
@@ -511,24 +933,18 @@ async function getRankedTextModels(apiKey) {
     .map((m) => m.name.replace(/^models\//, ""))
     .filter((name) => name.startsWith("gemini-") && !excludedKeywords.some((kw) => name.includes(kw)));
 
-  // Fonction de score pour classer du plus pertinent/rapide au moins prioritaire
   function scoreModel(name) {
     let score = 0;
-    // Version du modèle
     if (name.includes("gemini-3")) score += 300;
     else if (name.includes("gemini-2.5")) score += 200;
     else if (name.includes("gemini-2.0")) score += 100;
 
-    // Architecture (Flash & Lite ont les meilleurs quotas gratuits et latences)
     if (name.includes("flash-lite")) score += 60;
     else if (name.includes("flash")) score += 50;
     else if (name.includes("pro")) score += 30;
 
-    // Pénalité légère pour les versions expérimentales / preview instables
     if (name.includes("exp") || name.includes("preview")) score -= 15;
-    // Bonus pour les alias stables (-latest ou sans suffixe de date)
     if (name.endsWith("-latest") || !/-\d{3,}$/.test(name)) score += 10;
-
     return score;
   }
 
@@ -564,7 +980,8 @@ async function generateCustomSession(apiKey, topic, level) {
         {
           "question": "Question précise façon QPUC",
           "reponse": "Réponse exacte",
-          "explication": "Explication détaillée avec contexte et anecdote."
+          "explication": "Explication détaillée avec contexte et anecdote.",
+          "moyen_mnemotechnique": "Astuce courte pour mémoriser cette réponse"
         }
       ]
     }
@@ -600,9 +1017,6 @@ async function generateCustomSession(apiKey, topic, level) {
 
   try {
     const rankedModels = await getRankedTextModels(apiKey);
-    // On construit une liste de tentatives ordonnées :
-    // 1. Les 2 meilleurs modèles AVEC Google Search Grounding
-    // 2. Tous les modèles disponibles SANS Google Search (mode JSON pur, quota beaucoup plus large)
     const attempts = [];
     rankedModels.slice(0, 2).forEach((m) => attempts.push({ model: m, useSearch: true }));
     rankedModels.forEach((m) => attempts.push({ model: m, useSearch: false }));
@@ -616,19 +1030,15 @@ async function generateCustomSession(apiKey, topic, level) {
         statusText.textContent = `Génération via ${attempt.model}${attempt.useSearch ? " (avec recherche web)" : " (mode JSON direct)"}...`;
         data = await callGemini(attempt.model, attempt.useSearch);
         successfulAttempt = attempt;
-        break; // Succès, on sort de la boucle de fallback
+        break;
       } catch (err) {
         lastError = err;
-        // Si erreur d'authentification (400/403 clé invalide), inutile de tester les autres modèles
-        if (err.status === 400 || err.status === 403) {
-          throw err;
-        }
-        console.warn(`Échec sur ${attempt.model} (search=${attempt.useSearch}) : ${err.message}. Passage au fallback suivant...`);
+        if (err.status === 400 || err.status === 403) throw err;
       }
     }
 
     if (!data) {
-      throw new Error(`Tous les modèles disponibles ont échoué (Dernière erreur : ${lastError?.message})`);
+      throw new Error(`Tous les modèles disponibles ont échoué (${lastError?.message})`);
     }
 
     const candidate = data.candidates?.[0];
@@ -637,7 +1047,6 @@ async function generateCustomSession(apiKey, topic, level) {
     if (!jsonMatch) throw new Error("Format de réponse invalide reçu de l'IA.");
     customQuizData = JSON.parse(jsonMatch[0]);
 
-    // Extraction des liens vérifiés si Google Search Grounding a abouti
     const chunks = candidate?.groundingMetadata?.groundingChunks || [];
     const verifiedLinks = [];
     const seenUrls = new Set();
@@ -652,7 +1061,6 @@ async function generateCustomSession(apiKey, topic, level) {
       }
     });
 
-    // Fallback liens : si le modèle est passé en JSON pur sans Grounding, propose des recherches Wikipédia ciblées
     if (verifiedLinks.length === 0 && Array.isArray(customQuizData.mots_cles_recherche)) {
       customQuizData.mots_cles_recherche.forEach((kw) => {
         verifiedLinks.push({
@@ -661,6 +1069,9 @@ async function generateCustomSession(apiKey, topic, level) {
         });
       });
     }
+
+    document.getElementById("custom-model-badge").textContent =
+      `${successfulAttempt.model}${successfulAttempt.useSearch ? " • Google Search" : " • Mode direct"}`;
 
     customState = {};
     renderCustomResults(customQuizData, verifiedLinks);
@@ -726,6 +1137,7 @@ function renderCustomQuestions() {
             <div class="mt-3 p-4 rounded-xl bg-slate-950/90 border border-slate-800 space-y-2.5">
               <div class="text-base font-bold text-emerald-400">Réponse : ${escapeHtml(item.reponse)}</div>
               <p class="text-sm text-slate-300 leading-relaxed">${escapeHtml(item.explication)}</p>
+              ${item.moyen_mnemotechnique ? `<div class="bg-amber-500/10 border border-amber-500/30 rounded-lg px-3 py-2 text-xs text-amber-200"><strong>💡 Astuce mémo :</strong> ${escapeHtml(item.moyen_mnemotechnique)}</div>` : ""}
               <div class="flex flex-wrap gap-2.5 pt-2">
                 <button onclick="scoreCustom(${idx}, true)" class="text-xs sm:text-sm font-semibold px-4 py-2 rounded-xl border transition ${
                   s.correct === true
@@ -739,7 +1151,7 @@ function renderCustomQuestions() {
                     ? "bg-rose-500 text-white border-rose-500"
                     : "bg-rose-500/10 text-rose-400 border-rose-500/40 hover:bg-rose-500/20"
                 }">
-                  ✕ À revoir
+                  ✕ À revoir (+Carnet)
                 </button>
               </div>
             </div>
@@ -757,6 +1169,12 @@ window.revealCustom = (idx) => {
 
 window.scoreCustom = (idx, isCorrect) => {
   customState[idx] = { revealed: true, correct: isCorrect };
+  if (isCorrect) {
+    AudioEngine.success();
+  } else {
+    AudioEngine.wrong();
+    addToMistakeDeck(customQuizData.questions[idx]);
+  }
   renderCustomQuestions();
 };
 

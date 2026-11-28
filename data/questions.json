@@ -1,120 +1,205 @@
 {
   "date_generation": "2026-11-28",
-  "titre_session": "Grandes Figures et Découvertes du Savoir",
+  "titre_session": "Grande Édition — Culture Générale & Réflexes",
   "neuf_points": [
     {
-      "categorie": "Histoire",
-      "question": "Quel traité de 1648 met fin à la guerre de Trente Ans et à la guerre de Quatre-Vingts Ans ?",
-      "reponse": "Les traités de Westphalie",
-      "explication": "Signés à Münster et Osnabrück, ces traités marquent un tournant majeur dans les relations internationales en Europe. Ils instaurent le principe de souveraineté des États et l'équilibre des puissances. C'est l'acte de naissance du système international moderne fondé sur des États-nations indépendants."
-    },
-    {
-      "categorie": "Astronomie",
-      "question": "Comment appelle-t-on la ligne imaginaire qui délimite la zone autour d'un trou noir d'où rien, pas même la lumière, ne peut s'échapper ?",
-      "reponse": "L'horizon des événements",
-      "explication": "L'horizon des événements est la frontière théorique autour d'une singularité gravitationnelle. Une fois franchie, la vitesse de libération nécessaire pour s'échapper dépasse celle de la lumière. Il ne s'agit pas d'une surface physique solide, mais d'une limite spatio-temporelle."
-    },
-    {
       "categorie": "Littérature",
-      "question": "Quel écrivain français a écrit 'Les Fleurs du Mal', recueil publié en 1857 ?",
-      "reponse": "Charles Baudelaire",
-      "explication": "Ce recueil a révolutionné la poésie française par son exploration de la modernité et du 'spleen'. Lors de sa parution, il a fait l'objet d'un procès pour outrage à la morale publique, entraînant la condamnation et la censure de six poèmes. Baudelaire y exprime le tiraillement entre l'idéal et la déchéance."
+      "question": "Quel écrivain français, prix Nobel de littérature en 1957, est l'auteur de La Peste et de L'Étranger ?",
+      "reponse": "Albert Camus",
+      "explication": "Albert Camus reçoit le prix Nobel à 44 ans. L'Étranger (1942) incarne son cycle de l'absurde, tandis que La Peste (1947) ouvre celui de la révolte.",
+      "moyen_mnemotechnique": "Camus = 1957 (57 comme les 5 lettres de CAMUS, et 7 lettres dans ALBERT)."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel est le point culminant des Alpes, situé à la frontière entre la France et l'Italie ?",
-      "reponse": "Le mont Blanc",
-      "explication": "Culminant à environ 4 807 mètres, le mont Blanc est le sommet le plus élevé de l'Europe occidentale. Il est surnommé 'le toit de l'Europe' et attire de nombreux alpinistes depuis sa première ascension par Jacques Balmat et Michel Paccard en 1786. Sa hauteur varie légèrement en fonction de l'épaisseur de sa calotte glaciaire."
+      "question": "Quelle mer intérieure, bordée par la Russie, l'Iran et le Kazakhstan, est la plus grande étendue d'eau fermée au monde ?",
+      "reponse": "La mer Caspienne",
+      "explication": "Avec 371 000 km², la mer Caspienne est techniquement le plus grand lac endoréique (sans débouché vers l'océan) du monde.",
+      "moyen_mnemotechnique": "Caspienne commence comme 'Capsule' : une eau enfermée sans sortie vers l'océan."
     },
     {
-      "categorie": "Arts",
-      "question": "Quel artiste espagnol est célèbre pour avoir peint 'Guernica' en 1937 ?",
-      "reponse": "Pablo Picasso",
-      "explication": "Guernica est une huile sur toile monumentale peinte pour le pavillon espagnol lors de l'Exposition universelle de Paris. L'œuvre dénonce les horreurs du bombardement de la ville basque par l'aviation nazie durant la guerre civile espagnole. C'est l'un des tableaux les plus célèbres du XXe siècle, symbole mondial contre la violence guerrière."
+      "categorie": "Sciences",
+      "question": "Quel élément chimique, de symbole W, possède le point de fusion le plus élevé de tous les métaux purs ?",
+      "reponse": "Le tungstène",
+      "explication": "Son symbole W vient de l'allemand Wolfram. Son point de fusion atteint 3 422 °C.",
+      "moyen_mnemotechnique": "W = Wolfram, le métal des filaments d'ampoules qui résiste aux Watts."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "En quelle année a eu lieu la chute du mur de Berlin ?",
+      "reponse": "1989",
+      "explication": "Érigé en août 1961 par la RDA, le mur tombe dans la nuit du 9 au 10 novembre 1989, ouvrant la voie à la réunification allemande le 3 octobre 1990.",
+      "moyen_mnemotechnique": "1789 = Révolution française / 1989 = Révolution pacifique à Berlin (200 ans d'écart pile)."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur américain est l'auteur des films 'Taxi Driver', 'Raging Bull' et 'Les Affranchis' ?",
-      "reponse": "Martin Scorsese",
-      "explication": "Figure majeure du Nouvel Hollywood, Martin Scorsese est reconnu pour son style nerveux et sa maîtrise du montage. Ses films explorent souvent les thèmes de la culpabilité, de la rédemption et de la violence urbaine dans le contexte italo-américain. Il a remporté l'Oscar du meilleur réalisateur pour 'Les Infiltrés' en 2007."
-    },
-    {
-      "categorie": "Musique",
-      "question": "Quel compositeur allemand du XIXe siècle est l'auteur du cycle d'opéras 'L'Anneau du Nibelung' ?",
-      "reponse": "Richard Wagner",
-      "explication": "Wagner a révolutionné l'opéra avec le concept de 'drame musical' et l'utilisation intensive du leitmotiv. 'L'Anneau du Nibelung', souvent appelé 'la Tétralogie', est une œuvre colossale inspirée de la mythologie germanique. Il a fait construire son propre théâtre à Bayreuth pour y faire représenter ses opéras selon ses exigences."
+      "question": "Quel réalisateur américain a signé Pulp Fiction, Kill Bill et Inglourious Basterds ?",
+      "reponse": "Quentin Tarantino",
+      "explication": "Célèbre pour sa narration non linéaire et ses dialogues référencés, il remporte la Palme d'or à Cannes en 1994 pour Pulp Fiction.",
+      "moyen_mnemotechnique": "Tarantino = Tarentule : des films qui piquent par leurs dialogues et leurs scènes cultes."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quel héros est condamné à soutenir la voûte céleste sur ses épaules ?",
+      "question": "Dans la mythologie grecque, quel titan a été condamné par Zeus à porter la voûte céleste sur ses épaules ?",
       "reponse": "Atlas",
-      "explication": "Titan fils de Japet, Atlas a mené la lutte des Titans contre Zeus. Après leur défaite, Zeus l'a condamné à porter le poids du ciel pour l'éternité. Dans certaines versions, Héraclès le remplace temporairement pour lui permettre de cueillir des pommes d'or dans le jardin des Hespérides."
+      "explication": "Puni après la Titanomachie, son nom a donné le terme désignant un recueil de cartes géographiques au XVIe siècle.",
+      "moyen_mnemotechnique": "Un Atlas géographique porte le monde entier dans ses pages, comme le Titan sur ses épaules."
     },
     {
-      "categorie": "Sport",
-      "question": "Quel pays a remporté la première édition de la Coupe du monde de football en 1930 ?",
-      "reponse": "L'Uruguay",
-      "explication": "Organisée à Montevideo, la première Coupe du monde a vu l'Uruguay triompher en finale contre l'Argentine sur le score de 4 à 2. Ce pays était déjà double champion olympique en 1924 et 1928, ce qui faisait de lui la nation dominante du football mondial à cette époque. Le stade du Centenaire fut construit spécifiquement pour cet événement."
+      "categorie": "Musique",
+      "question": "Quel compositeur allemand, devenu sourd, a composé l'Ode à la joie dans sa neuvième symphonie ?",
+      "reponse": "Ludwig van Beethoven",
+      "explication": "Achevée en 1824, sa Symphonie n° 9 intègre pour la première fois des voix humaines dans une symphonie sur un poème de Schiller.",
+      "moyen_mnemotechnique": "Beethoven a composé 9 symphonies : la 9e est devenue l'hymne européen."
+    },
+    {
+      "categorie": "Anatomie",
+      "question": "Quel est le nom du plus grand os du corps humain, situé dans la cuisse ?",
+      "reponse": "Le fémur",
+      "explication": "Il représente environ un quart de la taille d'un adulte et supporte des pressions mécaniques considérables.",
+      "moyen_mnemotechnique": "Fémur = Fort comme un mur, le pilier de la jambe."
+    },
+    {
+      "categorie": "Économie",
+      "question": "Quelle institution financière internationale, basée à Washington, veille à la stabilité du système monétaire international ?",
+      "reponse": "Le Fonds monétaire international (FMI)",
+      "explication": "Créé en juillet 1944 lors des accords de Bretton Woods en même temps que la Banque mondiale.",
+      "moyen_mnemotechnique": "Monétaire est directement dans le sigle FMI."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "La conquête de l'espace",
-      "description": "Des premiers pas aux explorations lointaines, testez vos connaissances sur l'aventure spatiale.",
+      "titre": "Les grands explorateurs",
+      "description": "Quatre figures majeures des grandes découvertes géographiques.",
       "questions": [
         {
-          "categorie": "Astronomie",
-          "question": "Quel est le nom du premier satellite artificiel lancé par l'URSS en 1957 ?",
-          "reponse": "Spoutnik 1",
-          "explication": "Ce lancement marque le début de la course à l'espace entre les États-Unis et l'URSS. Le satellite émettait un signal radio simple capté par les radioamateurs du monde entier."
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais a mené la première expédition à réaliser le tour du monde (1519-1522) ?",
+          "reponse": "Fernand de Magellan",
+          "explication": "Mort aux Philippines en 1521, c'est son lieutenant Juan Sebastián Elcano qui ramène la Victoria en Espagne.",
+          "moyen_mnemotechnique": "Magellan a donné son nom au détroit tout au sud de l'Amérique."
         },
         {
           "categorie": "Histoire",
-          "question": "Quel cosmonaute soviétique est devenu le premier être humain à effectuer un vol dans l'espace en 1961 ?",
-          "reponse": "Youri Gagarine",
-          "explication": "À bord du vaisseau Vostok 1, il a effectué une orbite complète autour de la Terre. Son vol de 108 minutes a fait de lui une icône mondiale immédiate."
+          "question": "Quel explorateur vénitien a dicté le récit de ses voyages en Asie dans Le Devisement du monde ?",
+          "reponse": "Marco Polo",
+          "explication": "Emprisonné à Gênes vers 1298, il dicte ses mémoires à Rustichello de Pise, révélant l'Empire mongol à l'Europe.",
+          "moyen_mnemotechnique": "Marco Polo = le célèbre jeu de piscine qui évoque la recherche à travers le monde."
         },
         {
           "categorie": "Histoire",
-          "question": "Quel programme spatial américain avait pour objectif de faire atterrir des hommes sur la Lune ?",
-          "reponse": "Le programme Apollo",
-          "explication": "Lancé par Kennedy, ce programme a abouti à six alunissages réussis. La mission Apollo 11 reste la plus célèbre pour avoir déposé Neil Armstrong sur le sol lunaire."
+          "question": "Quel explorateur norvégien a été le premier homme à atteindre le pôle Sud en décembre 1911 ?",
+          "reponse": "Roald Amundsen",
+          "explication": "Il atteint le pôle Sud le 14 décembre 1911, devançant de 34 jours l'expédition britannique de Robert Falcon Scott.",
+          "moyen_mnemotechnique": "Amundsen = A comme Antarctique (pôle Sud)."
         },
         {
-          "categorie": "Astronomie",
-          "question": "Quelle est la planète la plus proche du Soleil dans notre système solaire ?",
-          "reponse": "Mercure",
-          "explication": "Mercure est une planète tellurique sans atmosphère significative. Malgré sa proximité avec le Soleil, elle présente des variations de température extrêmes entre le jour et la nuit."
+          "categorie": "Histoire",
+          "question": "Quel navigateur britannique a cartographié la Nouvelle-Zélande et la côte est de l'Australie au XVIIIe siècle ?",
+          "reponse": "James Cook",
+          "explication": "Lors de ses trois voyages dans le Pacifique (1768-1779), il fut aussi le premier à franchir le cercle polaire antarctique.",
+          "moyen_mnemotechnique": "Les îles Cook dans le Pacifique portent directement son nom."
         }
       ]
     },
     {
-      "titre": "Les chefs-d'œuvre de la Renaissance",
-      "description": "Voyage au cœur de la période qui a redéfini l'art européen.",
+      "titre": "L'art et les mouvements picturaux",
+      "description": "Des révolutions esthétiques du XIXe et XXe siècles aux maîtres anciens.",
       "questions": [
         {
           "categorie": "Arts",
-          "question": "Quel artiste italien a peint le plafond de la chapelle Sixtine au Vatican ?",
-          "reponse": "Michel-Ange",
-          "explication": "Michel-Ange a travaillé sur cette fresque colossale entre 1508 et 1512. Il y a représenté des scènes de la Genèse, dont la célèbre 'Création d'Adam'."
+          "question": "Quel mouvement artistique du XIXe siècle tire son nom d'un tableau de Claude Monet représentant le port du Havre ?",
+          "reponse": "L'impressionnisme",
+          "explication": "Le terme vient du tableau Impression, soleil levant (1872), d'abord utilisé par dérision par un critique d'art.",
+          "moyen_mnemotechnique": "Impression, soleil levant -> Impressionnisme."
         },
         {
           "categorie": "Arts",
-          "question": "Quel célèbre portrait, peint par Léonard de Vinci, est conservé au musée du Louvre ?",
-          "reponse": "La Joconde",
-          "explication": "Également appelée 'Mona Lisa', cette œuvre est célèbre pour le mystère de son sourire et la technique du 'sfumato'. Elle est le tableau le plus visité au monde."
-        },
-        {
-          "categorie": "Histoire",
-          "question": "Quelle invention, attribuée à Johannes Gutenberg au XVe siècle, a facilité la diffusion des idées humanistes ?",
-          "reponse": "L'imprimerie à caractères mobiles",
-          "explication": "Cette innovation a permis de produire des livres en grande série, réduisant leur coût et favorisant l'alphabétisation. La Bible de Gutenberg est le premier grand livre imprimé avec cette technique."
+          "question": "Quel peintre espagnol, cofondateur du cubisme, a peint Guernica en 1937 ?",
+          "reponse": "Pablo Picasso",
+          "explication": "Cette toile monumentale dénonce le bombardement de la ville basque de Guernica par l'aviation allemande pendant la guerre d'Espagne.",
+          "moyen_mnemotechnique": "Picasso + Braque = les deux pères du cubisme."
         },
         {
           "categorie": "Arts",
-          "question": "Quel sculpteur florentin est l'auteur du 'David' en bronze, le premier nu masculin en pied depuis l'Antiquité ?",
-          "reponse": "Donatello",
-          "explication": "Cette sculpture, réalisée vers 1440, marque une rupture avec l'art médiéval. Elle témoigne d'un retour aux canons esthétiques de la sculpture grecque et romaine."
+          "question": "Quel courant artistique du XXe siècle, porté par Dalí et Magritte, explore l'inconscient et le rêve ?",
+          "reponse": "Le surréalisme",
+          "explication": "Théorisé par André Breton en 1924 dans le Manifeste du surréalisme comme un automatisme psychique pur.",
+          "moyen_mnemotechnique": "Les montres molles de Dalí sont 'sur-réelles'."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre néerlandais du XVIIe siècle est célèbre pour La Jeune Fille à la perle ?",
+          "reponse": "Johannes Vermeer",
+          "explication": "Maître de Delft, il n'a laissé qu'une quarantaine d'œuvres caractérisées par des scènes d'intérieur intimistes.",
+          "moyen_mnemotechnique": "Vermeer = le 'Verre' de la perle nacrée qui brille dans l'ombre."
+        }
+      ]
+    },
+    {
+      "titre": "L'espace et le système solaire",
+      "description": "Planètes, lunes et conquête spatiale.",
+      "questions": [
+        {
+          "categorie": "Sciences",
+          "question": "Quelle est la planète la plus massive du système solaire ?",
+          "reponse": "Jupiter",
+          "explication": "Jupiter est 318 fois plus massive que la Terre et possède une célèbre tempête anticyclonique appelée la Grande Tache rouge.",
+          "moyen_mnemotechnique": "Jupiter = le roi des dieux romains, donc la planète royale par sa taille."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel astronaute soviétique est devenu le premier être humain à effectuer un vol dans l'espace en 1961 ?",
+          "reponse": "Youri Gagarine",
+          "explication": "Le 12 avril 1961, il effectue une orbite complète autour de la Terre à bord du vaisseau Vostok 1 en 108 minutes.",
+          "moyen_mnemotechnique": "1961 = Gagarine (1er homme) / 1969 = Armstrong (1er pas sur la Lune)."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quelle planète du système solaire possède la rotation la plus lente, si bien que son jour dure plus longtemps que son année ?",
+          "reponse": "Vénus",
+          "explication": "Vénus met 243 jours terrestres pour tourner sur elle-même (dans le sens rétrograde) contre 225 jours pour faire le tour du Soleil.",
+          "moyen_mnemotechnique": "Vénus est l'étoile du Berger : elle prend tout son temps pour tourner."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quelle est la plus grande lune de Saturne, connue pour son atmosphère dense et ses lacs d'hydrocarbures ?",
+          "reponse": "Titan",
+          "explication": "Découverte par Christian Huygens en 1655, Titan est la seule lune du système solaire dotée d'une atmosphère épaisse.",
+          "moyen_mnemotechnique": "Titan = taille titanesque (plus grande que la planète Mercure)."
+        }
+      ]
+    },
+    {
+      "titre": "La gastronomie et les régions de France",
+      "description": "Spécialités culinaires et terroirs emblématiques.",
+      "questions": [
+        {
+          "categorie": "Culture",
+          "question": "De quelle ville française la bouillabaisse est-elle la spécialité emblématique ?",
+          "reponse": "Marseille",
+          "explication": "Plat traditionnel des pêcheurs marseillais composé d'une soupe de poissons de roche servie avec de la rouille et des croûtons.",
+          "moyen_mnemotechnique": "Bouillabaisse = 'Quand ça bouille, abaisse le feu' sur le Vieux-Port de Marseille."
+        },
+        {
+          "categorie": "Culture",
+          "question": "Quel fromage français à pâte persillée, affiné dans les caves de l'Aveyron, est élaboré exclusivement au lait de brebis ?",
+          "reponse": "Le roquefort",
+          "explication": "Premier fromage à avoir obtenu une AOC en France en 1925, il doit son persillage au champignon Penicillium roqueforti.",
+          "moyen_mnemotechnique": "Roquefort = le roi des fromages de brebis dans les roches du Combalou."
+        },
+        {
+          "categorie": "Culture",
+          "question": "Quelle pâtisserie bordelaise, parfumée au rhum et à la vanille, présente une croûte caramélisée et un cœur moelleux ?",
+          "reponse": "Le canelé",
+          "explication": "Son origine remonte aux religieuses du couvent des Annonciades de Bordeaux qui récupéraient les jaunes d'œufs non utilisés par les vignerons.",
+          "moyen_mnemotechnique": "Canelé = moule en cuivre cannelé à Bordeaux."
+        },
+        {
+          "categorie": "Culture",
+          "question": "Dans quelle région française déguste-t-on traditionnellement la choucroute garnie et le kougelhopf ?",
+          "reponse": "L'Alsace",
+          "explication": "Le kougelhopf est une brioche salée ou sucrée cuite dans un moule haut en terre cuite vernissée.",
+          "moyen_mnemotechnique": "Kougelhopf + Bretzel + Choucroute = le trio d'or alsacien."
         }
       ]
     }
@@ -123,35 +208,62 @@
     {
       "categorie": "Personnage historique",
       "indices": [
-        "Il a été le premier diplomate de l'histoire à être officiellement reçu en tant qu'ambassadeur au Japon.",
-        "Il est arrivé au Japon en 1600 après le naufrage de son navire, le 'Liefde', dans lequel il était pilote.",
-        "Il est devenu le conseiller privilégié du shogun Tokugawa Ieyasu, l'aidant à naviguer et à commercer.",
-        "Il a inspiré le célèbre personnage de John Blackthorne dans le roman 'Shogun' de James Clavell. Je suis..."
+        "Né en 1769 en Corse, je suis officier d'artillerie pendant la Révolution française.",
+        "Je prends le pouvoir par le coup d'État du 18 Brumaire et deviens Premier Consul en 1799.",
+        "Sacré empereur des Français à Notre-Dame en 1804, j'instaure le Code civil.",
+        "Vaincu à Waterloo en 1815, je finis ma vie en exil à Sainte-Hélène. Je suis..."
       ],
-      "reponse": "William Adams",
-      "explication": "William Adams, également connu sous le nom de Miura Anjin, est un navigateur anglais qui a vécu la majeure partie de sa vie au Japon, devenant le premier samouraï étranger."
+      "reponse": "Napoléon Bonaparte (Napoléon Ier)",
+      "explication": "Repères clés : 1769 (Ajaccio), 1799 (Consulat), 1804 (Sacre), 1805 (Austerlitz), 1815 (Waterloo et exil).",
+      "moyen_mnemotechnique": "18 Brumaire 1799 = 18/99 -> il prend le pouvoir juste avant le XIXe siècle."
     },
     {
-      "categorie": "Lieu célèbre",
+      "categorie": "Œuvre architecturale",
       "indices": [
-        "Il s'agit d'un archipel volcanique situé dans l'océan Pacifique, à environ 1 000 kilomètres des côtes sud-américaines.",
-        "Il a inspiré à Charles Darwin une partie de ses réflexions sur la théorie de l'évolution lors de son passage à bord du HMS Beagle.",
-        "C'est un parc national protégé célèbre pour sa faune unique, incluant les tortues géantes et les iguanes marins.",
-        "Il appartient administrativement à l'Équateur. Je suis..."
+        "Commandée par l'empereur moghol Shâh Jahân au XVIIe siècle, ma construction a duré une vingtaine d'années.",
+        "Située sur la rive droite de la rivière Yamuna, je suis revêtue de marbre blanc.",
+        "Érigée en mémoire de Mumtaz Mahal, je suis un mausolée symétrique flanqué de quatre minarets.",
+        "Située à Agra en Inde, je suis l'une des sept nouvelles merveilles du monde. Je suis..."
       ],
-      "reponse": "L'archipel des Galápagos",
-      "explication": "Les Galápagos sont un laboratoire naturel de l'évolution en raison de leur isolement géographique. La biodiversité endémique y est protégée par un statut de site du patrimoine mondial de l'UNESCO."
+      "reponse": "Le Taj Mahal",
+      "explication": "Chef-d'œuvre de l'architecture moghole, il s'agit d'un monument funéraire et non d'un palais résidentiel.",
+      "moyen_mnemotechnique": "Mumtaz Mahal -> Taj Mahal (son prénom est caché dans le nom du monument)."
     },
     {
       "categorie": "Concept scientifique",
       "indices": [
-        "C'est un phénomène physique qui se produit lorsqu'une onde change de direction en traversant la frontière entre deux milieux de densité différente.",
-        "Elle est responsable de l'apparence 'brisée' d'un crayon plongé dans un verre d'eau.",
-        "Elle est quantifiée par un indice spécifique propre à chaque matériau transparent, comme le verre ou l'eau.",
-        "C'est le principe de base qui permet aux lentilles de nos lunettes de corriger la vision. Je suis..."
+        "Théorisé dès le XVIIIe siècle sous le nom d'astre occlus, mon existence découle de la relativité générale.",
+        "Ma frontière immatérielle est appelée l'horizon des événements.",
+        "La première image directe de mon ombre, au cœur de la galaxie M87, a été dévoilée en 2019.",
+        "Région de l'espace extrêmement dense issue souvent de l'effondrement d'une étoile massive. Je suis..."
       ],
-      "reponse": "La réfraction",
-      "explication": "La réfraction est régie par les lois de Snell-Descartes. Elle est fondamentale en optique pour expliquer le fonctionnement des prismes, des lentilles et des instruments comme le télescope."
+      "reponse": "Un trou noir",
+      "explication": "L'horizon des événements est la limite de non-retour au-delà de laquelle même la lumière ne peut s'échapper.",
+      "moyen_mnemotechnique": "Horizon des événements = la porte d'entrée sans retour d'un trou noir."
+    },
+    {
+      "categorie": "Écrivain célèbre",
+      "indices": [
+        "Né à Besançon en 1802, je suis chef de file du mouvement romantique en France.",
+        "Élu à l'Académie française en 1841, je m'oppose à Napoléon III et vis près de vingt ans en exil à Jersey et Guernesey.",
+        "J'ai écrit Notre-Dame de Paris, Les Contemplations et La Légende des siècles.",
+        "Auteur des Misérables, je repose au Panthéon depuis 1885. Je suis..."
+      ],
+      "reponse": "Victor Hugo",
+      "explication": "Figure monumentale du XIXe siècle français, ses funérailles nationales en 1885 ont rassemblé plus de deux millions de personnes à Paris.",
+      "moyen_mnemotechnique": "1802-1885 : Victor Hugo a traversé presque tout le XIXe siècle."
+    },
+    {
+      "categorie": "Invention majeure",
+      "indices": [
+        "Mise au point à Mayence vers 1450, j'utilise des caractères mobiles en métal et une presse à vis.",
+        "Mon inventeur s'est associé à Johann Fust pour financer son atelier.",
+        "Le premier grand ouvrage produit grâce à moi en Europe est une Bible à 42 lignes.",
+        "Attribuée à Johannes Gutenberg, j'ai révolutionné la diffusion des livres. Je suis..."
+      ],
+      "reponse": "L'imprimerie (à caractères mobiles)",
+      "explication": "L'invention de Gutenberg permet la reproduction rapide et peu coûteuse des textes, accélérant la Renaissance et la Réforme.",
+      "moyen_mnemotechnique": "Gutenberg = Mayence (Mainz) + Bible à 42 lignes vers 1450."
     }
   ]
 }
