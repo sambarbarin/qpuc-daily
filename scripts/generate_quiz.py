@@ -1,5 +1,6 @@
 import json
 import os
+import re
 import sys
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -38,13 +39,53 @@ class SessionQPUC(BaseModel):
     face_a_face: list[QuestionFaceAFace] = Field(min_length=3, max_length=3, description="3 énigmes progressives à 4 indices")
 
 
+def get_ranked_text_models(client: genai.Client) -> list[str]:
+    """Interroge l'API Gemini pour récupérer et trier les modèles de génération de texte."""
+    excluded = ("embedding", "imagen", "veo", "aqa", "tts", "audio", "robotics", "computer-use", "deep-research")
+    candidates = []
+
+    for m in client.models.list():
+        actions = getattr(m, "supported_actions", None) or getattr(m, "supported_generation_methods", []) or []
+        if "generateContent" not in actions:
+            continue
+        name = m.name.replace("models/", "")
+        if name.startswith("gemini-") and not any(kw in name for kw in excluded):
+            candidates.append(name)
+
+    def score_model(name: str) -> int:
+        score = 0
+        if "gemini-3" in name:
+            score += 300
+        elif "gemini-2.5" in name:
+            score += 200
+        elif "gemini-2.0" in name:
+            score += 100
+
+        if "flash-lite" in name:
+            score += 60
+        elif "flash" in name:
+            score += 50
+        elif "pro" in name:
+            score += 30
+
+        if "exp" in name or "preview" in name:
+            score -= 15
+        if name.endswith("-latest") or not re.search(r"-\d{3,}$", name):
+            score += 10
+        return score
+
+    ranked = sorted(set(candidates), key=score_model, reverse=True)
+    if not ranked:
+        raise RuntimeError("Aucun modèle texte compatible trouvé sur cette clé API.")
+    return ranked
+
+
 def load_history(history_path: str) -> list[str]:
     if not os.path.exists(history_path):
         return []
     try:
         with open(history_path, "r", encoding="utf-8") as f:
-            data = json.load(f)
-            return data.get("recent_answers", [])
+            return json.load(f).get("recent_answers", [])
     except Exception:
         return []
 
@@ -69,6 +110,8 @@ def main():
     recent_answers = load_history(history_path)
 
     client = genai.Client(api_key=api_key)
+    ranked_models = get_ranked_text_models(client)
+    print(f"Modèles détectés par ordre de priorité : {', '.join(ranked_models)}")
 
     prompt = f"""
     Tu es le rédacteur en chef des questions de l'émission télévisée 'Questions pour un champion'.
@@ -82,23 +125,34 @@ def main():
        {", ".join(recent_answers) if recent_answers else "Aucun historique pour le moment."}
     """
 
-    print(f"Génération de la session du {today_paris} via Gemini...")
+    response_text = None
+    last_error = None
 
-    response = client.models.generate_content(
-        model="gemini-4-hydrogen",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            response_schema=SessionQPUC,
-            temperature=0.8,
-        ),
-    )
+    for model_name in ranked_models:
+        try:
+            print(f"Tentative de génération avec {model_name}...")
+            response = client.models.generate_content(
+                model=model_name,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    response_schema=SessionQPUC,
+                    temperature=0.8,
+                ),
+            )
+            if response.text:
+                response_text = response.text
+                print(f"Succès avec le modèle {model_name} !")
+                break
+        except Exception as e:
+            last_error = e
+            print(f"Échec avec {model_name} ({e}). Passage au modèle de secours suivant...", file=sys.stderr)
 
-    if not response.text:
-        print("Erreur : Réponse vide de l'API Gemini.", file=sys.stderr)
+    if not response_text:
+        print(f"Erreur fatale : Tous les modèles ont échoué. Dernière erreur : {last_error}", file=sys.stderr)
         sys.exit(1)
 
-    session_data = json.loads(response.text)
+    session_data = json.loads(response_text)
     session_data["date_generation"] = today_paris
 
     with open(questions_path, "w", encoding="utf-8") as f:
