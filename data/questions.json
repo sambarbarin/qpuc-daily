@@ -1,205 +1,205 @@
 {
   "date_generation": "2026-11-28",
-  "titre_session": "Grande Édition — Culture Générale & Réflexes",
+  "titre_session": "Défis de culture générale pour experts",
   "neuf_points": [
     {
-      "categorie": "Littérature",
-      "question": "Quel écrivain français, prix Nobel de littérature en 1957, est l'auteur de La Peste et de L'Étranger ?",
-      "reponse": "Albert Camus",
-      "explication": "Albert Camus reçoit le prix Nobel à 44 ans. L'Étranger (1942) incarne son cycle de l'absurde, tandis que La Peste (1947) ouvre celui de la révolte.",
-      "moyen_mnemotechnique": "Camus = 1957 (57 comme les 5 lettres de CAMUS, et 7 lettres dans ALBERT)."
-    },
-    {
-      "categorie": "Géographie",
-      "question": "Quelle mer intérieure, bordée par la Russie, l'Iran et le Kazakhstan, est la plus grande étendue d'eau fermée au monde ?",
-      "reponse": "La mer Caspienne",
-      "explication": "Avec 371 000 km², la mer Caspienne est techniquement le plus grand lac endoréique (sans débouché vers l'océan) du monde.",
-      "moyen_mnemotechnique": "Caspienne commence comme 'Capsule' : une eau enfermée sans sortie vers l'océan."
+      "categorie": "Histoire",
+      "question": "Quel traité de 1763 met fin à la guerre de Sept Ans et marque le début de l'hégémonie britannique en Amérique du Nord ?",
+      "reponse": "Traité de Paris",
+      "explication": "Le traité de Paris de 1763 consacre la victoire de la Grande-Bretagne sur la France. La France perd la Nouvelle-France au profit des Britanniques. Ce traité est un tournant majeur pour la domination coloniale mondiale.",
+      "moyen_mnemotechnique": "1763 : Le 6 et le 3, la France perd ses colonies en un clin d'œil, 3 fois rien."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel élément chimique, de symbole W, possède le point de fusion le plus élevé de tous les métaux purs ?",
-      "reponse": "Le tungstène",
-      "explication": "Son symbole W vient de l'allemand Wolfram. Son point de fusion atteint 3 422 °C.",
-      "moyen_mnemotechnique": "W = Wolfram, le métal des filaments d'ampoules qui résiste aux Watts."
+      "question": "Quel est le nom de la loi physique qui énonce que la pression d'un gaz est inversement proportionnelle à son volume à température constante ?",
+      "reponse": "Loi de Boyle-Mariotte",
+      "explication": "Formulée indépendamment par Robert Boyle et Edme Mariotte au XVIIe siècle, cette loi décrit le comportement des gaz parfaits. Elle est fondamentale en thermodynamique et en physiologie respiratoire. Elle explique pourquoi les poumons se dilatent lors de l'inspiration.",
+      "moyen_mnemotechnique": "Boyle : le gaz bout dans un volume qui diminue."
     },
     {
-      "categorie": "Histoire",
-      "question": "En quelle année a eu lieu la chute du mur de Berlin ?",
-      "reponse": "1989",
-      "explication": "Érigé en août 1961 par la RDA, le mur tombe dans la nuit du 9 au 10 novembre 1989, ouvrant la voie à la réunification allemande le 3 octobre 1990.",
-      "moyen_mnemotechnique": "1789 = Révolution française / 1989 = Révolution pacifique à Berlin (200 ans d'écart pile)."
+      "categorie": "Littérature",
+      "question": "Quel dramaturge espagnol du XVIIe siècle est l'auteur du 'Burlador de Sevilla', première pièce mettant en scène le personnage de Don Juan ?",
+      "reponse": "Tirso de Molina",
+      "explication": "Tirso de Molina est le pseudonyme de Gabriel Téllez, un moine et dramaturge de l'Âge d'or espagnol. Sa pièce a inspiré de nombreux auteurs comme Molière ou Mozart. C'est le mythe fondateur du séducteur impénitent.",
+      "moyen_mnemotechnique": "Tirso de Molina : 'Tir' sur les cœurs comme Don Juan."
     },
     {
-      "categorie": "Cinéma",
-      "question": "Quel réalisateur américain a signé Pulp Fiction, Kill Bill et Inglourious Basterds ?",
-      "reponse": "Quentin Tarantino",
-      "explication": "Célèbre pour sa narration non linéaire et ses dialogues référencés, il remporte la Palme d'or à Cannes en 1994 pour Pulp Fiction.",
-      "moyen_mnemotechnique": "Tarantino = Tarentule : des films qui piquent par leurs dialogues et leurs scènes cultes."
-    },
-    {
-      "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quel titan a été condamné par Zeus à porter la voûte céleste sur ses épaules ?",
-      "reponse": "Atlas",
-      "explication": "Puni après la Titanomachie, son nom a donné le terme désignant un recueil de cartes géographiques au XVIe siècle.",
-      "moyen_mnemotechnique": "Un Atlas géographique porte le monde entier dans ses pages, comme le Titan sur ses épaules."
+      "categorie": "Géographie",
+      "question": "Quel est le point culminant de l'Afrique, situé en Tanzanie ?",
+      "reponse": "Le Kilimandjaro",
+      "explication": "Le Kilimandjaro est un volcan endormi composé de trois cônes : le Kibo, le Mawenzi et le Shira. Il s'élève à 5 895 mètres d'altitude au-dessus des plaines environnantes. C'est le plus haut sommet isolé au monde.",
+      "moyen_mnemotechnique": "Kili-man-djaro : trois syllabes pour trois sommets."
     },
     {
       "categorie": "Musique",
-      "question": "Quel compositeur allemand, devenu sourd, a composé l'Ode à la joie dans sa neuvième symphonie ?",
-      "reponse": "Ludwig van Beethoven",
-      "explication": "Achevée en 1824, sa Symphonie n° 9 intègre pour la première fois des voix humaines dans une symphonie sur un poème de Schiller.",
-      "moyen_mnemotechnique": "Beethoven a composé 9 symphonies : la 9e est devenue l'hymne européen."
+      "question": "Quel compositeur finlandais a composé le poème symphonique 'Finlandia', devenu un symbole de l'indépendance nationale ?",
+      "reponse": "Jean Sibelius",
+      "explication": "Jean Sibelius est le plus célèbre compositeur finlandais. 'Finlandia' a été composé en 1899 pour protester contre la censure russe. Il est considéré comme l'hymne officieux de son pays.",
+      "moyen_mnemotechnique": "Sibelius : Finlande, le S comme Sibérie, mais tout au nord."
     },
     {
-      "categorie": "Anatomie",
-      "question": "Quel est le nom du plus grand os du corps humain, situé dans la cuisse ?",
-      "reponse": "Le fémur",
-      "explication": "Il représente environ un quart de la taille d'un adulte et supporte des pressions mécaniques considérables.",
-      "moyen_mnemotechnique": "Fémur = Fort comme un mur, le pilier de la jambe."
+      "categorie": "Sport",
+      "question": "Quel cycliste est le seul à avoir remporté cinq fois le Tour de France, cinq fois le Giro et trois fois la Vuelta ?",
+      "reponse": "Eddy Merckx",
+      "explication": "Surnommé 'Le Cannibale', Eddy Merckx est considéré comme le plus grand cycliste de l'histoire. Il a dominé le sport dans les années 60 et 70. Son palmarès inclut également de nombreuses classiques.",
+      "moyen_mnemotechnique": "Merckx = Marque tout (de son empreinte)."
     },
     {
-      "categorie": "Économie",
-      "question": "Quelle institution financière internationale, basée à Washington, veille à la stabilité du système monétaire international ?",
-      "reponse": "Le Fonds monétaire international (FMI)",
-      "explication": "Créé en juillet 1944 lors des accords de Bretton Woods en même temps que la Banque mondiale.",
-      "moyen_mnemotechnique": "Monétaire est directement dans le sigle FMI."
+      "categorie": "Arts",
+      "question": "Quel mouvement artistique né en Italie au début du XXe siècle glorifiait la vitesse, la technologie et la modernité ?",
+      "reponse": "Le Futurisme",
+      "explication": "Fondé par Filippo Tommaso Marinetti avec son manifeste de 1909, le futurisme rejette le passé. Il influence la peinture, la sculpture et la littérature. Les œuvres cherchent à représenter le mouvement dynamique.",
+      "moyen_mnemotechnique": "Futurisme : on regarde devant, pas derrière."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur américain a dirigé 'Le Parrain' et 'Apocalypse Now' ?",
+      "reponse": "Francis Ford Coppola",
+      "explication": "Coppola est l'une des figures majeures du Nouvel Hollywood. Ses films sont réputés pour leur ambition visuelle et leur profondeur thématique. 'Apocalypse Now' a été un tournage légendaire par sa difficulté.",
+      "moyen_mnemotechnique": "Coppola : deux P, comme Parrain et Passion."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quel héros a tué le Minotaure dans le labyrinthe de Crète ?",
+      "reponse": "Thésée",
+      "explication": "Thésée est le roi légendaire d'Athènes. Aidé par le fil d'Ariane, il parvient à s'échapper du labyrinthe après avoir vaincu la bête. C'est l'un des récits les plus célèbres de l'héroïsme grec.",
+      "moyen_mnemotechnique": "Thésée : il 'tisse' le fil pour sortir."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les grands explorateurs",
-      "description": "Quatre figures majeures des grandes découvertes géographiques.",
+      "titre": "Les grandes cités antiques",
+      "description": "Voyage dans le temps à travers les métropoles historiques.",
       "questions": [
         {
           "categorie": "Histoire",
-          "question": "Quel navigateur portugais a mené la première expédition à réaliser le tour du monde (1519-1522) ?",
-          "reponse": "Fernand de Magellan",
-          "explication": "Mort aux Philippines en 1521, c'est son lieutenant Juan Sebastián Elcano qui ramène la Victoria en Espagne.",
-          "moyen_mnemotechnique": "Magellan a donné son nom au détroit tout au sud de l'Amérique."
+          "question": "Quelle cité mésopotamienne était la capitale de l'empire de Nabuchodonosor II ?",
+          "reponse": "Babylone",
+          "explication": "Babylone est célèbre pour ses jardins suspendus et sa tour. Elle était le centre culturel de la Mésopotamie antique. Elle tombe sous la coupe des Perses au VIe siècle av. J.-C.",
+          "moyen_mnemotechnique": "Babel / Babylone : le B de bâtir."
         },
         {
           "categorie": "Histoire",
-          "question": "Quel explorateur vénitien a dicté le récit de ses voyages en Asie dans Le Devisement du monde ?",
-          "reponse": "Marco Polo",
-          "explication": "Emprisonné à Gênes vers 1298, il dicte ses mémoires à Rustichello de Pise, révélant l'Empire mongol à l'Europe.",
-          "moyen_mnemotechnique": "Marco Polo = le célèbre jeu de piscine qui évoque la recherche à travers le monde."
+          "question": "Quel nom porte la cité fondée par Alexandre le Grand en Égypte, célèbre pour son phare et sa bibliothèque ?",
+          "reponse": "Alexandrie",
+          "explication": "Alexandrie fut le pôle intellectuel du monde hellénistique. Sa bibliothèque était la plus grande de l'Antiquité. Elle reste aujourd'hui une ville majeure d'Égypte.",
+          "moyen_mnemotechnique": "Alexandre a laissé son nom à Alexandrie."
         },
         {
           "categorie": "Histoire",
-          "question": "Quel explorateur norvégien a été le premier homme à atteindre le pôle Sud en décembre 1911 ?",
-          "reponse": "Roald Amundsen",
-          "explication": "Il atteint le pôle Sud le 14 décembre 1911, devançant de 34 jours l'expédition britannique de Robert Falcon Scott.",
-          "moyen_mnemotechnique": "Amundsen = A comme Antarctique (pôle Sud)."
+          "question": "Quelle cité phénicienne, située dans l'actuelle Tunisie, fut la grande rivale de Rome durant les guerres puniques ?",
+          "reponse": "Carthage",
+          "explication": "Carthage dominait la Méditerranée occidentale. Elle a été détruite par les Romains après trois guerres acharnées. Hannibal est son général le plus célèbre.",
+          "moyen_mnemotechnique": "Carthage commence par C, comme Concurrente de Rome."
         },
         {
           "categorie": "Histoire",
-          "question": "Quel navigateur britannique a cartographié la Nouvelle-Zélande et la côte est de l'Australie au XVIIIe siècle ?",
-          "reponse": "James Cook",
-          "explication": "Lors de ses trois voyages dans le Pacifique (1768-1779), il fut aussi le premier à franchir le cercle polaire antarctique.",
-          "moyen_mnemotechnique": "Les îles Cook dans le Pacifique portent directement son nom."
+          "question": "Quelle cité grecque, célèbre pour sa démocratie et son Parthénon, est dédiée à la déesse de la sagesse ?",
+          "reponse": "Athènes",
+          "explication": "Athènes est le berceau de la philosophie et de la démocratie. La cité a rayonné sous le siècle de Périclès. Elle a vaincu les Perses à Marathon et Salamine.",
+          "moyen_mnemotechnique": "Athènes pour Athéna, la sagesse."
         }
       ]
     },
     {
-      "titre": "L'art et les mouvements picturaux",
-      "description": "Des révolutions esthétiques du XIXe et XXe siècles aux maîtres anciens.",
+      "titre": "Chimie élémentaire",
+      "description": "Exploration des éléments du tableau périodique.",
       "questions": [
         {
-          "categorie": "Arts",
-          "question": "Quel mouvement artistique du XIXe siècle tire son nom d'un tableau de Claude Monet représentant le port du Havre ?",
-          "reponse": "L'impressionnisme",
-          "explication": "Le terme vient du tableau Impression, soleil levant (1872), d'abord utilisé par dérision par un critique d'art.",
-          "moyen_mnemotechnique": "Impression, soleil levant -> Impressionnisme."
+          "categorie": "Sciences",
+          "question": "Quel métal liquide à température ambiante est utilisé dans les thermomètres anciens ?",
+          "reponse": "Le mercure",
+          "explication": "Le mercure est un élément chimique de symbole Hg. Il est toxique et de plus en plus retiré des usages domestiques. Il a été longtemps utilisé pour son expansion thermique régulière.",
+          "moyen_mnemotechnique": "Mercure : liquide comme l'eau, mais métal."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel peintre espagnol, cofondateur du cubisme, a peint Guernica en 1937 ?",
-          "reponse": "Pablo Picasso",
-          "explication": "Cette toile monumentale dénonce le bombardement de la ville basque de Guernica par l'aviation allemande pendant la guerre d'Espagne.",
-          "moyen_mnemotechnique": "Picasso + Braque = les deux pères du cubisme."
+          "categorie": "Sciences",
+          "question": "Quel gaz, le plus léger de tous, est utilisé pour gonfler les ballons-sondes ?",
+          "reponse": "L'hydrogène",
+          "explication": "L'hydrogène est l'élément le plus abondant dans l'univers. Il est hautement inflammable, ce qui limite son usage aéronautique. Son numéro atomique est 1.",
+          "moyen_mnemotechnique": "Hydrogène : H comme Haut (il s'envole)."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel courant artistique du XXe siècle, porté par Dalí et Magritte, explore l'inconscient et le rêve ?",
-          "reponse": "Le surréalisme",
-          "explication": "Théorisé par André Breton en 1924 dans le Manifeste du surréalisme comme un automatisme psychique pur.",
-          "moyen_mnemotechnique": "Les montres molles de Dalí sont 'sur-réelles'."
+          "categorie": "Sciences",
+          "question": "Quel est l'élément principal constituant le diamant et le graphite ?",
+          "reponse": "Le carbone",
+          "explication": "Le carbone est la base de toute vie sur Terre. Il peut exister sous des formes allotropiques très différentes comme le diamant très dur ou le graphite très tendre. Il est classé dans la famille des non-métaux.",
+          "moyen_mnemotechnique": "Carbone : C comme Charbon."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel peintre néerlandais du XVIIe siècle est célèbre pour La Jeune Fille à la perle ?",
-          "reponse": "Johannes Vermeer",
-          "explication": "Maître de Delft, il n'a laissé qu'une quarantaine d'œuvres caractérisées par des scènes d'intérieur intimistes.",
-          "moyen_mnemotechnique": "Vermeer = le 'Verre' de la perle nacrée qui brille dans l'ombre."
+          "categorie": "Sciences",
+          "question": "Quel halogène est essentiel à la désinfection de l'eau des piscines ?",
+          "reponse": "Le chlore",
+          "explication": "Le chlore est un gaz jaunâtre très réactif. Il tue les bactéries et les algues, d'où son usage massif. C'est un élément indispensable au traitement des eaux.",
+          "moyen_mnemotechnique": "Chlore : Chloration des piscines."
         }
       ]
     },
     {
-      "titre": "L'espace et le système solaire",
-      "description": "Planètes, lunes et conquête spatiale.",
+      "titre": "Peintres de légende",
+      "description": "Découverte des maîtres de l'histoire de l'art.",
       "questions": [
         {
-          "categorie": "Sciences",
-          "question": "Quelle est la planète la plus massive du système solaire ?",
-          "reponse": "Jupiter",
-          "explication": "Jupiter est 318 fois plus massive que la Terre et possède une célèbre tempête anticyclonique appelée la Grande Tache rouge.",
-          "moyen_mnemotechnique": "Jupiter = le roi des dieux romains, donc la planète royale par sa taille."
+          "categorie": "Arts",
+          "question": "Quel peintre espagnol est célèbre pour ses portraits de la famille royale et 'Les Ménines' ?",
+          "reponse": "Diego Vélasquez",
+          "explication": "Vélasquez est le peintre du Siècle d'or espagnol. Il est reconnu pour sa maîtrise de la lumière et du réalisme. Il a profondément influencé les peintres du XIXe siècle.",
+          "moyen_mnemotechnique": "Vélasquez : le 'V' de Velours, pour ses textures."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel astronaute soviétique est devenu le premier être humain à effectuer un vol dans l'espace en 1961 ?",
-          "reponse": "Youri Gagarine",
-          "explication": "Le 12 avril 1961, il effectue une orbite complète autour de la Terre à bord du vaisseau Vostok 1 en 108 minutes.",
-          "moyen_mnemotechnique": "1961 = Gagarine (1er homme) / 1969 = Armstrong (1er pas sur la Lune)."
+          "categorie": "Arts",
+          "question": "Quel peintre néerlandais est connu pour ses autoportraits et sa maîtrise du clair-obscur ?",
+          "reponse": "Rembrandt",
+          "explication": "Rembrandt est l'un des plus grands peintres de l'histoire européenne. Il a peint des centaines d'autoportraits au cours de sa vie. Son utilisation de la lumière dramatique est unique.",
+          "moyen_mnemotechnique": "Rembrandt : Clair-obscur, R comme Rayon de lumière."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quelle planète du système solaire possède la rotation la plus lente, si bien que son jour dure plus longtemps que son année ?",
-          "reponse": "Vénus",
-          "explication": "Vénus met 243 jours terrestres pour tourner sur elle-même (dans le sens rétrograde) contre 225 jours pour faire le tour du Soleil.",
-          "moyen_mnemotechnique": "Vénus est l'étoile du Berger : elle prend tout son temps pour tourner."
+          "categorie": "Arts",
+          "question": "Quel peintre impressionniste a immortalisé les jardins de sa maison à Giverny ?",
+          "reponse": "Claude Monet",
+          "explication": "Claude Monet est le chef de file de l'impressionnisme. Sa série des Nymphéas est mondialement célèbre. Il cherchait à capturer les variations de la lumière à différents moments de la journée.",
+          "moyen_mnemotechnique": "Monet : ses jardins sont sa Monnaie."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quelle est la plus grande lune de Saturne, connue pour son atmosphère dense et ses lacs d'hydrocarbures ?",
-          "reponse": "Titan",
-          "explication": "Découverte par Christian Huygens en 1655, Titan est la seule lune du système solaire dotée d'une atmosphère épaisse.",
-          "moyen_mnemotechnique": "Titan = taille titanesque (plus grande que la planète Mercure)."
+          "categorie": "Arts",
+          "question": "Quel peintre surréaliste est célèbre pour ses montres molles dans 'La Persistance de la mémoire' ?",
+          "reponse": "Salvador Dalí",
+          "explication": "Dalí était une personnalité excentrique et un artiste de génie. Ses œuvres explorent le rêve et l'inconscient. Il a marqué l'art du XXe siècle par ses visions oniriques.",
+          "moyen_mnemotechnique": "Dalí : D comme Distordu pour ses montres."
         }
       ]
     },
     {
-      "titre": "La gastronomie et les régions de France",
-      "description": "Spécialités culinaires et terroirs emblématiques.",
+      "titre": "Géographie mondiale",
+      "description": "Tour du monde des sommets et des fleuves.",
       "questions": [
         {
-          "categorie": "Culture",
-          "question": "De quelle ville française la bouillabaisse est-elle la spécialité emblématique ?",
-          "reponse": "Marseille",
-          "explication": "Plat traditionnel des pêcheurs marseillais composé d'une soupe de poissons de roche servie avec de la rouille et des croûtons.",
-          "moyen_mnemotechnique": "Bouillabaisse = 'Quand ça bouille, abaisse le feu' sur le Vieux-Port de Marseille."
+          "categorie": "Géographie",
+          "question": "Quel fleuve traverse Londres ?",
+          "reponse": "La Tamise",
+          "explication": "La Tamise est le fleuve qui a permis le développement économique de Londres. Elle est historiquement liée au commerce maritime. Elle se jette dans la mer du Nord.",
+          "moyen_mnemotechnique": "Tamise : le T de Thames."
         },
         {
-          "categorie": "Culture",
-          "question": "Quel fromage français à pâte persillée, affiné dans les caves de l'Aveyron, est élaboré exclusivement au lait de brebis ?",
-          "reponse": "Le roquefort",
-          "explication": "Premier fromage à avoir obtenu une AOC en France en 1925, il doit son persillage au champignon Penicillium roqueforti.",
-          "moyen_mnemotechnique": "Roquefort = le roi des fromages de brebis dans les roches du Combalou."
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale du Japon ?",
+          "reponse": "Tokyo",
+          "explication": "Tokyo est l'une des plus grandes agglomérations du monde. Anciennement appelée Edo, elle est devenue capitale au XIXe siècle. Elle mélange tradition et ultra-modernité.",
+          "moyen_mnemotechnique": "Tokyo : le T du Japon moderne."
         },
         {
-          "categorie": "Culture",
-          "question": "Quelle pâtisserie bordelaise, parfumée au rhum et à la vanille, présente une croûte caramélisée et un cœur moelleux ?",
-          "reponse": "Le canelé",
-          "explication": "Son origine remonte aux religieuses du couvent des Annonciades de Bordeaux qui récupéraient les jaunes d'œufs non utilisés par les vignerons.",
-          "moyen_mnemotechnique": "Canelé = moule en cuivre cannelé à Bordeaux."
+          "categorie": "Géographie",
+          "question": "Quel désert, situé en Afrique, est le plus grand désert chaud du monde ?",
+          "reponse": "Le Sahara",
+          "explication": "Le Sahara couvre une grande partie de l'Afrique du Nord. Il est composé de plaines rocheuses et de dunes de sable. Il est aride et très peu peuplé.",
+          "moyen_mnemotechnique": "Sahara : le S comme Sable à perte de vue."
         },
         {
-          "categorie": "Culture",
-          "question": "Dans quelle région française déguste-t-on traditionnellement la choucroute garnie et le kougelhopf ?",
-          "reponse": "L'Alsace",
-          "explication": "Le kougelhopf est une brioche salée ou sucrée cuite dans un moule haut en terre cuite vernissée.",
-          "moyen_mnemotechnique": "Kougelhopf + Bretzel + Choucroute = le trio d'or alsacien."
+          "categorie": "Géographie",
+          "question": "Quel est le plus grand océan du monde ?",
+          "reponse": "L'océan Pacifique",
+          "explication": "L'océan Pacifique couvre environ un tiers de la surface de la planète. Il contient la fosse des Mariannes, le point le plus profond. Il sépare l'Asie et l'Océanie des Amériques.",
+          "moyen_mnemotechnique": "Pacifique : comme 'pas assez' petit."
         }
       ]
     }
@@ -208,62 +208,62 @@
     {
       "categorie": "Personnage historique",
       "indices": [
-        "Né en 1769 en Corse, je suis officier d'artillerie pendant la Révolution française.",
-        "Je prends le pouvoir par le coup d'État du 18 Brumaire et deviens Premier Consul en 1799.",
-        "Sacré empereur des Français à Notre-Dame en 1804, j'instaure le Code civil.",
-        "Vaincu à Waterloo en 1815, je finis ma vie en exil à Sainte-Hélène. Je suis..."
+        "Il est le seul empereur romain à avoir écrit ses pensées philosophiques en grec.",
+        "Il a passé une grande partie de son règne à lutter contre les tribus germaniques sur le Danube.",
+        "Il est le dernier des 'cinq bons empereurs' cités par Machiavel.",
+        "Je suis Marc Aurèle."
       ],
-      "reponse": "Napoléon Bonaparte (Napoléon Ier)",
-      "explication": "Repères clés : 1769 (Ajaccio), 1799 (Consulat), 1804 (Sacre), 1805 (Austerlitz), 1815 (Waterloo et exil).",
-      "moyen_mnemotechnique": "18 Brumaire 1799 = 18/99 -> il prend le pouvoir juste avant le XIXe siècle."
+      "reponse": "Marc Aurèle",
+      "explication": "Empereur stoïcien, il a laissé les 'Pensées pour moi-même', un classique de la philosophie. Son règne marque la fin de la période de stabilité impériale.",
+      "moyen_mnemotechnique": "Aurèle : Or comme la sagesse de ses écrits."
     },
     {
-      "categorie": "Œuvre architecturale",
+      "categorie": "Œuvre d'art",
       "indices": [
-        "Commandée par l'empereur moghol Shâh Jahân au XVIIe siècle, ma construction a duré une vingtaine d'années.",
-        "Située sur la rive droite de la rivière Yamuna, je suis revêtue de marbre blanc.",
-        "Érigée en mémoire de Mumtaz Mahal, je suis un mausolée symétrique flanqué de quatre minarets.",
-        "Située à Agra en Inde, je suis l'une des sept nouvelles merveilles du monde. Je suis..."
+        "Cette sculpture en marbre a été réalisée vers 1500 pour une chapelle à Rome.",
+        "Elle représente la Vierge Marie portant le corps inanimé du Christ.",
+        "C'est la seule œuvre que l'artiste ait jamais signée.",
+        "Je suis la Pietà."
       ],
-      "reponse": "Le Taj Mahal",
-      "explication": "Chef-d'œuvre de l'architecture moghole, il s'agit d'un monument funéraire et non d'un palais résidentiel.",
-      "moyen_mnemotechnique": "Mumtaz Mahal -> Taj Mahal (son prénom est caché dans le nom du monument)."
+      "reponse": "La Pietà",
+      "explication": "Chef-d'œuvre de la Renaissance, conservé à la basilique Saint-Pierre. L'artiste a sculpté le marbre avec une délicatesse qui imite la chair humaine.",
+      "moyen_mnemotechnique": "Pietà : P comme Pleurer devant la Vierge."
     },
     {
       "categorie": "Concept scientifique",
       "indices": [
-        "Théorisé dès le XVIIIe siècle sous le nom d'astre occlus, mon existence découle de la relativité générale.",
-        "Ma frontière immatérielle est appelée l'horizon des événements.",
-        "La première image directe de mon ombre, au cœur de la galaxie M87, a été dévoilée en 2019.",
-        "Région de l'espace extrêmement dense issue souvent de l'effondrement d'une étoile massive. Je suis..."
+        "Il désigne une étoile morte dont la densité est telle qu'une cuillère à café pèserait des tonnes.",
+        "Il est le résidu d'une supernova.",
+        "Il émet des faisceaux de rayonnement électromagnétique extrêmement réguliers.",
+        "Je suis un pulsar."
       ],
-      "reponse": "Un trou noir",
-      "explication": "L'horizon des événements est la limite de non-retour au-delà de laquelle même la lumière ne peut s'échapper.",
-      "moyen_mnemotechnique": "Horizon des événements = la porte d'entrée sans retour d'un trou noir."
+      "reponse": "Un pulsar",
+      "explication": "Le pulsar est une étoile à neutrons en rotation rapide. C'est un phare cosmique dont la régularité permet de mesurer le temps avec précision.",
+      "moyen_mnemotechnique": "Pulsar : Pulsation, comme un battement de cœur."
     },
     {
-      "categorie": "Écrivain célèbre",
+      "categorie": "Lieu célèbre",
       "indices": [
-        "Né à Besançon en 1802, je suis chef de file du mouvement romantique en France.",
-        "Élu à l'Académie française en 1841, je m'oppose à Napoléon III et vis près de vingt ans en exil à Jersey et Guernesey.",
-        "J'ai écrit Notre-Dame de Paris, Les Contemplations et La Légende des siècles.",
-        "Auteur des Misérables, je repose au Panthéon depuis 1885. Je suis..."
+        "Il a été construit pour l'Exposition universelle de 1889.",
+        "Il fut la structure la plus haute du monde pendant 41 ans.",
+        "Surnommé la 'Dame de fer', il domine le Champ-de-Mars.",
+        "Je suis la tour Eiffel."
       ],
-      "reponse": "Victor Hugo",
-      "explication": "Figure monumentale du XIXe siècle français, ses funérailles nationales en 1885 ont rassemblé plus de deux millions de personnes à Paris.",
-      "moyen_mnemotechnique": "1802-1885 : Victor Hugo a traversé presque tout le XIXe siècle."
+      "reponse": "La tour Eiffel",
+      "explication": "Symbole de Paris et de la France, elle a été critiquée par les artistes de l'époque lors de sa construction. Elle est aujourd'hui le monument payant le plus visité au monde.",
+      "moyen_mnemotechnique": "Eiffel : E comme Élancée."
     },
     {
-      "categorie": "Invention majeure",
+      "categorie": "Personnage historique",
       "indices": [
-        "Mise au point à Mayence vers 1450, j'utilise des caractères mobiles en métal et une presse à vis.",
-        "Mon inventeur s'est associé à Johann Fust pour financer son atelier.",
-        "Le premier grand ouvrage produit grâce à moi en Europe est une Bible à 42 lignes.",
-        "Attribuée à Johannes Gutenberg, j'ai révolutionné la diffusion des livres. Je suis..."
+        "Elle fut la dernière reine d'Égypte de la dynastie lagide.",
+        "Elle a entretenu des relations stratégiques avec Jules César et Marc Antoine.",
+        "Sa mort, par la morsure d'un aspic, est légendaire.",
+        "Je suis Cléopâtre."
       ],
-      "reponse": "L'imprimerie (à caractères mobiles)",
-      "explication": "L'invention de Gutenberg permet la reproduction rapide et peu coûteuse des textes, accélérant la Renaissance et la Réforme.",
-      "moyen_mnemotechnique": "Gutenberg = Mayence (Mainz) + Bible à 42 lignes vers 1450."
+      "reponse": "Cléopâtre",
+      "explication": "Cléopâtre VII a tenté de maintenir l'indépendance de l'Égypte face à l'expansion de Rome. Son destin tragique a inspiré de nombreuses pièces de théâtre et films.",
+      "moyen_mnemotechnique": "Cléopâtre : C comme Couronne d'Égypte."
     }
   ]
 }
