@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-11-30",
+      "titre": "Session du 30 novembre 2026",
+      "file": "data/archives/2026-11-30.json"
+    },
+    {
       "date": "2026-11-28",
       "titre": "Édition Prestige - Le Grand Jeu de la Culture Générale",
       "file": "data/archives/2026-11-28.json"

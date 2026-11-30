@@ -1,326 +1,326 @@
 {
-  "date_generation": "2026-11-28",
-  "titre_session": "Édition Prestige - Le Grand Jeu de la Culture Générale",
+  "date_generation": "2026-11-30",
+  "titre_session": "Session du 30 novembre 2026",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "Quel traité signé en 1648 dans deux villes de Westphalie a mis fin à la guerre de Trente Ans en Europe ?",
-      "reponse": "Le traité de Westphalie",
-      "explication": "Signés à Münster et Osnabrück, les traités de Westphalie ont instauré un nouvel ordre diplomatique européen fondé sur la souveraineté des États.",
-      "moyen_mnemotechnique": "Penser à Westphalie = Fin de la Guerre de 30 ans."
+      "question": "Quel roi de France s'est illustré par sa victoire lors de la bataille de Marignan en 1515 ?",
+      "reponse": "François Ier",
+      "explication": "François Ier remporte la bataille de Marignan les 13 et 14 septembre 1515 contre les mercenaires suisses qui défendaient le duché de Milan.",
+      "moyen_mnemotechnique": "Associer 1515, Marignan et François Ier (le 1er roi du 16e siècle)."
     },
     {
       "categorie": "Géographie",
-      "question": "Situé en Sibérie orientale, quel lac constitue la plus grande réserve d'eau douce liquide de la surface terrestre ?",
-      "reponse": "Le lac Baïkal",
-      "explication": "Surnommé la Perle de Sibérie, le lac Baïkal atteint une profondeur maximale de 1 642 mètres et contient environ 20 % de l'eau douce liquide superficielle du globe.",
-      "moyen_mnemotechnique": "Baïkal commence par B comme Beaucoup d'eau (le plus profond du monde)."
-    },
-    {
-      "categorie": "Littérature",
-      "question": "Quel écrivain français a publié en 1857 le roman magistral \"Madame Bovary\", qui lui valut un procès pour outrage aux bonnes mœurs ?",
-      "reponse": "Gustave Flaubert",
-      "explication": "Chef-d'œuvre du réalisme, \"Madame Bovary\" retrace le destin tragique d'Emma Bovary, une femme au foyer provinciale cherchant à échapper à l'ennui.",
-      "moyen_mnemotechnique": "Flaubert = Flaubovary (association phonétique entre l'auteur et son œuvre maîtresse)."
+      "question": "Quelle ville est la capitale fédérale de l'Australie depuis 1913 ?",
+      "reponse": "Canberra",
+      "explication": "Canberra a été choisie comme capitale pour mettre fin à la rivalité entre Sydney et Melbourne pour le statut de capitale nationale.",
+      "moyen_mnemotechnique": "Canberra est un compromis 'C'entral entre Sydney et Melbourne."
     },
     {
       "categorie": "Sciences",
-      "question": "Quelle force inertielle, causée par la rotation terrestre, dévie les vents et les courants marins vers la droite dans l'hémisphère nord ?",
-      "reponse": "La force de Coriolis",
-      "explication": "Nommée d'après le scientifique français Gaspard-Gustave de Coriolis, cette force fictive agit sur tout corps en mouvement dans un référentiel en rotation.",
-      "moyen_mnemotechnique": "Coriolis = Courbure des mouvements tournants."
-    },
-    {
-      "categorie": "Cinéma",
-      "question": "Quel réalisateur japonais est l'auteur des chefs-d'œuvre \"Les Sept Samouraïs\", \"Roshomon\" et \"Ran\" ?",
-      "reponse": "Akira Kurosawa",
-      "explication": "Surnommé l'Empereur du cinéma japonais, Akira Kurosawa a profondément influencé le cinéma mondial, notamment le western et la science-fiction américaine.",
-      "moyen_mnemotechnique": "Kurosawa = le Katanas du cinéma japonais."
-    },
-    {
-      "categorie": "Musique",
-      "question": "Quel compositeur russe a provoqué un immense scandale au Théâtre des Champs-Élysées en 1913 avec son ballet \"Le Sacre du printemps\" ?",
-      "reponse": "Igor Stravinsky",
-      "explication": "La modernité rythmique et harmonique de la musique de Stravinsky, alliée à la chorégraphie novatrice de Nijinski, déclencha une véritable émeute lors de la première.",
-      "moyen_mnemotechnique": "Sacre et Stravinsky commencent tous deux par la lettre S."
-    },
-    {
-      "categorie": "Arts",
-      "question": "Quel sculpteur français du XIXe siècle est le créateur d'œuvres emblématiques telles que \"Le Penseur\" et \"Le Baiser\" ?",
-      "reponse": "Auguste Rodin",
-      "explication": "Considéré comme un des pères de la sculpture moderne, Auguste Rodin a conçu ces deux figures à l'origine pour son projet monumental \"La Porte de l'Enfer\".",
-      "moyen_mnemotechnique": "Rodin = Rêveur de bronze (Le Penseur)."
-    },
-    {
-      "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quelle déesse des moissons et de la fertilité est la mère de Perséphone ?",
-      "reponse": "Déméter",
-      "explication": "Assimilée à Cérès chez les Romains, Déméter laissa la terre stérile de chagrin lorsque sa fille Perséphone fut enlevée par Hadès aux Enfers.",
-      "moyen_mnemotechnique": "Déméter = Mère de la Terre et du blé."
-    },
-    {
-      "categorie": "Sport",
-      "question": "Quelle compétition internationale de rugby à quinze réunit chaque année l'Angleterre, l'Écosse, la France, le Pays de Galles, l'Irlande et l'Italie ?",
-      "reponse": "Le Tournoi des Six Nations",
-      "explication": "Né en 1883 sous la forme du Tournoi des Quatre Nations, il intégra la France en 1910 puis l'Italie en 2000 pour devenir le Tournoi des Six Nations.",
-      "moyen_mnemotechnique": "6 pays européens majeurs du rugby du Nord = 6 Nations."
-    },
-    {
-      "categorie": "Astronomie",
-      "question": "Quelle lune glacée de Saturne est célèbre pour ses géysers de vapeur d'eau éjectés depuis son océan sous-glaciaire au pôle Sud ?",
-      "reponse": "Encelade",
-      "explication": "Découverte en 1789 par William Herschel, Encelade est l'un des objets les plus réfléchissants du système solaire et un candidat majeur pour la recherche de vie extraterrestre.",
-      "moyen_mnemotechnique": "Encelade = Eau Glacée sous la glace de Saturne."
-    },
-    {
-      "categorie": "Histoire",
-      "question": "Quelle figure du mouvement des droits civiques américains est devenue célèbre en refusant de céder sa place dans un bus à Montgomery en 1955 ?",
-      "reponse": "Rosa Parks",
-      "explication": "L'arrestation de Rosa Parks déclencha le boycott des bus de Montgomery mené par Martin Luther King, marquant une étape clé dans la lutte contre la ségrégation raciale.",
-      "moyen_mnemotechnique": "Parks = Se garer/s'asseoir dans le bus et ne pas se lever."
+      "question": "Quelle planète du Système solaire est la plus célèbre pour son système d'anneaux très spectaculaire et visible depuis la Terre ?",
+      "reponse": "Saturne",
+      "explication": "Saturne est une géante gazeuse entourée de milliers d'anneaux constitués principalement de particules de glace et de poussière.",
+      "moyen_mnemotechnique": "Saturne possède la 'S'irène des anneaux."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel maître argentin du conte fantastique a écrit les célèbres recueils \"Fictions\" et \"L'Aleph\" ?",
-      "reponse": "Jorge Luis Borges",
-      "explication": "Borges est réputé pour son érudition labyrinthique, explorant les thèmes du miroir, du temps, du labyrinthe et de la bibliothèque infinie.",
-      "moyen_mnemotechnique": "Borges = Labyrinthe et Fictions."
+      "question": "Quel célèbre écrivain français a écrit le roman monumental Les Misérables publié en 1862 ?",
+      "reponse": "Victor Hugo",
+      "explication": "Victor Hugo y retrace le parcours de Jean Valjean et dresse un portrait saisissant des injustices sociales en France au XIXe siècle.",
+      "moyen_mnemotechnique": "Hugo pour l'œuvre 'gigantesque' (Huge)."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur britannique a mis en scène le thriller culte Psychose sorti en 1960 ?",
+      "reponse": "Alfred Hitchcock",
+      "explication": "Alfred Hitchcock est le maître du suspense cinématographique, célèbre notamment pour la scène de la douche dans le motel de Norman Bates.",
+      "moyen_mnemotechnique": "Hitchcock commence par un H comme 'Haine' ou 'Horreur' dans le suspense."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur allemand a écrit sa Neuvième Symphonie en intégrant l'Ode à la joie de Schiller ?",
+      "reponse": "Ludwig van Beethoven",
+      "explication": "Compositeur charnière entre le classicisme et le romantisme, Beethoven créa sa 9e symphonie alors qu'il était atteint de surdité complète.",
+      "moyen_mnemotechnique": "Beethoven a composé 9 symphonies comme 9 lettres dans son prénom composé (Ludwig van)."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel peintre néerlandais est l'auteur de La Nuit étoilée réalisée en 1889 depuis sa chambre d'asile à Saint-Rémy-de-Provence ?",
+      "reponse": "Vincent van Gogh",
+      "explication": "Figure majeure du post-impressionnisme, Vincent van Gogh a peint ce chef-d'œuvre représentatif de ses tourments intérieurs.",
+      "moyen_mnemotechnique": "Van Gogh peignait la nuit avec des étoiles étincelantes comme ses coups de pinceau."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quel dieu des mers et des océans a pour attribut principal un trident ?",
+      "reponse": "Poséidon",
+      "explication": "Frère de Zeus et d'Hades, Poséidon règne sur le monde marin et provoque les séismes à l'aide de son trident.",
+      "moyen_mnemotechnique": "Poséidon possède un trident à trois pointe ('po-SEI-don')."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Dans quel complexe sportif parisien se déroulent chaque année les Internationaux de France de tennis ?",
+      "reponse": "Stade Roland-Garros",
+      "explication": "Le stade de Roland-Garros est créé en 1928 pour accueillir la Coupe Davis et porte le nom de l'aviateur français mort en 1918.",
+      "moyen_mnemotechnique": "Roland-Garros vole sur la terre battue de Porte d'Auteuil."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle mer intercontinentale est bordée par l'Europe au nord, l'Afrique au sud et l'Asie à l'est ?",
+      "reponse": "La mer Méditerranée",
+      "explication": "Son nom vient du latin 'medius terra', signifiant 'au milieu des terres'. Elle communique avec l'océan Atlantique par le détroit de Gibraltar.",
+      "moyen_mnemotechnique": "Médi-terranée = au milieu (médi) des terres (terranée)."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel pigment végétal de couleur verte permet aux plantes d'effectuer la photosynthèse ?",
+      "reponse": "La chlorophylle",
+      "explication": "La chlorophylle absorbe la lumière solaire pour transformer le dioxyde de carbone et l'eau en glucides et en oxygène.",
+      "moyen_mnemotechnique": "Chloro vient du grec khlôrós qui veut dire vert."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Dans quelle pièce de Edmond Rostand le héros Cyrano de Bergerac déclare-t-il son amour secret à sa cousine ?",
+      "reponse": "Roxane",
+      "explication": "Cyrano, complexé par son grand nez, rédige les lettres d'amour que Christian de Neuvillette adresse à la belle Roxane.",
+      "moyen_mnemotechnique": "Roxane écoute sous le balcon le poète au grand nez."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les phares célèbres",
-      "description": "Questions sur la géographie et l'histoire des grands phares de la planète.",
+      "titre": "Les capitales en haute altitude",
+      "description": "Questions sur les capitales nationales situées à une altitude élevée.",
       "questions": [
         {
-          "categorie": "Histoire antique",
-          "question": "Quel phare de l'Antiquité, construit sur une île face à l'Égypte, figurait parmi les Sept Merveilles du monde ?",
-          "reponse": "Le phare d'Alexandrie",
-          "explication": "Érigé au IIIe siècle av. J.-C. sous la dynastie ptolémaïque, il servit de guide aux marins pendant plus d'un millénaire avant d'être détruit par des séismes.",
-          "moyen_mnemotechnique": "Alexandrie = Égypte et 7e Merveille antique."
+          "categorie": "Géographie",
+          "question": "Quelle capitale de la Bolivie, située à plus de 3600 mètres d'altitude, abrite le siège du gouvernement ?",
+          "reponse": "La Paz",
+          "explication": "Bien que Sucre soit la capitale constitutionnelle, La Paz est le siège du gouvernement bolivien et la plus haute capitale administrative du monde.",
+          "moyen_mnemotechnique": "La Paz exige de la sérénité (paix) face au manque d'oxygène."
         },
         {
           "categorie": "Géographie",
-          "question": "Sur quelle île bretonne du Finistère se situe le phare du Creac'h, l'un des plus puissants au monde ?",
-          "reponse": "L'île d'Ouessant",
-          "explication": "Le phare du Creac'h signale l'entrée de la Manche aux navires contournant la pointe occidentale de la Bretagne.",
-          "moyen_mnemotechnique": "Ouessant = Ouest extrême de la Bretagne."
+          "question": "Quelle capitale de l'Équateur s'élève à 2850 mètres d'altitude sur les flancs du volcan Pichincha ?",
+          "reponse": "Quito",
+          "explication": "Deuxième capitale la plus haute du monde, Quito est située très près de la ligne équatoriale.",
+          "moyen_mnemotechnique": "Quito est quitte avec l'altitude sur l'Équateur."
         },
         {
-          "categorie": "Patrimoine",
-          "question": "Quel phare situé à l'embouchure de la Gironde est le plus ancien de France encore en activité et est classé à l'UNESCO ?",
-          "reponse": "Le phare de Cordouan",
-          "explication": "Surnommé le Versailles des mers, le phare de Cordouan a été construit entre 1584 et 1611 à l'initiative d'Henri III puis d'Henri IV.",
-          "moyen_mnemotechnique": "Cordouan = Roi des phares (Versailles de la mer)."
+          "categorie": "Géographie",
+          "question": "Quelle capitale sud-américaine est située sur un haut plateau des Andes appelé la Savane de Bogota à 2640 mètres d'altitude ?",
+          "reponse": "Bogota",
+          "explication": "Bogota est la capitale de la Colombie et figure parmi les métropoles les plus élevées du continent américain.",
+          "moyen_mnemotechnique": "Bogota pointe vers le haut des Andes colombieennes."
         },
         {
-          "categorie": "Histoire maritime",
-          "question": "Quel ingénieur britannique a conçu en 1698 la toute première tour en bois du célèbre phare d'Eddystone ?",
-          "reponse": "Henry Winstanley",
-          "explication": "Henry Winstanley périt tragiquement dans son propre phare lors de la Grande Tempête de 1703 qui détruisit entièrement la structure.",
-          "moyen_mnemotechnique": "Winstanley = Premier bâtisseur d'Eddystone."
+          "categorie": "Géographie",
+          "question": "Quelle capitale africaine située à plus de 2300 mètres d'altitude abrite le siège de l'Union africaine ?",
+          "reponse": "Addis-Abeba",
+          "explication": "Capitale de l'Éthiopie, Addis-Abeba signifie 'Nouvelle Fleur' en amharique et se trouve sur les hauts plateaux éthiopiens.",
+          "moyen_mnemotechnique": "Addis-Abeba culmine sur le toit de la Corne de l'Afrique."
         }
       ]
     },
     {
-      "titre": "Les opéra italiens",
-      "description": "Questions sur le grand répertoire lyrique italien du XIXe et XXe siècle.",
+      "titre": "Les pionniers de l'aviation",
+      "description": "Questions consacrées aux aviateurs et aviatrices d'exception.",
       "questions": [
         {
-          "categorie": "Musique classique",
-          "question": "Quel compositeur romantique italien est l'auteur des opéras emblématiques \"La Traviata\" et \"Rigoletto\" ?",
-          "reponse": "Giuseppe Verdi",
-          "explication": "Verdi est la figure centrale de l'opéra italien du XIXe siècle, symbole culturel et politique du Risorgimento.",
-          "moyen_mnemotechnique": "Verdi = Viva V.E.R.D.I. (symbole de l'Italie)."
+          "categorie": "Histoire",
+          "question": "Quel aviateur français a réussi la première traversée de la Manche en monoplan le 25 juillet 1909 ?",
+          "reponse": "Louis Blériot",
+          "explication": "Louis Blériot a relié Les Baraques (près de Calais) à Douvres à bord du Blériot XI en 37 minutes.",
+          "moyen_mnemotechnique": "Blériot a franchi les flots de la Manche."
         },
         {
-          "categorie": "Musique lyrique",
-          "question": "Dans quel opéra inachevé de Giacomo Puccini entend-on le célébrissime air pour ténor \"Nessun dorma\" ?",
-          "reponse": "Turandot",
-          "explication": "Se déroulant en Chine, cet opéra raconte l'histoire du prince Calaf cherchant à conquérir le cœur de la cruelle princesse Turandot.",
-          "moyen_mnemotechnique": "Turandot = Nessun dorma."
+          "categorie": "Histoire",
+          "question": "Quel aviateur américain entra dans l'histoire en volant de New York à Paris sans escale en solo en 1927 à bord du Spirit of St. Louis ?",
+          "reponse": "Charles Lindbergh",
+          "explication": "Charles Lindbergh effectua la première traversée de l'Atlantique Nord en solitaire sans escale en 33 heures et 30 minutes.",
+          "moyen_mnemotechnique": "Lindbergh relie l'Amérique à l'Europe en solo."
         },
         {
-          "categorie": "Musique classique",
-          "question": "Quel malicieux personnage principal donne son nom à l'opéra \"Le Barbier de Séville\" de Gioachino Rossini ?",
-          "reponse": "Figaro",
-          "explication": "Valet rusé et inventif, Figaro aide le comte Almaviva à séduire la jeune Rosine malgré l'opposition du docteur Bartolo.",
-          "moyen_mnemotechnique": "Figaro = Le Barbier."
+          "categorie": "Histoire",
+          "question": "Quelle pionnière américaine de l'aviation fut la première femme à traverser l'Atlantique en solo en 1932 ?",
+          "reponse": "Amelia Earhart",
+          "explication": "Amelia Earhart a accompli ce vol mémorable entre Harbour Grace au Canada et Culmore en Irlande du Nord.",
+          "moyen_mnemotechnique": "Amelia Earhart est l'héroïne des airs."
         },
         {
-          "categorie": "Musique lyrique",
-          "question": "Quel opéra bel cantiste tragique composé par Vincenzo Bellini en 1831 contient la célèbre prière \"Casta Diva\" ?",
-          "reponse": "Norma",
-          "explication": "Norma retrace l'histoire d'une grande prêtresse druidique en Gaule romaine déchirée entre son devoir et son amour secret pour un Romain.",
-          "moyen_mnemotechnique": "Norma = Casta Diva."
+          "categorie": "Histoire",
+          "question": "Quel aviateur français effectua en septembre 1913 la toute première traversée sans escale de la mer Méditerranée ?",
+          "reponse": "Roland Garros",
+          "explication": "Roland Garros vola de Fréjus à Bizerte en Tunisie à bord d'un monoplan Morane-Saulnier.",
+          "moyen_mnemotechnique": "Roland Garros survole la mer avant d'inscrire son nom dans le sport."
         }
       ]
     },
     {
-      "titre": "Les grands fleuves d'Amérique du Sud",
-      "description": "Questions consacrées à l'hydrographie du continent sud-américain.",
+      "titre": "Les grands compositeurs du Baroque",
+      "description": "Questions portant sur la musique classique de l'époque baroque.",
       "questions": [
         {
-          "categorie": "Géographie",
-          "question": "Quel fleuve géant possède le débit le plus élevé de la planète et traverse le Nord du Brésil ?",
-          "reponse": "L'Amazone",
-          "explication": "L'Amazone déverse à lui seul environ 20 % de l'eau douce rejetée dans les océans de la planète.",
-          "moyen_mnemotechnique": "Amazone = Plus grand débit mondial."
+          "categorie": "Musique",
+          "question": "Quel maître allemand du contrepoint est l'auteur des Concertos brandebourgeois et de Le Clavier bien tempéré ?",
+          "reponse": "Johann Sebastian Bach",
+          "explication": "Johann Sebastian Bach (1685-1750) est l'une des figures majeures de la musique occidentale et le sommet de la période baroque.",
+          "moyen_mnemotechnique": "Bach est la base (B) de la musique baroque."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quel fleuve majeur du Venezuela se jette dans l'océan Atlantique par un immense delta en face de Trinidad ?",
-          "reponse": "L'Orénoque",
-          "explication": "Long de plus de 2 100 kilomètres, l'Orénoque est l'un des fleuves principaux du nord de l'Amérique du Sud.",
-          "moyen_mnemotechnique": "Orénoque = Fleuve emblématique du Venezuela."
+          "categorie": "Musique",
+          "question": "Quel compositeur né en Allemagne et naturalisé britannique a composé l'oratorio Le Messie qui contient le fameux Hallelujah ?",
+          "reponse": "Georg Friedrich Haendel",
+          "explication": "Haendel passa l'essentiel de sa carrière à Londres où il composa de nombreux opéras et oratorios sacrés.",
+          "moyen_mnemotechnique": "Haendel chante l'Hallelujah en Grande-Bretagne."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quel fleuve naît au Brésil et rejoint le fleuve Uruguay pour former l'estuaire du Río de la Plata ?",
-          "reponse": "Le Paraná",
-          "explication": "Le Paraná traverse le Brésil, le Paraguay et l'Argentine et alimente la célèbre centrale hydroélectrique d'Itaipu.",
-          "moyen_mnemotechnique": "Paraná = Forme le Río de la Plata avec l'Uruguay."
+          "categorie": "Musique",
+          "question": "Quel virtuose vénitien du violon surnommé 'Le Prêtre roux' a composé le cycle de concertos Les Quatre Saisons ?",
+          "reponse": "Antonio Vivaldi",
+          "explication": "Antonio Vivaldi a écrit plus de 500 concertos, Les Quatre Saisons étant quatre concertos pour violon décrivant la nature.",
+          "moyen_mnemotechnique": "Vivaldi est le maître vénitien des Quatre Saisons."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quel est le principal fleuve de Colombie qui coule du sud vers le nord entre les cordillères centrale et orientale ?",
-          "reponse": "Le Magdalena",
-          "explication": "Arstère vitale de la Colombie sur plus de 1 500 kilomètres, le Magdalena se jette dans la mer des Caraïbes à Barranquilla.",
-          "moyen_mnemotechnique": "Magdalena = Arterie fluviale de la Colombie."
+          "categorie": "Musique",
+          "question": "Quel compositeur d'origine italienne au service de Louis XIV a dirigé l'Académie royale de musique et créé l'opéra français ?",
+          "reponse": "Jean-Baptiste Lully",
+          "explication": "Lully régna sur la vie musicale du Château de Versailles sous le Roi-Soleil et développa la tragédie en musique.",
+          "moyen_mnemotechnique": "Lully jouait pour Louis XIV au Château."
         }
       ]
     },
     {
-      "titre": "Découvertes en chimie",
-      "description": "Questions relatives à l'identification des éléments chimiques et des pionniers de la matière.",
+      "titre": "Les satellites du Système solaire",
+      "description": "Questions consacrées aux lunes qui orbitent autour de nos planètes.",
       "questions": [
         {
-          "categorie": "Chimie",
-          "question": "Quel gas noble ultra-léger, identifié d'abord dans le spectre du Soleil en 1868, porte le symbole He ?",
-          "reponse": "L'hélium",
-          "explication": "L'hélium a été détecté par l'astronome Jules Janssen lors d'une éclipse solaire avant d'être isolé sur Terre par William Ramsay.",
-          "moyen_mnemotechnique": "Hélium vient du grec Hélios (le Soleil)."
+          "categorie": "Sciences",
+          "question": "Quel est le plus grand satellite naturel de la planète Jupiter ainsi que du Système solaire tout entier ?",
+          "reponse": "Ganymède",
+          "explication": "Ganymède est plus grand que la planète Mercure et possède son propre champ magnétique dipolaire.",
+          "moyen_mnemotechnique": "Ganymède est le GÉANT des satellites."
         },
         {
           "categorie": "Sciences",
-          "question": "Quel savant français guillotiné en 1794 a établi la loi de conservation de la masse et nommé l'oxygène ?",
-          "reponse": "Antoine Lavoisier",
-          "explication": "Auteur de la célèbre maxime « Rien ne se perd, rien ne se crée, tout se transforme », Lavoisier est le père de la chimie moderne.",
-          "moyen_mnemotechnique": "Lavoisier = Rien ne se perd, tout se transforme."
+          "question": "Quel satellite de Saturne est le seul du Système solaire à posséder une atmosphère dense et des lacs de méthane liquide ?",
+          "reponse": "Titan",
+          "explication": "Titan a été exploré en 2005 par la sonde européenne Huygens qui s'y est posée avec succès.",
+          "moyen_mnemotechnique": "Titan a une taille titanesque et une atmosphère."
         },
         {
-          "categorie": "Histoire des sciences",
-          "question": "Quel physicien britannique a identifié en 1766 l'élément hydrogène, qu'il appelait alors « air inflammable » ?",
-          "reponse": "Henry Cavendish",
-          "explication": "Cavendish est également resté célèbre pour son expérience de 1798 ayant permis de mesurer la masse volumique moyenne de la Terre.",
-          "moyen_mnemotechnique": "Cavendish = Air inflammable (Hydrogène)."
+          "categorie": "Sciences",
+          "question": "Quel satellite de Jupiter est le corps céleste présentant la plus intense activité volcanique de tout le Système solaire ?",
+          "reponse": "Io",
+          "explication": "Les forces de marée créées par la gravité de Jupiter échauffent l'intérieur d'Io et alimentent des centaines de volcans actifs.",
+          "moyen_mnemotechnique": "Io s'écrit de façon ultra courte comme une éruption soudaine."
         },
         {
-          "categorie": "Chimie",
-          "question": "Quel métalloïde toxique de numéro atomique 33 a été isolé vers 1250 par le savant médiéval Albert le Grand ?",
-          "reponse": "L'arsenic",
-          "explication": "Longtemps utilisé comme poison redoutable (« la poudre de succession »), l'arsenic possède le symbole chimique As.",
-          "moyen_mnemotechnique": "Arsenic = Poison historique isolé par Albert le Grand."
+          "categorie": "Sciences",
+          "question": "Quel satellite majeur de la planète Neptune orbite dans le sens rétrograde par rapport à la rotation de sa planète ?",
+          "reponse": "Triton",
+          "explication": "Découvert en 1846, Triton est probablement un objet de la ceinture de Kuiper capturé par la gravité de Neptune.",
+          "moyen_mnemotechnique": "Triton tourne en sens inverse autour de Neptune."
         }
       ]
     }
   ],
   "face_a_face": [
     {
-      "categorie": "Personnalité scientifique",
+      "categorie": "Personnage historique",
       "indices": [
-        "J'ai reçu le prix Nobel de physique en 1903 conjointement avec mon époux et Henri Becquerel.",
-        "D'origine polonaise, j'ai mené la majeure partie de mes travaux de recherche en France à la Sorbonne.",
-        "J'ai obtenu un second prix Nobel, en chimie cette fois, en 1911 pour la découverte du radium et du polonium.",
-        "Première femme à entrer au Panthéon pour ses propres mérites, je suis la célèbre physicienne née Maria Skłodowska."
+        "Né à Épinal en 1858, je suis considéré comme l'un des pères fondateurs de la sociologie française moderne.",
+        "J'ai théorisé les concepts majeurs de fait social, d'anomie et de solidarité mécanique ou organique.",
+        "Mon étude méthodique publiée en 1897 analyse le suicide comme un phénomène social et non individuel.",
+        "Je me prénomme Émile et mon nom commence par la lettre D. Qui suis-je ?"
       ],
-      "reponse": "Marie Curie",
-      "explication": "Marie Curie reste la seule personne à avoir reçu deux prix Nobel dans deux disciplines scientifiques distinctes.",
-      "moyen_mnemotechnique": "Marie Curie = Radium + Double Prix Nobel."
+      "reponse": "Émile Durkheim",
+      "explication": "Émile Durkheim (1858-1917) a établi la sociologie comme une discipline académique rigoureuse en France grâce à des ouvrages de référence comme Les Règles de la méthode sociologique.",
+      "moyen_mnemotechnique": "Durkheim a fondé la Durabilité de la sociologie."
     },
     {
       "categorie": "Patrimoine mondial",
       "indices": [
-        "Construite au XVe siècle sous le règne de l'empereur Pachacútec, je suis perchée à 2 430 mètres d'altitude.",
-        "Mes vestiges archéologiques ont été révélés au monde occidental en 1911 par l'explorateur américain Hiram Bingham.",
-        "Dominée par le sommet du Huayna Picchu, je suis située au Pérou au-dessus de la vallée de l'Urubamba.",
-        "Je suis la plus célèbre des citadelles incas préservées dans les Andes."
+        "Située sur une colline surplombant la ville espagnole de Grenade, je suis une majestueuse cité palatiale nasride.",
+        "Mon enceinte abrite la cour des Lions, la salle des Abencérages et les splendides jardins de la Generalife.",
+        "Mon nom provient du terme arabe signifiant 'la rouge' en référence à la teinte de mes murailles au coucher du soleil.",
+        "Chef-d'œuvre incontournable de l'architecture islamique en Europe, je suis... l'..."
       ],
-      "reponse": "Le Machu Picchu",
-      "explication": "Inscrit au patrimoine mondial de l'UNESCO, le Machu Picchu est l'un des témoignages les plus impressionnants de l'architecture inca.",
-      "moyen_mnemotechnique": "Machu Picchu = Cité inca au Pérou."
+      "reponse": "L'Alhambra",
+      "explication": "L'Alhambra de Grenade est un ensemble palatial construit au XIVe siècle sous la dynastie nasride, témoin de la présence arabo-musulmane en Andalousie.",
+      "moyen_mnemotechnique": "Alhambra = Al-Hamra signifiant 'la rouge' en arabe."
     },
     {
-      "categorie": "Littérature jeunesse",
+      "categorie": "Littérature",
       "indices": [
-        "Mon récit débute par un dessin de serpent boa ayant avalé un éléphant, que les adultes prennent pour un chapeau.",
-        "Publié à New York en 1943, mon livre a été traduit dans plus de 500 langues et dialectes à travers le monde.",
-        "Sur mon astéroïde B 612, je prends soin d'une rose unique avant de parcourir le monde et de rencontrer un renard.",
-        "Je suis le héros éponyme du chef-d'œuvre illustré écrit par l'aviateur Antoine de Saint-Exupéry."
+        "Publié en roman-feuilleton dès 1844, je raconte le machiavélique projet de vengeance d'un jeune marin injustement emprisonné.",
+        "Mon héros Edmond Dantès s'évade du sinistre château d'If grâce à l'aide précieuse de l'abbé Faria.",
+        "Ce roman rédigé par Alexandre Dumas s'inspire du nom d'une petite île rocheuse de l'archipel toscan.",
+        "Composé de quatre mots et commençant par 'Le Comte de...', je suis..."
       ],
-      "reponse": "Le Petit Prince",
-      "explication": "Deuxième ouvrage le plus traduit au monde après la Bible, ce conte philosophique séduit toutes les générations.",
-      "moyen_mnemotechnique": "Petit Prince = Astéroïde B 612 et Saint-Exupéry."
+      "reponse": "Le Comte de Monte-Cristo",
+      "explication": "Le Comte de Monte-Cristo est l'un des romans les plus populaires d'Alexandre Dumas, relatant la transformation d'Edmond Dantès en justicier riche et implacable.",
+      "moyen_mnemotechnique": "Monte-Cristo = île de la vengeance d'Edmond Dantès."
     },
     {
-      "categorie": "Histoire contemporaine",
+      "categorie": "Sciences",
       "indices": [
-        "J'ai pris un tournant décisif dans la nuit du 9 au 10 novembre 1989 à la suite d'une annonce du porte-parole Günter Schabowski.",
-        "Mon élément central était une fortification de 155 kilomètres de long érigée à partir d'août 1961.",
-        "Surnommé le « Mur de la honte », mon effondrement a symbolisé la fin de la Guerre froide en Europe.",
-        "Je suis l'événement historique correspondant à la destruction de la séparation matérielle entre l'Est et l'Ouest d'une capitale allemande."
+        "Physicien danois né en 1885 à Copenhague, j'ai reçu le prix Nobel de physique en 1922.",
+        "J'ai conçu un modèle dans lequel les électrons tournent autour du noyau atomique sur des orbites quantifiées.",
+        "Mon interprétation de la mécanique quantique a donné lieu à de célèbres débats passionnés avec Albert Einstein.",
+        "Mon nom de famille se compose de quatre lettres et s'orthographie B-O-H-R. Qui suis-je ?"
       ],
-      "reponse": "La chute du mur de Berlin",
-      "explication": "La chute du mur de Berlin a ouvert la voie à la réunification de l'Allemagne actée le 3 octobre 1990.",
-      "moyen_mnemotechnique": "Chute du mur = Berlin 1989."
+      "reponse": "Niels Bohr",
+      "explication": "Niels Bohr est l'un des géants de la physique du XXe siècle, créateur du modèle atomique quantique et chef de file de l'École de Copenhague.",
+      "moyen_mnemotechnique": "Bohr propose les d'ORbites quantifiées."
     },
     {
-      "categorie": "Peinture",
+      "categorie": "Histoire",
       "indices": [
-        "Conservée au musée du Mauritshuis à La Haye, cette peinture à l'huile sur toile date d'environ 1665.",
-        "Surnommée parfois « La Joconde du Nord », cette œuvre est un tronie représentant une jeune femme coiffée d'un turban oriental.",
-        "Je suis le tableau le plus célèbre du peintre hollandais de Delft, Johannes Vermeer.",
-        "Mon titre fait référence au bijou accroché à l'oreille du modèle qui capte magnifiquement la lumière."
+        "Signé le 28 juin 1919 dans un château royal de la région parisienne, cet acte diplomatique met fin à la Grande Guerre.",
+        "Négocié par Clemenceau, Lloyd George et Wilson, il réimpose l'Alsace-Moselle à la France et crée la Société des Nations.",
+        "Il impose des clauses financières et territoriales sévères à la République de Weimar, qui le dénonce comme un 'Diktat'.",
+        "Portant le nom de la ville des Yvelines célèbre pour le château de Louis XIV, il s'agit du traité de..."
       ],
-      "reponse": "La Jeune Fille à la perle",
-      "explication": "Ce chef-d'œuvre du Siècle d'or néerlandais captive par le regard du modèle et la maîtrise exceptionnelle du clair-obscur.",
-      "moyen_mnemotechnique": "Jeune Fille à la perle = Vermeer et La Haye."
+      "reponse": "Le traité de Versailles",
+      "explication": "Le traité de Versailles rétablit formellement la paix entre les Aliés et l'Allemagne à l'issue de la Première Guerre mondiale dans la Galerie des Glaces.",
+      "moyen_mnemotechnique": "Versailles = fin de la guerre dans la Galerie des Glaces."
     },
     {
-      "categorie": "Musique et Instruments",
+      "categorie": "Musique",
       "indices": [
-        "Descendant de la chalemie médiévale, je suis un instrument à vent de la famille des bois à perce conique.",
-        "Dans le conte musical \"Pierre et le Loup\" de Sergueï Prokofiev, mon timbre incarne le personnage du Canard.",
-        "C'est moi qui donne la note « la » de référence pour accorder l'ensemble des musiciens de l'orchestre symphonique.",
-        "Je suis un instrument à anche double, cousin plus aigu du basson et du cor anglais."
+        "Instrument de musique à vent à clavier et anches libres, je fonctionne en faisant circuler l'air via un soufflet manuel.",
+        "Breveté sous mon nom actuel à Vienne en 1829 par Cyrill Demian, je me décline en modèles chromatiques ou diatoniques.",
+        "Surnommé familièrement le 'piano des pauvres' ou la 'boîte à frissons', je suis l'instrument fétiche du bal musette et du tango.",
+        "Porté à l'aide de bretelles sur les épaules du musicien, je suis..."
       ],
-      "reponse": "Le hautbois",
-      "explication": "Grâce à son timbre clair, perçant et stable, le hautbois est traditionnellement chargé de donner le la dans les orchestres.",
-      "moyen_mnemotechnique": "Hautbois = Donneur du \"La\" et timbre du Canard."
+      "reponse": "L'accordéon",
+      "explication": "L'accordéon est un instrument polyphonique où l'air sous pression fait vibrer des anches métalliques. Il a marqué la musique populaire au XXe siècle.",
+      "moyen_mnemotechnique": "L'accordéon accorde le soufflet et le clavier."
     },
     {
-      "categorie": "Zoologie",
+      "categorie": "Mythologie",
       "indices": [
-        "Possédant le plus gros cerveau de tout le règne animal, je suis le plus grand prédateur à dents vivant sur Terre.",
-        "Je suis capable d'effectuer des plongées apnéiques à plus de 2 000 mètres de profondeur pour chasser des calamars géants.",
-        "J'ai inspiré le roman d'Herman Melville paru en 1851 à travers le personnage mythique de Moby Dick.",
-        "Je suis un grand cétacé odontocète reconnaissable à mon énorme tête rectangulaire contenant du spermaceti."
+        "Fils de Laërte et de Anticlée, je suis le roi mythique de la petite île d'Ithaque.",
+        "Célèbre pour ma ruse, la 'mètis', c'est moi qui imagine l'astuce du gigantesque cheval en bois pour faire tomber Troie.",
+        "Pendant dix ans d'errance maritime, je croise la route de la sorcière Circé, des Sirènes et du cyclope Polyphème.",
+        "Époux de Pénélope et père de Télémaque, je suis le héros de L'Odyssée d'Homère. Qui suis-je ?"
       ],
-      "reponse": "Le cachalot",
-      "explication": "Le cachalot (Physeter macrocephalus) est célèbre pour sa tête disproportionnée remplie d'une huile appelée spermaceti qui l'aide dans ses plongées extrêmes.",
-      "moyen_mnemotechnique": "Cachalot = Moby Dick et plongeur profond."
+      "reponse": "Ulysse",
+      "explication": "Ulysse (Odysseus en grec) est l'un des héros les plus célèbres de la mythologie grecque, personnification de l'intelligence stratégique et de la persévérance.",
+      "moyen_mnemotechnique": "Ulysse accomplit une Odyssée de dix ans pour revoir Ithaque."
     },
     {
-      "categorie": "Mythologie grecque",
+      "categorie": "Chimie / Matière",
       "indices": [
-        "Fils du Titan Japet et de l'Océanide Clymène, mon nom grec signifie « celui qui réfléchit à l'avance ».",
-        "Pour avoir trompé Zeus lors du partage du sacrifice de Mékoné, j'ai subi le châtiment du mont Caucase.",
-        "Attaché à un rocher, un aigle venait me dévorer le foie chaque jour jusqu'à ma délivrance par Héraclès.",
-        "Je suis le Titan héroïque qui a dérobé le feu sacré de l'Olympe dans une tige de férule pour l'offrir aux hommes."
+        "Élément chimique précieux de symbole Au et de numéro atomique 79, je suis un métal de transition particulièrement inaltérable.",
+        "Ductile et malléable, je ne me dissous naturellement que dans un mélange d'acides appelé l'eau régale.",
+        "Mon attirance irrésistible a provoqué d'immenses ruées vers la Californie ou le Klondike au cours du XIXe siècle.",
+        "Métal jaune brillant utilisé pour fabriquer des bijoux et de la monnaie de réserve, je suis..."
       ],
-      "reponse": "Prométhée",
-      "explication": "Figure majeure du mythe fondateur de la civilisation humaine dans la Grèce antique, Prométhée incarne la connaissance apportée aux hommes.",
-      "moyen_mnemotechnique": "Prométhée = Voleur du feu divin et aigle sur le foie."
+      "reponse": "L'or",
+      "explication": "L'or est un métal précieux inoxydable recherché depuis l'Antiquité comme valeur refuge et symbole absolu de richesse et de pouvoir.",
+      "moyen_mnemotechnique": "Au provient du latin Aurum qui veut dire or."
     }
   ]
 }

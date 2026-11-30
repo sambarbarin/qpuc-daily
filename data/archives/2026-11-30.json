@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-11-30",
+  "titre_session": "Session du 30 novembre 2026",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "Quel roi de France s'est illustré par sa victoire lors de la bataille de Marignan en 1515 ?",
+      "reponse": "François Ier",
+      "explication": "François Ier remporte la bataille de Marignan les 13 et 14 septembre 1515 contre les mercenaires suisses qui défendaient le duché de Milan.",
+      "moyen_mnemotechnique": "Associer 1515, Marignan et François Ier (le 1er roi du 16e siècle)."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle ville est la capitale fédérale de l'Australie depuis 1913 ?",
+      "reponse": "Canberra",
+      "explication": "Canberra a été choisie comme capitale pour mettre fin à la rivalité entre Sydney et Melbourne pour le statut de capitale nationale.",
+      "moyen_mnemotechnique": "Canberra est un compromis 'C'entral entre Sydney et Melbourne."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quelle planète du Système solaire est la plus célèbre pour son système d'anneaux très spectaculaire et visible depuis la Terre ?",
+      "reponse": "Saturne",
+      "explication": "Saturne est une géante gazeuse entourée de milliers d'anneaux constitués principalement de particules de glace et de poussière.",
+      "moyen_mnemotechnique": "Saturne possède la 'S'irène des anneaux."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel célèbre écrivain français a écrit le roman monumental Les Misérables publié en 1862 ?",
+      "reponse": "Victor Hugo",
+      "explication": "Victor Hugo y retrace le parcours de Jean Valjean et dresse un portrait saisissant des injustices sociales en France au XIXe siècle.",
+      "moyen_mnemotechnique": "Hugo pour l'œuvre 'gigantesque' (Huge)."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur britannique a mis en scène le thriller culte Psychose sorti en 1960 ?",
+      "reponse": "Alfred Hitchcock",
+      "explication": "Alfred Hitchcock est le maître du suspense cinématographique, célèbre notamment pour la scène de la douche dans le motel de Norman Bates.",
+      "moyen_mnemotechnique": "Hitchcock commence par un H comme 'Haine' ou 'Horreur' dans le suspense."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur allemand a écrit sa Neuvième Symphonie en intégrant l'Ode à la joie de Schiller ?",
+      "reponse": "Ludwig van Beethoven",
+      "explication": "Compositeur charnière entre le classicisme et le romantisme, Beethoven créa sa 9e symphonie alors qu'il était atteint de surdité complète.",
+      "moyen_mnemotechnique": "Beethoven a composé 9 symphonies comme 9 lettres dans son prénom composé (Ludwig van)."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel peintre néerlandais est l'auteur de La Nuit étoilée réalisée en 1889 depuis sa chambre d'asile à Saint-Rémy-de-Provence ?",
+      "reponse": "Vincent van Gogh",
+      "explication": "Figure majeure du post-impressionnisme, Vincent van Gogh a peint ce chef-d'œuvre représentatif de ses tourments intérieurs.",
+      "moyen_mnemotechnique": "Van Gogh peignait la nuit avec des étoiles étincelantes comme ses coups de pinceau."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quel dieu des mers et des océans a pour attribut principal un trident ?",
+      "reponse": "Poséidon",
+      "explication": "Frère de Zeus et d'Hades, Poséidon règne sur le monde marin et provoque les séismes à l'aide de son trident.",
+      "moyen_mnemotechnique": "Poséidon possède un trident à trois pointe ('po-SEI-don')."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Dans quel complexe sportif parisien se déroulent chaque année les Internationaux de France de tennis ?",
+      "reponse": "Stade Roland-Garros",
+      "explication": "Le stade de Roland-Garros est créé en 1928 pour accueillir la Coupe Davis et porte le nom de l'aviateur français mort en 1918.",
+      "moyen_mnemotechnique": "Roland-Garros vole sur la terre battue de Porte d'Auteuil."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle mer intercontinentale est bordée par l'Europe au nord, l'Afrique au sud et l'Asie à l'est ?",
+      "reponse": "La mer Méditerranée",
+      "explication": "Son nom vient du latin 'medius terra', signifiant 'au milieu des terres'. Elle communique avec l'océan Atlantique par le détroit de Gibraltar.",
+      "moyen_mnemotechnique": "Médi-terranée = au milieu (médi) des terres (terranée)."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel pigment végétal de couleur verte permet aux plantes d'effectuer la photosynthèse ?",
+      "reponse": "La chlorophylle",
+      "explication": "La chlorophylle absorbe la lumière solaire pour transformer le dioxyde de carbone et l'eau en glucides et en oxygène.",
+      "moyen_mnemotechnique": "Chloro vient du grec khlôrós qui veut dire vert."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Dans quelle pièce de Edmond Rostand le héros Cyrano de Bergerac déclare-t-il son amour secret à sa cousine ?",
+      "reponse": "Roxane",
+      "explication": "Cyrano, complexé par son grand nez, rédige les lettres d'amour que Christian de Neuvillette adresse à la belle Roxane.",
+      "moyen_mnemotechnique": "Roxane écoute sous le balcon le poète au grand nez."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les capitales en haute altitude",
+      "description": "Questions sur les capitales nationales situées à une altitude élevée.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale de la Bolivie, située à plus de 3600 mètres d'altitude, abrite le siège du gouvernement ?",
+          "reponse": "La Paz",
+          "explication": "Bien que Sucre soit la capitale constitutionnelle, La Paz est le siège du gouvernement bolivien et la plus haute capitale administrative du monde.",
+          "moyen_mnemotechnique": "La Paz exige de la sérénité (paix) face au manque d'oxygène."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale de l'Équateur s'élève à 2850 mètres d'altitude sur les flancs du volcan Pichincha ?",
+          "reponse": "Quito",
+          "explication": "Deuxième capitale la plus haute du monde, Quito est située très près de la ligne équatoriale.",
+          "moyen_mnemotechnique": "Quito est quitte avec l'altitude sur l'Équateur."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale sud-américaine est située sur un haut plateau des Andes appelé la Savane de Bogota à 2640 mètres d'altitude ?",
+          "reponse": "Bogota",
+          "explication": "Bogota est la capitale de la Colombie et figure parmi les métropoles les plus élevées du continent américain.",
+          "moyen_mnemotechnique": "Bogota pointe vers le haut des Andes colombieennes."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale africaine située à plus de 2300 mètres d'altitude abrite le siège de l'Union africaine ?",
+          "reponse": "Addis-Abeba",
+          "explication": "Capitale de l'Éthiopie, Addis-Abeba signifie 'Nouvelle Fleur' en amharique et se trouve sur les hauts plateaux éthiopiens.",
+          "moyen_mnemotechnique": "Addis-Abeba culmine sur le toit de la Corne de l'Afrique."
+        }
+      ]
+    },
+    {
+      "titre": "Les pionniers de l'aviation",
+      "description": "Questions consacrées aux aviateurs et aviatrices d'exception.",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quel aviateur français a réussi la première traversée de la Manche en monoplan le 25 juillet 1909 ?",
+          "reponse": "Louis Blériot",
+          "explication": "Louis Blériot a relié Les Baraques (près de Calais) à Douvres à bord du Blériot XI en 37 minutes.",
+          "moyen_mnemotechnique": "Blériot a franchi les flots de la Manche."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel aviateur américain entra dans l'histoire en volant de New York à Paris sans escale en solo en 1927 à bord du Spirit of St. Louis ?",
+          "reponse": "Charles Lindbergh",
+          "explication": "Charles Lindbergh effectua la première traversée de l'Atlantique Nord en solitaire sans escale en 33 heures et 30 minutes.",
+          "moyen_mnemotechnique": "Lindbergh relie l'Amérique à l'Europe en solo."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quelle pionnière américaine de l'aviation fut la première femme à traverser l'Atlantique en solo en 1932 ?",
+          "reponse": "Amelia Earhart",
+          "explication": "Amelia Earhart a accompli ce vol mémorable entre Harbour Grace au Canada et Culmore en Irlande du Nord.",
+          "moyen_mnemotechnique": "Amelia Earhart est l'héroïne des airs."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel aviateur français effectua en septembre 1913 la toute première traversée sans escale de la mer Méditerranée ?",
+          "reponse": "Roland Garros",
+          "explication": "Roland Garros vola de Fréjus à Bizerte en Tunisie à bord d'un monoplan Morane-Saulnier.",
+          "moyen_mnemotechnique": "Roland Garros survole la mer avant d'inscrire son nom dans le sport."
+        }
+      ]
+    },
+    {
+      "titre": "Les grands compositeurs du Baroque",
+      "description": "Questions portant sur la musique classique de l'époque baroque.",
+      "questions": [
+        {
+          "categorie": "Musique",
+          "question": "Quel maître allemand du contrepoint est l'auteur des Concertos brandebourgeois et de Le Clavier bien tempéré ?",
+          "reponse": "Johann Sebastian Bach",
+          "explication": "Johann Sebastian Bach (1685-1750) est l'une des figures majeures de la musique occidentale et le sommet de la période baroque.",
+          "moyen_mnemotechnique": "Bach est la base (B) de la musique baroque."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Quel compositeur né en Allemagne et naturalisé britannique a composé l'oratorio Le Messie qui contient le fameux Hallelujah ?",
+          "reponse": "Georg Friedrich Haendel",
+          "explication": "Haendel passa l'essentiel de sa carrière à Londres où il composa de nombreux opéras et oratorios sacrés.",
+          "moyen_mnemotechnique": "Haendel chante l'Hallelujah en Grande-Bretagne."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Quel virtuose vénitien du violon surnommé 'Le Prêtre roux' a composé le cycle de concertos Les Quatre Saisons ?",
+          "reponse": "Antonio Vivaldi",
+          "explication": "Antonio Vivaldi a écrit plus de 500 concertos, Les Quatre Saisons étant quatre concertos pour violon décrivant la nature.",
+          "moyen_mnemotechnique": "Vivaldi est le maître vénitien des Quatre Saisons."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Quel compositeur d'origine italienne au service de Louis XIV a dirigé l'Académie royale de musique et créé l'opéra français ?",
+          "reponse": "Jean-Baptiste Lully",
+          "explication": "Lully régna sur la vie musicale du Château de Versailles sous le Roi-Soleil et développa la tragédie en musique.",
+          "moyen_mnemotechnique": "Lully jouait pour Louis XIV au Château."
+        }
+      ]
+    },
+    {
+      "titre": "Les satellites du Système solaire",
+      "description": "Questions consacrées aux lunes qui orbitent autour de nos planètes.",
+      "questions": [
+        {
+          "categorie": "Sciences",
+          "question": "Quel est le plus grand satellite naturel de la planète Jupiter ainsi que du Système solaire tout entier ?",
+          "reponse": "Ganymède",
+          "explication": "Ganymède est plus grand que la planète Mercure et possède son propre champ magnétique dipolaire.",
+          "moyen_mnemotechnique": "Ganymède est le GÉANT des satellites."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel satellite de Saturne est le seul du Système solaire à posséder une atmosphère dense et des lacs de méthane liquide ?",
+          "reponse": "Titan",
+          "explication": "Titan a été exploré en 2005 par la sonde européenne Huygens qui s'y est posée avec succès.",
+          "moyen_mnemotechnique": "Titan a une taille titanesque et une atmosphère."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel satellite de Jupiter est le corps céleste présentant la plus intense activité volcanique de tout le Système solaire ?",
+          "reponse": "Io",
+          "explication": "Les forces de marée créées par la gravité de Jupiter échauffent l'intérieur d'Io et alimentent des centaines de volcans actifs.",
+          "moyen_mnemotechnique": "Io s'écrit de façon ultra courte comme une éruption soudaine."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel satellite majeur de la planète Neptune orbite dans le sens rétrograde par rapport à la rotation de sa planète ?",
+          "reponse": "Triton",
+          "explication": "Découvert en 1846, Triton est probablement un objet de la ceinture de Kuiper capturé par la gravité de Neptune.",
+          "moyen_mnemotechnique": "Triton tourne en sens inverse autour de Neptune."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Personnage historique",
+      "indices": [
+        "Né à Épinal en 1858, je suis considéré comme l'un des pères fondateurs de la sociologie française moderne.",
+        "J'ai théorisé les concepts majeurs de fait social, d'anomie et de solidarité mécanique ou organique.",
+        "Mon étude méthodique publiée en 1897 analyse le suicide comme un phénomène social et non individuel.",
+        "Je me prénomme Émile et mon nom commence par la lettre D. Qui suis-je ?"
+      ],
+      "reponse": "Émile Durkheim",
+      "explication": "Émile Durkheim (1858-1917) a établi la sociologie comme une discipline académique rigoureuse en France grâce à des ouvrages de référence comme Les Règles de la méthode sociologique.",
+      "moyen_mnemotechnique": "Durkheim a fondé la Durabilité de la sociologie."
+    },
+    {
+      "categorie": "Patrimoine mondial",
+      "indices": [
+        "Située sur une colline surplombant la ville espagnole de Grenade, je suis une majestueuse cité palatiale nasride.",
+        "Mon enceinte abrite la cour des Lions, la salle des Abencérages et les splendides jardins de la Generalife.",
+        "Mon nom provient du terme arabe signifiant 'la rouge' en référence à la teinte de mes murailles au coucher du soleil.",
+        "Chef-d'œuvre incontournable de l'architecture islamique en Europe, je suis... l'..."
+      ],
+      "reponse": "L'Alhambra",
+      "explication": "L'Alhambra de Grenade est un ensemble palatial construit au XIVe siècle sous la dynastie nasride, témoin de la présence arabo-musulmane en Andalousie.",
+      "moyen_mnemotechnique": "Alhambra = Al-Hamra signifiant 'la rouge' en arabe."
+    },
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Publié en roman-feuilleton dès 1844, je raconte le machiavélique projet de vengeance d'un jeune marin injustement emprisonné.",
+        "Mon héros Edmond Dantès s'évade du sinistre château d'If grâce à l'aide précieuse de l'abbé Faria.",
+        "Ce roman rédigé par Alexandre Dumas s'inspire du nom d'une petite île rocheuse de l'archipel toscan.",
+        "Composé de quatre mots et commençant par 'Le Comte de...', je suis..."
+      ],
+      "reponse": "Le Comte de Monte-Cristo",
+      "explication": "Le Comte de Monte-Cristo est l'un des romans les plus populaires d'Alexandre Dumas, relatant la transformation d'Edmond Dantès en justicier riche et implacable.",
+      "moyen_mnemotechnique": "Monte-Cristo = île de la vengeance d'Edmond Dantès."
+    },
+    {
+      "categorie": "Sciences",
+      "indices": [
+        "Physicien danois né en 1885 à Copenhague, j'ai reçu le prix Nobel de physique en 1922.",
+        "J'ai conçu un modèle dans lequel les électrons tournent autour du noyau atomique sur des orbites quantifiées.",
+        "Mon interprétation de la mécanique quantique a donné lieu à de célèbres débats passionnés avec Albert Einstein.",
+        "Mon nom de famille se compose de quatre lettres et s'orthographie B-O-H-R. Qui suis-je ?"
+      ],
+      "reponse": "Niels Bohr",
+      "explication": "Niels Bohr est l'un des géants de la physique du XXe siècle, créateur du modèle atomique quantique et chef de file de l'École de Copenhague.",
+      "moyen_mnemotechnique": "Bohr propose les d'ORbites quantifiées."
+    },
+    {
+      "categorie": "Histoire",
+      "indices": [
+        "Signé le 28 juin 1919 dans un château royal de la région parisienne, cet acte diplomatique met fin à la Grande Guerre.",
+        "Négocié par Clemenceau, Lloyd George et Wilson, il réimpose l'Alsace-Moselle à la France et crée la Société des Nations.",
+        "Il impose des clauses financières et territoriales sévères à la République de Weimar, qui le dénonce comme un 'Diktat'.",
+        "Portant le nom de la ville des Yvelines célèbre pour le château de Louis XIV, il s'agit du traité de..."
+      ],
+      "reponse": "Le traité de Versailles",
+      "explication": "Le traité de Versailles rétablit formellement la paix entre les Aliés et l'Allemagne à l'issue de la Première Guerre mondiale dans la Galerie des Glaces.",
+      "moyen_mnemotechnique": "Versailles = fin de la guerre dans la Galerie des Glaces."
+    },
+    {
+      "categorie": "Musique",
+      "indices": [
+        "Instrument de musique à vent à clavier et anches libres, je fonctionne en faisant circuler l'air via un soufflet manuel.",
+        "Breveté sous mon nom actuel à Vienne en 1829 par Cyrill Demian, je me décline en modèles chromatiques ou diatoniques.",
+        "Surnommé familièrement le 'piano des pauvres' ou la 'boîte à frissons', je suis l'instrument fétiche du bal musette et du tango.",
+        "Porté à l'aide de bretelles sur les épaules du musicien, je suis..."
+      ],
+      "reponse": "L'accordéon",
+      "explication": "L'accordéon est un instrument polyphonique où l'air sous pression fait vibrer des anches métalliques. Il a marqué la musique populaire au XXe siècle.",
+      "moyen_mnemotechnique": "L'accordéon accorde le soufflet et le clavier."
+    },
+    {
+      "categorie": "Mythologie",
+      "indices": [
+        "Fils de Laërte et de Anticlée, je suis le roi mythique de la petite île d'Ithaque.",
+        "Célèbre pour ma ruse, la 'mètis', c'est moi qui imagine l'astuce du gigantesque cheval en bois pour faire tomber Troie.",
+        "Pendant dix ans d'errance maritime, je croise la route de la sorcière Circé, des Sirènes et du cyclope Polyphème.",
+        "Époux de Pénélope et père de Télémaque, je suis le héros de L'Odyssée d'Homère. Qui suis-je ?"
+      ],
+      "reponse": "Ulysse",
+      "explication": "Ulysse (Odysseus en grec) est l'un des héros les plus célèbres de la mythologie grecque, personnification de l'intelligence stratégique et de la persévérance.",
+      "moyen_mnemotechnique": "Ulysse accomplit une Odyssée de dix ans pour revoir Ithaque."
+    },
+    {
+      "categorie": "Chimie / Matière",
+      "indices": [
+        "Élément chimique précieux de symbole Au et de numéro atomique 79, je suis un métal de transition particulièrement inaltérable.",
+        "Ductile et malléable, je ne me dissous naturellement que dans un mélange d'acides appelé l'eau régale.",
+        "Mon attirance irrésistible a provoqué d'immenses ruées vers la Californie ou le Klondike au cours du XIXe siècle.",
+        "Métal jaune brillant utilisé pour fabriquer des bijoux et de la monnaie de réserve, je suis..."
+      ],
+      "reponse": "L'or",
+      "explication": "L'or est un métal précieux inoxydable recherché depuis l'Antiquité comme valeur refuge et symbole absolu de richesse et de pouvoir.",
+      "moyen_mnemotechnique": "Au provient du latin Aurum qui veut dire or."
+    }
+  ]
+}
