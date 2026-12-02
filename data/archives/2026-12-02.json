@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-02",
+  "titre_session": "Grand Quiz de Culture Générale du 2 Décembre 2026",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "Dans quel lieu situé dans l'actuelle Belgique Napoléon Ier a-t-il été définitivement vaincu en juin 1815 ?",
+      "reponse": "La bataille de Waterloo",
+      "explication": "Le 18 juin 1815, la bataille de Waterloo oppose l'armée française aux forces alliées commandées par le duc de Wellington et le maréchal Blücher, marquant la fin du Premier Empire.",
+      "moyen_mnemotechnique": "Pensez aux lettres « Wat » comme « Water », l'eau qui a coulé sous les ponts après la défaite finale d'un empereur."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle ville canadienne, située dans la province de l'Ontario, est la capitale fédérale du Canada ?",
+      "reponse": "Ottawa",
+      "explication": "Choisie par la reine Victoria en 1857 pour son emplacement stratégique entre le Haut-Canada anglophone et le Bas-Canada francophone, Ottawa est le siège du gouvernement canadien.",
+      "moyen_mnemotechnique": "Pensez au mot « Ot-ta-wa » qui compte 3 syllabes symétriques avec la lettre A."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel élément chimique de symbole Cu et de numéro atomique 29 est réputé pour sa haute conductivité électrique et sa couleur rouge orangé ?",
+      "reponse": "Le cuivre",
+      "explication": "Le cuivre est l'un des rares métaux à présenter une couleur naturelle autre que le gris ou le blanc. Il est massivement utilisé dans l'industrie électrique et la tuyauterie.",
+      "moyen_mnemotechnique": "Le symbole chimique Cu commence par les deux premières lettres du mot Cuivre."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel écrivain français est l'auteur de la vaste fresque romanesque intitulée La Comédie humaine ?",
+      "reponse": "Honoré de Balzac",
+      "explication": "Honoré de Balzac a regroupé plus de 90 romans et nouvelles sous le titre global de La Comédie humaine afin de peindre la société française de la première moitié du XIXe siècle.",
+      "moyen_mnemotechnique": "Balzac écrit sur le Bal des illusions humaines."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel cinéaste américain a réalisé en 1968 le chef-d'œuvre de science-fiction 2001, l'Odyssée de l'espace ?",
+      "reponse": "Stanley Kubrick",
+      "explication": "Stanley Kubrick a marqué l'histoire du cinéma avec ce film visionnaire coécrit avec Arthur C. Clarke, célèbre pour son réalisme scientifique et l'utilisation de la musique classique.",
+      "moyen_mnemotechnique": "Kubrick associe le cube futuriste (le Monolithe) à la science-fiction."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel opéra de Georges Bizet, créé en 1875, met en scène une bohémienne séduisante et le brigadier Don José à Séville ?",
+      "reponse": "Carmen",
+      "explication": "Carmen est l'un des opéras les plus joués au monde. Il s'inspire de la nouvelle éponyme de Prosper Mérimée.",
+      "moyen_mnemotechnique": "Carmen s'accorde avec le « Charme » fatal de la bohémienne."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel peintre hollandais du XVIIe siècle est l'auteur du célèbrissime tableau La Ronde de nuit ?",
+      "reponse": "Rembrandt",
+      "explication": "Rembrandt van Rijn a réalisé ce chef-d'œuvre du clair-obscur en 1642, représentant la compagnie du capitaine Frans Banning Cocq.",
+      "moyen_mnemotechnique": "Rembrandt est le maître incontesté du « R »ayon de lumière nocturne."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie romaine, quel dieu équivalent au Poséidon grec est le maître des mers et des océans ?",
+      "reponse": "Neptune",
+      "explication": "Neptune est le dieu romain des eaux vives et des mers, armé d'un trident et souvent représenté chevauchant des hippocampes.",
+      "moyen_mnemotechnique": "Neptune règne sur les « Nappe »s d'eau et les océans."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Quel prestigieux tournoi de tennis sur gazon se déroule chaque été dans la banlieue sud-ouest de Londres ?",
+      "reponse": "Le tournoi de Wimbledon",
+      "explication": "Créé en 1877, Wimbledon est le plus ancien tournoi de tennis au monde et le seul du Grand Chelem disputé sur surface naturelle.",
+      "moyen_mnemotechnique": "Wimbledon s'associe au W de White (tenue blanche obligatoire pour les joueurs)."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "En quelle année le peuple parisien s'est-il emparé de la prison de la Bastille le 14 juillet ?",
+      "reponse": "1789",
+      "explication": "La prise de la Bastille le 14 juillet 1789 est un événement fondateur de la Révolution française, célébré chaque année lors de la fête nationale.",
+      "moyen_mnemotechnique": "Retenez la suite logique progressive 7 - 8 - 9 après le chiffre 1 (1789)."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel fleuve d'Afrique, traversant notamment l'Égypte et le Soudan, dispute à l'Amazone le titre de plus long fleuve du monde ?",
+      "reponse": "Le Nil",
+      "explication": "Né dans la région des Grands Lacs africains, le Nil parcourt environ 6 650 kilomètres avant de se jeter dans la mer Méditerranée par un vaste delta.",
+      "moyen_mnemotechnique": "Le Nil est le fil de vie au milieu du désert."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quelle est la plus grande planète du Système solaire par la taille et par la masse ?",
+      "reponse": "Jupiter",
+      "explication": "Jupiter est une géante gazeuse plus de 11 fois plus large que la Terre et réputée pour sa Grande Tache Rouge, une tempête anticyclonique gigantesque.",
+      "moyen_mnemotechnique": "Jupiter porte le nom du roi suprême des dieux romains car c'est la plus géante des planètes."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les capitales d'Europe du Nord",
+      "description": "Villes capitales situées dans les pays nordiques et scandinaves.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle ville bâtie sur 14 îles est la capitale du royaume de Suède ?",
+          "reponse": "Stockholm",
+          "explication": "Stockholm est surnommée la Venise du Nord en raison de sa géographie insulaire reliant le lac Mälaren à la mer Baltique.",
+          "moyen_mnemotechnique": "Stockholm s'associe à Suède (deux mots commençant par S)."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle ville côtière située sur le golfe de Finlande est la capitale de la Finlande ?",
+          "reponse": "Helsinki",
+          "explication": "Fondée en 1550 par le roi Gustave Ier de Suède, Helsinki est devenue la capitale finlandaise en 1812 sous la domination russe.",
+          "moyen_mnemotechnique": "Helsinki est la ville « Fille » du golfe de Finlande."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale balte fait face au golfe de Finlande à seulement 80 kilomètres au sud d'Helsinki ?",
+          "reponse": "Tallinn",
+          "explication": "Tallinn est la capitale de l'Estonie, réputée pour sa vieille ville médiévale fortifiée extrêmement bien conservée.",
+          "moyen_mnemotechnique": "Tallinn est la capitale de l'Estonie (deux n à Tallinn, deux e à Estonie)."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle ville est la capitale la plus septentrionale du monde pour un État souverain ?",
+          "reponse": "Reykjavik",
+          "explication": "Capitale de l'Islande, Reykjavik signifie « la baie des fumées » en raison des sources chaudes géothermiques qui l'entourent.",
+          "moyen_mnemotechnique": "Reykjavik évoque les rayons de glace de l'Islande."
+        }
+      ]
+    },
+    {
+      "titre": "Les grands explorateurs maritimes",
+      "description": "Figures historiques des Grandes Découvertes des XVe et XVIe siècles.",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur génois au service de l'Espagne a atteint l'Amérique en octobre 1492 ?",
+          "reponse": "Christophe Colomb",
+          "explication": "Cherchant une route occidentale vers les Indes, Colomb accoste aux Bahamas le 12 octobre 1492 à bord de la Santa María.",
+          "moyen_mnemotechnique": "Colomb a « découvert » le Nouveau Monde sans le savoir en 1492."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais a initié le tout premier tour du monde en bateau parti d'Espagne en 1519 ?",
+          "reponse": "Fernand de Magellan",
+          "explication": "Bien que tué aux Philippines en 1521, Magellan est resté l'initiateur de la première circumnavigation bouclée par Juan Sebastián Elcano.",
+          "moyen_mnemotechnique": "Le détroit de Magellan porte son nom à l'extrême sud de l'Amérique."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur portugais fut le premier Européen à atteindre l'Inde par mer en contournant l'Afrique en 1498 ?",
+          "reponse": "Vasco de Gama",
+          "explication": "Vasco de Gama a dépassé le cap de Bonne-Espérance pour ouvrir la route des épices directement jusqu'à Calicut en Inde.",
+          "moyen_mnemotechnique": "Vasco va jusqu'en Inde pour la « Gama » des épices."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur malouin a exploré le fleuve Saint-Laurent et pris possession du Canada au nom du roi de France en 1534 ?",
+          "reponse": "Jacques Cartier",
+          "explication": "Jacques Cartier a effectué trois voyages en Amérique du Nord, jetant les bases de la Nouvelle-France.",
+          "moyen_mnemotechnique": "Cartier a dessiné la première « Carte » du fleuve Saint-Laurent."
+        }
+      ]
+    },
+    {
+      "titre": "La mythologie grecque",
+      "description": "Dieux et héros majeurs de l'Antiquité grecque.",
+      "questions": [
+        {
+          "categorie": "Mythologie",
+          "question": "Quel dieu souverain de l'Olympe gouverne le ciel et utilise la foudre comme arme ?",
+          "reponse": "Zeus",
+          "explication": "Fils du titan Chronos, Zeus est le roi des dieux grecs, époux d'Héra et père de nombreuses divinités.",
+          "moyen_mnemotechnique": "Zeus est le Zénith de l'Olympe."
+        },
+        {
+          "categorie": "Mythologie",
+          "question": "Quelle déesse de la sagesse et de la stratégie militaire est née armée de la tête de son père Zeus ?",
+          "reponse": "Athéna",
+          "explication": "Protectrice d'Athènes, la déesse Athéna est symbolisée par la chouette et l'olivier.",
+          "moyen_mnemotechnique": "Athéna a donné son nom à la ville d'Athènes."
+        },
+        {
+          "categorie": "Mythologie",
+          "question": "Quel dieu des voleurs et des commerçants sert de messager divin en portant des sandales ailées ?",
+          "reponse": "Hermès",
+          "explication": "Hermès est le guide des âmes vers les Enfers et le messager rapide de l'Olympe muni du caducée.",
+          "moyen_mnemotechnique": "Hermès va à la vitesse d'un « Hermétique » éclair avec ses ailes."
+        },
+        {
+          "categorie": "Mythologie",
+          "question": "Quel dieu de la forge et du feu, boiteux de naissance, est l'époux d'Aphrodite ?",
+          "reponse": "Héphaïstos",
+          "explication": "Artisan divin, Héphaïstos fabrique dans ses forges sous les volcans les armes des héros et des dieux.",
+          "moyen_mnemotechnique": "Héphaïstos manie le feu et le fer dans la forge."
+        }
+      ]
+    },
+    {
+      "titre": "Les Prix Nobel de littérature français",
+      "description": "Écrivains français récompensés par la prestigieuse distinction académique suédoise.",
+      "questions": [
+        {
+          "categorie": "Littérature",
+          "question": "Quel écrivain, auteur de L'Étranger et de La Peste, a reçu le prix Nobel de littérature en 1957 ?",
+          "reponse": "Albert Camus",
+          "explication": "Albert Camus a été récompensé pour son œuvre éclairant les problèmes qui se posent de nos jours à la conscience des hommes.",
+          "moyen_mnemotechnique": "Camus comme « L'Étranger » qui pense la révolte."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel philosophe existentialiste français a délibérément refusé son prix Nobel de littérature attribué en 1964 ?",
+          "reponse": "Jean-Paul Sartre",
+          "explication": "Jean-Paul Sartre refusa cette distinction officielle pour préserver son indépendance d'écrivain vis-à-vis des institutions.",
+          "moyen_mnemotechnique": "Sartre a dit « Non » au Nobel pour rester libre."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel romancier contemporain, auteur de Rue des Boutiques Sombres, a obtenu le prix Nobel en 2014 ?",
+          "reponse": "Patrick Modiano",
+          "explication": "Patrick Modiano explore avec précision les thèmes de la mémoire, de la recherche de l'identité et du Paris de l'Occupation.",
+          "moyen_mnemotechnique": "Modiano est le poète de la Mémoire et de l'oubli."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel poète français membre du Parnasse est devenu en 1901 le tout premier lauréat de l'histoire du prix Nobel de littérature ?",
+          "reponse": "Sully Prudhomme",
+          "explication": "Sully Prudhomme fut le tout premier récipiendaire de ce prix prestigieux créé selon le testament d'Alfred Nobel.",
+          "moyen_mnemotechnique": "Prudhomme est le premier « Homme » couronné par Nobel."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Monuments",
+      "indices": [
+        "Édifice de marbre blanc achevé vers 1648 sur la rive sud de la rivière Yamuna...",
+        "Commandé par l'empereur moghol Shah Jahan en mémoire de son épouse défunte Mumtaz...",
+        "Classé au patrimoine mondial de l'UNESCO, ce mausolée situé à Agra est le monument le plus emblématique d'Inde...",
+        "Considéré comme un joyau absolu de l'art musulman, je suis un mausolée blanc d'une symétrie parfaite dont le nom signifie « Palais de la Couronne »..."
+      ],
+      "reponse": "Le Taj Mahal",
+      "explication": "Le Taj Mahal a été construit entre 1631 et 1648 par l'empereur Shah Jahan pour abriter la tombe de sa femme favorite, Mumtaz Mahal. C'est une merveille de l'architecture moghole.",
+      "moyen_mnemotechnique": "Taj Mahal associe l'Inde au marbre blanc parfait."
+    },
+    {
+      "categorie": "Peinture",
+      "indices": [
+        "Peint sur un panneau de bois de peuplier au tout début du XVIe siècle...",
+        "Célèbre pour la technique du sfumato et l'atmosphère mystérieuse de son paysage de fond...",
+        "Exposé au musée du Louvre derrière un verre blindé après avoir été volé en 1911...",
+        "Chef-d'œuvre incontournable de Léonard de Vinci, je suis le portrait de Lisa Gherardini au sourire énigmatique..."
+      ],
+      "reponse": "La Joconde",
+      "explication": "La Joconde (ou Monna Lisa) est sans doute le tableau le plus célèbre du monde, attirant des millions de visiteurs chaque année à Paris.",
+      "moyen_mnemotechnique": "La Joconde sourit toujours au Louvre."
+    },
+    {
+      "categorie": "Architecture",
+      "indices": [
+        "Construit au Ier siècle de notre ère pour franchir le Gardon et alimenter Nîmes en eau...",
+        "Composé de trois niveaux d'arches superposées atteignant près de 49 mètres de hauteur...",
+        "Édifié par les Romains sans aucun mortier, avec des blocs de pierre pesant jusqu'à six tonnes...",
+        "Plus haut pont-aqueduc connu du monde antique, je me situe dans le département du Gard entre Uzès et Nîmes..."
+      ],
+      "reponse": "Le pont du Gard",
+      "explication": "Le pont du Gard est un chef-d'œuvre d'ingénierie romaine vieux de 2000 ans, autrefois partie d'un aqueduc de 50 kilomètres.",
+      "moyen_mnemotechnique": "Le pont du Gard franchit la rivière Gardon dans le Gard."
+    },
+    {
+      "categorie": "Histoire de France",
+      "indices": [
+        "Souverain ayant accédé au trône à l'âge de quatre ans sous la régence de sa mère Anne d'Autriche...",
+        "Mon règne de 72 ans et 110 jours est le plus long enregistré dans l'histoire de France...",
+        "Monarque absolu qui a transféré la cour de Paris au château de Versailles qu'il a fait agrandir...",
+        "Surnommé le « Roi-Soleil », je suis le roi de France à qui l'on attribue la célèbre formule « L'État, c'est moi »..."
+      ],
+      "reponse": "Louis XIV",
+      "explication": "Louis XIV a régné de 1643 à 1715, incarnant le sommet de la monarchie absolue de droit divin en France.",
+      "moyen_mnemotechnique": "Louis XIV = Soleil = Versailles."
+    },
+    {
+      "categorie": "Patrimoine français",
+      "indices": [
+        "Érigée sur le Champ-de-Mars à Paris pour célébrer le centenaire de la Révolution française lors de l'Exposition universelle de 1889...",
+        "Conçue par les ingénieurs Maurice Koechlin et Émile Nouguier avant le rachat de son brevet...",
+        "Surnommée la « Dame de fer », cette tour métallique mesurait 312 mètres lors de son inauguration...",
+        "Monument emblématique de Paris, je porte le nom de famille du charpentier métallique Gustave qui l'a construite..."
+      ],
+      "reponse": "La Tour Eiffel",
+      "explication": "La tour Eiffel a été construite en 2 ans, 2 mois et 5 jours. Destinée initialement à être démontée après 20 ans, elle fut sauvée par ses usages en radiodiffusion.",
+      "moyen_mnemotechnique": "Gustave Eiffel a donné son nom à la grande Tour en fer de Paris."
+    },
+    {
+      "categorie": "Zoologie",
+      "indices": [
+        "Félidé du genre Panthera dont le mâle arbore une imposante crinière entourant sa tête...",
+        "Vivant principalement dans les savanes d'Afrique subsaharienne et dans la forêt de Gir en Inde...",
+        "Mammifère carnivore vivant en troupes organisées où les femelles assurent l'essentiel de la chasse...",
+        "Surnommé le « roi des animaux », je suis le félin rugissant le plus célèbre de la savane..."
+      ],
+      "reponse": "Le lion",
+      "explication": "Le lion est le deuxième plus grand félin vivant au monde après le tigre, réputé pour sa structure sociale unique parmi les félins.",
+      "moyen_mnemotechnique": "Le Lion porte la couronne royale avec sa crinière."
+    },
+    {
+      "categorie": "Astronomie",
+      "indices": [
+        "Astre situé à une distance moyenne de 384 400 kilomètres de la Terre...",
+        "Responsable principale du phénomène des marées par l'effet de son attraction gravitationnelle...",
+        "Foulée pour la toute première fois par Neil Armstrong et Buzz Aldrin en juillet 1969...",
+        "Seul satellite naturel de la Terre, je brille la nuit par réflexion de la lumière du Soleil..."
+      ],
+      "reponse": "La Lune",
+      "explication": "La Lune accomplit une orbite autour de la Terre en 27,3 jours et présente toujours la même face à notre planète en raison de sa rotation synchrone.",
+      "moyen_mnemotechnique": "La Lune éclaire la nuit et tire les marées."
+    },
+    {
+      "categorie": "Sport",
+      "indices": [
+        "Épreuve athlétique inspirée d'un exploit légendaire accompli lors de la Première Guerre médique en 490 av. J.-C...",
+        "Sa distance moderne officielle a été fixée à 42,195 kilomètres lors des Jeux olympiques de Londres en 1908...",
+        "Épreuve reine de course à pied sur route se déroulant dans les rues des plus grandes villes du monde...",
+        "Portant le nom d'une ville grecque, je suis la course d'endurance de 42,195 km accomplie au terme des Jeux olympiques..."
+      ],
+      "reponse": "Le marathon",
+      "explication": "La légende raconte que le soldat grec Phidippidès aurait couru de la ville de Marathon jusqu'à Athènes pour annoncer la victoire contre les Perses avant de s'effondrer.",
+      "moyen_mnemotechnique": "42,195 km = La distance exacte du Marathon."
+    }
+  ]
+}

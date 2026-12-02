@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-02",
+      "titre": "Grand Quiz de Culture Générale du 2 Décembre 2026",
+      "file": "data/archives/2026-12-02.json"
+    },
+    {
       "date": "2026-11-30",
       "titre": "Session du 30 novembre 2026",
       "file": "data/archives/2026-11-30.json"
