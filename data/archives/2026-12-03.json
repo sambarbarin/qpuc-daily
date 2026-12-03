@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-03",
+  "titre_session": "L'Odyssée du Savoir",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "Quel souverain anglais, membre de la dynastie Tudor, est le père de la reine Élisabeth Ière ?",
+      "reponse": "Henri VIII",
+      "explication": "Henri VIII est célèbre pour ses six mariages et pour avoir rompu avec l'Église catholique romaine pour épouser Anne Boleyn, mère d'Élisabeth.",
+      "moyen_mnemotechnique": "Henri VIII, le roi aux huit épouses (presque) et six femmes."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel est le plus grand fleuve d'Asie par sa longueur, traversant entièrement la Chine d'ouest en est ?",
+      "reponse": "Le Yangzi Jiang",
+      "explication": "Le Yangzi Jiang, ou Fleuve Bleu, parcourt plus de 6 300 kilomètres avant de se jeter dans la mer de Chine orientale.",
+      "moyen_mnemotechnique": "Yangzi, le géant chinois."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel est le nom de la particule élémentaire, de charge électrique nulle, découverte par James Chadwick en 1932 ?",
+      "reponse": "Le neutron",
+      "explication": "Le neutron est un constituant du noyau atomique, aux côtés des protons. Sa neutralité électrique a permis de mieux comprendre la cohésion nucléaire.",
+      "moyen_mnemotechnique": "Neutron = Neutre."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel auteur français est l'auteur des pièces 'Le Misanthrope' et 'L'Avare' ?",
+      "reponse": "Molière",
+      "explication": "Jean-Baptiste Poquelin, dit Molière, est le maître incontesté de la comédie classique sous le règne de Louis XIV.",
+      "moyen_mnemotechnique": "Molière, le maître du rire au XVIIe."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur américain est l'auteur du film 'Taxi Driver', sorti en 1976 ?",
+      "reponse": "Martin Scorsese",
+      "explication": "Ce film emblématique du Nouvel Hollywood met en scène Robert De Niro dans le rôle du chauffeur de taxi Travis Bickle.",
+      "moyen_mnemotechnique": "Scorsese, le roi du taxi new-yorkais."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel instrument à vent, appartenant à la famille des bois, est doté d'une anche double et possède un timbre nasal caractéristique ?",
+      "reponse": "Le basson",
+      "explication": "Le basson est un instrument grave de la famille des bois, souvent utilisé pour des effets comiques ou mélancoliques dans l'orchestre symphonique.",
+      "moyen_mnemotechnique": "Basson, le bois qui sonne grave."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel peintre espagnol est l'auteur de l'immense fresque 'Guernica', peinte en 1937 ?",
+      "reponse": "Pablo Picasso",
+      "explication": "Guernica est une œuvre monumentale dénonçant les horreurs de la guerre civile espagnole et le bombardement de la ville basque éponyme.",
+      "moyen_mnemotechnique": "Picasso, Picasso, le cri de Guernica."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Quelle divinité grecque est la déesse de la chasse et de la nature sauvage, sœur jumelle d'Apollon ?",
+      "reponse": "Artémis",
+      "explication": "Fille de Zeus et de Léto, Artémis est souvent représentée avec un arc et un carquois, protectrice des animaux et des jeunes filles.",
+      "moyen_mnemotechnique": "Artémis, l'archère de la forêt."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Dans quel sport collectif se dispute le trophée appelé le 'Bouclier de Brennus' ?",
+      "reponse": "Le rugby à XV",
+      "explication": "Le Bouclier de Brennus est le trophée remis au champion de France de rugby à XV, créé en 1892.",
+      "moyen_mnemotechnique": "Brennus, le bouclier des rugbymen."
+    },
+    {
+      "categorie": "Astronomie",
+      "question": "Quelle planète du système solaire est surnommée la 'planète rouge' en raison de l'oxyde de fer présent à sa surface ?",
+      "reponse": "Mars",
+      "explication": "Mars est la quatrième planète du système solaire. Son atmosphère ténue et sa poussière ferrugineuse lui donnent cette couleur caractéristique.",
+      "moyen_mnemotechnique": "Mars, la planète couleur sang."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quel explorateur portugais a été le premier à atteindre l'Inde par la mer en contournant le cap de Bonne-Espérance ?",
+      "reponse": "Vasco de Gama",
+      "explication": "Son expédition, achevée en 1498, a ouvert la route maritime des épices, bouleversant le commerce mondial.",
+      "moyen_mnemotechnique": "Vasco de Gama, le pionnier de l'Inde."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel est le nom de la capitale de la Norvège ?",
+      "reponse": "Oslo",
+      "explication": "Située au fond d'un fjord, Oslo est la plus grande ville et le centre politique, économique et culturel de la Norvège.",
+      "moyen_mnemotechnique": "Oslo, la capitale au fond de l'eau."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les capitales européennes",
+      "description": "Villes sièges de gouvernements en Europe",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale de l'Allemagne ?",
+          "reponse": "Berlin",
+          "explication": "Berlin est devenue la capitale de l'Allemagne réunifiée en 1990.",
+          "moyen_mnemotechnique": "Berlin, le cœur de l'Allemagne."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale de l'Italie ?",
+          "reponse": "Rome",
+          "explication": "Rome est surnommée la Ville éternelle.",
+          "moyen_mnemotechnique": "Rome, capitale de l'Empire."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale du Portugal ?",
+          "reponse": "Lisbonne",
+          "explication": "Lisbonne est située à l'embouchure du Tage.",
+          "moyen_mnemotechnique": "Lisbonne, au bord du Tage."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale de la Hongrie ?",
+          "reponse": "Budapest",
+          "explication": "Elle est née de la fusion de Buda et Pest.",
+          "moyen_mnemotechnique": "Buda + Pest = Budapest."
+        }
+      ]
+    },
+    {
+      "titre": "Les éléments chimiques",
+      "description": "Éléments du tableau périodique",
+      "questions": [
+        {
+          "categorie": "Sciences",
+          "question": "Quel est le symbole chimique de l'or ?",
+          "reponse": "Au",
+          "explication": "Vient du latin aurum.",
+          "moyen_mnemotechnique": "Au, comme l'or pur."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel métal est le principal conducteur utilisé dans les câbles électriques ?",
+          "reponse": "Le cuivre",
+          "explication": "Excellent conducteur thermique et électrique.",
+          "moyen_mnemotechnique": "Cuivre, le fil électrique."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel gaz noble est utilisé dans les enseignes lumineuses ?",
+          "reponse": "Le néon",
+          "explication": "Il produit une lumière rouge orangée.",
+          "moyen_mnemotechnique": "Néon = lumière."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel élément est indispensable à la vie et forme la base de la chimie organique ?",
+          "reponse": "Le carbone",
+          "explication": "Le carbone est présent dans tous les êtres vivants.",
+          "moyen_mnemotechnique": "Carbone, la base du vivant."
+        }
+      ]
+    },
+    {
+      "titre": "Les peintres impressionnistes",
+      "description": "Maîtres de la lumière au XIXe siècle",
+      "questions": [
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre a réalisé la série des 'Nymphéas' à Giverny ?",
+          "reponse": "Claude Monet",
+          "explication": "Le chef de file de l'impressionnisme.",
+          "moyen_mnemotechnique": "Monet, le maître de Giverny."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre est célèbre pour ses représentations de danseuses de ballet ?",
+          "reponse": "Edgar Degas",
+          "explication": "Il a capturé le mouvement des danseuses.",
+          "moyen_mnemotechnique": "Degas, les danseuses."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre a peint 'Le Bal du moulin de la Galette' ?",
+          "reponse": "Auguste Renoir",
+          "explication": "Une scène de vie parisienne joyeuse.",
+          "moyen_mnemotechnique": "Renoir, la joie de vivre."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre est connu pour ses portraits de femmes au chapeau et ses scènes de la vie bourgeoise ?",
+          "reponse": "Berthe Morisot",
+          "explication": "Une figure féminine majeure de l'impressionnisme.",
+          "moyen_mnemotechnique": "Morisot, la dame impressionniste."
+        }
+      ]
+    },
+    {
+      "titre": "Les grands explorateurs",
+      "description": "Navigateurs célèbres",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur a découvert le Canada en 1534 ?",
+          "reponse": "Jacques Cartier",
+          "explication": "Il a pris possession du territoire pour François Ier.",
+          "moyen_mnemotechnique": "Cartier, le découvreur du Canada."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur a réussi le premier tour du monde (bien qu'il soit mort en chemin) ?",
+          "reponse": "Fernand de Magellan",
+          "explication": "L'expédition fut terminée par Elcano.",
+          "moyen_mnemotechnique": "Magellan, le tour du globe."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur a atteint les côtes de l'Amérique en 1492 ?",
+          "reponse": "Christophe Colomb",
+          "explication": "Il cherchait la route des Indes par l'ouest.",
+          "moyen_mnemotechnique": "1492, Colomb arrive."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur anglais a cartographié l'Australie et la Nouvelle-Zélande au XVIIIe siècle ?",
+          "reponse": "James Cook",
+          "explication": "Il a réalisé trois voyages de circumnavigation.",
+          "moyen_mnemotechnique": "Cook, le navigateur du Pacifique."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Histoire",
+      "indices": [
+        "Il a régné sur la France pendant 72 ans.",
+        "Il est surnommé le Roi-Soleil.",
+        "Il a fait construire le château de Versailles.",
+        "Il s'appelait Louis XIV."
+      ],
+      "reponse": "Louis XIV",
+      "explication": "Louis XIV, fils de Louis XIII, a marqué l'apogée de l'absolutisme en France.",
+      "moyen_mnemotechnique": "Louis XIV, le roi au long règne."
+    },
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Il a écrit 'La Comédie humaine'.",
+        "Il est l'auteur du 'Père Goriot'.",
+        "Il est un géant du roman français du XIXe siècle.",
+        "Il s'appelait Honoré de Balzac."
+      ],
+      "reponse": "Honoré de Balzac",
+      "explication": "Balzac a voulu peindre toute la société française dans son œuvre monumentale.",
+      "moyen_mnemotechnique": "Balzac, l'écrivain prolifique."
+    },
+    {
+      "categorie": "Cinéma",
+      "indices": [
+        "Il a réalisé '2001, l'Odyssée de l'espace'.",
+        "Il est connu pour son perfectionnisme extrême.",
+        "Il a adapté 'Shining' de Stephen King.",
+        "Il s'appelait Stanley Kubrick."
+      ],
+      "reponse": "Stanley Kubrick",
+      "explication": "Cinéaste visionnaire, Kubrick a révolutionné la science-fiction et le cinéma d'horreur.",
+      "moyen_mnemotechnique": "Kubrick, le maître de l'espace."
+    },
+    {
+      "categorie": "Musique",
+      "indices": [
+        "Cet opéra est basé sur une nouvelle de Prosper Mérimée.",
+        "L'héroïne est une cigarière séduisante.",
+        "Il a été composé par Georges Bizet.",
+        "Il s'appelle Carmen."
+      ],
+      "reponse": "Carmen",
+      "explication": "Carmen est l'un des opéras les plus joués au monde, célèbre pour sa 'Habanera'.",
+      "moyen_mnemotechnique": "Carmen, la gitane fatale."
+    },
+    {
+      "categorie": "Arts",
+      "indices": [
+        "Peintre néerlandais du Siècle d'or.",
+        "Il a peint 'La Ronde de nuit'.",
+        "Il est célèbre pour ses nombreux autoportraits.",
+        "Il s'appelait Rembrandt."
+      ],
+      "reponse": "Rembrandt",
+      "explication": "Maître du clair-obscur, Rembrandt a marqué l'histoire de la peinture européenne.",
+      "moyen_mnemotechnique": "Rembrandt, le maître de la lumière."
+    },
+    {
+      "categorie": "Astronomie",
+      "indices": [
+        "Huitième planète du système solaire.",
+        "C'est une géante de glace bleue.",
+        "Elle porte le nom du dieu romain des mers.",
+        "C'est Neptune."
+      ],
+      "reponse": "Neptune",
+      "explication": "Neptune est la planète la plus éloignée du Soleil dans notre système solaire.",
+      "moyen_mnemotechnique": "Neptune, le dieu des profondeurs bleues."
+    },
+    {
+      "categorie": "Sport",
+      "indices": [
+        "Il se joue sur gazon à Londres.",
+        "C'est le plus vieux tournoi de tennis du monde.",
+        "Les joueurs doivent porter une tenue blanche.",
+        "C'est le tournoi de Wimbledon."
+      ],
+      "reponse": "Wimbledon",
+      "explication": "Wimbledon est le tournoi du Grand Chelem le plus prestigieux et traditionnel.",
+      "moyen_mnemotechnique": "Wimbledon, le tournoi en blanc."
+    },
+    {
+      "categorie": "Mythologie",
+      "indices": [
+        "Il est le roi des dieux dans la mythologie grecque.",
+        "Il est le dieu du ciel et de la foudre.",
+        "Il est l'époux d'Héra.",
+        "Il s'appelle Zeus."
+      ],
+      "reponse": "Zeus",
+      "explication": "Zeus est le souverain de l'Olympe, fils de Cronos et Rhéa.",
+      "moyen_mnemotechnique": "Zeus, la foudre du ciel."
+    }
+  ]
+}
