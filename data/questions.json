@@ -1,326 +1,326 @@
 {
-  "date_generation": "2026-12-03",
-  "titre_session": "L'Odyssée du Savoir",
+  "date_generation": "2026-12-04",
+  "titre_session": "Édition du 4 décembre 2026",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "Quel souverain anglais, membre de la dynastie Tudor, est le père de la reine Élisabeth Ière ?",
-      "reponse": "Henri VIII",
-      "explication": "Henri VIII est célèbre pour ses six mariages et pour avoir rompu avec l'Église catholique romaine pour épouser Anne Boleyn, mère d'Élisabeth.",
-      "moyen_mnemotechnique": "Henri VIII, le roi aux huit épouses (presque) et six femmes."
+      "question": "Sous quel nom de règne la fille de Henri VIII et d'Anne Boleyn a-t-elle gouverné l'Angleterre de 1558 à 1603 ?",
+      "reponse": "Élisabeth Ière",
+      "explication": "Élisabeth Ière a régné pendant 44 ans, marquant une période de prospérité culturelle et de stabilité protestante connue sous le nom d'ère élisabéthaine.",
+      "moyen_mnemotechnique": "Penser à la reine vierge qui succède aux troubles religieux des Tudors."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel est le plus grand fleuve d'Asie par sa longueur, traversant entièrement la Chine d'ouest en est ?",
-      "reponse": "Le Yangzi Jiang",
-      "explication": "Le Yangzi Jiang, ou Fleuve Bleu, parcourt plus de 6 300 kilomètres avant de se jeter dans la mer de Chine orientale.",
-      "moyen_mnemotechnique": "Yangzi, le géant chinois."
+      "question": "Quelle ville située au sud de l'île du Nord est la capitale politique de la Nouvelle-Zélande ?",
+      "reponse": "Wellington",
+      "explication": "Devenue capitale en 1865 à la place d'Auckland, Wellington est la capitale la plus australe du monde.",
+      "moyen_mnemotechnique": "Associer les bottes de pluie (wellington boots en anglais) au climat venté de cette capitale."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel est le nom de la particule élémentaire, de charge électrique nulle, découverte par James Chadwick en 1932 ?",
-      "reponse": "Le neutron",
-      "explication": "Le neutron est un constituant du noyau atomique, aux côtés des protons. Sa neutralité électrique a permis de mieux comprendre la cohésion nucléaire.",
-      "moyen_mnemotechnique": "Neutron = Neutre."
+      "question": "Quel est l'élément chimique de symbole Fe et de numéro atomique 26, composant majeur du noyau terrestre ?",
+      "reponse": "Le fer",
+      "explication": "Le fer est le métal le plus abondant et le plus utilisé sur Terre, venant du latin ferrum qui lui donne son symbole Fe.",
+      "moyen_mnemotechnique": "Le symbole Fe dérive directement du mot fer de la langue latine."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel auteur français est l'auteur des pièces 'Le Misanthrope' et 'L'Avare' ?",
-      "reponse": "Molière",
-      "explication": "Jean-Baptiste Poquelin, dit Molière, est le maître incontesté de la comédie classique sous le règne de Louis XIV.",
-      "moyen_mnemotechnique": "Molière, le maître du rire au XVIIe."
+      "question": "Quel roman d'Alexandre Dumas raconte les aventures d'Artagnan cherchant à intégrer les mousquetaires du roi ?",
+      "reponse": "Les Trois Mousquetaires",
+      "explication": "Publié en feuilleton en 1844, ce roman de cape et d'épée met en scène d'Artagnan, Athos, Porthos et Aramis.",
+      "moyen_mnemotechnique": "Ils sont quatre héros mais le titre n'en compte que trois."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur américain est l'auteur du film 'Taxi Driver', sorti en 1976 ?",
-      "reponse": "Martin Scorsese",
-      "explication": "Ce film emblématique du Nouvel Hollywood met en scène Robert De Niro dans le rôle du chauffeur de taxi Travis Bickle.",
-      "moyen_mnemotechnique": "Scorsese, le roi du taxi new-yorkais."
+      "question": "Quel réalisateur italien a popularisé le western spaghetti avec des films comme Le Bon, la Brute et le Truand ?",
+      "reponse": "Sergio Leone",
+      "explication": "Sergio Leone a révolutionné le genre du western grâce à l'utilisation magistrale de gros plans et aux musiques d'Ennio Morricone.",
+      "moyen_mnemotechnique": "Penser au lion (Leone en italien) qui règne en maître sur le western."
     },
     {
       "categorie": "Musique",
-      "question": "Quel instrument à vent, appartenant à la famille des bois, est doté d'une anche double et possède un timbre nasal caractéristique ?",
-      "reponse": "Le basson",
-      "explication": "Le basson est un instrument grave de la famille des bois, souvent utilisé pour des effets comiques ou mélancoliques dans l'orchestre symphonique.",
-      "moyen_mnemotechnique": "Basson, le bois qui sonne grave."
+      "question": "Quel compositeur autrichien du XVIIIe siècle a créé l'opéra La Flûte enchantée à Vienne en 1791 ?",
+      "reponse": "Wolfgang Amadeus Mozart",
+      "explication": "Considéré comme l'un des plus grands génies de la musique classique, Mozart a composé plus de 600 œuvres avant de mourir à 35 ans.",
+      "moyen_mnemotechnique": "Retenir les initiales W.A.M. comme un prodige musical incontournable."
     },
     {
       "categorie": "Arts",
-      "question": "Quel peintre espagnol est l'auteur de l'immense fresque 'Guernica', peinte en 1937 ?",
-      "reponse": "Pablo Picasso",
-      "explication": "Guernica est une œuvre monumentale dénonçant les horreurs de la guerre civile espagnole et le bombardement de la ville basque éponyme.",
-      "moyen_mnemotechnique": "Picasso, Picasso, le cri de Guernica."
+      "question": "Quel peintre français impressionniste est l'auteur du tableau Le Déjeuner sur l'herbe présenté au Salon des refusés en 1863 ?",
+      "reponse": "Édouard Manet",
+      "explication": "Édouard Manet est un peintre charnière entre le réalisme et l'impressionnisme dont les sujets modernes ont fait scandale à l'époque.",
+      "moyen_mnemotechnique": "Manet s'écrit avec un A comme Art moderne, contrairement à Monet avec un O comme Nymphéas."
     },
     {
       "categorie": "Mythologie",
-      "question": "Quelle divinité grecque est la déesse de la chasse et de la nature sauvage, sœur jumelle d'Apollon ?",
-      "reponse": "Artémis",
-      "explication": "Fille de Zeus et de Léto, Artémis est souvent représentée avec un arc et un carquois, protectrice des animaux et des jeunes filles.",
-      "moyen_mnemotechnique": "Artémis, l'archère de la forêt."
+      "question": "Dans la mythologie grecque, quelle déesse de l'amour est née de l'écume de la mer près de l'île de Chypre ?",
+      "reponse": "Aphrodite",
+      "explication": "Aphrodite, assimilée à Vénus chez les Romains, dérive son nom du grec aphros signifiant écume.",
+      "moyen_mnemotechnique": "Aphros signifie écume en grec ancien."
     },
     {
       "categorie": "Sport",
-      "question": "Dans quel sport collectif se dispute le trophée appelé le 'Bouclier de Brennus' ?",
-      "reponse": "Le rugby à XV",
-      "explication": "Le Bouclier de Brennus est le trophée remis au champion de France de rugby à XV, créé en 1892.",
-      "moyen_mnemotechnique": "Brennus, le bouclier des rugbymen."
-    },
-    {
-      "categorie": "Astronomie",
-      "question": "Quelle planète du système solaire est surnommée la 'planète rouge' en raison de l'oxyde de fer présent à sa surface ?",
-      "reponse": "Mars",
-      "explication": "Mars est la quatrième planète du système solaire. Son atmosphère ténue et sa poussière ferrugineuse lui donnent cette couleur caractéristique.",
-      "moyen_mnemotechnique": "Mars, la planète couleur sang."
-    },
-    {
-      "categorie": "Histoire",
-      "question": "Quel explorateur portugais a été le premier à atteindre l'Inde par la mer en contournant le cap de Bonne-Espérance ?",
-      "reponse": "Vasco de Gama",
-      "explication": "Son expédition, achevée en 1498, a ouvert la route maritime des épices, bouleversant le commerce mondial.",
-      "moyen_mnemotechnique": "Vasco de Gama, le pionnier de l'Inde."
+      "question": "Créée en 1903 par Henri Desgrange, quelle célèbre course cycliste par étapes se déroule chaque été en France ?",
+      "reponse": "Le Tour de France",
+      "explication": "Le Tour de France est l'un des événements sportifs les plus regardés au monde aux côtés des Jeux olympiques et de la Coupe du monde de football.",
+      "moyen_mnemotechnique": "Le maillot jaune désigne le leader de la grande boucle de juillet."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel est le nom de la capitale de la Norvège ?",
-      "reponse": "Oslo",
-      "explication": "Située au fond d'un fjord, Oslo est la plus grande ville et le centre politique, économique et culturel de la Norvège.",
-      "moyen_mnemotechnique": "Oslo, la capitale au fond de l'eau."
+      "question": "Quel fleuve long de 1 233 kilomètres prend sa source en Suisse et se jette dans la mer du Nord aux Pays-Bas ?",
+      "reponse": "Le Rhin",
+      "explication": "Le Rhin est l'une des voies navigables les plus fréquentées d'Europe et forme une frontière naturelle entre la France et l'Allemagne.",
+      "moyen_mnemotechnique": "Le Rhin rime avec vin d'Alsace qui borde sa rive."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quel empereur des Français a été définitivement vaincu lors de la bataille de Waterloo en juin 1815 ?",
+      "reponse": "Napoléon Ier",
+      "explication": "Après son retour des Cent-Jours, Napoléon Ier est battu par la coalition anglo-prussienne et abdique avant son exil à Sainte-Hélène.",
+      "moyen_mnemotechnique": "Penser au chapeau bicorne et aux Cent-Jours pour identifier l'empereur."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel est le gaz noble de symbole Ar et de numéro atomique 18 le plus abondant dans l'atmosphère terrestre ?",
+      "reponse": "L'argon",
+      "explication": "L'argon constitue environ 0,93 % du volume de l'atmosphère terrestre, ce qui en fait le troisième gaz le plus présent après le diazote et le dioxyde d'oxygène.",
+      "moyen_mnemotechnique": "Du grec argos signifiant inactif car c'est un gaz inerte."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les capitales européennes",
-      "description": "Villes sièges de gouvernements en Europe",
+      "titre": "Les capitales d'Amérique du Sud",
+      "description": "Questions sur les métropoles et sièges de gouvernement du continent sud-américain.",
       "questions": [
         {
           "categorie": "Géographie",
-          "question": "Quelle est la capitale de l'Allemagne ?",
-          "reponse": "Berlin",
-          "explication": "Berlin est devenue la capitale de l'Allemagne réunifiée en 1990.",
-          "moyen_mnemotechnique": "Berlin, le cœur de l'Allemagne."
+          "question": "Quelle ville côtière fondée par Francisco Pizarro en 1535 est la capitale du Pérou ?",
+          "reponse": "Lima",
+          "explication": "Lima abrite près d'un tiers de la population péruvienne et constitue le cœur économique et culturel du pays.",
+          "moyen_mnemotechnique": "Penser au haricot de Lima cultivé en Amérique du Sud."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle est la capitale de l'Italie ?",
-          "reponse": "Rome",
-          "explication": "Rome est surnommée la Ville éternelle.",
-          "moyen_mnemotechnique": "Rome, capitale de l'Empire."
+          "question": "Quelle grande métropole au pied de la cordillère des Andes est la capitale politique du Chili ?",
+          "reponse": "Santiago",
+          "explication": "Santiago regroupe plus de 6 millions d'habitants au centre du territoire chilien.",
+          "moyen_mnemotechnique": "Penser au saint patron Jacques qui a donné son nom à la ville chilienne."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle est la capitale du Portugal ?",
-          "reponse": "Lisbonne",
-          "explication": "Lisbonne est située à l'embouchure du Tage.",
-          "moyen_mnemotechnique": "Lisbonne, au bord du Tage."
+          "question": "Quelle ville située sur la rive nord du Rio de la Plata est la capitale de l'Uruguay ?",
+          "reponse": "Montevideo",
+          "explication": "Montevideo est la capitale la plus au sud de toute l'Amérique latine.",
+          "moyen_mnemotechnique": "Montevideo dérive de l'observation d'un mont depuis la mer."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle est la capitale de la Hongrie ?",
-          "reponse": "Budapest",
-          "explication": "Elle est née de la fusion de Buda et Pest.",
-          "moyen_mnemotechnique": "Buda + Pest = Budapest."
+          "question": "Quelle ville est la capitale et la plus grande métropole du Surinam ?",
+          "reponse": "Paramaribo",
+          "explication": "Le centre historique de Paramaribo est classé au patrimoine mondial de l'UNESCO pour son architecture en bois néerlandaise.",
+          "moyen_mnemotechnique": "Paramaribo commence comme la ville côtière néerlandophone du nord du continent."
         }
       ]
     },
     {
-      "titre": "Les éléments chimiques",
-      "description": "Éléments du tableau périodique",
+      "titre": "Les compositeurs romantiques",
+      "description": "Questions sur les grands musiciens européens du XIXe siècle.",
       "questions": [
         {
-          "categorie": "Sciences",
-          "question": "Quel est le symbole chimique de l'or ?",
-          "reponse": "Au",
-          "explication": "Vient du latin aurum.",
-          "moyen_mnemotechnique": "Au, comme l'or pur."
+          "categorie": "Musique",
+          "question": "Quel compositeur et pianiste né en Pologne en 1810 est célèbre pour ses mazurkas et valses ?",
+          "reponse": "Frédéric Chopin",
+          "explication": "Chopin a composé quasi exclusivement pour le piano solo et est inhumé au cimetière du Père-Lachaise à Paris.",
+          "moyen_mnemotechnique": "Penser aux nocturnes au piano interprétés à Paris."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel métal est le principal conducteur utilisé dans les câbles électriques ?",
-          "reponse": "Le cuivre",
-          "explication": "Excellent conducteur thermique et électrique.",
-          "moyen_mnemotechnique": "Cuivre, le fil électrique."
+          "categorie": "Musique",
+          "question": "Quel virtuose du piano d'origine hongroise est l'auteur des fameuses Rhapsodies hongroises ?",
+          "reponse": "Franz Liszt",
+          "explication": "Liszt a révolutionné la technique pianistique et a inventé le concept de poème symphonique.",
+          "moyen_mnemotechnique": "Liszt s'écrit avec SZ à la manière hongroise."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel gaz noble est utilisé dans les enseignes lumineuses ?",
-          "reponse": "Le néon",
-          "explication": "Il produit une lumière rouge orangée.",
-          "moyen_mnemotechnique": "Néon = lumière."
+          "categorie": "Musique",
+          "question": "Quel compositeur allemand du XIXe siècle a créé le fameux Un requiem allemand et la Danse hongroise n° 5 ?",
+          "reponse": "Johannes Brahms",
+          "explication": "Brahms est souvent considéré avec Bach et Beethoven comme l'un des trois grand B de la musique allemande.",
+          "moyen_mnemotechnique": "Fait partie du trio mythique Bach-Beethoven-Brahms."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel élément est indispensable à la vie et forme la base de la chimie organique ?",
-          "reponse": "Le carbone",
-          "explication": "Le carbone est présent dans tous les êtres vivants.",
-          "moyen_mnemotechnique": "Carbone, la base du vivant."
+          "categorie": "Musique",
+          "question": "Quel compositeur russe du XIXe siècle a composé le ballet Le Lac des cygnes et l'ouverture 1812 ?",
+          "reponse": "Piotr Ilitch Tchaïkovski",
+          "explication": "Tchaïkovski est un maître incontesté de la musique symphonique et de ballet romantique russe.",
+          "moyen_mnemotechnique": "Son nom est indissociable des contes de féeries et des ballets russes."
         }
       ]
     },
     {
-      "titre": "Les peintres impressionnistes",
-      "description": "Maîtres de la lumière au XIXe siècle",
+      "titre": "Les héros de la mythologie grecque",
+      "description": "Questions sur les figures héroïques et légendaires de la Grèce antique.",
       "questions": [
         {
-          "categorie": "Arts",
-          "question": "Quel peintre a réalisé la série des 'Nymphéas' à Giverny ?",
-          "reponse": "Claude Monet",
-          "explication": "Le chef de file de l'impressionnisme.",
-          "moyen_mnemotechnique": "Monet, le maître de Giverny."
+          "categorie": "Mythologie",
+          "question": "Quel héros grec connu pour sa force légendaire a accompli douze travaux pour expier ses fautes ?",
+          "reponse": "Héraclès",
+          "explication": "Fils de Zeus et d'Alcmène, Héraclès a étouffé le lion de Némée et capturé l'hydre de Lerne.",
+          "moyen_mnemotechnique": "Héraclès est la forme grecque originale du nom latin Hercule."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel peintre est célèbre pour ses représentations de danseuses de ballet ?",
-          "reponse": "Edgar Degas",
-          "explication": "Il a capturé le mouvement des danseuses.",
-          "moyen_mnemotechnique": "Degas, les danseuses."
+          "categorie": "Mythologie",
+          "question": "Quel héros athénien a terrassé le Minotaure dans le labyrinthe de Crète avec l'aide d'Ariane ?",
+          "reponse": "Thésée",
+          "explication": "Thésée utilise le fil déroulé par Ariane pour ressortir du labyrinthe après avoir tué la créature.",
+          "moyen_mnemotechnique": "Thésée utilise le fil d'Ariane pour retrouver la sortie."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel peintre a peint 'Le Bal du moulin de la Galette' ?",
-          "reponse": "Auguste Renoir",
-          "explication": "Une scène de vie parisienne joyeuse.",
-          "moyen_mnemotechnique": "Renoir, la joie de vivre."
+          "categorie": "Mythologie",
+          "question": "Quel héros grec a décapité la Gorgone Méduse en observant son reflet dans son bouclier poli ?",
+          "reponse": "Persée",
+          "explication": "Équipé de sandales ailées et d'un casque d'invisibilité, Persée a tranché la tête qui changeait les hommes en pierre.",
+          "moyen_mnemotechnique": "Persée tranche la tête pour percer le mystère des Gorgones."
         },
         {
-          "categorie": "Arts",
-          "question": "Quel peintre est connu pour ses portraits de femmes au chapeau et ses scènes de la vie bourgeoise ?",
-          "reponse": "Berthe Morisot",
-          "explication": "Une figure féminine majeure de l'impressionnisme.",
-          "moyen_mnemotechnique": "Morisot, la dame impressionniste."
+          "categorie": "Mythologie",
+          "question": "Quel prince troyen, fils d'Anchise et de la déesse Aphrodite, est le héros de l'Énéide de Virgile ?",
+          "reponse": "Énée",
+          "explication": "Fuyant Troie en flammes avec son père sur les épaules, Énée voyage vers l'Italie où ses descendants fonderont Rome.",
+          "moyen_mnemotechnique": "Énée est l'ancêtre mythique des fondateurs de Rome."
         }
       ]
     },
     {
-      "titre": "Les grands explorateurs",
-      "description": "Navigateurs célèbres",
+      "titre": "Les scientifiques du XXe siècle",
+      "description": "Questions sur les savants majeurs de la physique et de la médecine du siècle dernier.",
       "questions": [
         {
-          "categorie": "Histoire",
-          "question": "Quel explorateur a découvert le Canada en 1534 ?",
-          "reponse": "Jacques Cartier",
-          "explication": "Il a pris possession du territoire pour François Ier.",
-          "moyen_mnemotechnique": "Cartier, le découvreur du Canada."
+          "categorie": "Sciences",
+          "question": "Quel physicien d'origine allemande a formulé la théorie de la relativité restreinte en 1905 ?",
+          "reponse": "Albert Einstein",
+          "explication": "Albert Einstein a reçu le prix Nobel de physique en 1921 pour son explication de l'effet photoélectrique.",
+          "moyen_mnemotechnique": "Penser à la célèbre formule E=mc²."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur a réussi le premier tour du monde (bien qu'il soit mort en chemin) ?",
-          "reponse": "Fernand de Magellan",
-          "explication": "L'expédition fut terminée par Elcano.",
-          "moyen_mnemotechnique": "Magellan, le tour du globe."
+          "categorie": "Sciences",
+          "question": "Quelle scientifique née en Pologne est la première personne à avoir obtenu deux prix Nobel dans des disciplines différentes ?",
+          "reponse": "Marie Curie",
+          "explication": "Marie Curie a obtenu le Nobel de physique en 1903 et le Nobel de chimie en 1911 pour ses travaux sur le radium et le polonium.",
+          "moyen_mnemotechnique": "Penser aux découvertes sur la radioactivité menées au laboratoire Curie."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel explorateur a atteint les côtes de l'Amérique en 1492 ?",
-          "reponse": "Christophe Colomb",
-          "explication": "Il cherchait la route des Indes par l'ouest.",
-          "moyen_mnemotechnique": "1492, Colomb arrive."
+          "categorie": "Sciences",
+          "question": "Quel physicien cosmologiste britannique atteint de la maladie de Charcot est l'auteur d'Une brève histoire du temps ?",
+          "reponse": "Stephen Hawking",
+          "explication": "Stephen Hawking a révolutionné la compréhension des trous noirs et de la cosmologie moderne.",
+          "moyen_mnemotechnique": " Hawking est associé au rayonnement des trous noirs."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel explorateur anglais a cartographié l'Australie et la Nouvelle-Zélande au XVIIIe siècle ?",
-          "reponse": "James Cook",
-          "explication": "Il a réalisé trois voyages de circumnavigation.",
-          "moyen_mnemotechnique": "Cook, le navigateur du Pacifique."
+          "categorie": "Sciences",
+          "question": "Quel médecin et biologiste britannique a découvert la pénicilline en 1928 à partir de moisissures ?",
+          "reponse": "Alexander Fleming",
+          "explication": "La découverte accidentelle de Fleming a ouvert l'ère des antibiotiques et sauvé des millions de vies.",
+          "moyen_mnemotechnique": "Fleming fait fleurir les antibiotiques grâce à une moisissure."
         }
       ]
     }
   ],
   "face_a_face": [
     {
-      "categorie": "Histoire",
+      "categorie": "Célébrité",
       "indices": [
-        "Il a régné sur la France pendant 72 ans.",
-        "Il est surnommé le Roi-Soleil.",
-        "Il a fait construire le château de Versailles.",
-        "Il s'appelait Louis XIV."
+        "Je suis un astronome et physicien italien né à Pise en 1564.",
+        "J'ai perfectionné la lunette astronomique pour observer les lunes de Jupiter et les phases de Vénus.",
+        "Mes travaux en faveur de l'héliocentrisme m'ont valu un procès intenté par l'Inquisition ecclésiastique en 1633.",
+        "On m'attribue traditionnellement la célèbre phrase murmurée : Et pourtant, elle tourne. "
       ],
-      "reponse": "Louis XIV",
-      "explication": "Louis XIV, fils de Louis XIII, a marqué l'apogée de l'absolutisme en France.",
-      "moyen_mnemotechnique": "Louis XIV, le roi au long règne."
+      "reponse": "Galilée",
+      "explication": "Galilée est considéré comme l'un des pères de la physique moderne et de la méthode scientifique basée sur l'observation.",
+      "moyen_mnemotechnique": "Associer la tour de Pise à la ville natale de Galilée."
+    },
+    {
+      "categorie": "Monument",
+      "indices": [
+        "Je suis un chef-d'œuvre de l'architecture gothique situé sur l'île de la Cité à Paris.",
+        "Sa construction a débuté au XIIe siècle sous l'impulsion de l'évêque Maurice de Sully.",
+        "Un célèbre auteur romantique lui a dédié un roman majeur mettant en scène Quasimodo.",
+        "Victime d'un tragique incendie en avril 2019, je suis l'un des monuments les plus visités d'Europe."
+      ],
+      "reponse": "Cathédrale Notre-Dame de Paris",
+      "explication": "Bâtie entre le XIIe et le XIVe siècle, la cathédrale Notre-Dame de Paris est un symbole culturel et historique universel.",
+      "moyen_mnemotechnique": "Penser aux gargouilles de l'île de la Cité."
     },
     {
       "categorie": "Littérature",
       "indices": [
-        "Il a écrit 'La Comédie humaine'.",
-        "Il est l'auteur du 'Père Goriot'.",
-        "Il est un géant du roman français du XIXe siècle.",
-        "Il s'appelait Honoré de Balzac."
+        "Je suis un roman gothique rédigé par la jeune autrice britannique Mary Shelley et publié en 1818.",
+        "Sous-titré Le Prométhée moderne, je traite des dangers de la manipulation scientifique du vivant.",
+        "Le récit met en scène un savant genevois qui insuffle la vie à un être composé de chair morte.",
+        "Mon titre fait référence au nom de famille du chercheur Victor et non directement au monstre."
       ],
-      "reponse": "Honoré de Balzac",
-      "explication": "Balzac a voulu peindre toute la société française dans son œuvre monumentale.",
-      "moyen_mnemotechnique": "Balzac, l'écrivain prolifique."
+      "reponse": "Frankenstein",
+      "explication": "Écrit lors d'un été pluvieux au bord du lac Léman, Frankenstein est considéré comme l'un des premiers romans de science-fiction.",
+      "moyen_mnemotechnique": "Victor Frankenstein est le créateur et non le monstre."
     },
     {
-      "categorie": "Cinéma",
+      "categorie": "Invention",
       "indices": [
-        "Il a réalisé '2001, l'Odyssée de l'espace'.",
-        "Il est connu pour son perfectionnisme extrême.",
-        "Il a adapté 'Shining' de Stephen King.",
-        "Il s'appelait Stanley Kubrick."
+        "Brevetée au milieu du XIXe siècle aux États-Unis, je révolutionne la confection textile.",
+        "Je fonctionne grâce à un mécanisme liant un fil d'aiguille et un fil de canette.",
+        "Autrefois actionnée par une pédale de fonte, je suis désormais électromécanique.",
+        "Je suis l'appareil fondamental utilisé par les couturiers pour assembler les tissus."
       ],
-      "reponse": "Stanley Kubrick",
-      "explication": "Cinéaste visionnaire, Kubrick a révolutionné la science-fiction et le cinéma d'horreur.",
-      "moyen_mnemotechnique": "Kubrick, le maître de l'espace."
+      "reponse": "La machine à coudre",
+      "explication": "L'invention et la commercialisation de la machine à coudre par Elias Howe puis Isaac Singer a transformé l'industrie de l'habillement.",
+      "moyen_mnemotechnique": "Penser au point de couture mécanique entraîné par la canette."
     },
     {
-      "categorie": "Musique",
+      "categorie": "Animal",
       "indices": [
-        "Cet opéra est basé sur une nouvelle de Prosper Mérimée.",
-        "L'héroïne est une cigarière séduisante.",
-        "Il a été composé par Georges Bizet.",
-        "Il s'appelle Carmen."
+        "Je suis un oiseau marin adapté à la vie aquatique appartenant à la famille des sphéniscidés.",
+        "Incapable de voler dans les airs, je vis principalement dans l'hémisphère sud et en Antarctique.",
+        "L'espèce empereur est la plus grande et couve son œuf unique sur ses pattes.",
+        "On me confond souvent à tort en français avec le pingouin qui lui sait voler."
       ],
-      "reponse": "Carmen",
-      "explication": "Carmen est l'un des opéras les plus joués au monde, célèbre pour sa 'Habanera'.",
-      "moyen_mnemotechnique": "Carmen, la gitane fatale."
+      "reponse": "Le manchot",
+      "explication": "Les manchots sont d'excellents nageurs qui utilisent leurs ailes modifiées comme des nageoires sous l'eau.",
+      "moyen_mnemotechnique": "Le manchot vit au Sud et ne vole pas, contrairement au pingouin au Nord."
+    },
+    {
+      "categorie": "Histoire",
+      "indices": [
+        "Opération militaire d'envergure déclenchée le 6 juin 1944 sous le nom de code Opération Neptune.",
+        "Elle a mobilisé des milliers de navires et d'avions alliés sur les côtes françaises.",
+        "Marquant le Jour J, elle ouvre un second front majeur en Europe contre le IIIe Reich.",
+        "Elle s'est déroulée sur les plages nommées Utah, Omaha, Gold, Juno et Sword."
+      ],
+      "reponse": "Le débarquement de Normandie",
+      "explication": "Le débarquement de Normandie est la plus grande opération amphibiée de l'histoire militaire.",
+      "moyen_mnemotechnique": "Associer le Jour J aux plages de Normandie."
     },
     {
       "categorie": "Arts",
       "indices": [
-        "Peintre néerlandais du Siècle d'or.",
-        "Il a peint 'La Ronde de nuit'.",
-        "Il est célèbre pour ses nombreux autoportraits.",
-        "Il s'appelait Rembrandt."
+        "Je suis une série de peintures à l'huile réalisées en 1888 par un artiste néerlandais à Arles.",
+        "Ces toiles représentent des fleurs de saison coupées posées dans des pots en terre.",
+        "L'œuvre utilise des teintes dominantes de jaune éclatant pour capter la lumière de Provence.",
+        "Cette célèbre série de tableaux floraux s'intitule Les..."
       ],
-      "reponse": "Rembrandt",
-      "explication": "Maître du clair-obscur, Rembrandt a marqué l'histoire de la peinture européenne.",
-      "moyen_mnemotechnique": "Rembrandt, le maître de la lumière."
+      "reponse": "Les Tournesols",
+      "explication": "Van Gogh a peint la série des Tournesols pour décorer la chambre de son ami Paul Gauguin à la Maison jaune d'Arles.",
+      "moyen_mnemotechnique": "Fleurs coupées orientées vers le soleil peintes en jaune pur."
     },
     {
-      "categorie": "Astronomie",
+      "categorie": "Pays",
       "indices": [
-        "Huitième planète du système solaire.",
-        "C'est une géante de glace bleue.",
-        "Elle porte le nom du dieu romain des mers.",
-        "C'est Neptune."
+        "Je suis un État insulaire composé de plus de 6 800 îles le long de l'océan Pacifique.",
+        "Surnommé le pays du Soleil-Levant, ma monnaie nationale est le yen.",
+        "Mon territoire abrite le mont Fuji et des mégapoles ultradynamiques.",
+        "Ma capitale Tokyo est l'aire urbaine la plus peuplée de la planète."
       ],
-      "reponse": "Neptune",
-      "explication": "Neptune est la planète la plus éloignée du Soleil dans notre système solaire.",
-      "moyen_mnemotechnique": "Neptune, le dieu des profondeurs bleues."
-    },
-    {
-      "categorie": "Sport",
-      "indices": [
-        "Il se joue sur gazon à Londres.",
-        "C'est le plus vieux tournoi de tennis du monde.",
-        "Les joueurs doivent porter une tenue blanche.",
-        "C'est le tournoi de Wimbledon."
-      ],
-      "reponse": "Wimbledon",
-      "explication": "Wimbledon est le tournoi du Grand Chelem le plus prestigieux et traditionnel.",
-      "moyen_mnemotechnique": "Wimbledon, le tournoi en blanc."
-    },
-    {
-      "categorie": "Mythologie",
-      "indices": [
-        "Il est le roi des dieux dans la mythologie grecque.",
-        "Il est le dieu du ciel et de la foudre.",
-        "Il est l'époux d'Héra.",
-        "Il s'appelle Zeus."
-      ],
-      "reponse": "Zeus",
-      "explication": "Zeus est le souverain de l'Olympe, fils de Cronos et Rhéa.",
-      "moyen_mnemotechnique": "Zeus, la foudre du ciel."
+      "reponse": "Le Japon",
+      "explication": "Le Japon est un archipel d'Asie de l'Est réputé pour son alliance unique entre traditions ancestrales et technologies de pointe.",
+      "moyen_mnemotechnique": "Penser au drapeau blanc avec le disque rouge du soleil levant."
     }
   ]
 }

@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-04",
+      "titre": "Édition du 4 décembre 2026",
+      "file": "data/archives/2026-12-04.json"
+    },
+    {
       "date": "2026-12-03",
       "titre": "L'Odyssée du Savoir",
       "file": "data/archives/2026-12-03.json"
