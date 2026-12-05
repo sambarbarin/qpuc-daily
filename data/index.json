@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-05",
+      "titre": "Édition Spéciale Culture Générale du 5 décembre 2026",
+      "file": "data/archives/2026-12-05.json"
+    },
+    {
       "date": "2026-12-04",
       "titre": "Édition du 4 décembre 2026",
       "file": "data/archives/2026-12-04.json"
