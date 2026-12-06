@@ -1,226 +1,226 @@
 {
-  "date_generation": "2026-12-05",
-  "titre_session": "Édition Spéciale Culture Générale du 5 décembre 2026",
+  "date_generation": "2026-12-06",
+  "titre_session": "Édition Magistrale du Dimanche",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "Quel traité diplomatique, signé en 1648, a mis un terme à la guerre de Trente Ans et posé les bases de l'équilibre européen moderne ?",
-      "reponse": "Les traités de Westphalie",
-      "explication": "Négociés à Münster et Osnabrück, les traités de Westphalie ont consacré la souveraineté des États et redessiné la carte politique du Saint-Empire romain germanique.",
-      "moyen_mnemotechnique": "Penser à 'Westphalie' comme la fondation de l'équilibre de l'Ouest européen après trente ans de conflit."
+      "question": "En 1214, quel roi de France capétien sortit vainqueur de la célèbre bataille de Bouvines contre une coalition européenne ?",
+      "reponse": "Philippe II Auguste",
+      "explication": "Le 27 juillet 1214, Philippe II Auguste bat l'empereur Otton IV et le comte de Flandre Ferrand lors de la bataille de Bouvines, consolidant l'autorité royale française.",
+      "moyen_mnemotechnique": "Penser à 'Bouvines' comme le triomphe de 'Philippe Auguste' face à l'Empire."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel plus vaste lac naturel d'Afrique subsaharienne sert de source majeure au fleuve Nil Blanc ?",
-      "reponse": "Le lac Victoria",
-      "explication": "Bordé par l'Ouganda, le Kenya et la Tanzanie, le lac Victoria couvre environ 68 800 kilomètres carrés, ce qui en fait le deuxième plus grand lac d'eau douce de la planète.",
-      "moyen_mnemotechnique": "Victoria était la reine britannique à l'apogée des explorations des sources du Nil."
+      "question": "Quelle est la capitale officielle et le siège du gouvernement du royaume des Pays-Bas ?",
+      "reponse": "La Haye",
+      "explication": "Bien qu'Amsterdam soit la capitale constitutionnelle, La Haye accueille le parlement, le gouvernement ainsi que la cour royale.",
+      "moyen_mnemotechnique": "À La Haye, on gère les affaires d'État des Pays-Bas."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel chimiste français du XVIIIe siècle est considéré comme le père de la chimie moderne pour avoir formulé la loi de conservation de la masse ?",
-      "reponse": "Antoine Lavoisier",
-      "explication": "On lui doit la célèbre maxime 'Rien ne se perd, rien ne se crée, tout se transforme', formalisant la conservation de la masse lors des réactions chimiques.",
-      "moyen_mnemotechnique": "Lavoisier a 'lavé' l'alchimie de ses croyances pour fonder la chimie rationnelle."
+      "question": "Quel gaz rare, dont le nom dérive du mot grec signifiant 'étranger', porte le numéro atomique 54 ?",
+      "reponse": "Le xénon",
+      "explication": "Découvert en 1898 par William Ramsay et Morris Travers, le xénon (Xe) tire son nom du grec 'xenos', signifiant étranger ou rare.",
+      "moyen_mnemotechnique": "Xénon commence par X comme xénophobie (la peur de l'étranger)."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel écrivain tchèque d'expression allemande a imaginé la transformation de Gregor Samsa en insecte monstrueux dans sa nouvelle 'La Métamorphose' ?",
-      "reponse": "Franz Kafka",
-      "explication": "Publiée en 1915, 'La Métamorphose' décrit l'isolement familial et l'absurdité existentielle après la transformation inexpliquée du représentant de commerce Gregor Samsa.",
-      "moyen_mnemotechnique": "Associer Kafka à l'adjectif 'kafkaïen', synonyme de situation absurde et oppressante."
+      "question": "Quel auteur français est l'illustre créateur des aventures du gentleman-cambrioleur Arsène Lupin en 1905 ?",
+      "reponse": "Maurice Leblanc",
+      "explication": "Maurice Leblanc crée Arsène Lupin dans le magazine 'Je sais tout' en 1905, à la demande de l'éditeur Pierre Lafitte.",
+      "moyen_mnemotechnique": "Leblanc a donné naissance à Lupin, gentleman qui opère en gants blancs."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur japonais a reçu le Lion d'or à Venise en 1951 pour son chef-d'œuvre 'Rashōmon' avant de diriger 'Les Sept Samouraïs' ?",
-      "reponse": "Akira Kurosawa",
-      "explication": "Figure majeure du cinéma mondial, Kurosawa a popularisé le cinéma nippon en Occident et inspiré de nombreux réalisateurs américains comme George Lucas.",
-      "moyen_mnemotechnique": "Kurosawa se retient par son initiale K, maître du katana et du cadrage cinématographique."
+      "question": "Quel cinéaste américain a réalisé les chefs-d'œuvre 'Taxi Driver', 'Raging Bull' et 'Les Affranchis' ?",
+      "reponse": "Martin Scorsese",
+      "explication": "Martin Scorsese est l'un des piliers du Nouvel Hollywood, récompensé par l'Oscar du meilleur réalisateur pour 'Les Infiltrés'.",
+      "moyen_mnemotechnique": "Scorsese s'associe historiquement aux rôles majeurs de Robert De Niro."
     },
     {
-      "categorie": "Musique",
-      "question": "Quel compositeur français a révolutionné l'orchestration au XIXe siècle avec sa 'Symphonie fantastique' composée sous l'emprise de sa passion pour Harriet Smithson ?",
-      "reponse": "Hector Berlioz",
-      "explication": "Créée en 1830, la Symphonie fantastique introduit le concept d'idée fixe, un thème musical récurrent représentant la femme aimée tout au long des cinq mouvements.",
-      "moyen_mnemotechnique": "Berlioz, c'est le romantisme flamboyant et la passion 'fantastique'."
+      "categorie": "Musique classique",
+      "question": "Quel compositeur baroque italien a composé le recueil de douze concertos 'L'Estro armonico' ainsi que 'Les Quatre Saisons' ?",
+      "reponse": "Antonio Vivaldi",
+      "explication": "Surnommé le 'Prêtre roux', Antonio Vivaldi est le maître incontesté du concerto baroque à Venise.",
+      "moyen_mnemotechnique": "Vivaldi fait vibrer les Quatre Saisons à Venise."
     },
     {
-      "categorie": "Arts",
-      "question": "Quel sculpteur français est célèbre pour ses œuvres magistrales 'Le Penseur', 'Le Baiser' et son monumental ensemble des 'Bourgeois de Calais' ?",
-      "reponse": "Auguste Rodin",
-      "explication": "Pionnier de la sculpture moderne, Rodin privilégiait le modelage expressif de la matière plutôt que le fini lisse académique traditionnel.",
-      "moyen_mnemotechnique": "Rodin rime avec 'mains' et 'bronze', sculptant l'humain dans la pierre et la terre."
+      "categorie": "Beaux-Arts",
+      "question": "Quel peintre espagnol du Siècle d'or est l'auteur du célèbre chef-d'œuvre 'Les Ménines', conservé au musée du Prado ?",
+      "reponse": "Diego Vélasquez",
+      "explication": "Peintre officiel de la cour de Philippe IV, Diego Vélasquez a peint 'Les Ménines' en 1656, chef-d'œuvre de mise en abyme picturale.",
+      "moyen_mnemotechnique": "Vélasquez veille sur les Ménines à Madrid."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie égyptienne, quel dieu à tête de chacal est chargé de guider les défunts et de présider à la pesée du cœur lors du jugement de l'âme ?",
-      "reponse": "Anubis",
-      "explication": "Maître des nécropoles et inventeur de la momification, Anubis dépose le cœur du défunt sur la balance face à la plume de Maât pour mesurer la pureté de sa vie.",
-      "moyen_mnemotechnique": "A-nu-bis : le chacal noir qui conduit les morts vers l'abîme sacré."
+      "question": "Dans la mythologie grecque, quel titan a été condamné par Zeus à soutenir la voûte céleste pour l'éternité ?",
+      "reponse": "Atlas",
+      "explication": "Chef des Titans lors de la Titanomachie, Atlas est puni par Zeus et condamné à porter les cieux sur ses épaules.",
+      "moyen_mnemotechnique": "L'Atlas géographique porte le monde sur ses pages."
     },
     {
       "categorie": "Sport",
-      "question": "Quel coureur de fond jamaïcain a établi en août 2009 à Berlin les records du monde du 100 mètres en 9 secondes 58 et du 200 mètres en 19 secondes 19 ?",
-      "reponse": "Usain Bolt",
-      "explication": "Surnommé 'La Foudre' (Lightning Bolt), il a dominé le sprint mondial en remportant huit médailles d'or olympiques consécutives entre Pékin 2008 et Rio 2016.",
-      "moyen_mnemotechnique": "Son patronyme anglais 'Bolt' signifie 'éclair', à l'image de sa vitesse supersonique."
+      "question": "Combien de joueurs par équipe s'affrontent sur le terrain lors d'un match officiel de handball ?",
+      "reponse": "7",
+      "explication": "Une équipe de handball se compose sur le terrain de 7 joueurs : 6 joueurs de champ et 1 gardien de but.",
+      "moyen_mnemotechnique": "Le chiffre 7 : comme les 7 mètres du jet de pénalty au handball."
     },
     {
       "categorie": "Histoire",
-      "question": "Quel roi des Francs s'est fait baptiser à Reims par l'évêque Remi, traditionnellement en 496, devenant le premier souverain barbare chrétien catholique ?",
-      "reponse": "Clovis Ier",
-      "explication": "Ce baptême a scellé l'alliance stratégique entre la monarchie franque mérovingienne et l'Église romaine, marquant durablement les débuts du royaume de France.",
-      "moyen_mnemotechnique": "Clovis est le premier roi chrétien dont le nom a plus tard dérivé vers 'Louis'."
+      "question": "Quel empereur romain a fondé la dynastie des Flaviens et a ordonné le début de la construction du Colisée à Rome ?",
+      "reponse": "Vespasien",
+      "explication": "Vainqueur de la guerre civile de l'année des quatre empereurs (69 ap. J.-C.), Vespasien lance le chantier de l'amphithéâtre Flavien en 70-72.",
+      "moyen_mnemotechnique": "Vespasien a donné son nom aux urinoirs et le Colisée aux Flaviens."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel organe du système digestif humain sécrète la bile nécessaire à l'émulsion des lipides avant son stockage temporaire dans la vésicule ?",
-      "reponse": "Le foie",
-      "explication": "Plus grosse glande de l'organisme humain, le foie remplit plus de 500 fonctions vitales, incluant la détoxification sanguine, la synthèse protéique et la production biliaire.",
-      "moyen_mnemotechnique": "Le foie produit la bile, la vésicule ne fait que la stocker."
+      "question": "Quelle glande endocrine en forme de papillon, située à la base du cou, régule le métabolisme de base via la sécrétion d'iode ?",
+      "reponse": "La thyroïde",
+      "explication": "La glande thyroïde sécrète la thyroxine (T4) et la triiodothyronine (T3), essentielles à la régulation thermique et énergétique.",
+      "moyen_mnemotechnique": "Thyroïde et 'bouclier' (du grec thureoeides) au niveau du cou."
     },
     {
-      "categorie": "Géographie",
-      "question": "Quelle chaîne de montagnes sépare traditionnellement la Russie d'Europe de la Russie d'Asie le long de son axe nord-sud ?",
-      "reponse": "L'Oural",
-      "explication": "S'étendant sur plus de 2 500 kilomètres entre l'océan Arctique et le fleuve Oural, cette chaîne ancienne constitue la limite conventionnelle entre les continents européen et asiatique.",
-      "moyen_mnemotechnique": "Oural commence par 'O', comme frontière Orientale historique de l'Europe."
+      "categorie": "Littérature",
+      "question": "Quel poète latin de l'Antiquité a composé les chefs-d'œuvre poétiques 'Les Bucoliques', 'Les Géorgiques' et 'L'Énéide' ?",
+      "reponse": "Virgile",
+      "explication": "Virgile, né en 70 av. J.-C. près de Mantoue, est le plus grand poète épique de la Rome augustéenne.",
+      "moyen_mnemotechnique": "Virgile guida Dante à travers les Enfers après avoir écrit l'Énéide."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les grands fleuves d'Europe",
-      "description": "Cours d'eau majeurs traversant le continent européen et marquant son histoire.",
+      "titre": "Les grandes batailles navales",
+      "description": "L'histoire des affrontements maritimes majeurs de l'Antiquité à l'époque contemporaine.",
       "questions": [
         {
-          "categorie": "Géographie",
-          "question": "Quel est le plus long fleuve d'Europe, qui traverse la Russie sur plus de 3 500 kilomètres avant de se jeter dans la mer Caspienne ?",
-          "reponse": "La Volga",
-          "explication": "La Volga est le plus long cours d'eau du continent européen et draine un bassin représentant un tiers de la Russie d'Europe.",
-          "moyen_mnemotechnique": "Volga = Vaste fleuve navigable vers la mer Caspienne."
+          "categorie": "Histoire militaire",
+          "question": "En 1805, au large de quel cap espagnol la flotte franco-espagnole de Villeneuve fut-elle anéantie par l'amiral Horatio Nelson ?",
+          "reponse": "Le cap Trafalgar",
+          "explication": "La bataille de Trafalgar, disputée le 21 octobre 1805, assura l'hégémonie navale britannique pour plus d'un siècle.",
+          "moyen_mnemotechnique": "Trafalgar : Nelson y meurt mais triomphe."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quel fleuve européen prend sa source dans la Forêt-Noire en Allemagne et traverse quatre capitales : Vienne, Bratislava, Budapest et Belgrade ?",
-          "reponse": "Le Danube",
-          "explication": "Deuxième fleuve d'Europe par sa longueur après la Volga, le Danube arrose dix pays avant de former un riche delta en Roumanie et Ukraine sur la mer Noire.",
-          "moyen_mnemotechnique": "Danube = Quatre capitales sur son cours (Vienne, Bratislava, Budapest, Belgrade)."
+          "categorie": "Histoire militaire",
+          "question": "En 480 avant J.-C., dans quel détroit maritime la flotte grecque commandée par Thémistocle écrasa-t-elle l'armada perse de Xerxès Ier ?",
+          "reponse": "Salamine",
+          "explication": "La bataille de Salamine opposa la flotte perse aux trières grecques, dont l'agilité dans un passage étroit fut décisive.",
+          "moyen_mnemotechnique": "Salamine : la ruse de Thémistocle dans le goulet marin."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quel fleuve d'Europe centrale prend sa source dans les monts des Géants en Tchéquie et traverse Dresde et Hambourg avant la mer du Nord ?",
-          "reponse": "L'Elbe",
-          "explication": "L'Elbe a notamment marqué en 1945 le point de jonction historique entre les troupes soviétiques et américaines à Torgau lors de la Seconde Guerre mondiale.",
-          "moyen_mnemotechnique": "Hambourg est le grand port de l'estuaire de l'Elbe."
+          "categorie": "Histoire militaire",
+          "question": "En 1571, dans le golfe de Patras, quelle coalition chrétienne menée par Don Juan d'Autriche a défait la flotte ottomane ?",
+          "reponse": "La Sainte-Ligue",
+          "explication": "La bataille de Lépante vit s'affronter galères ottomanes et chrétiennes réunies sous l'égide de la Sainte-Ligue promue par Pie V.",
+          "moyen_mnemotechnique": "Lépante : la Sainte-Ligue stoppe l'avancée maritime ottomane."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quel plus long fleuve de la péninsule Ibérique arrose la ville espagnole de Tolède avant de former un large estuaire à Lisbonne ?",
-          "reponse": "Le Tage",
-          "explication": "Long d'environ 1 007 kilomètres, le Tage naît dans la sierra de Albarracín en Espagne et s'achève dans l'océan Atlantique au Portugal.",
-          "moyen_mnemotechnique": "Le Tage relie l'Espagne et le Portugal d'est en ouest jusqu'à l'Atlantique."
+          "categorie": "Histoire militaire",
+          "question": "En juin 1942, quelle bataille aéronavale du Pacifique a vu les États-Unis couler quatre porte-avions de la marine impériale japonaise ?",
+          "reponse": "La bataille de Midway",
+          "explication": "Grâce au décryptage des codes japonais, la flotte de l'US Navy infligea une perte irrémédiable aux forces aéronavales nippones autour de l'atoll de Midway.",
+          "moyen_mnemotechnique": "Midway marque le milieu et le tournant de la guerre du Pacifique."
         }
       ]
     },
     {
-      "titre": "Les grands navigateurs et explorateurs",
-      "description": "Personnalités historiques ayant repoussé les frontières du monde connu.",
+      "titre": "Les grands fleuves d'Amérique du Sud",
+      "description": "Hydrographie et géographie physique du continent sud-américain.",
       "questions": [
         {
-          "categorie": "Histoire",
-          "question": "Quel marchand et voyageur vénitien du XIIIe siècle a relaté son séjour en Chine à la cour de Kubilai Khan dans le 'Livre des merveilles' ?",
-          "reponse": "Marco Polo",
-          "explication": "Parti d'Italie avec son père et son oncle, Marco Polo a passé près de vingt-quatre ans en Asie et ses écrits ont inspiré des générations d'explorateurs européens.",
-          "moyen_mnemotechnique": "Polo comme la Route de la soie et le Grand Khan de Pékin."
+          "categorie": "Géographie",
+          "question": "Quel fleuve d'Amérique du Sud possède le débit le plus élevé du monde et traverse la plus vaste forêt tropicale de la planète ?",
+          "reponse": "L'Amazone",
+          "explication": "Avec un débit moyen supérieur à 200 000 mètres cubes par seconde, l'Amazone draine l'immense bassin amazonien.",
+          "moyen_mnemotechnique": "Amazone = record mondial de débit."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur portugais a été le premier Européen à doubler le cap de Bonne-Espérance en 1488, ouvrant la voie maritime vers les Indes ?",
-          "reponse": "Bartolomeu Dias",
-          "explication": "Initialement baptisé cap des Tempêtes par Dias, ce promontoire méridional africain fut renommé cap de Bonne-Espérance par le roi Jean II de Portugal.",
-          "moyen_mnemotechnique": "Dias a découvert le cap avant que Vasco de Gama ne poursuive jusqu'aux Indes."
+          "categorie": "Géographie",
+          "question": "Quel fleuve vénézuélien, long de plus de 2 100 kilomètres, forme avec le canal de Casiquiare une dérivation naturelle vers l'Amazone ?",
+          "reponse": "L'Orénoque",
+          "explication": "L'Orénoque traverse la Colombie et le Venezuela et se jette dans l'océan Atlantique par un vaste delta.",
+          "moyen_mnemotechnique": "Orénoque rime avec Venezuela et ses richesses minières."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur et cartographe français a fondé la ville de Québec le 3 juillet 1608 et exploré la Nouvelle-France ?",
-          "reponse": "Samuel de Champlain",
-          "explication": "Considéré comme le 'Père de la Nouvelle-France', Samuel de Champlain a consolidé les alliances avec les nations autochtones huronnes et algonquines.",
-          "moyen_mnemotechnique": "Champlain a planté les fondations de Québec en 1608."
+          "categorie": "Géographie",
+          "question": "Quel fleuve sud-américain, qui se jette dans le Rio de la Plata, abrite le gigantesque barrage d'Itaipu à la frontière brésilienne et paraguayenne ?",
+          "reponse": "Le Paraná",
+          "explication": "Deuxième plus grand fleuve sud-américain après l'Amazone, le Paraná alimente la puissante centrale hydroélectrique d'Itaipu.",
+          "moyen_mnemotechnique": "Paraná = Barrage d'Itaipu."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel explorateur norvégien a mené la première expédition à atteindre le pôle Sud géographique le 14 décembre 1911, devançant Robert Falcon Scott ?",
-          "reponse": "Roald Amundsen",
-          "explication": "Amundsen utilisa avec succès des chiens de traîneau et l'expérience acquise auprès des Inuits pour battre l'expédition britannique de Scott de quelques semaines.",
-          "moyen_mnemotechnique": "Amundsen = Premier au pôle Sud avec ses chiens de traîneau."
+          "categorie": "Géographie",
+          "question": "Quel fleuve colombien, s'écoulant entre les cordillères centrale et orientale des Andes, est la principale artère fluviale du pays ?",
+          "reponse": "Le Magdalena",
+          "explication": "Le fleuve Magdalena coule sur 1 528 kilomètres du sud au nord de la Colombie avant de déboucher dans la mer des Caraïbes à Barranquilla.",
+          "moyen_mnemotechnique": "Magdalena est la colonne vertébrale fluviale de la Colombie."
         }
       ]
     },
     {
-      "titre": "Les éléments chimiques du tableau périodique",
-      "description": "Propriétés, symboles et découvertes des éléments de la classification de Mendeleïev.",
+      "titre": "La théorie de l'évolution et la biologie",
+      "description": "Concepts, savants et étapes majeures des sciences du vivant.",
       "questions": [
         {
           "categorie": "Sciences",
-          "question": "Quel élément chimique le plus abondant de l'Univers porte le numéro atomique 1 et le symbole H ?",
-          "reponse": "L'hydrogène",
-          "explication": "L'hydrogène constitue environ 75 % de la masse baryonique de l'Univers et alimente la fusion thermonucléaire au cœur des étoiles.",
-          "moyen_mnemotechnique": "H = Première lettre, premier numéro atomique du tableau périodique."
+          "question": "Quel naturaliste britannique a publié en 1859 l'ouvrage révolutionnaire 'L'Origine des espèces' ?",
+          "reponse": "Charles Darwin",
+          "explication": "Charles Darwin expose le mécanisme de la sélection naturelle comme moteur principal de l'évolution des êtres vivants.",
+          "moyen_mnemotechnique": "Darwin aux îles Galápagos et les pinsons de l'évolution."
         },
         {
           "categorie": "Sciences",
-          "question": "Quel métal précieux, de numéro atomique 47 et de symbole Ag, possède la plus grande conductivité électrique et thermique de tous les métaux ?",
-          "reponse": "L'argent",
-          "explication": "Le symbole Ag provient du terme latin 'argentum', lui-même issu d'une racine indo-européenne signifiant 'brillant' ou 'blanc'.",
-          "moyen_mnemotechnique": "Ag vient du mot latin Argentum."
+          "question": "Quel moine botaniste morave est considéré comme le père fondateur de la génétique moderne grâce à ses expériences sur les pois ?",
+          "reponse": "Gregor Mendel",
+          "explication": "En croisant des lignées de pois entre 1856 et 1863, Gregor Mendel découvrit les lois fondamentales de la transmission héréditaire.",
+          "moyen_mnemotechnique": "Mendel maniait les petits pois génétiques."
         },
         {
           "categorie": "Sciences",
-          "question": "Quel halogène de numéro atomique 17, utilisé sous forme de gaz toxique ou de produit désinfectant, possède une couleur jaune-verdâtre ?",
-          "reponse": "Le chlore",
-          "explication": "Son nom vient du grec ancien 'khlôros' signifiant vert pâle ; il entre notamment dans la composition du sel de table sous forme de chlorure de sodium (NaCl).",
-          "moyen_mnemotechnique": "Chlore = Chlorophylle (même racine grecque pour la teinte verte)."
+          "question": "Quel savant français formula en 1809 dans sa 'Philosophie zoologique' la première théorie transformiste moderne, basée sur l'usage et l'hérédité des caractères acquis ?",
+          "reponse": "Jean-Baptiste de Lamarck",
+          "explication": "Lamarck est le précurseur de l'évolutionnisme, célèbre pour l'exemple historique du cou de la girafe s'allongeant pour atteindre les branches hautes.",
+          "moyen_mnemotechnique": "Lamarck précède Darwin avec le transformisme."
         },
         {
           "categorie": "Sciences",
-          "question": "Quel métal alcalin, le plus léger de tous les métaux solides avec le numéro atomique 3, est abondamment utilisé dans les batteries rechargeables modernes ?",
-          "reponse": "Le lithium",
-          "explication": "Isolé en 1817 à partir du minéral pétalite, le lithium est si peu dense qu'il flotte sur l'eau et les hydrocarbures liquides.",
-          "moyen_mnemotechnique": "Lithium = Batteries de smartphones et voitures électriques modernes."
+          "question": "En 1972, quel biologiste et paléontologue américain a proposé avec Niles Eldredge la théorie des équilibres ponctués ?",
+          "reponse": "Stephen Jay Gould",
+          "explication": "Stephen Jay Gould soutient que l'évolution biologique procède par de courtes périodes de spéciation rapide intercalées entre de longues phases de stabilité.",
+          "moyen_mnemotechnique": "Gould rythme l'évolution par des 'ponctuations'."
         }
       ]
     },
     {
-      "titre": "Le théâtre classique français",
-      "description": "Pièces, règles et dramaturges du Grand Siècle théâtral français.",
+      "titre": "L'opéra italien",
+      "description": "Les grandes créations et compositeurs lyriques de la péninsule italienne.",
       "questions": [
         {
-          "categorie": "Littérature",
-          "question": "Quel dramaturge tragique français du XVIIe siècle a composé 'Phèdre', 'Andromaque' et 'Britannicus' ?",
-          "reponse": "Jean Racine",
-          "explication": "Maître de la tragédie classique en vers réguliers, Racine peint la fatalité des passions destructrices et la rigueur morale janséniste.",
-          "moyen_mnemotechnique": "Racine sonde les passions à la 'racine' de l'âme humaine."
+          "categorie": "Musique classique",
+          "question": "Quel maître de l'opéra italien a composé 'La Traviata', 'Rigoletto' et 'Le Trouvère' ?",
+          "reponse": "Giuseppe Verdi",
+          "explication": "Verdi est la figure de proue du Risorgimento et le compositeur lyrique le plus populaire d'Italie au XIXe siècle.",
+          "moyen_mnemotechnique": "Viva V.E.R.D.I. : acronyme patriote et maître de l'opéra."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quelle tragi-comédie de Pierre Corneille de 1637, mettant en scène Rodrigue et Chimène, a déclenché une célèbre querelle littéraire menée par l'Académie française ?",
-          "reponse": "Le Cid",
-          "explication": "La querelle du Cid portait sur le respect des trois unités et la bienséance morale du mariage de Chimène avec le meurtrier de son père.",
-          "moyen_mnemotechnique": "Le dilemme cornélien par excellence : l'honneur ou l'amour pour Chimène."
+          "categorie": "Musique classique",
+          "question": "Quel compositeur italien a créé l'opéra 'Le Barbier de Séville' en 1816 en seulement quelques semaines ?",
+          "reponse": "Gioachino Rossini",
+          "explication": "Rossini a révolutionné le bel canto et l'opera buffa avec sa vivacité orchestrale légendaire, avant de composer 'Guillaume Tell'.",
+          "moyen_mnemotechnique": "Le crescendo rossinien dans Figaro."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quelle règle canonique du théâtre classique exige que l'action se déroule en un seul lieu, en vingt-quatre heures et autour d'une intrigue principale ?",
-          "reponse": "La règle des trois unités",
-          "explication": "Résumée par Boileau dans 'L'Art poétique' : 'Qu'en un lieu, qu'en un jour, un seul fait accompli / Tienne jusqu'à la fin le théâtre rempli'.",
-          "moyen_mnemotechnique": "Temps, lieu, action : la trinité classique du théâtre français."
+          "categorie": "Musique classique",
+          "question": "Quel opéra inachevé de Giacomo Puccini, situé dans une Chine légendaire, contient le célébrissime air 'Nessun dorma' ?",
+          "reponse": "Turandot",
+          "explication": "Puccini mourut en 1924 avant d'achever Turandot, dont la fin fut complétée par Franco Alfano.",
+          "moyen_mnemotechnique": "La princesse Turandot veille pendant que 'personne ne dort'."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quelle tragédie de Jean Racine met en scène la reine d'Épire captive et son fils Astyanax, courtisée par le roi Pyrrhus ?",
-          "reponse": "Andromaque",
-          "explication": "Créée en 1667, la pièce illustre une chaîne amoureuse tragique et non réciproque : Oreste aime Hermione, qui aime Pyrrhus, qui aime Andromaque, qui ne pense qu'à son défunt époux Hector.",
-          "moyen_mnemotechnique": "Andromaque pleure Hector tout en protégeant son fils Astyanax."
+          "categorie": "Musique classique",
+          "question": "Quel compositeur de la Renaissance et du premier baroque a composé 'L'Orfeo' en 1607 à Mantoue, considéré comme le premier grand chef-d'œuvre de l'histoire de l'opéra ?",
+          "reponse": "Claudio Monteverdi",
+          "explication": "Claudio Monteverdi a défini les bases du théâtre musical moderne en unissant polyphonie madrilène et monodie expressive.",
+          "moyen_mnemotechnique": "Monteverdi monte les premières marches de l'opéra avec Orfeo."
         }
       ]
     }
@@ -229,98 +229,98 @@
     {
       "categorie": "Géographie",
       "indices": [
-        "Jadis appelée 'Kandahar des neiges', j'abrite les célèbres jardins de Babur où repose le fondateur de l'Empire moghol.",
-        "Située dans une haute vallée à environ 1 800 mètres d'altitude, je suis traversée par une rivière éponyme affluent de l'Indus.",
-        "Mon histoire contemporaine a été marquée par les guerres anglo-afghanes puis par les régimes successifs depuis la fin de la monarchie en 1973.",
-        "Je suis la plus grande ville et la capitale officielle de l'Afghanistan."
+        "Située sur l'île de Honshu, cette mégalopole portuaire bordée par la baie d'Osaka compte plus de 2,7 millions d'habitants intra-muros.",
+        "Ancienne cité marchande florissante de l'époque d'Edo, elle est traversée par les rivières Yodo et Yamato.",
+        "Célèbre pour son quartier animé de Dotonbori et sa gastronomie de rue réputée comme le takoyaki, elle abrite un château historique bâti par Toyotomi Hideyoshi.",
+        "Elle forme avec Kyoto et Kobe le cœur de la grande région métropolitaine du Keihanshin au Japon."
       ],
-      "reponse": "Kaboul",
-      "explication": "Capitale de l'Afghanistan, Kaboul est un carrefour stratégique d'Asie centrale vieux de plus de 3 500 ans, entouré par les montagnes de l'Hindou Kouch.",
-      "moyen_mnemotechnique": "Kaboul est la métropole afghane au pied de l'Hindou Kouch."
+      "reponse": "Osaka",
+      "explication": "Osaka est la capitale économique du Kansai et la troisième plus grande ville du Japon, renommée pour son dynamisme commercial et sa culture culinaire.",
+      "moyen_mnemotechnique": "Le trio du Kansai : Kyoto, Kobe et Osaka."
     },
     {
       "categorie": "Histoire",
       "indices": [
-        "Mon règne s'est ouvert sur la répression de l'insurrection décabriste en décembre 1825 sur la place du Sénat de Saint-Pétersbourg.",
-        "Surnommé le 'gendarme de l'Europe', j'ai envoyé mes troupes écraser la révolution hongroise de 1849 pour soutenir les Habsbourg.",
-        "Mon ambition sur les détroits ottomans a provoqué la funeste guerre de Crimée contre la France et le Royaume-Uni.",
-        "Je suis le tsar de Russie de la dynastie Romanov ayant précédé mon fils réformateur Alexandre II."
+        "Né en 1890 à Lille, cet officier supérieur fut blessé à plusieurs reprises lors de la Première Guerre mondiale, notamment à Dinant et Verdun.",
+        "Théoricien militaire novateur dans les années 1930, il préconisa l'emploi massif des blindés dans son essai 'Vers l'armée de métier'.",
+        "Réfugié à Londres en juin 1940, il lança depuis les studios de la BBC un appel radiophonique historique invitant à refuser la défaite.",
+        "Premier président de la Cinquième République française en 1958, il a fondé les institutions constitutionnelles actuelles."
       ],
-      "reponse": "Nicolas Ier",
-      "explication": "Nicolas Ier régna sur l'Empire russe de 1825 à 1855 selon la devise 'Autocratie, orthodoxie et nationalité', avant de mourir en pleine guerre de Crimée.",
-      "moyen_mnemotechnique": "Nicolas Ier commence avec les Décabristes et finit avec la défaite de Crimée."
-    },
-    {
-      "categorie": "Musique",
-      "indices": [
-        "Créé au XVIIIe siècle, mon nom provient de deux adjectifs italiens qualifiant la nuance sonore douce et la nuance sonore forte.",
-        "Je tire mon principe mécanique d'un système de marteaux frappant des cordes tendues, perfectionné par Bartolomeo Cristofori vers 1700.",
-        "Mes cordes métalliques reposent sur un cadre en fonte et mon meuble peut être droit ou 'à queue'.",
-        "Je possède ordinairement un clavier de 88 touches blanches et noires actionnées par les mains et trois pédales aux pieds."
-      ],
-      "reponse": "Le piano",
-      "explication": "Le piano-forte a supplanté le clavecin au XVIIIe siècle en permettant aux musiciens de varier le volume sonore par la force d'impact des doigts sur les touches.",
-      "moyen_mnemotechnique": "Piano-forte = 'doux' et 'fort' en italien."
-    },
-    {
-      "categorie": "Littérature",
-      "indices": [
-        "Mon auteur a reçu le prix Nobel de littérature en 1982 pour un ensemble d'œuvres rattachées au réalisme magique.",
-        "Mon récit se déroule dans la bourgade fictive et marécageuse de Macondo, fondée par la famille Buendía.",
-        "Sur sept générations, mes personnages masculins partagent presque tous les prénoms d'Aureliano ou de José Arcadio.",
-        "Je suis le roman le plus célèbre du Colombien Gabriel García Márquez, publié en 1967."
-      ],
-      "reponse": "Cent Ans de solitude",
-      "explication": "Chef-d'œuvre de la littérature latino-américaine, 'Cent Ans de solitude' retrace l'épopée cyclique de la famille Buendía jusqu'à la disparition prophétisée de Macondo.",
-      "moyen_mnemotechnique": "García Márquez + Macondo + 100 ans = 'Cent Ans de solitude'."
+      "reponse": "Charles de Gaulle",
+      "explication": "Le général Charles de Gaulle a incarné la Résistance extérieure à la tête de la France libre avant de doter la France de la Constitution de 1958.",
+      "moyen_mnemotechnique": "L'homme du 18 Juin et le père de la Ve République."
     },
     {
       "categorie": "Sciences",
       "indices": [
-        "Théorisée au XIXe siècle par Sadi Carnot puis Clausius, je décris le degré de désordre ou de dispersion de l'énergie d'un système.",
-        "Selon le deuxième principe de la thermodynamique, ma valeur ne peut qu'augmenter ou rester constante au sein d'un système isolé.",
-        "Je suis symbolisée par la lettre majuscule S et mon unité internationale est le joule par kelvin (J/K).",
-        "Mon nom forgé à partir du grec signifie 'action de se retourner' ou 'transformation', incarnant la flèche irréversible du temps."
+        "Portant le numéro atomique 79 dans le tableau périodique de Mendeleïev, ce métal de transition est l'un des éléments les plus denses connus.",
+        "Remarquablement inaltérable, il ne se dissout que dans des mélanges acides très spécifiques tels que l'eau régale.",
+        "Possédant une ductilité et une malléabilité exceptionnelles, une seule once de cette matière peut être étirée en une feuille de plusieurs mètres carrés.",
+        "Symbole universel de richesse, de thésaurisation et de médailles olympiques de première place, ce métal précieux jaune brille de mille feux."
       ],
-      "reponse": "L'entropie",
-      "explication": "L'entropie mesure le désordre microscopique d'un système. Son augmentation inexorable explique l'irréversibilité des phénomènes physiques macroscopiques.",
-      "moyen_mnemotechnique": "Entropie commence par E comme Évolution irréversible vers le désordre."
+      "reponse": "L'or",
+      "explication": "L'or (symbole chimique Au) est un métal noble convoité depuis la préhistoire pour sa rareté, son éclat inaltérable et ses usages monétaires.",
+      "moyen_mnemotechnique": "Le numéro 1 monte sur la plus haute marche pour l'or."
+    },
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Publié en 1857 aux éditions Michel Lévy frères, ce roman réaliste valut à son auteur un procès retentissant pour outrage à la morale publique et religieuse.",
+        "L'action se déroule principalement dans les bourgs normands fictifs de Tostes et d'Yonville-l'Abbaye.",
+        "L'héroïne, nourrie de lectures sentimentales chimériques, sombre dans la désillusion conjugale auprès d'un modeste officier de santé.",
+        "Cette œuvre maîtresse de Gustave Flaubert raconte la déchéance tragique et le suicide à l'arsenic d'Emma, épouse de Charles."
+      ],
+      "reponse": "Madame Bovary",
+      "explication": "Chef-d'œuvre du réalisme psychologique, 'Madame Bovary' de Gustave Flaubert dissèque le bovarysme, pathologie de l'insatisfaction romanesque face à la médiocrité du réel.",
+      "moyen_mnemotechnique": "Bovary = l'ennui provincial incarné par Emma Bovary."
+    },
+    {
+      "categorie": "Mythologie",
+      "indices": [
+        "Fils de Cronos et de Rhéa, il fut sauvé de la voracité paternelle tout comme ses frères lors du partage primordial du cosmos.",
+        "Armé d'une arme forgée par les Cyclopes lors de la Titanomachie, il est le géniteur du cheval ailé Pégase et du cyclope Polyphème.",
+        "Surnommé 'l'Ébranleur du sol' en raison des séismes qu'il déclenche lorsqu'il frappe la terre de son arme à trois pointes.",
+        "Dieu des mers et des océans dans le panthéon grec, son équivalent chez les Romains se nomme Neptune."
+      ],
+      "reponse": "Poséidon",
+      "explication": "Poséidon règne sur les mers, les chevaux et les tremblements de terre, identifié par son célèbre trident marin.",
+      "moyen_mnemotechnique": "Poséidon brandit le trident sur les flots grecs."
     },
     {
       "categorie": "Cinéma",
       "indices": [
-        "J'ai remporté la Palme d'or au Festival de Cannes en 1994 devant 'Soleil trompeur' et 'Trois Couleurs : Rouge'.",
-        "Ma bande originale culte s'ouvre sur le morceau de surf rock 'Misirlou' interprété par Dick Dale.",
-        "Mon récit non linéaire entremêle les péripéties de deux tueurs à gages, d'un boxeur en cavale et d'un braquage de restaurant.",
-        "Je suis le deuxième long-métrage de Quentin Tarantino, mettant en vedette John Travolta, Uma Thurman et Samuel L. Jackson."
+        "Sorti sur les écrans en 1972, ce drame criminel adapté d'un roman de Mario Puzo a remporté trois Oscars majeurs dont celui du meilleur film.",
+        "Sa partition musicale mélancolique et inoubliable a été composée par l'Italien Nino Rota.",
+        "Le film dépeint l'ascension tragique de Michael, jeune héros de guerre contraint de prendre la tête de l'empire mafieux familial.",
+        "Réalisé par Francis Ford Coppola, il met en vedette Marlon Brando dans le rôle mythique de Don Vito Corleone."
       ],
-      "reponse": "Pulp Fiction",
-      "explication": "'Pulp Fiction' a redéfini le cinéma indépendant des années 1990 par ses dialogues percutants, sa chronologie déstructurée et son hommage aux romans de gare américains.",
-      "moyen_mnemotechnique": "Tarantino + Palme d'or 1994 + twist de John Travolta = Pulp Fiction."
+      "reponse": "Le Parrain",
+      "explication": "'Le Parrain' (The Godfather) est une fresque monumentale sur la mafia italo-américaine de New York, considérée comme un sommet de l'histoire du septième art.",
+      "moyen_mnemotechnique": "Corleone, Coppola et Marlon Brando composent la trilogie du Parrain."
     },
     {
-      "categorie": "Arts",
+      "categorie": "Beaux-Arts",
       "indices": [
-        "Conservé à la Galleria dell'Accademia de Florence, j'ai été extrait d'un bloc de marbre de Carrare jugé trop friable et abandonné par d'autres artistes.",
-        "Réalisé entre 1501 et 1504, je mesure plus de quatre mètres de hauteur et représente un héros biblique avant son affrontement contre un géant philistin.",
-        "Ma posture en contrapposto témoigne de la maîtrise anatomique absolue de la Haute Renaissance italienne.",
-        "Je suis le chef-d'œuvre sculptural de jeunesse réalisé par Michel-Ange, représentant le jeune berger David."
+        "Achevé vers 1504 après trois années de labeur acharné, ce bloc de marbre de Carrare avait été délaissé par le sculpteur Agostino di Duccio.",
+        "Haute de plus de cinq mètres avec son socle, cette statue colossale incarnait la liberté républicaine de Florence face aux tyrans.",
+        "Elle figure un jeune berger biblique nu, le regard perçant fixé sur l'ennemi avant de décocher son projectile avec sa fronde.",
+        "Ce chef-d'œuvre universel de la Renaissance sculpté par Michel-Ange est conservé à la Galerie de l'Académie de Florence."
       ],
-      "reponse": "Le David de Michel-Ange",
-      "explication": "Commandé pour la cathédrale de Florence, le David de Michel-Ange est devenu le symbole civique de la liberté de la République florentine défiant ses rivaux.",
-      "moyen_mnemotechnique": "Le géant de marbre blanc de Michel-Ange à Florence face à Goliath."
+      "reponse": "Le David",
+      "explication": "Le David de Michel-Ange incarne l'idéal anatomique et héroïque de la Renaissance florentine, représentant le jeune vainqueur de Goliath.",
+      "moyen_mnemotechnique": "Le jeune David armé de sa fronde sculpté par Michel-Ange."
     },
     {
       "categorie": "Sport",
       "indices": [
-        "Inauguré en 1923 dans la banlieue nord-ouest de Londres, mon stade originel était reconnaissable à ses célèbres 'Tours Jumelles' blanches.",
-        "Reconstruit entièrement entre 2003 et 2007, je suis aujourd'hui surplombé par une arche en acier de 133 mètres de haut.",
-        "J'ai été le théâtre de la victoire de l'Angleterre lors de la finale de la Coupe du monde de football 1966 et du concert Live Aid en 1985.",
-        "Je suis le temple du football anglais accueillant chaque année la finale de la FA Cup."
+        "Fondée en 1946 à New York sous le sigle originel de BAA, cette prestigieuse organisation compte aujourd'hui trente franchises réparties en deux conférences.",
+        "Son trophée Larry O'Brien est remis chaque mois de juin à l'issue d'une série finale au meilleur des sept matches.",
+        "Son logo officiel blanc, rouge et bleu dessine la silhouette emblématique en mouvement du légendaire meneur Jerry West.",
+        "Il s'agit de la ligue professionnelle nord-américaine de basket-ball où ont brillé Michael Jordan, Kobe Bryant et LeBron James."
       ],
-      "reponse": "Le stade de Wembley",
-      "explication": "Wembley est l'une des enceintes sportives les plus mythiques du monde, hébergeant les matchs de l'équipe d'Angleterre de football et de multiples finales de Ligue des champions.",
-      "moyen_mnemotechnique": "Wembley = L'arche londonienne géante du football britannique."
+      "reponse": "La NBA",
+      "explication": "La National Basketball Association (NBA) est le sommet mondial du basket-ball professionnel masculin, réunissant 29 franchises américaines et une canadienne.",
+      "moyen_mnemotechnique": "NBA = National Basketball Association."
     }
   ]
 }
