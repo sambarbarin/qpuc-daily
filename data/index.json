@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-08",
+      "titre": "Édition Prestige - Grand Jeu de Culture Générale",
+      "file": "data/archives/2026-12-08.json"
+    },
+    {
       "date": "2026-12-07",
       "titre": "Grand Tour de Culture Générale : Édition Spéciale du 7 Décembre 2026",
       "file": "data/archives/2026-12-07.json"
