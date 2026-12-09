@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-09",
+  "titre_session": "Grand Chelem de Culture Générale - Édition du 9 décembre 2026",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "En 1515, François Ier s'illustre en Italie, mais lors de quelle défaite militaire majeure survenue en 1525 en Lombardie est-il capturé par les troupes de Charles Quint ?",
+      "reponse": "La bataille de Pavie",
+      "explication": "La bataille de Pavie (24 février 1525) s'est soldée par l'écrasement de l'armée française et la capture de François Ier, qui écrivit ensuite à sa mère : « Tout est perdu, fors l'honneur ».",
+      "moyen_mnemotechnique": "Pensez au 'P' de Pavie qui a fait trébucher le souverain sur le pavé lombard dix ans après 1515."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle capitale d'Amérique du Sud, nichée à près de 2 850 mètres d'altitude au pied du volcan Pichincha, est la capitale officielle la plus proche de l'équateur ?",
+      "reponse": "Quito",
+      "explication": "Quito, capitale de l'Équateur, se situe à moins de vingt kilomètres au sud de la ligne équatoriale, ce qui en fait la capitale officielle la plus proche du parallèle zéro.",
+      "moyen_mnemotechnique": "Quito rime avec Équateur et se situe pile sur le seuil du pays homonyme."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel gaz rare, dont le nom dérive du grec signifiant 'paresseux' ou 'inactif', est le composant le plus abondant de l'atmosphère terrestre après l'azote et l'oxygène ?",
+      "reponse": "L'argon",
+      "explication": "L'argon représente environ 0,93 % du volume de l'air sec, devançant largement le dioxyde de carbone et tous les autres gaz nobles.",
+      "moyen_mnemotechnique": "Argon vient d'a-ergon (sans travail) : il est passif mais présent en troisième position."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel roman d'Albert Camus publié en 1942 s'ouvre par la célèbre phrase : « Aujourd'hui, maman est morte. Ou peut-être hier, je ne sais pas. » ?",
+      "reponse": "L'Étranger",
+      "explication": "Ce chef-d'œuvre de la littérature de l'absurde dépeint l'indifférence au monde de Meursault, condamné à mort après avoir tué un homme sur une plage d'Alger.",
+      "moyen_mnemotechnique": "Meursault reste 'étranger' à ses propres sentiments et aux normes sociales dès l'incipit."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur américain a signé en 1979 le chef-d'œuvre sur la guerre du Viêt Nam 'Apocalypse Now', inspiré de la nouvelle de Joseph Conrad ?",
+      "reponse": "Francis Ford Coppola",
+      "explication": "Francis Ford Coppola a adapté 'Au cœur des ténèbres' de Joseph Conrad pour transposer la folie humaine dans le contexte du conflit vietnamien, avec Marlon Brando et Martin Sheen.",
+      "moyen_mnemotechnique": "Les trois initiales FFC résonnent avec la démesure et la Palme d'or de 1979."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quelle compositrice et pianiste virtuose allemande du XIXe siècle, épouse de Robert Schumann, a composé un célèbre Concerto pour piano en la mineur, opus 7 ?",
+      "reponse": "Clara Schumann",
+      "explication": "Née Clara Wieck, Clara Schumann fut l'une des pianistes les plus illustres de son siècle et une compositrice majeure de la période romantique.",
+      "moyen_mnemotechnique": "Clara était le 'phare clair' du romantisme au piano aux côtés de Robert."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel sculpteur grec de l'époque classique a sculpté le Discobole, immortalisant un athlète en plein élan ?",
+      "reponse": "Myron",
+      "explication": "Actif vers le milieu du Ve siècle av. J.-C., Myron d'Éleuthères est célèbre pour sa maîtrise de la tension corporelle et du mouvement athlétique.",
+      "moyen_mnemotechnique": "Myron admire le rond du disque lancé par son athlète."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quelle déesse de la sagesse et de la guerre stratégique est née casquée et armée de la tête de son père Zeus ?",
+      "reponse": "Athéna",
+      "explication": "Athéna jaillit du crâne de Zeus après qu'Héphaïstos eut fendu la tête du roi des dieux pour soulager une violente migraine consécutive à l'ingestion de Métis.",
+      "moyen_mnemotechnique": "Athéna donne son nom à Athènes où l'esprit et la stratégie dominaient."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Dans quelle discipline sportive la Roumaine Nadia Comăneci est-elle devenue, aux Jeux olympiques de Montréal en 1976, la première athlète à obtenir la note parfaite de 10.0 ?",
+      "reponse": "La gymnastique artistique",
+      "explication": "Aux barres asymétriques à Montréal, son enchaînement fut si parfait que le tableau électronique afficha '1.00', n'étant pas programmé pour afficher quatre chiffres.",
+      "moyen_mnemotechnique": "Comăneci commence par un C comme corps et souplesse de gymnaste."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel organe du système urinaire a pour unité fonctionnelle fondamentale le néphron, responsable de la filtration du sang ?",
+      "reponse": "Le rein",
+      "explication": "Chaque rein humain contient environ un million de néphrons qui filtrent le sang pour produire l'urine et maintenir l'équilibre hydro-électrolytique.",
+      "moyen_mnemotechnique": "Le terme 'néphrologie' désigne précisément la spécialité médicale liée au rein."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quel souverain britannique a régné de 1509 à 1547, rompant avec l'Église catholique de Rome pour fonder l'anglicanisme et épousant six femmes consécutives ?",
+      "reponse": "Henri VIII",
+      "explication": "Henri VIII de la dynastie Tudor provoqua le schisme anglican afin de divorcer de Catherine d'Aragon pour épouser Anne Boleyn.",
+      "moyen_mnemotechnique": "Henri VIII s'associe au chiffre 8 et au chiffre 6 pour ses épouses successives."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel détroit maritime sépare la péninsule du Sinaï de la péninsule Arabique à l'entrée du golfe d'Aqaba ?",
+      "reponse": "Le détroit de Tiran",
+      "explication": "Large d'environ treize kilomètres, le détroit de Tiran contrôle l'accès maritime jordanien et israélien à la mer Rouge.",
+      "moyen_mnemotechnique": "Pensez au verbe 'tirer' pour franchir ce passage stratégique très surveillé."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les grands fleuves d'Asie",
+      "description": "Géographie hydrologique du continent asiatique.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quel est le plus long fleuve d'Asie et de Chine, prenant sa source au Tibet pour se jeter dans la mer de Chine orientale près de Shanghai ?",
+          "reponse": "Le Yangzi Jiang",
+          "explication": "Long de plus de 6 300 km, le Yangzi Jiang (ou fleuve Bleu) est le troisième plus long fleuve de la planète.",
+          "moyen_mnemotechnique": "Yangzi et Chang Jiang évoquent le gigantisme de l'artère fluviale de Chine centrale."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel fleuve sacré pour les hindous prend sa source dans l'Himalaya et rejoint le Brahmapoutre pour former un immense delta au Bangladesh ?",
+          "reponse": "Le Gange",
+          "explication": "Le Gange est vénéré comme la déesse Ganga et est au centre de rituels de purification millénaires à Varanasi.",
+          "moyen_mnemotechnique": "Gange se retient avec les Ghâts de Bénarès où les fidèles s'immergent."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel fleuve prend sa source en Chine, traverse la Birmanie, le Laos, la Thaïlande, le Cambodge et le Viêt Nam avant son vaste delta ?",
+          "reponse": "Le Mékong",
+          "explication": "Surnommé le 'fleuve des neuf dragons' au Viêt Nam, le Mékong est l'artère nourricière vitale de toute l'Asie du Sud-Est.",
+          "moyen_mnemotechnique": "Mékong évoque le pont entre six nations d'Asie du Sud-Est."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel fleuve sibérien, traversant Novossibirsk, forme avec son affluent l'Irtych un système fluvial majeur se jetant dans l'océan Arctique ?",
+          "reponse": "L'Ob",
+          "explication": "L'Ob parcourt la plaine de Sibérie occidentale et débouche dans le golfe de l'Ob, une baie de la mer de Kara.",
+          "moyen_mnemotechnique": "L'Ob est le nom le plus court pour l'un des plus longs réseaux fluviaux arctiques."
+        }
+      ]
+    },
+    {
+      "titre": "La physique quantique",
+      "description": "Les pionniers et concepts fondamentaux de l'infiniment petit.",
+      "questions": [
+        {
+          "categorie": "Sciences",
+          "question": "Quel physicien allemand a introduit en 1900 l'hypothèse des quanta d'énergie pour résoudre l'énigme du corps noir ?",
+          "reponse": "Max Planck",
+          "explication": "Cette découverte a valu à Max Planck le prix Nobel en 1918 et a fixé la constante 'h' fondamentale de la physique.",
+          "moyen_mnemotechnique": "Planck a posé la première planche de l'édifice de la physique quantique."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel physicien danois a modélisé l'atome en 1913 avec des électrons tournant sur des orbites circulaires discrètes autour du noyau ?",
+          "reponse": "Niels Bohr",
+          "explication": "Le modèle atomique de Bohr a expliqué avec succès les raies spectrales de l'atome d'hydrogène.",
+          "moyen_mnemotechnique": "Bohr fait penser aux orbites bordées et quantifiées de l'atome."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel physicien autrichien a conçu en 1935 l'expérience de pensée célèbre mettant en scène un félin à la fois mort et vivant ?",
+          "reponse": "Erwin Schrödinger",
+          "explication": "L'expérience illustre le paradoxe de la superposition quantique appliquée au monde macroscopique.",
+          "moyen_mnemotechnique": "Schrödinger est indissociable du sort paradoxal de son chat dans sa boîte."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel principe formulé en 1927 par Werner Heisenberg affirme l'impossibilité de mesurer simultanément avec une précision infinie la position et la vitesse d'une particule ?",
+          "reponse": "Le principe d'incertitude",
+          "explication": "Aussi appelé principe d'indétermination, il constitue une limite intrinsèque de la mesure physique quantique.",
+          "moyen_mnemotechnique": "Heisenberg rime avec 'rien n'est certain' : c'est l'incertitude quantique."
+        }
+      ]
+    },
+    {
+      "titre": "Le théâtre de Molière",
+      "description": "Les chefs-d'œuvre et personnages du dramaturge de Louis XIV.",
+      "questions": [
+        {
+          "categorie": "Littérature",
+          "question": "Dans quelle comédie de 1668 Harpagon hurle-t-il après le vol de sa précieuse cassette d'argent ?",
+          "reponse": "L'Avare",
+          "explication": "Harpagon est le symbole universel de la cupidité aveugle et tyrannique envers ses propres enfants.",
+          "moyen_mnemotechnique": "Harpagon agrippe son argent avec des harpons d'avare."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel personnage hypocrite et faux dévot tente de séduire Elmire et de dépouiller Orgon dans une pièce créée en 1664 ?",
+          "reponse": "Tartuffe",
+          "explication": "La pièce 'Tartuffe ou l'Imposteur' suscita de vives polémiques et fut interdite de représentation publique pendant cinq ans.",
+          "moyen_mnemotechnique": "Tartuffe tartine de fausse piété tous ses discours pour tromper Orgon."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Dans 'Le Bourgeois gentilhomme', quel personnage rêve d'accéder à la noblesse et découvre ébahi qu'il dit de la prose sans le savoir ?",
+          "reponse": "Monsieur Jourdain",
+          "explication": "Monsieur Jourdain se fait berner par ses maîtres d'armes, de musique et de philosophie qui exploitent sa naïveté.",
+          "moyen_mnemotechnique": "Jourdain découvre au grand jour qu'il parle en prose tous les jours."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Dans quelle comédie satirique de 1673 Argan, hypocondriaque invétéré, veut-il marier sa fille à un médecin pour s'assurer des soins gratuits ?",
+          "reponse": "Le Malade imaginaire",
+          "explication": "C'est lors de la quatrième représentation de cette pièce que Molière fit un malaise fatal sur scène le 17 février 1673.",
+          "moyen_mnemotechnique": "Argan se croit malade sans l'être : c'est l'imaginaire au pouvoir médical."
+        }
+      ]
+    },
+    {
+      "titre": "L'Empire romain",
+      "description": "Grandes figures et repères institutionnels de la Rome antique.",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quel fils adoptif de Jules César est devenu en 27 av. J.-C. le tout premier empereur romain sous le titre honorifique d'Auguste ?",
+          "reponse": "Octave",
+          "explication": "Né Caius Octavius, Auguste a instauré le principat et la célèbre 'Pax Romana' après avoir vaincu Marc Antoine.",
+          "moyen_mnemotechnique": "Octave a huit lettres et August donne le mois d'août qui le commémore."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Sous quel empereur de la dynastie des Antonins l'Empire romain a-t-il atteint sa plus grande extension territoriale en 117 apr. J.-C. ?",
+          "reponse": "Trajan",
+          "explication": "Trajan a conquis la Dacie et mené de victorieuses campagnes contre les Parthes jusqu'au golfe Persique.",
+          "moyen_mnemotechnique": "Trajan a tracé les frontières maximales de l'Empire de la Dacie à l'Orient."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel empereur a promulgué en 212 apr. J.-C. l'édit accordant la citoyenneté romaine à tous les hommes libres de l'Empire ?",
+          "reponse": "Caracalla",
+          "explication": "La constitution antonine prise par Caracalla visait notamment à unifier le statut juridique et à élargir l'assiette fiscale.",
+          "moyen_mnemotechnique": "Caracalla a ouvert le cadre de la citoyenneté à tous les hommes libres."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel empereur romain stoïcien, auteur des 'Pensées pour moi-même', a passé une grande partie de son règne à repousser les invasions germaniques sur le Danube ?",
+          "reponse": "Marc Aurèle",
+          "explication": "Dernier des 'cinq bons empereurs', Marc Aurèle a incarné la figure idéale de l'empereur-philosophe jusqu'à sa mort en 180 apr. J.-C.",
+          "moyen_mnemotechnique": "Marc Aurèle allie l'or de la philosophie stoïcienne au devoir militaire."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Arts",
+      "indices": [
+        "Inspirée par une commande pour le couvent Santa Maria delle Grazie à Milan à la fin du XVe siècle...",
+        "Cette peinture murale magistrale en détrempe et huile sur plâtre mesure plus de quatre mètres sur huit...",
+        "Elle fige l'instant dramatique où le Christ annonce à ses apôtres que l'un d'eux va le trahir...",
+        "Chef-d'œuvre absolu de Léonard de Vinci, je représente le dernier repas de Jésus."
+      ],
+      "reponse": "La Cène",
+      "explication": "Peinte entre 1495 et 1498 dans le réfectoire du couvent milanais, 'La Cène' révolutionne la perspective et la psychologie des personnages.",
+      "moyen_mnemotechnique": "La Cène évoque la 'scène' sacrée de l'ultime repas du Jeudi saint."
+    },
+    {
+      "categorie": "Histoire",
+      "indices": [
+        "Conséquence directe de la signature des accords de paix d'Évian quelques mois plus tôt...",
+        "Organisé le 1er juillet 1962, un référendum populaire a validé l'issue du scrutin à plus de 99 % des suffrages...",
+        "Le général de Gaulle proclame officiellement cet événement le 3 juillet, avant sa célébration nationale le 5 juillet...",
+        "Je suis l'événement marquant la fin de 132 ans de présence coloniale française et la naissance de la république algérienne."
+      ],
+      "reponse": "L'indépendance de l'Algérie",
+      "explication": "L'indépendance de l'Algérie proclamée en juillet 1962 clôt huit années d'un conflit douloureux et consacre la souveraineté du peuple algérien.",
+      "moyen_mnemotechnique": "1962 marque l'affranchissement et la clôture de la guerre d'Algérie."
+    },
+    {
+      "categorie": "Sciences",
+      "indices": [
+        "Identifiée chez l'embryon dès la troisième semaine sous forme d'un épaississement ectodermique...",
+        "Composée de trois segments principaux appelés prosencéphale, mésencéphale et rhombencéphale...",
+        "Protégée par trois membranes appelées méninges et baignée dans le liquide cérébrospinal...",
+        "Renfermée à l'intérieur de la boîte crânienne, je constitue la partie centrale supérieure du système nerveux de l'être humain."
+      ],
+      "reponse": "L'encéphale",
+      "explication": "L'encéphale regroupe le cerveau, le cervelet et le tronc cérébral, et assure le contrôle de l'ensemble des fonctions motrices, sensorielles et cognitives.",
+      "moyen_mnemotechnique": "En-céphale signifie littéralement 'dans la tête' en grec."
+    },
+    {
+      "categorie": "Géographie",
+      "indices": [
+        "Culminant à 4 158 mètres au sommet de la Jungfrau dans son massif d'adoption...",
+        "S'étendant sur plus de quatre-vingts kilomètres carrés dans le canton du Valais...",
+        "Figurant au patrimoine mondial de l'UNESCO depuis 2001 avec le massif environnant...",
+        "Je suis le plus vaste et le plus long glacier des Alpes suisses et de toute l'Europe continentale."
+      ],
+      "reponse": "Le glacier d'Aletsch",
+      "explication": "Le grand glacier d'Aletsch s'étire sur plus de vingt kilomètres de long et renferme des milliards de tonnes de glace au cœur des Alpes bernoises.",
+      "moyen_mnemotechnique": "Aletsch commence par 'A' comme Alpes et Alpes suisses au sommet de l'Europe."
+    },
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Né en 1799 à Moscou dans une famille de petite noblesse proche des cercles intellectuels...",
+        "Auteur du poème narratif 'Le Cavalier de bronze' et de la tragédie historique 'Boris Godounov'...",
+        "Mort tragiquement à 37 ans des suites d'un duel au pistolet face au baron français Georges d'Anthès...",
+        "Je suis considéré comme le père de la littérature russe moderne et l'auteur du chef-d'œuvre en vers 'Eugène Onéguine'."
+      ],
+      "reponse": "Alexandre Pouchkine",
+      "explication": "Alexandre Pouchkine a forgé la langue littéraire russe moderne en unissant le raffinement du vocabulaire européen et l'expressivité populaire.",
+      "moyen_mnemotechnique": "Pouchkine a le verbe 'poussé' jusqu'au duel fatal pour défendre l'honneur de sa femme."
+    },
+    {
+      "categorie": "Mythologie",
+      "indices": [
+        "Frère jumeau d'Apollon, conçu sur l'île flottante de Délos par Zeus et Léto...",
+        "Vénéré notamment au sanctuaire d'Éphèse où l'une des Sept Merveilles du monde lui était dédiée...",
+        "Déesse vierge et impitoyable, vengeant les outrages avec un arc d'argent forgé par les Cyclopes...",
+        "Je suis la déesse grecque de la chasse, des forêts sauvages et de la lune, assimilée à Diane chez les Romains."
+      ],
+      "reponse": "Artémis",
+      "explication": "Artémis protégeait la faune sauvage et punissait sans pitié les mortels imprudents, à l'image du chasseur Actéon métamorphosé en cerf.",
+      "moyen_mnemotechnique": "Artémis utilise son arc pour régner sur les animaux et la forêt."
+    },
+    {
+      "categorie": "Cinéma",
+      "indices": [
+        "Sorti sur les écrans en 1941, ce film a révolutionné l'usage de la profondeur de champ grâce au chef opérateur Gregg Toland...",
+        "Récit fragmenté en flash-backs suivant les investigations du journaliste Jerry Thompson...",
+        "Son héros déchu, magnat tout-puissant de la presse inspiré de William Randolph Hearst, meurt solitaire dans son manoir de Xanadu...",
+        "Je suis le premier long-métrage légendaire réalisé et interprété par Orson Welles, célèbre pour le mystère du mot 'Rosebud'."
+      ],
+      "reponse": "Citizen Kane",
+      "explication": "Régulièrement classé parmi les plus grands films de l'histoire du cinéma, 'Citizen Kane' a posé les fondations du langage cinématographique contemporain.",
+      "moyen_mnemotechnique": "Citizen Kane symbolise l'ascension et la chute du citoyen américain le plus influent."
+    },
+    {
+      "categorie": "Sport",
+      "indices": [
+        "Créée en 1955 sous l'impulsion de Gabriel Hanot et des journalistes du quotidien français L'Équipe...",
+        "Le Real Madrid a remporté ses cinq premières éditions consécutives de 1956 à 1960...",
+        "Rythmée par son célèbre hymne polyglotte composé en 1992 par Tony Britten d'après Haendel...",
+        "Je suis la plus prestigieuse compétition annuelle de football pour clubs organisée en Europe, récompensée par la coupe aux grandes oreilles."
+      ],
+      "reponse": "La Ligue des champions",
+      "explication": "Appelée Coupe des clubs champions européens jusqu'en 1992, la Ligue des champions réunit chaque saison l'élite des clubs du Vieux Continent.",
+      "moyen_mnemotechnique": "La coupe aux 'grandes oreilles' couronne les véritables champions d'Europe."
+    }
+  ]
+}

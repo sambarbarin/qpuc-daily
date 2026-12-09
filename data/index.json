@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-09",
+      "titre": "Grand Chelem de Culture Générale - Édition du 9 décembre 2026",
+      "file": "data/archives/2026-12-09.json"
+    },
+    {
       "date": "2026-12-08",
       "titre": "Édition Prestige - Grand Jeu de Culture Générale",
       "file": "data/archives/2026-12-08.json"
