@@ -1,326 +1,326 @@
 {
-  "date_generation": "2026-12-09",
-  "titre_session": "Grand Chelem de Culture Générale - Édition du 9 décembre 2026",
+  "date_generation": "2026-12-11",
+  "titre_session": "Édition Master Class du Grand Jeu de Culture Générale",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "En 1515, François Ier s'illustre en Italie, mais lors de quelle défaite militaire majeure survenue en 1525 en Lombardie est-il capturé par les troupes de Charles Quint ?",
-      "reponse": "La bataille de Pavie",
-      "explication": "La bataille de Pavie (24 février 1525) s'est soldée par l'écrasement de l'armée française et la capture de François Ier, qui écrivit ensuite à sa mère : « Tout est perdu, fors l'honneur ».",
-      "moyen_mnemotechnique": "Pensez au 'P' de Pavie qui a fait trébucher le souverain sur le pavé lombard dix ans après 1515."
+      "question": "Quel édit de tolérance religieuse a été signé en avril 1598 par le roi Henri IV pour mettre fin aux guerres de Religion en France ?",
+      "reponse": "L'édit de Nantes",
+      "explication": "Promulgué par Henri IV en 1598, l'édit de Nantes reconnaissait la liberté de culte aux protestants calvinistes tout en leur accordant des places de sûreté, avant d'être révoqué par Louis XIV en 1685 par l'édit de Fontainebleau.",
+      "moyen_mnemotechnique": "Penser à « Henri IV Na(nte)vigue vers la paix »."
     },
     {
       "categorie": "Géographie",
-      "question": "Quelle capitale d'Amérique du Sud, nichée à près de 2 850 mètres d'altitude au pied du volcan Pichincha, est la capitale officielle la plus proche de l'équateur ?",
-      "reponse": "Quito",
-      "explication": "Quito, capitale de l'Équateur, se situe à moins de vingt kilomètres au sud de la ligne équatoriale, ce qui en fait la capitale officielle la plus proche du parallèle zéro.",
-      "moyen_mnemotechnique": "Quito rime avec Équateur et se situe pile sur le seuil du pays homonyme."
+      "question": "Quel fleuve d'Amérique du Sud possède le bassin hydrographique et le débit moyen les plus importants au monde ?",
+      "reponse": "L'Amazone",
+      "explication": "Né dans les Andes péruviennes et se jetant dans l'océan Atlantique au Brésil, l'Amazone affiche un débit moyen colossal d'environ 209 000 mètres cubes par seconde, supérieur à celui des sept fleuves suivants réunis.",
+      "moyen_mnemotechnique": "L'Amazone est une « géante » comme les guerrières antiques du même nom."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel gaz rare, dont le nom dérive du grec signifiant 'paresseux' ou 'inactif', est le composant le plus abondant de l'atmosphère terrestre après l'azote et l'oxygène ?",
-      "reponse": "L'argon",
-      "explication": "L'argon représente environ 0,93 % du volume de l'air sec, devançant largement le dioxyde de carbone et tous les autres gaz nobles.",
-      "moyen_mnemotechnique": "Argon vient d'a-ergon (sans travail) : il est passif mais présent en troisième position."
+      "question": "Quel élément chimique métallique, dont le symbole est Hg, présente la particularité physique d'être liquide à température ambiante ?",
+      "reponse": "Le mercure",
+      "explication": "Le mercure, autrefois couramment nommé « vif-argent » et symbolisé par Hg d'après le grec « hydrargyros » (argent liquide), est le seul métal élémentaire liquide dans les conditions normales de température et de pression.",
+      "moyen_mnemotechnique": "Hg comme « Hydrargyre », l'argent liquide qui monte dans les anciens thermomètres."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel roman d'Albert Camus publié en 1942 s'ouvre par la célèbre phrase : « Aujourd'hui, maman est morte. Ou peut-être hier, je ne sais pas. » ?",
-      "reponse": "L'Étranger",
-      "explication": "Ce chef-d'œuvre de la littérature de l'absurde dépeint l'indifférence au monde de Meursault, condamné à mort après avoir tué un homme sur une plage d'Alger.",
-      "moyen_mnemotechnique": "Meursault reste 'étranger' à ses propres sentiments et aux normes sociales dès l'incipit."
+      "question": "Quel roman d'Albert Camus, paru en 1947, relate l'isolement et la lutte solidaire des habitants de la ville d'Oran frappée par une épidémie mortelle ?",
+      "reponse": "La Peste",
+      "explication": "Deuxième volet du « Cycle de la révolte » après L'Étranger et Caligula, La Peste met en scène le docteur Bernard Rieux et constitue une allégorie de la Résistance contre l'oppression et l'Occupation nazie.",
+      "moyen_mnemotechnique": "Penser au docteur Rieux qui « peste » contre le fléau à Oran."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur américain a signé en 1979 le chef-d'œuvre sur la guerre du Viêt Nam 'Apocalypse Now', inspiré de la nouvelle de Joseph Conrad ?",
-      "reponse": "Francis Ford Coppola",
-      "explication": "Francis Ford Coppola a adapté 'Au cœur des ténèbres' de Joseph Conrad pour transposer la folie humaine dans le contexte du conflit vietnamien, avec Marlon Brando et Martin Sheen.",
-      "moyen_mnemotechnique": "Les trois initiales FFC résonnent avec la démesure et la Palme d'or de 1979."
+      "question": "Quel cinéaste américain a remporté la Palme d'or à Cannes en 1994 pour son film culte Pulp Fiction ?",
+      "reponse": "Quentin Tarantino",
+      "explication": "Révélé par Reservoir Dogs en 1992, Quentin Tarantino a obtenu la Palme d'or au Festival de Cannes 1994 avec Pulp Fiction, marquant durablement le cinéma contemporain par ses dialogues tranchants et sa narration non linéaire.",
+      "moyen_mnemotechnique": "Pulp Fiction et Palme d'or partagent l'initiale P comme le réalisateur Quentin qui aime les Palmes."
     },
     {
       "categorie": "Musique",
-      "question": "Quelle compositrice et pianiste virtuose allemande du XIXe siècle, épouse de Robert Schumann, a composé un célèbre Concerto pour piano en la mineur, opus 7 ?",
-      "reponse": "Clara Schumann",
-      "explication": "Née Clara Wieck, Clara Schumann fut l'une des pianistes les plus illustres de son siècle et une compositrice majeure de la période romantique.",
-      "moyen_mnemotechnique": "Clara était le 'phare clair' du romantisme au piano aux côtés de Robert."
+      "question": "Quel compositeur et pianiste virtuose franco-polonais de l'époque romantique a composé vingt-et-un Nocturnes ainsi que la célèbre Marche funèbre ?",
+      "reponse": "Frédéric Chopin",
+      "explication": "Né en 1810 en Pologne et mort à Paris en 1849, Frédéric Chopin a révolutionné la technique pianistique à travers ses nocturnes, études, polonaises et mazurkas empreintes de nostalgie patriotique.",
+      "moyen_mnemotechnique": "Chopin commence par « Cho », comme le « clavier chaud » du poète du piano."
     },
     {
       "categorie": "Arts",
-      "question": "Quel sculpteur grec de l'époque classique a sculpté le Discobole, immortalisant un athlète en plein élan ?",
-      "reponse": "Myron",
-      "explication": "Actif vers le milieu du Ve siècle av. J.-C., Myron d'Éleuthères est célèbre pour sa maîtrise de la tension corporelle et du mouvement athlétique.",
-      "moyen_mnemotechnique": "Myron admire le rond du disque lancé par son athlète."
+      "question": "Quel sculpteur français est l'auteur des célèbres œuvres en bronze Le Penseur, Le Baiser et Les Bourgeois de Calais ?",
+      "reponse": "Auguste Rodin",
+      "explication": "Considéré comme l'un des pères de la sculpture moderne, Auguste Rodin a conçu à l'origine Le Penseur pour faire partie intégrante de son œuvre monumentale inachevée, La Porte de l'Enfer.",
+      "moyen_mnemotechnique": "Rodin fait rimer « marbre et dessein » avec « pensée sans fin »."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quelle déesse de la sagesse et de la guerre stratégique est née casquée et armée de la tête de son père Zeus ?",
-      "reponse": "Athéna",
-      "explication": "Athéna jaillit du crâne de Zeus après qu'Héphaïstos eut fendu la tête du roi des dieux pour soulager une violente migraine consécutive à l'ingestion de Métis.",
-      "moyen_mnemotechnique": "Athéna donne son nom à Athènes où l'esprit et la stratégie dominaient."
+      "question": "Dans la mythologie grecque, quel dieu souverain du monde souterrain et du royaume des défunts est l'époux de Perséphone ?",
+      "reponse": "Hadès",
+      "explication": "Fils de Cronos et de Rhéa, frère de Zeus et de Poséidon, Hadès a hérité du monde chthonien lors du partage de l'univers, veillant sur les ombres des disparus assisté par le chien tricéphale Cerbère.",
+      "moyen_mnemotechnique": "Hadès commence par « H », première lettre de l'Heure obscure des enfers."
     },
     {
       "categorie": "Sport",
-      "question": "Dans quelle discipline sportive la Roumaine Nadia Comăneci est-elle devenue, aux Jeux olympiques de Montréal en 1976, la première athlète à obtenir la note parfaite de 10.0 ?",
-      "reponse": "La gymnastique artistique",
-      "explication": "Aux barres asymétriques à Montréal, son enchaînement fut si parfait que le tableau électronique afficha '1.00', n'étant pas programmé pour afficher quatre chiffres.",
-      "moyen_mnemotechnique": "Comăneci commence par un C comme corps et souplesse de gymnaste."
+      "question": "Dans quelle capitale européenne se sont tenus, en 1896, les tout premiers Jeux olympiques de l'ère moderne voulus par Pierre de Coubertin ?",
+      "reponse": "Athènes",
+      "explication": "Du 6 au 15 avril 1896, le stade panathénaïque d'Athènes a accueilli 241 athlètes masculins venus de 14 nations pour inaugurer le renouveau des Jeux olympiques inspirés de la Grèce antique.",
+      "moyen_mnemotechnique": "Le retour aux sources : les Jeux modernes sont nés dans la ville même d'Athènes."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel organe du système urinaire a pour unité fonctionnelle fondamentale le néphron, responsable de la filtration du sang ?",
-      "reponse": "Le rein",
-      "explication": "Chaque rein humain contient environ un million de néphrons qui filtrent le sang pour produire l'urine et maintenir l'équilibre hydro-électrolytique.",
-      "moyen_mnemotechnique": "Le terme 'néphrologie' désigne précisément la spécialité médicale liée au rein."
+      "question": "Quel organe abdominal volumineux, doté d'une remarquable capacité de régénération, produit la bile et régule le métabolisme du glycogène ?",
+      "reponse": "Le foie",
+      "explication": "Plus grosse glande de l'organisme humain, le foie remplit plus de 500 fonctions vitales incluant la détoxification sanguine, la synthèse de protéines plasmatiques et la sécrétion biliaire pour la digestion des lipides.",
+      "moyen_mnemotechnique": "Le foie a la « foi » en sa propre renaissance car il est le seul à repousser."
     },
     {
       "categorie": "Histoire",
-      "question": "Quel souverain britannique a régné de 1509 à 1547, rompant avec l'Église catholique de Rome pour fonder l'anglicanisme et épousant six femmes consécutives ?",
-      "reponse": "Henri VIII",
-      "explication": "Henri VIII de la dynastie Tudor provoqua le schisme anglican afin de divorcer de Catherine d'Aragon pour épouser Anne Boleyn.",
-      "moyen_mnemotechnique": "Henri VIII s'associe au chiffre 8 et au chiffre 6 pour ses épouses successives."
+      "question": "Quel roi des Francs saliens s'est converti au christianisme nicéen et a été baptisé à Reims par l'évêque Remi vers la fin du Ve siècle ?",
+      "reponse": "Clovis",
+      "explication": "Fils de Childéric Ier, Clovis Ier a fondé la dynastie mérovingienne en unifiant les tribus franques et en scellant une alliance politique durable avec l'Église catholique par son baptême entre 496 et 508.",
+      "moyen_mnemotechnique": "Clovis est le premier « Clé » de voûte de la monarchie chrétienne en France."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel détroit maritime sépare la péninsule du Sinaï de la péninsule Arabique à l'entrée du golfe d'Aqaba ?",
-      "reponse": "Le détroit de Tiran",
-      "explication": "Large d'environ treize kilomètres, le détroit de Tiran contrôle l'accès maritime jordanien et israélien à la mer Rouge.",
-      "moyen_mnemotechnique": "Pensez au verbe 'tirer' pour franchir ce passage stratégique très surveillé."
+      "question": "Quelle cité située à l'extrémité méridionale de l'île du Nord est la capitale politique de la Nouvelle-Zélande depuis 1865 ?",
+      "reponse": "Wellington",
+      "explication": "Wellington a succédé à Auckland comme capitale néo-zélandaise en 1865 pour offrir un siège gouvernemental plus central, et elle détient le titre de capitale nationale la plus méridionale du monde.",
+      "moyen_mnemotechnique": "Wellington porte des « bottes » bien ancrées au sud de la planète."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les grands fleuves d'Asie",
-      "description": "Géographie hydrologique du continent asiatique.",
+      "titre": "La Révolution française",
+      "description": "Événements, figures et symboles de la période révolutionnaire de 1789 à 1799",
       "questions": [
         {
-          "categorie": "Géographie",
-          "question": "Quel est le plus long fleuve d'Asie et de Chine, prenant sa source au Tibet pour se jeter dans la mer de Chine orientale près de Shanghai ?",
-          "reponse": "Le Yangzi Jiang",
-          "explication": "Long de plus de 6 300 km, le Yangzi Jiang (ou fleuve Bleu) est le troisième plus long fleuve de la planète.",
-          "moyen_mnemotechnique": "Yangzi et Chang Jiang évoquent le gigantisme de l'artère fluviale de Chine centrale."
+          "categorie": "Histoire",
+          "question": "Quelle forteresse royale parisienne, prison d'État et symbole de l'arbitraire monarchique, fut prise d'assaut par le peuple le 14 juillet 1789 ?",
+          "reponse": "La Bastille",
+          "explication": "La prise de la Bastille le 14 juillet 1789 visait principalement la récupération de poudre à canon et est devenue le symbole universel du soulèvement contre l'Ancien Régime.",
+          "moyen_mnemotechnique": "La Bastille a cédé le quatorze juillet pour bâtir la liberté."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quel fleuve sacré pour les hindous prend sa source dans l'Himalaya et rejoint le Brahmapoutre pour former un immense delta au Bangladesh ?",
-          "reponse": "Le Gange",
-          "explication": "Le Gange est vénéré comme la déesse Ganga et est au centre de rituels de purification millénaires à Varanasi.",
-          "moyen_mnemotechnique": "Gange se retient avec les Ghâts de Bénarès où les fidèles s'immergent."
+          "categorie": "Histoire",
+          "question": "Au cours de quelle célèbre séance nocturne l'Assemblée nationale constituante a-t-elle proclamé la fin du régime féodal et des privilèges ?",
+          "reponse": "La nuit du 4 août 1789",
+          "explication": "Dans l'effervescence des insurrections paysannes de la Grande Peur, les députés de la Constituante votèrent dans la nuit du 4 au 5 août 1789 l'égalité fiscale et l'abolition des droits seigneuriaux.",
+          "moyen_mnemotechnique": "Le 4 août, les privilèges ont pris la porte d'août (du doute)."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quel fleuve prend sa source en Chine, traverse la Birmanie, le Laos, la Thaïlande, le Cambodge et le Viêt Nam avant son vaste delta ?",
-          "reponse": "Le Mékong",
-          "explication": "Surnommé le 'fleuve des neuf dragons' au Viêt Nam, le Mékong est l'artère nourricière vitale de toute l'Asie du Sud-Est.",
-          "moyen_mnemotechnique": "Mékong évoque le pont entre six nations d'Asie du Sud-Est."
+          "categorie": "Histoire",
+          "question": "Quel avocat et député montagnard originaire d'Arras, surnommé « l'Incorruptible », a incarné le gouvernement révolutionnaire jusqu'à sa chute en thermidor an II ?",
+          "reponse": "Maximilien de Robespierre",
+          "explication": "Membre clé du Comité de salut public, Robespierre a conduit la politique autoritaire de salut national avant d'être renversé le 9 thermidor an II (27 juillet 1794) puis guillotiné le lendemain.",
+          "moyen_mnemotechnique": "L'Incorruptible ne se laisse jamais « voler » : Robespierre garde la pierre droite."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quel fleuve sibérien, traversant Novossibirsk, forme avec son affluent l'Irtych un système fluvial majeur se jetant dans l'océan Arctique ?",
-          "reponse": "L'Ob",
-          "explication": "L'Ob parcourt la plaine de Sibérie occidentale et débouche dans le golfe de l'Ob, une baie de la mer de Kara.",
-          "moyen_mnemotechnique": "L'Ob est le nom le plus court pour l'un des plus longs réseaux fluviaux arctiques."
+          "categorie": "Histoire",
+          "question": "Quelle canonnade décisive livrée le 20 septembre 1792 par Dumouriez et Kellermann a stoppé l'invasion austro-prussienne et permis la proclamation de la République ?",
+          "reponse": "La bataille de Valmy",
+          "explication": "La victoire tactique et morale de Valmy face aux troupes du duc de Brunswick permit à la France de sauver Paris et encouragea la Convention à abolir la royauté dès le lendemain, le 21 septembre 1792.",
+          "moyen_mnemotechnique": "À Valmy, le vent du moulin a fait tourner le vent de l'histoire."
         }
       ]
     },
     {
-      "titre": "La physique quantique",
-      "description": "Les pionniers et concepts fondamentaux de l'infiniment petit.",
+      "titre": "Les instruments à vent",
+      "description": "Caractéristiques, familles et histoire des aérophones d'orchestre",
       "questions": [
         {
-          "categorie": "Sciences",
-          "question": "Quel physicien allemand a introduit en 1900 l'hypothèse des quanta d'énergie pour résoudre l'énigme du corps noir ?",
-          "reponse": "Max Planck",
-          "explication": "Cette découverte a valu à Max Planck le prix Nobel en 1918 et a fixé la constante 'h' fondamentale de la physique.",
-          "moyen_mnemotechnique": "Planck a posé la première planche de l'édifice de la physique quantique."
+          "categorie": "Musique",
+          "question": "Quel instrument en bois de perce conique et à anche double donne traditionnellement le « la » de référence pour accorder l'orchestre symphonique ?",
+          "reponse": "Le hautbois",
+          "explication": "Grâce à sa sonorité perçante et stable due à son anche double et à sa perce conique, le hautbois est désigné depuis le XVIIIe siècle pour diffuser le « la » 440 Hz à l'ensemble des musiciens.",
+          "moyen_mnemotechnique": "Hautbois sonne « haut » et guide l'orchestre en bois."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel physicien danois a modélisé l'atome en 1913 avec des électrons tournant sur des orbites circulaires discrètes autour du noyau ?",
-          "reponse": "Niels Bohr",
-          "explication": "Le modèle atomique de Bohr a expliqué avec succès les raies spectrales de l'atome d'hydrogène.",
-          "moyen_mnemotechnique": "Bohr fait penser aux orbites bordées et quantifiées de l'atome."
+          "categorie": "Musique",
+          "question": "Quel luthier et inventeur belge a conçu en 1846 la famille d'instruments en laiton à anche simple battante portant son patronyme ?",
+          "reponse": "Adolphe Sax",
+          "explication": "Né à Dinant, Adolphe Sax a déposé en 1846 le brevet du saxophone, un instrument combinant un bec d'anche en ébène façon clarinette et un tube métallique conique.",
+          "moyen_mnemotechnique": "Sax a tout simplement légué son propre nom au saxophone."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel physicien autrichien a conçu en 1935 l'expérience de pensée célèbre mettant en scène un félin à la fois mort et vivant ?",
-          "reponse": "Erwin Schrödinger",
-          "explication": "L'expérience illustre le paradoxe de la superposition quantique appliquée au monde macroscopique.",
-          "moyen_mnemotechnique": "Schrödinger est indissociable du sort paradoxal de son chat dans sa boîte."
+          "categorie": "Musique",
+          "question": "Quel instrument de la famille des cuivres graves modifie principalement la longueur de son tube d'air au moyen d'une coulisse mobile plutôt que de pistons ?",
+          "reponse": "Le trombone",
+          "explication": "Héritier direct de la sacqueboute de la Renaissance, le trombone à coulisse utilise sept positions manuelles pour allonger le tube et faire varier la colonne d'air sans mécanisme de soupape.",
+          "moyen_mnemotechnique": "Le trombone glisse comme l'attache-papier du même nom coulisse sur les feuilles."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel principe formulé en 1927 par Werner Heisenberg affirme l'impossibilité de mesurer simultanément avec une précision infinie la position et la vitesse d'une particule ?",
-          "reponse": "Le principe d'incertitude",
-          "explication": "Aussi appelé principe d'indétermination, il constitue une limite intrinsèque de la mesure physique quantique.",
-          "moyen_mnemotechnique": "Heisenberg rime avec 'rien n'est certain' : c'est l'incertitude quantique."
+          "categorie": "Musique",
+          "question": "Quel instrument à vent, le plus imposant et le plus grave de la famille des bois, mesure plus de cinq mètres de tube replié sur lui-même ?",
+          "reponse": "Le contrebasson",
+          "explication": "Sonnant une octave en dessous du basson ordinaire, le contrebasson descend jusqu'au si bémol sous-grave, produisant les fréquences fondamentales les plus profondes parmi les vents de l'orchestre.",
+          "moyen_mnemotechnique": "Le « contre »-basson contrebalance l'extrême gravité sonore."
         }
       ]
     },
     {
-      "titre": "Le théâtre de Molière",
-      "description": "Les chefs-d'œuvre et personnages du dramaturge de Louis XIV.",
+      "titre": "La mythologie égyptienne",
+      "description": "Panthéon, croyances funéraires et divinités du Nil",
       "questions": [
         {
-          "categorie": "Littérature",
-          "question": "Dans quelle comédie de 1668 Harpagon hurle-t-il après le vol de sa précieuse cassette d'argent ?",
-          "reponse": "L'Avare",
-          "explication": "Harpagon est le symbole universel de la cupidité aveugle et tyrannique envers ses propres enfants.",
-          "moyen_mnemotechnique": "Harpagon agrippe son argent avec des harpons d'avare."
+          "categorie": "Mythologie",
+          "question": "Quel dieu égyptien à tête de canidé noir est le gardien des nécropoles, le patron des embaumeurs et le maître de la pesée du cœur ?",
+          "reponse": "Anubis",
+          "explication": "Anubis présidait au rituel de la momification et guidait le défunt vers le tribunal d'Osiris pour assister à la psychostasie, confrontant le cœur du défunt à la plume de Mâat.",
+          "moyen_mnemotechnique": "Anubis a le museau fin pour flairer le passage dans l'au-delà."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quel personnage hypocrite et faux dévot tente de séduire Elmire et de dépouiller Orgon dans une pièce créée en 1664 ?",
-          "reponse": "Tartuffe",
-          "explication": "La pièce 'Tartuffe ou l'Imposteur' suscita de vives polémiques et fut interdite de représentation publique pendant cinq ans.",
-          "moyen_mnemotechnique": "Tartuffe tartine de fausse piété tous ses discours pour tromper Orgon."
+          "categorie": "Mythologie",
+          "question": "Quel dieu solaire suprême de l'Égypte antique traverse quotidiennement la voûte céleste sur les barques Mandjet et Mesektet avant de triompher du serpent Apophis ?",
+          "reponse": "Rê",
+          "explication": "Rê (ou Râ), vénéré principalement à Héliopolis, représentait le soleil sous toutes ses phases et incarnait le créateur primordial garant de l'ordre cosmique face au chaos nocturne.",
+          "moyen_mnemotechnique": "Rê brille comme un « rayon » de soleil perpétuel."
         },
         {
-          "categorie": "Littérature",
-          "question": "Dans 'Le Bourgeois gentilhomme', quel personnage rêve d'accéder à la noblesse et découvre ébahi qu'il dit de la prose sans le savoir ?",
-          "reponse": "Monsieur Jourdain",
-          "explication": "Monsieur Jourdain se fait berner par ses maîtres d'armes, de musique et de philosophie qui exploitent sa naïveté.",
-          "moyen_mnemotechnique": "Jourdain découvre au grand jour qu'il parle en prose tous les jours."
+          "categorie": "Mythologie",
+          "question": "Quelle déesse magicienne a reconstitué le corps dépecé de son frère et époux Osiris avant de concevoir miraculeusement leur fils Horus ?",
+          "reponse": "Isis",
+          "explication": "Figure emblématique du dévouement et du pouvoir magique (« héka »), Isis a retrouvé treize des quatorze fragments du corps d'Osiris dispersés par Seth, fondant ainsi le premier rituel de momification.",
+          "moyen_mnemotechnique": "Isis porte deux « I » comme deux piliers d'amour et de magie pour sauver son époux."
         },
         {
-          "categorie": "Littérature",
-          "question": "Dans quelle comédie satirique de 1673 Argan, hypocondriaque invétéré, veut-il marier sa fille à un médecin pour s'assurer des soins gratuits ?",
-          "reponse": "Le Malade imaginaire",
-          "explication": "C'est lors de la quatrième représentation de cette pièce que Molière fit un malaise fatal sur scène le 17 février 1673.",
-          "moyen_mnemotechnique": "Argan se croit malade sans l'être : c'est l'imaginaire au pouvoir médical."
+          "categorie": "Mythologie",
+          "question": "Quel dieu faucon, fils posthume d'Osiris, a combattu son oncle Seth pour monter sur le trône d'Égypte et offrir son œil Oudjat en gage de protection ?",
+          "reponse": "Horus",
+          "explication": "Après une lutte légendaire au cours de laquelle il perdit puis recouvra son œil gauche, Horus vainquit Seth et devint le modèle divin du pharaon régnant sur la double couronne de Haute et Basse-Égypte.",
+          "moyen_mnemotechnique": "Horus a l'œil perçant du faucon tourné vers l'« horizon » royal."
         }
       ]
     },
     {
-      "titre": "L'Empire romain",
-      "description": "Grandes figures et repères institutionnels de la Rome antique.",
+      "titre": "Les éléments du tableau périodique",
+      "description": "Histoire, propriétés et découverte des éléments chimiques fondamentaux",
       "questions": [
         {
-          "categorie": "Histoire",
-          "question": "Quel fils adoptif de Jules César est devenu en 27 av. J.-C. le tout premier empereur romain sous le titre honorifique d'Auguste ?",
-          "reponse": "Octave",
-          "explication": "Né Caius Octavius, Auguste a instauré le principat et la célèbre 'Pax Romana' après avoir vaincu Marc Antoine.",
-          "moyen_mnemotechnique": "Octave a huit lettres et August donne le mois d'août qui le commémore."
+          "categorie": "Sciences",
+          "question": "Quel élément chimique le plus léger et le plus abondant du cosmos possède pour numéro atomique le chiffre 1 et pour symbole H ?",
+          "reponse": "L'hydrogène",
+          "explication": "Nommé par Antoine Lavoisier à partir des racines grecques signifiant « générateur d'eau », l'hydrogène constitue environ 75 % de la masse baryonique de l'Univers observable.",
+          "moyen_mnemotechnique": "Numéro 1 au classement périodique comme le premier atome de l'Univers."
         },
         {
-          "categorie": "Histoire",
-          "question": "Sous quel empereur de la dynastie des Antonins l'Empire romain a-t-il atteint sa plus grande extension territoriale en 117 apr. J.-C. ?",
-          "reponse": "Trajan",
-          "explication": "Trajan a conquis la Dacie et mené de victorieuses campagnes contre les Parthes jusqu'au golfe Persique.",
-          "moyen_mnemotechnique": "Trajan a tracé les frontières maximales de l'Empire de la Dacie à l'Orient."
+          "categorie": "Sciences",
+          "question": "Quel métal noble inoxydable, de numéro atomique 79 et de symbole Au, tire son symbole du vocable latin « aurum » ?",
+          "reponse": "L'or",
+          "explication": "Très ductile et inaltérable à l'air comme à l'eau, l'or fascine les civilisations depuis l'Antiquité pour son éclat solaire et sert traditionnellement de valeur refuge universelle.",
+          "moyen_mnemotechnique": "Au comme « Aurore » dorée."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel empereur a promulgué en 212 apr. J.-C. l'édit accordant la citoyenneté romaine à tous les hommes libres de l'Empire ?",
-          "reponse": "Caracalla",
-          "explication": "La constitution antonine prise par Caracalla visait notamment à unifier le statut juridique et à élargir l'assiette fiscale.",
-          "moyen_mnemotechnique": "Caracalla a ouvert le cadre de la citoyenneté à tous les hommes libres."
+          "categorie": "Sciences",
+          "question": "Quel non-métal de symbole P, découvert en 1669 par Hennig Brand à partir d'urine évaporée, présente des formes allotropiques blanche et rouge ?",
+          "reponse": "Le phosphore",
+          "explication": "Hennig Brand cherchait la pierre philosophale en distillant de l'urine et obtint une substance blanche luisante dans l'obscurité, tirant son nom du grec « porteur de lumière ».",
+          "moyen_mnemotechnique": "Phosphore rime avec « phosphorescent », car il brille spontanément dans le noir."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel empereur romain stoïcien, auteur des 'Pensées pour moi-même', a passé une grande partie de son règne à repousser les invasions germaniques sur le Danube ?",
-          "reponse": "Marc Aurèle",
-          "explication": "Dernier des 'cinq bons empereurs', Marc Aurèle a incarné la figure idéale de l'empereur-philosophe jusqu'à sa mort en 180 apr. J.-C.",
-          "moyen_mnemotechnique": "Marc Aurèle allie l'or de la philosophie stoïcienne au devoir militaire."
+          "categorie": "Sciences",
+          "question": "Quel métalloïde radioactif de numéro atomique 84 fut isolé en 1898 par Pierre et Marie Curie et nommé en hommage à la patrie d'origine de cette dernière ?",
+          "reponse": "Le polonium",
+          "explication": "En traitant des tonnes de pechblende, Marie et Pierre Curie ont découvert en juillet 1898 cet élément hautement radioactif émetteur alpha, précédant de quelques mois l'isolement du radium.",
+          "moyen_mnemotechnique": "Polonium honore la Pologne natale de Marie Sklodowska-Curie."
         }
       ]
     }
   ],
   "face_a_face": [
     {
-      "categorie": "Arts",
+      "categorie": "Personnage historique",
       "indices": [
-        "Inspirée par une commande pour le couvent Santa Maria delle Grazie à Milan à la fin du XVe siècle...",
-        "Cette peinture murale magistrale en détrempe et huile sur plâtre mesure plus de quatre mètres sur huit...",
-        "Elle fige l'instant dramatique où le Christ annonce à ses apôtres que l'un d'eux va le trahir...",
-        "Chef-d'œuvre absolu de Léonard de Vinci, je représente le dernier repas de Jésus."
+        "Officier d'artillerie d'origine corse, je me distingue au siège de Toulon avant de commander avec brio l'armée d'Italie.",
+        "Je m'empare du pouvoir en France lors du coup d'État du 18 Brumaire an VIII et crée la Banque de France et les lycées.",
+        "Promulgateur du Code civil en 1804, je suis sacré empereur des Français par le pape Pie VII en la cathédrale Notre-Dame de Paris.",
+        "Génie militaire finalement vaincu à Waterloo en 1815, je finis mes jours captif sur la lointaine île de Sainte-Hélène. Qui suis-je ?"
       ],
-      "reponse": "La Cène",
-      "explication": "Peinte entre 1495 et 1498 dans le réfectoire du couvent milanais, 'La Cène' révolutionne la perspective et la psychologie des personnages.",
-      "moyen_mnemotechnique": "La Cène évoque la 'scène' sacrée de l'ultime repas du Jeudi saint."
+      "reponse": "Napoléon Ier",
+      "explication": "Napoléon Bonaparte (1769-1821) a dominé l'histoire européenne du début du XIXe siècle, édifiant un vaste empire continental tout en réorganisant durablement les structures administratives et juridiques françaises.",
+      "moyen_mnemotechnique": "Le bicorne et la main dans le gilet restent l'incarnation de l'Empereur."
     },
     {
-      "categorie": "Histoire",
+      "categorie": "Monument",
       "indices": [
-        "Conséquence directe de la signature des accords de paix d'Évian quelques mois plus tôt...",
-        "Organisé le 1er juillet 1962, un référendum populaire a validé l'issue du scrutin à plus de 99 % des suffrages...",
-        "Le général de Gaulle proclame officiellement cet événement le 3 juillet, avant sa célébration nationale le 5 juillet...",
-        "Je suis l'événement marquant la fin de 132 ans de présence coloniale française et la naissance de la république algérienne."
+        "Situé sur la rive sud du fleuve Yamuna, je combine avec raffinement les styles architecturaux islamique, perse et moghol.",
+        "Ma construction en marbre blanc a débuté en 1631 sous les ordres de l'empereur moghol Shah Jahan.",
+        "Édifié pour abriter le tombeau de l'épouse bien-aimée Mumtaz Mahal, je suis flanqué d'un jardin en quadripartition et de quatre minarets.",
+        "Joyau monumental mondialement célèbre de la ville d'Agra en Inde, je suis l'une des sept nouvelles merveilles du monde. Quel est mon nom ?"
       ],
-      "reponse": "L'indépendance de l'Algérie",
-      "explication": "L'indépendance de l'Algérie proclamée en juillet 1962 clôt huit années d'un conflit douloureux et consacre la souveraineté du peuple algérien.",
-      "moyen_mnemotechnique": "1962 marque l'affranchissement et la clôture de la guerre d'Algérie."
+      "reponse": "Le Taj Mahal",
+      "explication": "Le Taj Mahal est un chef-d'œuvre funéraire moghol en marbre blanc incrusté de pierres semi-précieuses, érigé par Shah Jahan par amour pour son épouse défunte morte en couches.",
+      "moyen_mnemotechnique": "Le tombeau royal d'Agra : « Taj » comme tiare ou couronne de marbre."
     },
     {
       "categorie": "Sciences",
       "indices": [
-        "Identifiée chez l'embryon dès la troisième semaine sous forme d'un épaississement ectodermique...",
-        "Composée de trois segments principaux appelés prosencéphale, mésencéphale et rhombencéphale...",
-        "Protégée par trois membranes appelées méninges et baignée dans le liquide cérébrospinal...",
-        "Renfermée à l'intérieur de la boîte crânienne, je constitue la partie centrale supérieure du système nerveux de l'être humain."
+        "Employé au bureau fédéral des brevets de Berne en 1905, je publie en une seule année quatre articles révolutionnaires.",
+        "J'obtiens le prix Nobel de physique en 1921 pour mon explication du phénomène de l'effet photoélectrique au moyen des quanta de lumière.",
+        "J'ai profondément bouleversé notre conception de l'espace et du temps en proposant la théorie de la relativité restreinte puis générale.",
+        "Physicien d'origine allemande célèbre pour mon abondante chevelure blanche et l'équation E=mc², qui suis-je ?"
       ],
-      "reponse": "L'encéphale",
-      "explication": "L'encéphale regroupe le cerveau, le cervelet et le tronc cérébral, et assure le contrôle de l'ensemble des fonctions motrices, sensorielles et cognitives.",
-      "moyen_mnemotechnique": "En-céphale signifie littéralement 'dans la tête' en grec."
-    },
-    {
-      "categorie": "Géographie",
-      "indices": [
-        "Culminant à 4 158 mètres au sommet de la Jungfrau dans son massif d'adoption...",
-        "S'étendant sur plus de quatre-vingts kilomètres carrés dans le canton du Valais...",
-        "Figurant au patrimoine mondial de l'UNESCO depuis 2001 avec le massif environnant...",
-        "Je suis le plus vaste et le plus long glacier des Alpes suisses et de toute l'Europe continentale."
-      ],
-      "reponse": "Le glacier d'Aletsch",
-      "explication": "Le grand glacier d'Aletsch s'étire sur plus de vingt kilomètres de long et renferme des milliards de tonnes de glace au cœur des Alpes bernoises.",
-      "moyen_mnemotechnique": "Aletsch commence par 'A' comme Alpes et Alpes suisses au sommet de l'Europe."
+      "reponse": "Albert Einstein",
+      "explication": "Albert Einstein (1879-1955) a transformé la physique moderne en unifiant masse et énergie et en décrivant la gravitation non comme une force instantanée mais comme une courbure de l'espace-temps.",
+      "moyen_mnemotechnique": "E=mc² porte le « E » d'Einstein."
     },
     {
       "categorie": "Littérature",
       "indices": [
-        "Né en 1799 à Moscou dans une famille de petite noblesse proche des cercles intellectuels...",
-        "Auteur du poème narratif 'Le Cavalier de bronze' et de la tragédie historique 'Boris Godounov'...",
-        "Mort tragiquement à 37 ans des suites d'un duel au pistolet face au baron français Georges d'Anthès...",
-        "Je suis considéré comme le père de la littérature russe moderne et l'auteur du chef-d'œuvre en vers 'Eugène Onéguine'."
+        "Paru en feuilleton en 1856 dans La Revue de Paris, mon texte vaut à son auteur et à son imprimeur un procès pour outrage aux bonnes mœurs.",
+        "Mon héroïne s'ennuie profondément dans le bourg normand de Yonville-l'Abbaye aux côtés de son terne époux Charles, officier de santé.",
+        "Nourrie de romans d'amour sentimentaux, cette femme cherche désespérément la passion auprès d'amants comme Rodolphe Boulanger et Léon Dupuis.",
+        "Considéré comme le chef-d'œuvre du réalisme de Gustave Flaubert, je raconte la faillite morale et le suicide à l'arsenic d'Emma. Quel est mon titre ?"
       ],
-      "reponse": "Alexandre Pouchkine",
-      "explication": "Alexandre Pouchkine a forgé la langue littéraire russe moderne en unissant le raffinement du vocabulaire européen et l'expressivité populaire.",
-      "moyen_mnemotechnique": "Pouchkine a le verbe 'poussé' jusqu'au duel fatal pour défendre l'honneur de sa femme."
+      "reponse": "Madame Bovary",
+      "explication": "Madame Bovary dépeint avec une minutie chirurgicale les illusions romantiques et l'insatisfaction provinciale d'Emma Bovary, donnant son nom au concept psychologique et littéraire du bovarysme.",
+      "moyen_mnemotechnique": "Emma « Bovary » subit un ennui qui la mène à l'avarie totale de sa vie."
+    },
+    {
+      "categorie": "Géographie",
+      "indices": [
+        "Archipel volcanique montagneux de plus de 6 000 îles baigné à l'est par l'océan Pacifique, mon point culminant est un cône sacré de 3 776 mètres.",
+        "Mon histoire séculaire est marquée par la caste militaire des samouraïs, le règne des shoguns et l'ère Meiji initiée en 1868.",
+        "Surnommé « le pays du Soleil-Levant », j'ai pour arbre fétiche le cerisier sakura et pour emblème impérial officiel le chrysanthème.",
+        "Grande puissance économique asiatique dont la mégapole Tokyo est la capitale et le yen la monnaie, qui suis-je ?"
+      ],
+      "reponse": "Le Japon",
+      "explication": "Le Japon est une nation insulaire d'Asie orientale alliant traditions millénaires et avant-garde technologique, dominée par le majestueux mont Fuji.",
+      "moyen_mnemotechnique": "Le cercle rouge sur fond blanc évoque le Soleil levant du Japon."
+    },
+    {
+      "categorie": "Arts",
+      "indices": [
+        "Peint à l'huile sur un panneau de bois de peuplier mesurant 77 par 53 centimètres, je dois ma texture vaporeuse à la technique du sfumato.",
+        "Acheté par le roi François Ier en 1518, j'ai été audacieusement dérobé au musée du Louvre en août 1911 par Vincenzo Peruggia.",
+        "Je figure une dame de la bourgeoisie florentine présumée être Lisa Gherardini, épouse du marchand Francesco del Giocondo.",
+        "Chef-d'œuvre le plus célèbre au monde réalisé par Léonard de Vinci, je fascine les visiteurs par mon sourire insaisissable. Quel est mon nom ?"
+      ],
+      "reponse": "La Joconde",
+      "explication": "La Joconde (ou Portrait de Mona Lisa), peinte par Léonard de Vinci entre 1503 et 1519, est l'œuvre picturale la plus visitée et commentée au monde, conservée au musée du Louvre.",
+      "moyen_mnemotechnique": "Joconde vient de Giocondo et rime avec « monde », tableau le plus vu au monde."
     },
     {
       "categorie": "Mythologie",
       "indices": [
-        "Frère jumeau d'Apollon, conçu sur l'île flottante de Délos par Zeus et Léto...",
-        "Vénéré notamment au sanctuaire d'Éphèse où l'une des Sept Merveilles du monde lui était dédiée...",
-        "Déesse vierge et impitoyable, vengeant les outrages avec un arc d'argent forgé par les Cyclopes...",
-        "Je suis la déesse grecque de la chasse, des forêts sauvages et de la lune, assimilée à Diane chez les Romains."
+        "Fils du roi mortel Pélée et de la néréide Thétis, j'ai été éduqué par le sage centaure Chiron aux arts du combat et de la lyre.",
+        "Plongé par ma mère divine dans les eaux du fleuve des Enfers pour devenir invulnérable, une partie de mon corps n'a pas été mouillée.",
+        "Guerrier suprême des Achéens dans l'Iliade d'Homère, ma terrible colère éclate après la mort de mon fidèle compagnon Patrocle.",
+        "Abattu par une flèche décochée par Pâris qui a atteint mon unique point faible au pied, qui suis-je ?"
       ],
-      "reponse": "Artémis",
-      "explication": "Artémis protégeait la faune sauvage et punissait sans pitié les mortels imprudents, à l'image du chasseur Actéon métamorphosé en cerf.",
-      "moyen_mnemotechnique": "Artémis utilise son arc pour régner sur les animaux et la forêt."
+      "reponse": "Achille",
+      "explication": "Achille est le héros par excellence de l'Iliade, archétype du guerrier intrépide et invincible dont le talon non immergé dans le Styx a donné naissance à l'expression désignant une faiblesse fatale.",
+      "moyen_mnemotechnique": "Le talon d'Achille soutient la cheville du guerrier homérique."
     },
     {
-      "categorie": "Cinéma",
+      "categorie": "Géographie",
       "indices": [
-        "Sorti sur les écrans en 1941, ce film a révolutionné l'usage de la profondeur de champ grâce au chef opérateur Gregg Toland...",
-        "Récit fragmenté en flash-backs suivant les investigations du journaliste Jerry Thompson...",
-        "Son héros déchu, magnat tout-puissant de la presse inspiré de William Randolph Hearst, meurt solitaire dans son manoir de Xanadu...",
-        "Je suis le premier long-métrage légendaire réalisé et interprété par Orson Welles, célèbre pour le mystère du mot 'Rosebud'."
+        "Cité marchande maritime indépendante pendant plus d'un millénaire, j'étais autrefois gouvernée par un magistrat suprême appelé le doge.",
+        "Surnommée « la Sérénissime », je régnais sur le commerce des épices et de la soie dans toute la Méditerranée orientale.",
+        "Bâtie sur 118 petites îles reliées par plus de 400 ponts arqués enjambant un labyrinthe de voies navigables, je suis célèbre pour le pont du Rialto.",
+        "Ville d'art italienne bordée par l'Adriatique, réputée pour ses gondoles, son grand carnaval et sa place Saint-Marc, qui suis-je ?"
       ],
-      "reponse": "Citizen Kane",
-      "explication": "Régulièrement classé parmi les plus grands films de l'histoire du cinéma, 'Citizen Kane' a posé les fondations du langage cinématographique contemporain.",
-      "moyen_mnemotechnique": "Citizen Kane symbolise l'ascension et la chute du citoyen américain le plus influent."
-    },
-    {
-      "categorie": "Sport",
-      "indices": [
-        "Créée en 1955 sous l'impulsion de Gabriel Hanot et des journalistes du quotidien français L'Équipe...",
-        "Le Real Madrid a remporté ses cinq premières éditions consécutives de 1956 à 1960...",
-        "Rythmée par son célèbre hymne polyglotte composé en 1992 par Tony Britten d'après Haendel...",
-        "Je suis la plus prestigieuse compétition annuelle de football pour clubs organisée en Europe, récompensée par la coupe aux grandes oreilles."
-      ],
-      "reponse": "La Ligue des champions",
-      "explication": "Appelée Coupe des clubs champions européens jusqu'en 1992, la Ligue des champions réunit chaque saison l'élite des clubs du Vieux Continent.",
-      "moyen_mnemotechnique": "La coupe aux 'grandes oreilles' couronne les véritables champions d'Europe."
+      "reponse": "Venise",
+      "explication": "Venise est une merveille urbaine lagunaire du nord-est de l'Italie inscrite au patrimoine mondial de l'UNESCO, célèbre pour ses palais gothiques bordant le Grand Canal et son patrimoine artistique unique.",
+      "moyen_mnemotechnique": "Venise s'écrit avec un « V » comme les « Vagues » qui bercent ses canaux."
     }
   ]
 }
