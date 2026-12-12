@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-12",
+  "titre_session": "Édition Spéciale du 12 Décembre 2026 - Le Choc des Savoirs",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "Quelle bataille du 27 juillet 1214 voit la victoire du roi de France Philippe Auguste contre une puissante coalition anglo-germano-flamande menée par l'empereur Otton IV ?",
+      "reponse": "La bataille de Bouvines",
+      "explication": "La bataille de Bouvines s'est déroulée dans le comté de Flandre. Elle renforce durablement le pouvoir royal capétien et affaiblit le roi Jean sans Terre en Angleterre, le contraignant à signer la Magna Carta en 1215.",
+      "moyen_mnemotechnique": "Associer 'Bouvines' à 'Philippe Auguste bouscule ses voisins' en 1214."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel est le point culminant du Maroc et de l'ensemble de la chaîne de l'Atlas, s'élevant à 4 167 mètres d'altitude ?",
+      "reponse": "Le mont Toubkal",
+      "explication": "Situé à 63 kilomètres au sud de Marrakech dans le Haut Atlas, le mont Toubkal est le plus haut sommet d'Afrique du Nord, très prisé des randonneurs pour son ascension non technique en été.",
+      "moyen_mnemotechnique": "Toubkal culmine au sommet de 'Tout' l'Atlas."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel élément chimique du tableau périodique, de numéro atomique 2 et de symbole He, est le deuxième gaz le plus abondant de l'Univers ?",
+      "reponse": "L'hélium",
+      "explication": "Découvert pour la première fois en 1868 dans le spectre de la lumière solaire par Jules Janssen et Joseph Norman Lockyer, l'hélium est un gaz noble inerte, incolore et inodore.",
+      "moyen_mnemotechnique": "Hélium vient du grec Hélios, personnification du Soleil où il a été repéré."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel romancier français du XIXe siècle a entrepris l'immense fresque réaliste intitulée « La Comédie humaine », comprenant plus de quatre-vingt-dix ouvrages ?",
+      "reponse": "Honoré de Balzac",
+      "explication": "Composée entre 1829 et sa mort en 1850, La Comédie humaine rassemble des romans majeurs comme Le Père Goriot, Eugénie Grandet et Illusions perdues, peignant tous les pans de la société de son époque.",
+      "moyen_mnemotechnique": "Balzac orchestre le grand 'bal' de la comédie humaine."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel cinéaste japonais a réalisé les chefs-d'œuvre « Les Sept Samouraïs », « Rashōmon » et « Ran » ?",
+      "reponse": "Akira Kurosawa",
+      "explication": "Surnommé 'l'Empereur' du cinéma nippon, Akira Kurosawa a profondément influencé le cinéma mondial, notamment le western américain et le cinéma d'aventures avec La Forteresse cachée qui inspira Star Wars.",
+      "moyen_mnemotechnique": "Le réalisateur aux sabres d'or s'appelle Kurosawa."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur autrichien, enfant prodige né à Salzbourg en 1756, est l'auteur de « Don Giovanni » et de « La Flûte enchantée » ?",
+      "reponse": "Wolfgang Amadeus Mozart",
+      "explication": "Mort prématurément à 35 ans en 1791 à Vienne, Mozart laisse un catalogue prodigieux de plus de six cents œuvres répertoriées par Ludwig von Köchel.",
+      "moyen_mnemotechnique": "Amadeus signifie 'aimé de Dieu', prodige salzbourgeois universel."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel chef de file de l'impressionnisme a peint la série des « Nymphéas » dans sa propriété de Giverny ?",
+      "reponse": "Claude Monet",
+      "explication": "C'est son tableau 'Impression, soleil levant' exposé en 1874 qui a donné son nom, d'abord péjoratif, au mouvement impressionniste. Ses Nymphéas sont monumentalisés au musée de l'Orangerie à Paris.",
+      "moyen_mnemotechnique": "Monet rime avec Nymphéas et Giverny son havre d'eau."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quel dieu olympien souverain des mers et des séismes est reconnaissable à son trident ?",
+      "reponse": "Poséidon",
+      "explication": "Fils de Cronos et de Rhéa, frère de Zeus et d'Hadès, Poséidon est associé aux chevaux et aux tempêtes marines. Son équivalent dans la mythologie romaine est Neptune.",
+      "moyen_mnemotechnique": "Le trident s'enfonce dans l'eau salée : P comme Poséidon, maître des Poissons."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Quel tournoi international de rugby à XV oppose chaque année l'Angleterre, la France, l'Irlande, l'Italie, l'Écosse et le pays de Galles ?",
+      "reponse": "Le Tournoi des Six Nations",
+      "explication": "Héritier du Tournoi britannique né en 1883, devenu le Tournoi des Cinq Nations en 1910 avec la France, il a pris son format actuel à six équipes en 2000 avec l'intégration de l'Italie.",
+      "moyen_mnemotechnique": "Six pays européens du ballon ovale forment le Tournoi des Six Nations."
+    },
+    {
+      "categorie": "Anatomie",
+      "question": "Quel organe glandulaire situé derrière l'estomac sécrète à la fois le suc pancréatique et des hormones vitales comme l'insuline et le glucagon ?",
+      "reponse": "Le pancréas",
+      "explication": "Le pancréas est une glande amphicrine : sa fonction exocrine aide à la digestion tandis que sa fonction endocrine régule rigoureusement la glycémie sanguine via les îlots de Langerhans.",
+      "moyen_mnemotechnique": "Le pancréas gère le sucre en sécrétant l'insuline."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel lac de Sibérie orientale, le plus profond du monde avec plus de 1 600 mètres de profondeur, concentre près de 20 % de l'eau douce de surface non gelée de la Terre ?",
+      "reponse": "Le lac Baïkal",
+      "explication": "Surnommé la 'Perle de Sibérie', le lac Baïkal est inscrit au patrimoine mondial de l'UNESCO. Il abrite une faune endémique unique, dont le nerpa, l'un des rares phoques d'eau douce.",
+      "moyen_mnemotechnique": "Baïkal est le grand abîme sibérien : Baïkal = Bassin le plus profond."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quel souverain carolingien, roi des Francs et des Lombards, est couronné empereur d'Occident par le pape Léon III à Rome le jour de Noël de l'an 800 ?",
+      "reponse": "Charlemagne",
+      "explication": "Fils de Pépin le Bref, Charlemagne a unifié une grande partie de l'Europe occidentale chrétienne et favorisé la 'renaissance carolingienne', réformant l'écriture, les lois et l'enseignement.",
+      "moyen_mnemotechnique": "800 tout rond pour le sacre impérial de Charlemagne."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les reines de France",
+      "description": "Figures souveraines ayant marqué l'histoire de la couronne de France",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quelle duchesse d'Aquitaine a successivement été reine de France par son mariage avec Louis VII, puis reine d'Angleterre aux côtés d'Henri II Plantagenêt ?",
+          "reponse": "Aliénor d'Aquitaine",
+          "explication": "Mère de Richard Cœur de Lion et de Jean sans Terre, Aliénor d'Aquitaine fut l'une des femmes les plus influentes et lettrées du Moyen Âge européen.",
+          "moyen_mnemotechnique": "Aliénor réunit l'Aquitaine, Paris et Londres."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quelle souveraine bretonne a été sacrée deux fois reine de France, d'abord comme épouse de Charles VIII, puis de Louis XII ?",
+          "reponse": "Anne de Bretagne",
+          "explication": "Figure emblématique de l'autonomie bretonne, son double mariage consécutif a préparé le rattachement formel du duché de Bretagne au royaume de France scellé en 1532.",
+          "moyen_mnemotechnique": "Anne porte deux fois la couronne royale consécutivement."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quelle princesse florentine, épouse d'Henri II, a exercé la régence durant les guerres de Religion et vu trois de ses fils monter sur le trône ?",
+          "reponse": "Catherine de Médicis",
+          "explication": "Mère des rois François II, Charles IX et Henri III, Catherine de Médicis a tenté une politique de conciliation religieuse complexe et contestée dans la seconde moitié du XVIe siècle.",
+          "moyen_mnemotechnique": "Médicis rappelle l'Italie florentine au cœur de la cour des Valois."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quelle archiduchesse d'Autriche, épouse de Louis XVI, a été guillotinée place de la Révolution en octobre 1793 ?",
+          "reponse": "Marie-Antoinette",
+          "explication": "Fille de l'impératrice Marie-Thérèse d'Autriche, elle incarna les dérives perçues de la monarchie avant son exécution neuf mois après celle de son mari.",
+          "moyen_mnemotechnique": "Autriche et Versailles renvoient immédiatement au destin tragique de Marie-Antoinette."
+        }
+      ]
+    },
+    {
+      "titre": "Les éléments halogènes",
+      "description": "Les éléments non-métalliques de la dix-septième colonne du tableau périodique",
+      "questions": [
+        {
+          "categorie": "Chimie",
+          "question": "Quel gaz jaune verdâtre très réactif et toxique, de numéro atomique 9 et de symbole F, est le plus électronégatif de tous les éléments ?",
+          "reponse": "Le fluor",
+          "explication": "Le fluor réagit spontanément avec la quasi-totalité des corps simples, y compris le verre et certains gaz nobles. On le retrouve dans les dentifrices sous forme d'ions fluorure.",
+          "moyen_mnemotechnique": "Fluor commence par F comme 'Forte' électronégativité, le numéro 1 en attraction électronique."
+        },
+        {
+          "categorie": "Chimie",
+          "question": "Quel halogène de numéro atomique 17, utilisé historiquement comme gaz de combat sous le nom de bertholite, sert massivement à la désinfection des eaux ?",
+          "reponse": "Le chlore",
+          "explication": "Isolé par Carl Wilhelm Scheele en 1774, le chlore est un gaz suffoquant jaune-vert à l'origine de l'eau de Javel découverte par Claude-Louis Berthollet.",
+          "moyen_mnemotechnique": "Chlore évoque l'odeur caractéristique de l'eau de la piscine."
+        },
+        {
+          "categorie": "Chimie",
+          "question": "Quel halogène de symbole Br et de numéro atomique 35 est l'un des deux seuls corps simples liquides à température et pression ambiantes avec le mercure ?",
+          "reponse": "Le brome",
+          "explication": "Découvert par Antoine-Jérôme Balard en 1826, le brome est un liquide dense d'une couleur brun-rougeâtre fétide qui émet des vapeurs suffocantes.",
+          "moyen_mnemotechnique": "Le Brome est Brun et Brûlant sous forme liquide."
+        },
+        {
+          "categorie": "Chimie",
+          "question": "Quel halogène solide de numéro atomique 53, produisant de spectaculaires vapeurs violettes par sublimation, est essentiel au bon fonctionnement de la glande thyroïde ?",
+          "reponse": "L'iode",
+          "explication": "Son nom vient du grec 'iodes' qui signifie violet. Une carence en iode provoque l'apparition d'un goitre ou des retards de développement autrefois appelés crétinisme.",
+          "moyen_mnemotechnique": "Iode donne des vapeurs violettes et protège la thyroïde."
+        }
+      ]
+    },
+    {
+      "titre": "Les grands navigateurs et explorateurs",
+      "description": "Les marins pionniers des grandes découvertes géographiques du XVe au XVIIIe siècle",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur génois au service des rois catholiques d'Espagne a atteint les Antilles en octobre 1492 en cherchant une route occidentale vers les Indes ?",
+          "reponse": "Christophe Colomb",
+          "explication": "Parti de Palos de la Frontera à bord de la Santa María, de la Pinta et de la Niña, Colomb accosta sur l'île de Guanahani (San Salvador), ouvrant la voie à la colonisation des Amériques.",
+          "moyen_mnemotechnique": "1492 : Colomb accoste au Nouveau Monde."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur portugais a été le tout premier Européen à rallier les Indes par la voie maritime en contournant le cap de Bonne-Espérance en 1498 ?",
+          "reponse": "Vasco de Gama",
+          "explication": "Son voyage a permis au Portugal d'établir une route maritime directe des épices avec Calicut en Inde, brisant le monopole commercial des marchands vénitiens et arabes.",
+          "moyen_mnemotechnique": "Vasco 'gagne' les Indes par le sud de l'Afrique."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais naviguant sous pavillon espagnol a commandé l'expédition qui a franchi en 1520 le détroit austral portant aujourd'hui son nom ?",
+          "reponse": "Fernand de Magellan",
+          "explication": "Bien que Magellan ait été tué aux Philippines en 1521, son second Juan Sebastián Elcano a achevé en 1522 le tout premier tour du monde à la voile sur le navire Victoria.",
+          "moyen_mnemotechnique": "Le détroit de Magellan se situe à la pointe sud de l'Amérique."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur et cartographe britannique du XVIIIe siècle a exploré le Pacifique lors de trois célèbres voyages avant d'être tué à Hawaï en 1779 ?",
+          "reponse": "James Cook",
+          "explication": "Aux commandes de navires tels que l'Endeavour et le Resolution, Cook a cartographié avec une précision remarquable la Nouvelle-Zélande et la côte orientale de l'Australie.",
+          "moyen_mnemotechnique": "Le capitaine Cook a cartographié les îles du Pacifique."
+        }
+      ]
+    },
+    {
+      "titre": "Les opéras de Giuseppe Verdi",
+      "description": "Les chefs-d'œuvre lyriques du grand maître de la musique italienne du XIXe siècle",
+      "questions": [
+        {
+          "categorie": "Musique",
+          "question": "Quel opéra créé à la Scala de Milan en 1842 met en scène l'exil des Hébreux à Babylone et contient le célébrissime chœur « Va, pensiero » ?",
+          "reponse": "Nabucco",
+          "explication": "Cet opéra consacre la gloire de Verdi et devient un hymne patriotique informel pour le mouvement du Risorgimento luttant pour l'unification italienne.",
+          "moyen_mnemotechnique": "Va, pensiero s'élève dans Nabucco, abréviation de Nabuchodonosor."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Quel opéra de 1851 inspiré de Victor Hugo met en scène un bouffon bossu du duc de Mantoue et contient l'air « La donna è mobile » ?",
+          "reponse": "Rigoletto",
+          "explication": "Inspiré de la pièce 'Le roi s'amuse' de Hugo, cet opéra ouvre la 'trilogie populaire' de Verdi complétée ensuite par Le Trouvère et La Traviata.",
+          "moyen_mnemotechnique": "Le bouffon Rigoletto ne rigole pas du tout avec le sort de sa fille Gilda."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Dans quel opéra de 1853 adapté de « La Dame aux camélias » d'Alexandre Dumas fils suit-on le destin tragique de la courtisane Violetta Valéry ?",
+          "reponse": "La Traviata",
+          "explication": "'La Traviata' signifie littéralement 'la dévoyée' en italien. C'est l'un des opéras les plus joués au monde, célèbre notamment pour son Brindisi d'ouverture.",
+          "moyen_mnemotechnique": "Violetta et ses camélias meurent d'amour dans La Traviata."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Quel opéra grandiose commandé pour l'Opéra khédival du Caire et créé en 1871 raconte l'amour impossible entre une princesse éthiopienne captive et le général égyptien Radamès ?",
+          "reponse": "Aïda",
+          "explication": "Célèbre pour sa solennelle Marche triomphale, Aïda a été composée pour célébrer la vitalité culturelle de l'Égypte moderne sous le règne du khédive Ismaïl Pacha.",
+          "moyen_mnemotechnique": "Aïda prend place sur les rives du Nil face aux pyramides égyptiennes."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Personnalité historique",
+      "indices": [
+        "Premier lord de l'Amirauté lors de la Première Guerre mondiale, j'ai subi le désastre militaire des Dardanelles.",
+        "Lauréat du prix Nobel de littérature en 1953 pour mes écrits historiques, je fus un orateur d'exception.",
+        "Célèbre pour mon cigare, mon nœud papillon et mon signe V de la victoire, j'ai promis à mon peuple 'du sang, du labeur, des larmes et de la sueur'.",
+        "Premier ministre britannique durant la Seconde Guerre mondiale, j'ai incarné la résistance intraitable face au nazisme."
+      ],
+      "reponse": "Winston Churchill",
+      "explication": "Winston Churchill (1874-1965) a dirigé le Royaume-Uni durant les moments les plus sombres de la Seconde Guerre mondiale. Sa détermination et ses discours radiodiffusés galvanisèrent la nation britannique.",
+      "moyen_mnemotechnique": "Associer Churchill au célèbre 'V' de la victoire et au cigare de combat."
+    },
+    {
+      "categorie": "Géographie urbaine",
+      "indices": [
+        "Bordée par la mer de Marmara et la mer Noire, je suis traversée par la Corne d'Or.",
+        "Anciennement connue sous les noms de Byzance puis de Constantinople, j'ai été la capitale de l'Empire byzantin puis de l'Empire ottoman.",
+        "Abritant la basilique Sainte-Sophie et la Mosquée bleue, je ne suis pourtant pas la capitale administrative de mon pays.",
+        "Plus grande métropole de Turquie, je suis la seule grande ville au monde établie à cheval sur deux continents, l'Europe et l'Asie."
+      ],
+      "reponse": "Istanbul",
+      "explication": "Istanbul est séparée en deux par le détroit du Bosphore. Bien que la capitale turque soit Ankara depuis 1923, Istanbul demeure le cœur économique, historique et culturel vibrant de la Turquie.",
+      "moyen_mnemotechnique": "Istanbul relie l'Europe et l'Asie par le Bosphore."
+    },
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Publié en deux parties en 1605 et 1615, je suis considéré comme le premier roman moderne de la littérature occidentale.",
+        "Mon protagoniste, ayant perdu la raison à force de lire des récits de chevalerie, parcourt la Manche en compagnie de son écuyer.",
+        "J'ai pour héros un gentilhomme monté sur le cheval Rossinante, éperdument épris de la paysanne Dulcinée de Toboso.",
+        "Création majeure de l'écrivain espagnol Miguel de Cervantès, je raconte les mésaventures d'un pauvre hidalgo qui prend des moulins à vent pour des géants."
+      ],
+      "reponse": "Don Quichotte",
+      "explication": "L'Ingénieux Hidalgo Don Quichotte de la Manche est le chef-d'œuvre de Cervantès. Accompagné de son fidèle Sancho Panza, le chevalier à la triste figure symbolise l'idéalisme confronté à la dure réalité.",
+      "moyen_mnemotechnique": "Don Quichotte charge les moulins à vent avec sa lance."
+    },
+    {
+      "categorie": "Anatomie",
+      "indices": [
+        "Situé dans l'hypochondre gauche sous le diaphragme, mon parenchyme est divisé en pulpe rouge et pulpe blanche.",
+        "Je joue un rôle clé dans l'immunité adaptative et sers de principal réservoir de plaquettes sanguines.",
+        "Mon ablation chirurgicale, appelée splénectomie, est tout à fait compatible avec la survie de l'organisme.",
+        "Organe lymphoïde spongieux, je suis souvent surnommé le cimetière des globules rouges usagés."
+      ],
+      "reponse": "La rate",
+      "explication": "La rate filtre le sang pour éliminer les hématies vieillies ou dégradées tout en assurant une réponse immunitaire rapide. Les expressions 'courir comme un dératé' et 'avoir des vapeurs de rate' (spleen) en dérivent.",
+      "moyen_mnemotechnique": "La rate épure le sang et son ablation fait courir comme un dératé."
+    },
+    {
+      "categorie": "Architecture et Monuments",
+      "indices": [
+        "Érigé sous la supervision du sculpteur Phidias au Ve siècle avant notre ère sur des plans d'Ictinos et Callicratès, je suis un chef-d'œuvre de l'ordre dorique.",
+        "Ayant servi d'église chrétienne puis de mosquée, j'ai été gravement endommagé en 1687 par l'explosion d'un dépôt de poudre lors d'un siège vénitien.",
+        "Mes célèbres frises et métopes en marbre ont été en grande partie transférées à Londres au British Museum par Lord Elgin.",
+        "Temple majestueux dédié à la déesse protectrice de la cité, je domine le rocher de l'Acropole d'Athènes."
+      ],
+      "reponse": "Le Parthénon",
+      "explication": "Le Parthénon a été construit à l'initiative de Périclès pour abriter la statue chryséléphantine de la déesse Athéna Parthénos et célébrer la suprématie de la démocratie athénienne.",
+      "moyen_mnemotechnique": "Parthénon = Parthénos (la Vierge), grand temple sommital de l'Acropole."
+    },
+    {
+      "categorie": "Beaux-Arts",
+      "indices": [
+        "Né à Malaga en 1881 et mort à Mougins en 1973, j'ai traversé des périodes créatives qualifiées de bleue puis de rose.",
+        "En 1907, ma toile novatrice représentant cinq prostituées de Barcelone marque une rupture radicale avec la perspective classique.",
+        "Co-fondateur du cubisme avec Georges Braque, j'ai peint en 1937 une immense fresque monochrome dénonçant le bombardement d'une ville basque.",
+        "Artiste espagnol incontournable du XXe siècle, je suis l'auteur de « Les Demoiselles d'Avignon » et de « Guernica »."
+      ],
+      "reponse": "Pablo Picasso",
+      "explication": "Figure dominante de l'art du XXe siècle, Pablo Picasso a révolutionné la sculpture, la céramique et la peinture en déconstruisant les formes et en explorant sans cesse de nouvelles techniques plastiques.",
+      "moyen_mnemotechnique": "Picasso = Cubisme, périodes bleue et rose, et le chef-d'œuvre engagé Guernica."
+    },
+    {
+      "categorie": "Histoire diplomatique",
+      "indices": [
+        "Négocié par le 'Conseil des Quatre' composé de Clemenceau, Lloyd George, Wilson et Orlando, je fus préparé pendant six mois.",
+        "Signé exactement cinq ans après l'attentat de Sarajevo dans la même ville où fut proclamé l'Empire allemand en 1871, je crée la Société des Nations.",
+        "Mon article 231 impose à l'Allemagne la responsabilité morale et financière des destructions infligées aux puissances alliées.",
+        "Conclu le 28 juin 1919 dans la galerie des Glaces du château royal, je suis le traité de paix mettant officiellement fin à la Première Guerre mondiale."
+      ],
+      "reponse": "Le traité de Versailles",
+      "explication": "Le traité de Versailles fixa les conditions de paix imposées à l'Allemagne vaincue en 1919, redessinant les frontières de l'Europe centrale et imposant de lourdes réparations souvent perçues comme un 'Diktat'.",
+      "moyen_mnemotechnique": "Galerie des Glaces à Versailles : là où la Grande Guerre est officiellement scellée."
+    },
+    {
+      "categorie": "Astronomie",
+      "indices": [
+        "Planète gazeuse géante, je possède le champ magnétique le plus intense et le plus étendu de tout le système planétaire.",
+        "Ma période de rotation sur moi-même est la plus rapide de toutes les planètes, s'effectuant en un peu moins de dix heures.",
+        "Mon atmosphère est balayée par des vents violents et marquée depuis des siècles par une perturbation gigantesque appelée la Grande Tache rouge.",
+        "Cinquième planète en partant du Soleil, entourée de lunes telles qu'Io et Europe, je suis de très loin la plus volumineuse et la plus massive du système solaire."
+      ],
+      "reponse": "Jupiter",
+      "explication": "Jupiter concentre plus de deux fois et demie la masse de toutes les autres planètes réunies. C'est une planète géante gazeuse composée principalement d'hydrogène et d'hélium, véritable bouclier gravitationnel du système solaire.",
+      "moyen_mnemotechnique": "Jupiter porte le nom du roi des dieux, le géant colosal de nos planètes."
+    }
+  ]
+}
