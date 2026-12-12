@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-13",
+  "titre_session": "Édition Magistrale du Dimanche",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "En 1066, quelle bataille décisive permet à Guillaume le Conquérant de s'emparer de la couronne d'Angleterre face au roi Harold Godwinson ?",
+      "reponse": "La bataille d'Hastings",
+      "explication": "Le 14 octobre 1066, Guillaume, duc de Normandie, défait Harold II à Hastings, initiant la conquête normande de l'Angleterre immortalisée sur la tapisserie de Bayeux.",
+      "moyen_mnemotechnique": "Hastings se passe en 1066 : les deux 6 forment les deux cornes du casque normand qui prend l'Angleterre."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle est la capitale officielle et le siège du gouvernement de la Bolivie, bien que La Paz abrite le pouvoir législatif et exécutif ?",
+      "reponse": "Sucre",
+      "explication": "Sucre est la capitale constitutionnelle et historique de la Bolivie où siège la Cour suprême de justice, tandis que La Paz est le siège du gouvernement.",
+      "moyen_mnemotechnique": "Pour adoucir la Constitution bolivienne, on pense à Sucre."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel élément chimique de numéro atomique 6 et de symbole C constitue la base fondamentale de toute la chimie organique vivante ?",
+      "reponse": "Le carbone",
+      "explication": "Grâce à sa tétravalence, le carbone peut former quatre liaisons covalentes stables, permettant la constitution de chaînes macromoléculaires indispensables à la vie.",
+      "moyen_mnemotechnique": "Carbone commence par C, comme le chiffre 6 a une forme ronde et recourbée ressemblant au C."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel poète français est l'auteur du recueil 'Les Fleurs du mal', publié en 1857 et condamné pour outrage à la morale publique ?",
+      "reponse": "Charles Baudelaire",
+      "explication": "Publié le 21 juin 1857 par Auguste Poulet-Malassis, l'ouvrage de Baudelaire valut à l'auteur et à l'éditeur un procès retentissant avec suppression de six pièces condamnées.",
+      "moyen_mnemotechnique": "Baudelaire et 'Le Beau et le Laid' : 'Les Fleurs' (la beauté) 'du Mal' (la laideur)."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur italien a signé en 1960 le chef-d'œuvre 'La Dolce Vita', récompensé par la Palme d'or au Festival de Cannes ?",
+      "reponse": "Federico Fellini",
+      "explication": "Fresque baroque et satirique de la bourgeoisie romaine incarnée par Marcello Mastroianni et Anita Ekberg dans la fontaine de Trevi, 'La Dolce Vita' consacre Fellini.",
+      "moyen_mnemotechnique": "Fellini fait rimer 'Fontaine' de Trevi avec la 'Folie' mondaine romaine."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur baroque allemand est l'auteur des 'Concertos brandebourgeois' et de 'La Passion selon saint Matthieu' ?",
+      "reponse": "Jean-Sébastien Bach",
+      "explication": "Maître absolu du contrepoint et de la fugue, cantor à Leipzig, Jean-Sébastien Bach a laissé une œuvre monumentale achevée à sa mort en 1750.",
+      "moyen_mnemotechnique": "Bach signifie 'ruisseau' en allemand, mais Beethoven disait de lui : 'Il ne devrait pas s'appeler Ruisseau, mais Océan'."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel peintre espagnol est l'auteur du célèbre tableau 'Les Ménines', peint en 1656 et conservé au musée du Prado ?",
+      "reponse": "Diego Vélasquez",
+      "explication": "Chef-d'œuvre du Siècle d'or espagnol, 'Les Ménines' représente l'infante Marguerite-Thérèse entourée de ses dames d'honneur, avec le peintre lui-même devant son chevalet.",
+      "moyen_mnemotechnique": "Vélasquez veille sur les demoiselles d'honneur (ménines) à Madrid."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quel titan a été condamné par Zeus à porter pour l'éternité la voûte céleste sur ses épaules ?",
+      "reponse": "Atlas",
+      "explication": "Après la défaite des Titans lors de la Titanomachie, Atlas est puni par Zeus et placé aux confins occidentaux du monde connu pour soutenir le ciel.",
+      "moyen_mnemotechnique": "Atlas porte le monde sur ses épaules, d'où le livre de cartes géographiques nommé 'atlas'."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Sur quelle surface recouverte de brique pilée se disputent chaque année les Internationaux de France de tennis à la porte d'Auteuil ?",
+      "reponse": "La terre battue",
+      "explication": "La terre battue de Roland-Garros est constituée d'une couche d'environ deux millimètres de brique pilée rouge posée sur du calcaire et du mâchefer.",
+      "moyen_mnemotechnique": "Terre battue : la surface ocre qui bat le rythme des glissades de Roland-Garros."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel organe du système respiratoire humain, situé entre le pharynx et la trachée, abrite les cordes vocales ?",
+      "reponse": "Le larynx",
+      "explication": "Composé notamment du cartilage thyroïde (qui forme la pomme d'Adam), le larynx assure la déglutition, la respiration et la phonation.",
+      "moyen_mnemotechnique": "Larynx commence par L comme 'Langage' et abrite les cordes vocales, contrairement au Pharynx qui fait 'Passer' les aliments."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quel pharaon de la XVIIIe dynastie égyptienne a instauré le culte monothéiste exclusif du disque solaire Aton ?",
+      "reponse": "Akhenaton",
+      "explication": "Né Amenhotep IV, il change son nom en Akhenaton, déplace la capitale à Amarna et impose la vénération d'Aton aux dépens du clergé thébain d'Amon.",
+      "moyen_mnemotechnique": "Akhen-Aton porte le nom du dieu Aton directement dans son propre nom royal."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel fleuve d'Europe centrale prend sa source dans la Forêt-Noire en Allemagne et se jette dans la mer Noire par un vaste delta ?",
+      "reponse": "Le Danube",
+      "explication": "Long de 2 850 kilomètres, le Danube est le deuxième plus long fleuve d'Europe après la Volga et traverse ou borde dix pays différents.",
+      "moyen_mnemotechnique": "Danube : part de la Forêt-Noire pour finir dans la mer Noire, du noir au noir."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les grands navigateurs et explorateurs",
+      "description": "Les figures majeures des grandes découvertes maritimes et terrestres à travers les siècles.",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur malouin explore le fleuve Saint-Laurent en 1534 et prend possession du Canada au nom du roi François Ier ?",
+          "reponse": "Jacques Cartier",
+          "explication": "Jacques Cartier effectue trois voyages en Amérique du Nord entre 1534 et 1542, posant les bases de la Nouvelle-France.",
+          "moyen_mnemotechnique": "Cartier a dessiné la 'carte' du golfe et du fleuve Saint-Laurent."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais est le premier Européen à franchir le cap de Bonne-Espérance en 1488, ouvrant la route maritime vers les Indes ?",
+          "reponse": "Bartolomeu Dias",
+          "explication": "Bartolomeu Dias avait d'abord baptisé ce promontoire 'cap des Tempêtes' avant que le roi Jean II de Portugal ne le renomme 'cap de Bonne-Espérance'.",
+          "moyen_mnemotechnique": "Dias a vu le 'jour' (dia en espagnol/portugais) au cap de Bonne-Espérance avant Vasco de Gama."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur et marchand vénitien du XIIIe siècle a dicté le récit de son long périple en Asie et en Chine sous le titre du 'Livre des merveilles' ?",
+          "reponse": "Marco Polo",
+          "explication": "Emprisonné à Gênes, Marco Polo dicte ses voyages à Rustichello de Pise, décrivant la cour de Kubilai Khan et l'Extrême-Orient.",
+          "moyen_mnemotechnique": "Polo a parcouru la Chine jusqu'aux pôles d'influence de Kubilai Khan."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur norvégien est le premier homme à avoir atteint le pôle Sud le 14 décembre 1911, devançant Robert Falcon Scott ?",
+          "reponse": "Roald Amundsen",
+          "explication": "En utilisant des chiens de traîneau et une préparation rigoureuse, Amundsen atteint le pôle Sud un mois avant l'expédition britannique tragique de Scott.",
+          "moyen_mnemotechnique": "Amundsen commence par A comme 'Avance' : il arrive toujours le premier au Sud."
+        }
+      ]
+    },
+    {
+      "titre": "Les éléments du tableau périodique",
+      "description": "Propriétés, découvertes et symboles des corps simples classés par Mendeleïev.",
+      "questions": [
+        {
+          "categorie": "Sciences",
+          "question": "Quel élément chimique gazeux, de symbole N et de numéro atomique 7, compose environ 78 % du volume de l'atmosphère terrestre ?",
+          "reponse": "L'azote",
+          "explication": "Nommé 'azote' par Lavoisier à partir du grec signifiant 'privé de vie', il est désigné sous le terme 'nitrogen' dans la nomenclature internationale.",
+          "moyen_mnemotechnique": "Azote a pour symbole N comme 'Nitrogène'."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel métal alcalinoterreux, de symbole Ca et de numéro atomique 20, est le principal constituant minéral des os et des dents ?",
+          "reponse": "Le calcium",
+          "explication": "Le calcium est l'élément métallique le plus abondant dans le corps humain, essentiel à la minéralisation osseuse et à la contraction musculaire.",
+          "moyen_mnemotechnique": "Le calcium forme le calcaire et consolide le squelette."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel métal précieux blanc-gris de symbole Pt, très résistant à la corrosion et utilisé en joaillerie et pots catalytiques, a le numéro atomique 78 ?",
+          "reponse": "Le platine",
+          "explication": "Découvert par les Espagnols en Amérique qui l'appelaient 'platina' (petit argent par dédain), le platine est l'un des métaux les plus denses et les plus chers.",
+          "moyen_mnemotechnique": "Platine vient de 'plata' (argent en espagnol) mais vaut bien plus que lui."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel métalloïde gris-noir de symbole Si et de numéro atomique 14 est le composant de base des puces électroniques et des semi-conducteurs ?",
+          "reponse": "Le silicium",
+          "explication": "Deuxième élément le plus abondant de la croûte terrestre après l'oxygène, le silicium a donné son nom à la célèbre Silicon Valley californienne.",
+          "moyen_mnemotechnique": "Silicon Valley est la vallée du silicium, le cœur du processeur."
+        }
+      ]
+    },
+    {
+      "titre": "Les chefs-d'œuvre de l'opéra",
+      "description": "Les grandes scènes lyriques, compositeurs et livrets du répertoire classique.",
+      "questions": [
+        {
+          "categorie": "Musique",
+          "question": "Quel compositeur français a créé en 1875 l'opéra-comique 'Carmen', inspiré d'une nouvelle de Prosper Mérimée ?",
+          "reponse": "Georges Bizet",
+          "explication": "Mort prématurément à 36 ans trois mois après la création de Carmen, Bizet n'a jamais su le triomphe planétaire que son œuvre allait connaître.",
+          "moyen_mnemotechnique": "Bizet rime avec 'bohème' et fait chanter 'L'amour est un oiseau rebelle'."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Quel compositeur italien a mis en musique en 1896 les amours tragiques de Rodolfo et Mimì dans 'La Bohème' ?",
+          "reponse": "Giacomo Puccini",
+          "explication": "Inspiré des 'Scènes de la vie de bohème' d'Henri Murger, cet opéra de Puccini est l'un des plus poignants et fréquemment joués au monde.",
+          "moyen_mnemotechnique": "Puccini pleure pour Mimì dans le froid du grenier parisien."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Dans quel opéra de Gioachino Rossini de 1816 retrouve-t-on le barbier Figaro aidant le comte Almaviva à séduire Rosine ?",
+          "reponse": "Le Barbier de Séville",
+          "explication": "Adapté de la comédie de Beaumarchais, cet opéra-bouffe de Rossini contient le célèbre air d'entrée virtuose de Figaro, 'Largo al factotum'.",
+          "moyen_mnemotechnique": "Rossini rase à Séville avant que Mozart ne marie Figaro."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Quel compositeur allemand a composé la tétralogie 'L'Anneau du Nibelung', comprenant 'L'Or du Rhin' et 'La Walkyrie' ?",
+          "reponse": "Richard Wagner",
+          "explication": "Wagner a conçu un cycle monumental de quatre opéras totalisant environ 16 heures de musique, joué dans le palais des festivals de Bayreuth conçu pour l'occasion.",
+          "moyen_mnemotechnique": "Wagner fait vibrer le Ring (anneau) avec ses leitmotive et ses walkyries."
+        }
+      ]
+    },
+    {
+      "titre": "Les îles et archipels du monde",
+      "description": "Géographie insulaire, terres isolées et archipels des océans du globe.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la plus grande île de la mer Méditerranée, séparée de la Calabre italienne par le détroit de Messine ?",
+          "reponse": "La Sicile",
+          "explication": "Avec une superficie d'environ 25 700 km², la Sicile domine la Méditerranée et abrite sur son flanc oriental le volcan actif de l'Etna.",
+          "moyen_mnemotechnique": "La botte italienne semble tirer un coup de pied dans le ballon sicilien."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Séparée de l'Afrique par le canal du Mozambique, quelle grande île a pour capitale Antananarivo ?",
+          "reponse": "Madagascar",
+          "explication": "Quatrième plus grande île du monde par sa superficie, Madagascar possède une biodiversité unique au monde avec de nombreuses espèces endémiques de lémuriens.",
+          "moyen_mnemotechnique": "Madagascar a son 'M' tourné vers le canal du Mozambique."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel archipel volcanique de l'Équateur situé dans le Pacifique a inspiré à Charles Darwin sa théorie de la sélection naturelle ?",
+          "reponse": "Les îles Galápagos",
+          "explication": "Lors de son escale à bord du HMS Beagle en 1835, l'observation des pinsons et des tortues géantes a été déterminante pour la formulation des théories de l'évolution de Darwin.",
+          "moyen_mnemotechnique": "Galápagos fait penser aux carapaces de ses tortues géantes qui ont guidé Darwin."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle île grecque des Cyclades, connue pour ses falaises volcaniques et ses villages blancs d'Oia et Fira, s'appelle aussi Théra ?",
+          "reponse": "Santorin",
+          "explication": "Dévastée vers 1600 avant J.-C. par une éruption minoenne titanesque à l'origine de sa caldeira submergée, Santorin est souvent associée au mythe de l'Atlantide.",
+          "moyen_mnemotechnique": "Santorin est la sainte reine de la caldeira blanche et bleue des Cyclades."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Personnalité historique",
+      "indices": [
+        "J'ai pris le pouvoir en 44 avant notre ère en recevant le titre de dictateur à vie avant d'être assassiné aux ides de mars.",
+        "Issu de la gens Julia, j'ai formé le premier triumvirat avec Pompée et Crassus pour dominer la vie politique romaine.",
+        "J'ai franchi le fleuve Rubicon en prononçant les célèbres mots 'Alea jacta est' pour marcher sur Rome.",
+        "Général victorieux de Vercingétorix lors du siège d'Alésia, je suis l'auteur des 'Commentaires sur la Guerre des Gaules'."
+      ],
+      "reponse": "Jules César",
+      "explication": "Jules César (100 av. J.-C. - 44 av. J.-C.) a conquis la Gaule et provoqué la fin de la République romaine avant de succomber sous 23 coups de poignard au Sénat.",
+      "moyen_mnemotechnique": "César : la couronne de laurier, la guerre des Gaules et les ides de mars."
+    },
+    {
+      "categorie": "Édifice et monument",
+      "indices": [
+        "Construit à partir de 1887 par l'ingénieur Stephen Sauvestre et les ateliers de Levallois-Perret, j'ai failli être démonté au bout de vingt ans.",
+        "Ma station de télégraphie militaire sans fil installée au sommet par le capitaine Ferrié a assuré ma survie patrimoniale.",
+        "Composé de 18 038 pièces de fer puddlé reliées par deux millions et demi de rivets, je culmine aujourd'hui à 330 mètres.",
+        "Inauguré pour l'Exposition universelle de Paris en 1889 au bout du Champ-de-Mars, je suis le symbole mondial de la capitale française."
+      ],
+      "reponse": "La tour Eiffel",
+      "explication": "Conçue par Maurice Koechlin et Émile Nouguier et bâtie par Gustave Eiffel, la 'Dame de fer' fut la plus haute structure artificielle du monde jusqu'en 1930.",
+      "moyen_mnemotechnique": "1889 célèbre le centenaire de la Révolution française avec la tour Eiffel."
+    },
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Je mets en scène un jeune bachelier gascon sans le sou monté à Paris avec une lettre de recommandation pour Monsieur de Tréville.",
+        "L'intrigue principale tourne autour de la récupération de douze ferrets de diamants offerts imprudemment au duc de Buckingham.",
+        "Mon antagoniste féminine principale est la perfide Milady de Winter, agent secret du cardinal de Richelieu.",
+        "Roman de cape et d'épée d'Alexandre Dumas paru en 1844, je scelle l'amitié indéfectible d'Athos, Porthos, Aramis et d'Artagnan."
+      ],
+      "reponse": "Les Trois Mousquetaires",
+      "explication": "Ce chef-d'œuvre du roman historique populaire suit d'Artagnan et ses trois acolytes sous la devise universelle : 'Un pour tous, tous pour un !'.",
+      "moyen_mnemotechnique": "Trois dans le titre, mais quatre bretteurs au combat."
+    },
+    {
+      "categorie": "Géographie",
+      "indices": [
+        "Dans la mythologie romaine, j'abritais la forge souterraine de Vulcain sous mes pentes toujours incandescentes.",
+        "Situé sur la côte orientale de la Sicile près de la ville de Catane, je suis classé au patrimoine mondial de l'UNESCO depuis 2013.",
+        "Mes éruptions basaltiques effusives alternent avec des phases stromboliennes projetant des gerbes de lave et de cendres.",
+        "Célèbre stratovolcan actif d'Italie, je suis le plus haut volcan d'Europe culminant à plus de 3 350 mètres d'altitude."
+      ],
+      "reponse": "L'Etna",
+      "explication": "L'Etna domine la Sicile orientale. Sa hauteur varie constamment au gré des effondrements et des accumulations volcaniques lors de ses fréquentes éruptions.",
+      "moyen_mnemotechnique": "Etna : 'E' pour Europe, volcan suprême au-dessus de la Sicile."
+    },
+    {
+      "categorie": "Sciences",
+      "indices": [
+        "Mon équation de champ publiée à la fin de l'année 1915 relie la courbure géométrique de l'espace-temps à la distribution de masse-énergie.",
+        "J'ai permis d'expliquer avec exactitude l'anomalie séculaire de l'avance du périhélie de la planète Mercure.",
+        "Ma prédiction sur la déviation des rayons lumineux par le champ gravitationnel du Soleil a été confirmée par Arthur Eddington lors de l'éclipse de 1919.",
+        "Théorie physique fondamentale développée par Albert Einstein, je décris la gravitation non comme une force, mais comme une déformation de l'espace et du temps."
+      ],
+      "reponse": "La relativité générale",
+      "explication": "Publiée en 1915, la relativité générale généralise la relativité restreinte de 1905 en intégrant l'équivalence entre gravitation et accélération.",
+      "moyen_mnemotechnique": "Générale englobe la Gravitation, contrairement à la restreinte qui ignore la pesanteur."
+    },
+    {
+      "categorie": "Arts plastiques",
+      "indices": [
+        "Sculptée dans un bloc de marbre de Carrare rejeté par d'autres artistes, j'ai été érigée devant le Palazzo Vecchio en 1504.",
+        "Mon attitude saisit le héros dans l'instant de concentration psychologique précédant son lancer de fronde, dans un contrapposto parfait.",
+        "Commandée par l'Arte della Lana pour la cathédrale Santa Maria del Fiore, je suis aujourd'hui conservée à la Galleria dell'Accademia de Florence.",
+        "Statue colossale de plus de quatre mètres de haut figurant un jeune berger biblique nu, je suis le chef-d'œuvre de Michel-Ange."
+      ],
+      "reponse": "Le David de Michel-Ange",
+      "explication": "Réalisé entre 1501 et 1504 par Michel-Ange âgé de seulement vingt-six ans, 'David' symbolise la liberté et la bravoure de la République florentine face aux tyrans.",
+      "moyen_mnemotechnique": "David terrasse Goliath avec son caillou ; Michel-Ange terrasse le marbre à Florence."
+    },
+    {
+      "categorie": "Cinéma",
+      "indices": [
+        "Produit en 1977 avec des maquettes révolutionnaires conçues par John Dykstra, j'ai révolutionné les effets spéciaux avec la société Industrial Light & Magic.",
+        "Ma partition symphonique aux cuivres héroïques a valu un Oscar mémorable au compositeur américain John Williams.",
+        "Mon récit mythologique initiatique raconte le destin d'un jeune fermier de Tatooine guidé par le vieux chevalier Obi-Wan Kenobi.",
+        "Saga spatiale de George Lucas sous-titrée 'Un nouvel espoir', j'oppose l'Alliance rebelle à l'Étoile noire de Dark Vador."
+      ],
+      "reponse": "Star Wars",
+      "explication": "Sorti en 1977, le premier film Star Wars (renommé plus tard 'Épisode IV : Un nouvel espoir') est devenu un phénomène culturel et cinématographique mondial sans précédent.",
+      "moyen_mnemotechnique": "Guerre des étoiles : sabre laser et souffle de Dark Vador sous les étoiles."
+    },
+    {
+      "categorie": "Botanique et nature",
+      "indices": [
+        "Mon bois imputrescible très riche en acide tannique a servi pendant des siècles à fabriquer les membrures des navires de ligne et les tonneaux de vieillissement.",
+        "Arbre sacré des druides gaulois qui cueillaient le gui à ma cime avec une serpe d'or, je symbolise la robustesse et la pérennité.",
+        "Mon fruit ovoïde à cupule écailleuse est le gland, très apprécié des sangliers et des geais des forêts.",
+        "Arbre tutélaire de la forêt de Tronçais sous lequel le roi Saint Louis rendait la justice, j'appartiens au genre Quercus."
+      ],
+      "reponse": "Le chêne",
+      "explication": "Le chêne (Quercus robur ou Quercus petraea) est l'arbre le plus commun et emblématique des forêts tempérées d'Europe, vénéré depuis l'Antiquité pour sa majesté et sa longévité.",
+      "moyen_mnemotechnique": "Chêne commence par CH comme le 'Cœur' solide du bois de nos forêts."
+    }
+  ]
+}
