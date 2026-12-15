@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-15",
+  "titre_session": "Édition spéciale culture générale du 15 décembre 2026",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "Quel affrontement militaire s'est déroulé le 2 décembre 1805 en Moravie et s'est conclu par la victoire de la Grande Armée de Napoléon Ier sur les troupes austro-russes?",
+      "reponse": "La bataille d'Austerlitz",
+      "explication": "Connue sous le nom de bataille des Trois Empereurs, Austerlitz est considérée comme le chef-d'œuvre tactique de Napoléon Ier.",
+      "moyen_mnemotechnique": "Penser au 2 décembre 1805: exactement un an après le sacre impérial de Napoléon."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle ville située dans la province de l'Ontario est la capitale politique du Canada depuis 1857?",
+      "reponse": "Ottawa",
+      "explication": "La reine Victoria a choisi Ottawa en 1857 comme capitale du Canada en raison de sa position géographique frontalière entre le Québec et l'Ontario.",
+      "moyen_mnemotechnique": "Ottawa commence par un O comme Ontario, la province où elle se trouve."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel élément chimique de symbole Cu et de numéro atomique 29 est un métal de couleur rouge-orange particulièrement conducteur d'électricité?",
+      "reponse": "Le cuivre",
+      "explication": "Le cuivre est l'un des rares métaux à présenter une couleur naturelle différente du gris ou du blanc, et il est essentiel aux réseaux électriques.",
+      "moyen_mnemotechnique": "Cuvre = Cu comme le symbole chimique Cu."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel chef-d'œuvre de Victor Hugo publié en 1862 retrace l'histoire du personnage de Jean Valjean de la prison de Toulon aux barricades parisiennes?",
+      "reponse": "Les Misérables",
+      "explication": "Ce roman social majeur dénonce la pauvreté et les injustices de la société française du XIXe siècle à travers une galerie de personnages inoubliables.",
+      "moyen_mnemotechnique": "Valjean subit la misère, d'où le titre Les Misérables."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur américain est l'auteur de chefs-d'œuvre du cinéma tels que 2001, l'Odyssée de l'espace, Shinning et Orange mécanique?",
+      "reponse": "Stanley Kubrick",
+      "explication": "Stanley Kubrick était réputé pour son perfectionnisme méticuleux, l'originalité de ses cadrages et la richesse thématique de ses films.",
+      "moyen_mnemotechnique": "Kubrick comme un cube, évoquant la précision géométrique de sa mise en scène."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur allemand, figure majeure du romantisme et auteur de neuf symphonies, a composé sa célèbre Hymne à la joie malgré une surdité totale?",
+      "reponse": "Ludwig van Beethoven",
+      "explication": "Né à Bonn en 1770, Beethoven a révolutionné la musique occidentale en faisant la transition entre le classicisme et le romantisme.",
+      "moyen_mnemotechnique": "Beethoven comporte 9 lettres principales pour ses 9 symphonies."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel peintre impressionniste français est l'auteur des tableaux Le Déjeuner sur l'herbe et Olympia, présentés au Salon des refusés en 1863?",
+      "reponse": "Édouard Manet",
+      "explication": "Édouard Manet a fait la transition entre le réalisme et l'impressionnisme, scandalisant souvent le public parisien par ses sujets modernes.",
+      "moyen_mnemotechnique": "Manet avec un A comme Avant-garde, à ne pas confondre avec Monet et ses Nymphéas."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Quel héros de la mythologie grecque, célèbre pour sa force surhumaine, a dû accomplir douze travaux d'une difficulté extrême pour expier ses fautes?",
+      "reponse": "Héraclès",
+      "explication": "Fils de Zeus et d'Alcmène, Héraclès (appelé Hercule chez les Romains) est devenu immortel après l'accomplissement des douze travaux imposés par Eurysthée.",
+      "moyen_mnemotechnique": "Héraclès commence par la gloire d'Héra, la déesse qui a guidé malgré elle sa légende."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Quel sprinter jamaïcain est le détenteur du record du monde du 100 mètres en 9 secondes et 58 centièmes établi à Berlin en 2009?",
+      "reponse": "Usain Bolt",
+      "explication": "Surnommé La Foudre, Usain Bolt a remporté huit médailles d'or olympiques et régné sur les épreuves de sprint de 2008 à 2016.",
+      "moyen_mnemotechnique": "Bolt signifie éclair en anglais, idéal pour le sprinter le plus rapide de l'histoire."
+    },
+    {
+      "categorie": "Anatomie",
+      "question": "Quel organe pair de l'appareil respiratoire humain est logé dans la cavité thoracique et assure les échanges gazeux entre l'air et le sang?",
+      "reponse": "Le poumon",
+      "explication": "Les poumons permettent d'absorber le dioxygène nécessaire aux cellules et d'éliminer le dioxyde de carbone rejeté par l'organisme.",
+      "moyen_mnemotechnique": "Poumon dérive du latin pulmo qui a donné le terme pulmonaire."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Situé dans les Andes à plus de 3800 mètres d'altitude entre le Pérou et la Bolivie, quel est le plus haut lac navigable du monde?",
+      "reponse": "Le lac Titicaca",
+      "explication": "Ce lac sacré pour la civilisation inca abrite de nombreuses îles, notamment les îles flottantes artificielles faites de roseaux totora.",
+      "moyen_mnemotechnique": "Titi pour le Pérou et Caca pour la Bolivie : la frontière sépare les deux syllabes."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quel monarque français de la dynastie des Bourbons, surnommé le Roi-Soleil, a régné pendant plus de 72 ans et fait construire le château de Versailles?",
+      "reponse": "Louis XIV",
+      "explication": "Ascendant sur le trône en 1643 à l'âge de 5 ans, Louis XIV incarna l'apogée de la monarchie absolue de droit divin en France.",
+      "moyen_mnemotechnique": "Louis 14 comme le 14 juillet, chiffre emblématique de l'histoire de France."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les capitales scandinaves et nordiques",
+      "description": "Questions sur les capitales des pays du nord de l'Europe.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle ville au fond d'un fjord est la capitale du royaume de Norvège?",
+          "reponse": "Oslo",
+          "explication": "Oslo est la plus ancienne des capitales scandinaves, fondée vers l'an 1048 par le roi Harald Hardrada.",
+          "moyen_mnemotechnique": "Oslo s'écrit en 4 lettres très simples comme le mot fjord."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Construite sur quatorze îles reliées par une cinquantaine de ponts, quelle ville est la capitale de la Suède?",
+          "reponse": "Stockholm",
+          "explication": "Stockholm est surnommée la Venise du Nord en raison de la présence omniprésente de l'eau dans son paysage urbain.",
+          "moyen_mnemotechnique": "Stockholm signifie l'île des pieux en suédois."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Située sur l'île de Sjælland, quelle métropole est la capitale du royaume du Danemark?",
+          "reponse": "Copenhague",
+          "explication": "Copenhague héberge la célèbre statue de La Petite Sirène en hommage au conteur Hans Christian Andersen.",
+          "moyen_mnemotechnique": "Copenhague évoque le port des marchands (København en danois)."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale la plus septentrionale du monde, chef-lieu de la République d'Islande?",
+          "reponse": "Reykjavik",
+          "explication": "Reykjavik signifie la baie des fumées en raison des sources chaudes géothermiques qui entourent la ville.",
+          "moyen_mnemotechnique": "Reykja signifie fumée comme les geysers de l'Islande."
+        }
+      ]
+    },
+    {
+      "titre": "Les métaux de la table périodique",
+      "description": "Questions portant sur des éléments métalliques identifiables par leurs propriétés et symboles.",
+      "questions": [
+        {
+          "categorie": "Chimie",
+          "question": "Quel métal précieux inaltérable, de symbole Pt et de numéro atomique 78, est couramment utilisé en bijouterie et dans les pots catalytiques?",
+          "reponse": "Le platine",
+          "explication": "Le platine est un métal de transition dense, résistant à la corrosion et extrêmement prisé dans l'industrie chimique et le luxe.",
+          "moyen_mnemotechnique": "Platine a pour symbole Pt (les deux premières lettres du mot)."
+        },
+        {
+          "categorie": "Chimie",
+          "question": "Quel métal léger et très résistant à la corrosion, de symbole Ti, porte le nom des géants de la mythologie grecque?",
+          "reponse": "Le titane",
+          "explication": "Découvert en 1791, le titane est largement utilisé dans l'aéronautique et la médecine pour la fabrication de prothèses.",
+          "moyen_mnemotechnique": "Titane fait référence aux Titans de la mythologie pour sa grande solidité."
+        },
+        {
+          "categorie": "Chimie",
+          "question": "Quel métal précieux brillant de symbole Ag possède la meilleure conductivité thermique et électrique de tous les métaux?",
+          "reponse": "L'argent",
+          "explication": "L'argent vient du latin argentum qui a également donné le symbole chimique Ag.",
+          "moyen_mnemotechnique": "Ag comme Argentum."
+        },
+        {
+          "categorie": "Chimie",
+          "question": "Quel métal alcalin très réactif au contact de l'eau porte le symbole Na et forme le sel de table lorsqu'il est associé au chlore?",
+          "reponse": "Le sodium",
+          "explication": "Le symbole Na vient du latin natrium. Le chlorure de sodium (NaCl) est le composant principal du sel alimentaire.",
+          "moyen_mnemotechnique": "Na comme Natrium pour le Sodium."
+        }
+      ]
+    },
+    {
+      "titre": "Les reines et régentes de France",
+      "description": "Questions sur des figures féminines influentes de l'histoire de la monarchie française.",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quelle princesse espagnole, épouse de Louis VIII et mère de Saint Louis, a exercé la régence du royaume de France avec fermeté au XIIIe siècle?",
+          "reponse": "Blanche de Castille",
+          "explication": "Blanche de Castille s'est illustrée en défendant le domaine royal contre les barons révoltés pendant la minorité de son fils Louis IX.",
+          "moyen_mnemotechnique": "Blanche comme la pureté et la dévotion de la mère de Saint Louis."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quelle reine de France, seconde épouse d'Henri IV, a exercé la régence à la mort de son mari et fait construire le palais du Luxembourg à Paris?",
+          "reponse": "Marie de Médicis",
+          "explication": "Issue de la puissante famille florentine des Médicis, elle fut la mère du roi Louis XIII.",
+          "moyen_mnemotechnique": "Marie de Médicis fait construire le Luxembourg dans le style italien."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quelle princesse bavaroise, épouse du roi fou Charles VI, a signé le traité de Troyes en 1420 déshéritant le dauphin au profit du roi d'Angleterre?",
+          "reponse": "Isabeau de Bavière",
+          "explication": "Son rôle pendant la guerre de Cent Ans a été vivement critiqué par les historiographes français ultérieurs.",
+          "moyen_mnemotechnique": "Isabeau de Bavière associée au désastreux traité de Troyes."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quelle fille d'Henri II et de Catherine de Médicis, surnommée La reine Margot, fut la première épouse du roi Henri IV?",
+          "reponse": "Marguerite de Valois",
+          "explication": "Son mariage avec Henri de Navarre en 1572 fut suivi quelques jours plus tard par le massacre de la Saint-Barthélemy.",
+          "moyen_mnemotechnique": "Margot est le diminutif célèbre de Marguerite."
+        }
+      ]
+    },
+    {
+      "titre": "Les grands fleuves d'Europe",
+      "description": "Questions de géographie sur les cours d'eau majeurs du continent européen.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quel grand fleuve d'Europe centrale prend sa source dans la Forêt-Noire et se jette dans la mer Noire après avoir traversé quatre capitales?",
+          "reponse": "Le Danube",
+          "explication": "Le Danube traverse ou borde l'Allemagne, l'Autriche, la Slovaquie, la Hongrie, la Croatie, la Serbie, la Roumanie, la Bulgarie, la Moldavie et l'Ukraine.",
+          "moyen_mnemotechnique": "Danube comme le Beau Danube bleu de Strauss."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel fleuve d'Europe occidentale prend sa source en Suisse, sert de frontière naturelle entre la France et l'Allemagne, et se jette dans la mer du Nord?",
+          "reponse": "Le Rhin",
+          "explication": "Le Rhin est l'une des voies navigables les plus fréquentées et les plus stratégiques du monde depuis l'Antiquité.",
+          "moyen_mnemotechnique": "Rhin se jette dans la mer du Nord après avoir arrosé la vallée rhénane."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel est le plus long fleuve d'Europe, coulant entièrement en Russie sur plus de 3500 kilomètres avant d'atteindre la mer Caspienne?",
+          "reponse": "La Volga",
+          "explication": "Considérée comme le fleuve national de la Russie, la Volga draine un bassin versant couvrant près d'un tiers de la Russie européenne.",
+          "moyen_mnemotechnique": "Volga commence par V comme Vaste pour le plus long fleuve d'Europe."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel fleuve d'Europe centrale prend sa source en République tchèque dans les monts des Géants et se jette dans la mer du Nord à Hambourg?",
+          "reponse": "L'Elbe",
+          "explication": "L'Elbe a représenté une ligne de démarcation historique importante entre l'Est et l'Ouest lors de la Seconde Guerre mondiale.",
+          "moyen_mnemotechnique": "Elbe passe par la grande ville portuaire de Hambourg."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Personnage historique",
+      "indices": [
+        "Je suis un homme d'État nord-américain du XIXe siècle dont la présidence a été marquée par une guerre civile dévastatrice.",
+        "Grand orateur, j'ai prononcé le célèbre discours de Gettysburg en 1863 pour honorer les soldats tombés au combat.",
+        "Seizième président des États-Unis, j'ai promulgué la Déclaration d'émancipation abolissant l'esclavage.",
+        "Mon visage au haut-de-forme est sculpté dans le mont Rushmore et je figure sur les pièces de 1 cent."
+      ],
+      "reponse": "Abraham Lincoln",
+      "explication": "Abraham Lincoln a préservé l'Union américaine pendant la guerre de Sécession et a aboli l'esclavage avant d'être assassiné au théâtre Ford en 1865.",
+      "moyen_mnemotechnique": "Lincoln est le 16e président, associé au chapeau haut-de-forme et à l'abolition de l'esclavage."
+    },
+    {
+      "categorie": "Monument",
+      "indices": [
+        "Inaugurée à la fin du XIXe siècle pour célébrer le centenaire de la Révolution française, je fus la plus haute structure au monde pendant 41 ans.",
+        "Mon concepteur est un ingénieur dijonnais renommé qui a également conçu le viaduc de Garabit.",
+        "Construite en fer puddlé sur le Champ-de-Mars à Paris, je pèse plus de 10 000 tonnes.",
+        "Surnommée la Dame de fer, je suis le symbole mondialement célèbre de la capitale française."
+      ],
+      "reponse": "La tour Eiffel",
+      "explication": "Érigée pour l'Exposition universelle de 1889 par Gustave Eiffel, ce monument emblématique attire plusieurs millions de visiteurs par an.",
+      "moyen_mnemotechnique": "Tour Eiffel = Eiffel = Exposition 1889."
+    },
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Ce roman d'aventures publié en 1844 suit le destin d'un jeune marin injustement emprisonné le jour de ses fiançailles.",
+        "L'intrigue commence dans le port de Marseille au moment des Cent-Jours et s'achève par une vengeance méthodique.",
+        "Le héros s'évade du château d'If après quatorze années de réclusion grâce à l'abbé Faria qui lui révèle un trésor.",
+        "Écrit par Alexandre Dumas, ce chef-d'œuvre a pour personnage principal Edmond Dantès."
+      ],
+      "reponse": "Le Comte de Monte-Cristo",
+      "explication": "Ce roman colossal de Dumas explore les thèmes de la justice, du pardon et de la vengeance à travers le personnage d'Edmond Dantès.",
+      "moyen_mnemotechnique": "Monte-Cristo évoque l'île italienne où est caché le trésor d'Edmond Dantès."
+    },
+    {
+      "categorie": "Zoologie",
+      "indices": [
+        "Je suis un oiseau marin de grande taille vivant exclusivement dans le continent le plus froid du globe.",
+        "Capable de plonger à plus de 500 mètres de profondeur pour chasser des poissons, je ne peux absolument pas voler.",
+        "Les mâles de mon espèce couvent un œuf unique posé sur leurs pattes durant le rigoureux hiver antarctique.",
+        "Star du film documentaire de Luc Jacquet sorti en 2005, je suis le plus grand de tous les manchots."
+      ],
+      "reponse": "Le manchot empereur",
+      "explication": "Adapté aux conditions thermiques les plus extrêmes de la planète, le manchot empereur est remarquable pour ses rassemblements en tortue (la formation de la tortue humaine).",
+      "moyen_mnemotechnique": "Empereur car c'est le plus grand et le plus majestueux des manchots."
+    },
+    {
+      "categorie": "Géographie",
+      "indices": [
+        "Fondée au Xe siècle par la dynastie des Fatimides, je suis la plus grande métropole du monde arabe.",
+        "Bordée par le Nil, j'abrite la célèbre université musulmane sunnite d'Al-Azhar.",
+        "À proximité de mon centre urbain se dresse le plateau de Gizeh et ses célèbres sépultures pharaoniques.",
+        "Capitale politique et culturelle de l'Égypte, je suis surnommée la ville aux mille minarets."
+      ],
+      "reponse": "Le Caire",
+      "explication": "Le Caire est une mégapole d'Afrique du Nord riche d'un patrimoine historique qui s'étend sur plusieurs millénaires.",
+      "moyen_mnemotechnique": "Le Caire = Caire signifie La Victorieuse en arabe (Al-Qāhira)."
+    },
+    {
+      "categorie": "Histoire",
+      "indices": [
+        "Cet événement géopolitique majeur survenu à la fin du XXe siècle marque le début de la fin du bloc soviétique en Europe.",
+        "Surnommé le mur de la honte par les Occidentaux, l'ouvrage de maçonnerie avait été édifié en 1961.",
+        "Dans la nuit du 9 novembre 1989, la population en liesse a commencé à détruire cet ouvrage de séparation.",
+        "Il s'agit de la destruction de la frontière en béton qui séparait la capitale allemande en deux secteurs."
+      ],
+      "reponse": "La chute du mur de Berlin",
+      "explication": "La chute du mur de Berlin a symbolisé la fin de la guerre froide et a ouvert la voie à la réunification de l'Allemagne en 1990.",
+      "moyen_mnemotechnique": "9 novembre 1989 (9/11/89) : la nuit de l'ouverture du mur."
+    },
+    {
+      "categorie": "Instrument de musique",
+      "indices": [
+        "Instrument à vent de la famille des bois, je suis fabriqué le plus souvent en bois d'ébène et muni de clés en métal.",
+        "Mon invention au début du XVIIIe siècle à Nuremberg par Johann Christoph Denner dérive du chalumeau.",
+        "Je possède une perce cylindrique et mon embouchure est garnie d'une anche simple en roseau.",
+        "Mon répertoire compte un célèbre concerto en la majeur composé par Wolfgang Amadeus Mozart."
+      ],
+      "reponse": "La clarinette",
+      "explication": "La clarinette se distingue par son timbre chaud dans le registre grave (chalumeau) et brillant dans le registre aigu.",
+      "moyen_mnemotechnique": "Clarinette dérive du mot clair, évoquant la pureté de son son."
+    },
+    {
+      "categorie": "Mythologie",
+      "indices": [
+        "Titan de la première génération dans la mythologie grecque, mon nom signifie celui qui réfléchit à l'avance.",
+        "J'ai façonné les premiers hommes à partir d'argile et d'eau avant de leur faire don du feu divin.",
+        "Pour me punir d'avoir trompé Zeus, le roi des dieux m'a fait enchaîner sur un rocher du mont Caucase.",
+        "Chaque jour, un aigle géant venait me dévorer le foie qui repoussait durant la nuit."
+      ],
+      "reponse": "Prométhée",
+      "explication": "Prométhée est la figure mythologique du bienfaiteur de l'humanité, puni par les dieux et finalement délivré par le héros Héraclès.",
+      "moyen_mnemotechnique": "Prométhée = Projet/Promesse d'avenir pour les hommes en leur apportant le feu."
+    }
+  ]
+}
