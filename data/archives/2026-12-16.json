@@ -1,326 +1,326 @@
 {
   "date_generation": "2026-12-16",
-  "titre_session": "Grand Quiz de la Culture Générale - Émission Spéciale",
+  "titre_session": "Édition du 16 décembre 2026 - Le Grand Jeu de Culture Générale",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "Quelle bataille majeure s'est déroulée le 18 juin 1815 en Belgique et a marqué la fin définitive du règne de Napoléon Ier ?",
-      "reponse": "La bataille de Waterloo",
-      "explication": "La bataille de Waterloo a opposé l'armée française aux forces alliées menées par le duc de Wellington et le maréchal Blücher. Sa défaite a conduit à la seconde abdication de Napoléon Ier.",
-      "moyen_mnemotechnique": "Waterloo commence par W comme Wellington, le vainqueur de Napoléon."
+      "question": "En 1859, quelle bataille remportée par l'armée française et les troupes sarde contre l'Autriche a inspiré à Henri Dunant la création de la Croix-Rouge ?",
+      "reponse": "La bataille de Solférino",
+      "explication": "Le spectacle désolant de milliers de blessés laissés sans soins après la bataille de Solférino le 24 juin 1859 incita le Suisse Henri Dunant à fonder le Comité international de la Croix-Rouge.",
+      "moyen_mnemotechnique": "Associer Solférino à Soins pour se rappeler l'origine de la Croix-Rouge."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel vaste lac d'Afrique de l'Est, partagé entre la Ouganda, le Kenya et la Tanzanie, est le plus grand lac tropical du monde ?",
-      "reponse": "Le lac Victoria",
-      "explication": "Nommé en l'honneur de la reine Victoria par l'explorateur John Hanning Speke en 1858, ce lac est également la principale source du Nil Blanc.",
-      "moyen_mnemotechnique": "Victoria reine du Royaume-Uni donne son nom au plus grand lac africain."
+      "question": "Quelle ville est la capitale politique et administrative du Kenya depuis 1907 ?",
+      "reponse": "Nairobi",
+      "explication": "Initialement simple campement ferroviaire fondé en 1899, Nairobi s'est rapidement développée pour devenir la capitale de l'Afrique orientale britannique puis du Kenya indépendant.",
+      "moyen_mnemotechnique": "Nairobi commence par N comme la « Nature » des parcs kényans."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel élément chimique de symbole K et de numéro atomique 19 est un métal alcalin essentiel au fonctionnement des cellules nerveuses ?",
-      "reponse": "Le potassium",
-      "explication": "Le symbole K provient du mot néo-latin kalium. Le potassium joue un rôle crucial dans le maintien du potentiel de membrane cellulaire et le rythme cardiaque.",
-      "moyen_mnemotechnique": "Le symbole K vient du mot Kalium, rappelant le potassium."
+      "question": "Quel métal léger, représenté par le symbole Mg et de numéro atomique 12, brûle avec une lumière blanche très vive ?",
+      "reponse": "Le magnésium",
+      "explication": "Le magnésium est un métal alcalino-terreux abondant dans la croûte terrestre et dans le corps humain. Il était autrefois utilisé dans les flashs photographiques.",
+      "moyen_mnemotechnique": "Mg = Magnésium = Magnesium Flash."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel roman de Gustave Flaubert paru en 1857 raconte le destin tragique d'Emma, épouse d'un médecin de province malheureuse en amour ?",
-      "reponse": "Madame Bovary",
-      "explication": "Chef-d'œuvre du réalisme, Madame Bovary a valu à Gustave Flaubert un procès pour outrage aux bonnes mœurs dont il fut acquitté.",
-      "moyen_mnemotechnique": "Bovary comme Emma Bovary, l'héroïne romantique normande de Flaubert."
+      "question": "Quel roman de Victor Hugo paru en 1831 met en scène le sonneur de cloches Quasimodo et la bohémienne Esmeralda ?",
+      "reponse": "Notre-Dame de Paris",
+      "explication": "Chef-d'œuvre du roman historique romantique, Notre-Dame de Paris visait également à sensibiliser le public à la préservation du patrimoine architectural gothique.",
+      "moyen_mnemotechnique": "Quasimodo habite les tours de la cathédrale Notre-Dame."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur américain a coécrit, réalisé et interprété le chef-d'œuvre du cinéma 'Citizen Kane' en 1941 ?",
-      "reponse": "Orson Welles",
-      "explication": "Âgé de seulement 25 ans à la sortie du film, Orson Welles a révolutionné la mise en scène cinématographique par l'usage de la profondeur de champ et de la contre-plongée.",
-      "moyen_mnemotechnique": "Orson Welles a crée Citizen Kane à l'âge d'or d'Hollywood."
+      "question": "Quel réalisateur français figure emblématique de la Nouvelle Vague a dirigé 'Les Quatre Cents Coups' et 'Le Dernier Métro' ?",
+      "reponse": "François Truffaut",
+      "explication": "Critique aux Cahiers du cinéma puis réalisateur majeur, François Truffaut a marqué le cinéma français par son cycle dédié au personnage d'Antoine Doinel.",
+      "moyen_mnemotechnique": "Truffaut commence par T comme 'Tournage' et 'Truffes' de cinéma."
     },
     {
       "categorie": "Musique",
-      "question": "Quel compositeur autrichien romantique est l'auteur de la célèbre 'Symphonie inachevée' n° 8 et du lied 'Le Roi des Aulnes' ?",
-      "reponse": "Franz Schubert",
-      "explication": "Maître incontesté du lied romantique allemand, Franz Schubert est mort prématurément à 31 ans en laissant plus de 600 lieder et 9 symphonies.",
-      "moyen_mnemotechnique": "Schubert commence par S comme Symphonie inachevée."
+      "question": "Quel compositeur russe du XIXe siècle a composé la musique des ballets 'Le Lac des cygnes' et 'Casse-Noisette' ?",
+      "reponse": "Pyotr Ilitch Tchaïkovski",
+      "explication": "Maître incontesté de la musique romantique russe, Tchaïkovski a révolutionné la musique de ballet en lui donnant une profondeur symphonique inédite.",
+      "moyen_mnemotechnique": "Tchaïkovski rhymes with Cygne dans la grande tradition russe."
     },
     {
       "categorie": "Arts",
-      "question": "Quel peintre français postimpressionniste, célèbre pour ses séries sur la Montagne Sainte-Victoire, est considéré comme le père de l'art moderne ?",
-      "reponse": "Paul Cézanne",
-      "explication": "Originaire d'Aix-en-Provence, Paul Cézanne a géométrisé les formes du paysage, ouvrant directement la voie au cubisme de Picasso et Braque.",
-      "moyen_mnemotechnique": "Cézanne a peint la Montagne Sainte-Victoire depuis Aix-en-Provence."
+      "question": "Quel sculpteur français est l'auteur des célèbres œuvres en bronze 'Le Penseur' et 'Le Baiser' ?",
+      "reponse": "Auguste Rodin",
+      "explication": "Considéré comme l'un des pères de la sculpture moderne, Rodin a conçu 'Le Penseur' à l'origine pour faire partie de sa monumentale 'Porte de l'Enfer'.",
+      "moyen_mnemotechnique": "Rodin et sa Pense d'Or (Penseur)."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quelle déesse de la sagesse, de la stratégie militaire et des artisans est sortie armée de la tête de Zeus ?",
-      "reponse": "Athéna",
-      "explication": "Athéna est la protectrice de la cité d'Athènes. Elle a pour attributs la chouette, l'olivier et la lance avec l'égide.",
-      "moyen_mnemotechnique": "Athéna protegeoit Athènes avec sa chouette et son casque."
+      "question": "Dans la mythologie grecque, quel dieu de la guerre sanguinaire correspond au Mars des Romains ?",
+      "reponse": "Arès",
+      "explication": "Fils de Zeus et d'Héra, Arès personnifie la violence brute et la fureur du combat, contrairement à sa sœur Athéna qui incarne la stratégie militaire.",
+      "moyen_mnemotechnique": "Arès aime les Armes et la fureur."
     },
     {
       "categorie": "Sport",
-      "question": "Quel nageur américain est le sportif le plus titré de l'histoire des Jeux olympiques avec 28 médailles dont 23 en or ?",
-      "reponse": "Michael Phelps",
-      "explication": "Surnommé 'La Balle de Baltimore', Michael Phelps a dominé la natation mondiale de 2004 à 2016, réalisant l'exploit de 8 titres d'or à Pékin en 2008.",
-      "moyen_mnemotechnique": "Phelps détient le record absolu d'or aux JO."
+      "question": "Quel athlète américain a remporté 9 médailles d'or olympiques en sprint et saut en longueur entre 1984 et 1996 ?",
+      "reponse": "Carl Lewis",
+      "explication": "Surnommé 'Le Fils du Vent', Carl Lewis a égalé le record de Jesse Owens en remportant 4 médailles d'or lors des Jeux olympiques de Los Angeles en 1984.",
+      "moyen_mnemotechnique": "Lewis a des ailes d'or aux pieds."
     },
     {
       "categorie": "Anatomie",
-      "question": "Quels organes pairs en forme de haricot filtrent le sang pour éliminer les déchets sous forme d'urine ?",
-      "reponse": "Les reins",
-      "explication": "Les reins contiennent environ un million de néphrons chacun qui assurent la filtration du plasma sanguin et le maintien de l'équilibre hydrique.",
-      "moyen_mnemotechnique": "Les reins ont la forme de deux haricots situés dans le bas du dos."
+      "question": "Quel est le plus volumineux des organes internes du corps humain, responsable de la sécrétion de la bile ?",
+      "reponse": "Le foie",
+      "explication": "Le foie est une usine métabolique essentielle qui assure plus de 500 fonctions vitales, notamment la détoxification du sang et la production de bile.",
+      "moyen_mnemotechnique": "Le foie fait la bile (et c'est la plus grande usine du corps)."
     },
     {
       "categorie": "Géographie",
-      "question": "Quelle ville est la capitale constitutionnelle et judiciaire de la Bolivie, même si La Paz est le siège du gouvernement ?",
-      "reponse": "Sucre",
-      "explication": "Fondée en 1538 sous le nom de Chuquisaca, la ville a été rebaptisée Sucre en 1839 en hommage au maréchal Antonio José de Sucre.",
-      "moyen_mnemotechnique": "Sucre est la capitale officielle, douce comme son nom."
+      "question": "Quel grand lac d'Afrique centrale est le plus long lac d'eau douce du monde ?",
+      "reponse": "Le lac Tanganyika",
+      "explication": "S'étendant sur environ 673 kilomètres de long, le lac Tanganyika bordé par quatre pays contient près de 18% des réserves mondiales d'eau douce de surface.",
+      "moyen_mnemotechnique": "Tanganyika est Long-ganyika (le plus long lac)."
     },
     {
-      "categorie": "Théâtre",
-      "question": "Quel dramaturge français a écrit en 1897 la célèbre pièce 'Cyrano de Bergerac' ?",
-      "reponse": "Edmond Rostand",
-      "explication": "Edmond Rostand a obtenu un succès retentissant avec cette comédie héroïque en vers célébrant l'esprit français et le panache de Cyrano.",
-      "moyen_mnemotechnique": "Rostand a redonné du panache au théâtre avec Cyrano."
+      "categorie": "Histoire",
+      "question": "Quelle bataille décisive de 1066 a permis à Guillaume le Conquérant de monter sur le trône d'Angleterre ?",
+      "reponse": "La bataille de Hastings",
+      "explication": "Opposant les troupes normandes de Guillaume aux Anglo-Saxons du roi Harold II, la bataille de Hastings est immortalisée sur la célèbre tapisserie de Bayeux.",
+      "moyen_mnemotechnique": "Hastings a hissé Guillaume sur le trône."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les capitales d'Asie du Sud-Est",
-      "description": "Questions sur les villes capitales des pays membres de l'ASEAN",
+      "titre": "Capitales d'Afrique de l'Ouest",
+      "description": "Questions sur les villes capitales des nations ouest-africaines.",
       "questions": [
         {
           "categorie": "Géographie",
-          "question": "Quelle ville traversée par le fleuve Chao Phraya est la capitale du royaume de Thaïlande ?",
-          "reponse": "Bangkok",
-          "explication": "Bangkok, appelée Krung Thep en thaï, est la métropole politique, économique et culturelle majeure de la Thaïlande.",
-          "moyen_mnemotechnique": "Bangkok est la capitale des temples thaïlandais."
+          "question": "Quelle ville côtière est la capitale du Sénégal et la métropole la plus occidentale d'Afrique continentale ?",
+          "reponse": "Dakar",
+          "explication": "Dakar est située sur la presqu'île du Cap-Vert et constitue un port stratégique historique entre l'Europe, l'Afrique et les Amériques.",
+          "moyen_mnemotechnique": "Dakar est tout au bout du Cap-Vert à l'Ouest."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle ville située au bord du fleuve Rouge est la capitale politique du Viêt Nam ?",
-          "reponse": "Hanoï",
-          "explication": "Capital du pays réunifié depuis 1976, Hanoï est célèbre pour son quartier ancien et ses lacs au cœur de la ville.",
-          "moyen_mnemotechnique": "Hanoï est au nord du Viêt Nam sur le fleuve Rouge."
+          "question": "Quelle ville abritant la basilique Notre-Dame de la Paix est la capitale politique de la Côte d'Ivoire depuis 1983 ?",
+          "reponse": "Yamoussoukro",
+          "explication": "Ville natale du président Félix Houphouët-Boigny, Yamoussoukro est devenue la capitale politique officielle, bien qu'Abidjan demeure le cœur économique.",
+          "moyen_mnemotechnique": "Yamoussoukro = la Grande Basilique ivoirienne."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle capitale des Philippines est située sur l'île de Luçon dans une baie très abritée ?",
-          "reponse": "Manille",
-          "explication": "Fondée au XVIe siècle par les Espagnols, Manille est aujourd'hui le centre d'une gigantesque agglomération métropolitaine.",
-          "moyen_mnemotechnique": "Manille se trouve sur l'île principale de Luçon aux Philippines."
+          "question": "Quelle ville traversée par le fleuve Niger est la capitale et la plus grande ville du Mali ?",
+          "reponse": "Bamako",
+          "explication": "Bamako signifie 'crocodile river' en bambara. C'est l'une des villes dont la croissance démographique est la plus rapide d'Afrique.",
+          "moyen_mnemotechnique": "Bamako sur le Niger au Mali."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle ville construite ex nihilo au début des années 2000 a remplacé Rangoun comme capitale officielle de la Birmanie en 2005 ?",
-          "reponse": "Naypyidaw",
-          "explication": "Naypyidaw signifie 'demeure des rois'. La junta militaire y a transféré l'administration centrale en novembre 2005.",
-          "moyen_mnemotechnique": "Naypyidaw est la nouvelle capitale birmane construite dans les terres."
+          "question": "Quelle ville au nom poétique désignant 'là où on reçoit les honneurs' est la capitale du Burkina Faso ?",
+          "reponse": "Ouagadougou",
+          "explication": "Souvent abrégée en 'Ouaga', la capitale burkinabé est mondialement connue pour accueillir le FESPACO, grand festival du cinéma africain.",
+          "moyen_mnemotechnique": "Ouaga est le cœur culturel du Burkina Faso."
         }
       ]
     },
     {
-      "titre": "Les premiers éléments du tableau périodique",
-      "description": "Questions sur la chimie des éléments légers ordonnés par numéro atomique",
+      "titre": "Les éléments halogènes",
+      "description": "Les éléments chimiques appartenant au groupe 17 du tableau périodique.",
       "questions": [
         {
           "categorie": "Chimie",
-          "question": "Quel est l'élément le plus abondant de l'Univers, de symbole H et de numéro atomique 1 ?",
-          "reponse": "L'hydrogène",
-          "explication": "L'hydrogène constitue environ 75 % de la masse de la matière baryonique de l'Univers et alimente la fusion au cœur des étoiles.",
-          "moyen_mnemotechnique": "Hydrogène est le numéro 1 universel."
+          "question": "Quel élément chimique le plus électronégatif du tableau périodique porte le symbole F et le numéro atomique 9 ?",
+          "reponse": "Le fluor",
+          "explication": "Le fluor est un gaz jaune pâle extrêmement réactif. Ses composés sont largement utilisés dans l'hygiène dentaire et l'industrie.",
+          "moyen_mnemotechnique": "F = Fluor = Fluide dentaire."
         },
         {
           "categorie": "Chimie",
-          "question": "Quel métal alcalin léger de symbole Li et de numéro atomique 3 est largement utilisé dans la fabrication des batteries rechargeables ?",
-          "reponse": "Le lithium",
-          "explication": "Le lithium est le métal le plus léger et possède le plus fort potentiel électrochimique, idéal pour le stockage d'énergie.",
-          "moyen_mnemotechnique": "Lithium donne son Li aux batteries modernes."
+          "question": "Quel halogène de symbole Cl et de numéro atomique 17 est couramment utilisé pour désinfecter l'eau des piscines ?",
+          "reponse": "Le chlore",
+          "explication": "Isolé par Carl Wilhelm Scheele en 1774, le chlore est un gaz verdâtre étouffant, indispensable à la production d'eau potable et d'eau de Javel.",
+          "moyen_mnemotechnique": "Cl = Chlore = Clair comme l'eau des piscines."
         },
         {
           "categorie": "Chimie",
-          "question": "Quel élément chimique de symbole Be et de numéro atomique 4 est un métal alcalino-terreux toxique mais très résistant ?",
-          "reponse": "Le béryllium",
-          "explication": "Le béryllium est apprécié en aéronautique et dans le spatial pour sa faible densité et sa grande rigidité thermique.",
-          "moyen_mnemotechnique": "Béryllium a pour symbole Be et numéro atomique 4."
+          "question": "Quel est le seul élément non-métallique liquide à température ambiante, de symbole Br et de couleur rouge-brun ?",
+          "reponse": "Le brome",
+          "explication": "Découvert par Antoine-Jérôme Balard en 1826, le brome dégage des vapeurs suffocantes qui lui ont valu son nom dérivé du grec bromos signant puanteur.",
+          "moyen_mnemotechnique": "Br = Brome = Brun et Brûlant."
         },
         {
           "categorie": "Chimie",
-          "question": "Quel métalloïde de symbole B et de numéro atomique 5 est utilisé dans l'industrie du verre borosilicaté type Pyrex ?",
-          "reponse": "Le bore",
-          "explication": "Le bore possède des propriétés uniques entre métaux et non-métaux, augmentant la résistance thermique des verres.",
-          "moyen_mnemotechnique": "Bore comme B, le 5e élément du tableau."
+          "question": "Quel halogène solide de couleur violet-noir, de symbole I et de numéro atomique 53, est essentiel au fonctionnement de la thyroïde ?",
+          "reponse": "L'iode",
+          "explication": "Découvert par Bernard Courtois dans les cendres d'algues marines, l'iode se sublime en une vapeur violette remarquable lorsqu'on le chauffe.",
+          "moyen_mnemotechnique": "Iode = V-I-olet et th-Y-roïde."
         }
       ]
     },
     {
-      "titre": "Les grandes batailles de l'Antiquité",
-      "description": "Questions sur les affrontements militaires majeurs du monde antique",
+      "titre": "Les tragédies de Jean Racine",
+      "description": "Les grands chefs-d'œuvre du théâtre classique du XVIIe siècle.",
       "questions": [
         {
-          "categorie": "Histoire",
-          "question": "En 490 av. J.-C., quelle bataille vit la victoire des Athéniens commandés par Miltiade sur l'armée perse de Darius Ier ?",
-          "reponse": "La bataille de Marathon",
-          "explication": "Cette victoire majeure de la première guerre médique a donné son nom à la célèbre épreuve de course à pied d'endurance.",
-          "moyen_mnemotechnique": "Marathon rappelle la course mythique de Pheidippidès vers Athènes."
+          "categorie": "Théâtre",
+          "question": "Quelle tragédie de Racine créée en 1667 raconte le dilemme de la veuve d'Hector pressée d'épouser Pyrrhus pour sauver son fils ?",
+          "reponse": "Andromaque",
+          "explication": "Cette pièce illustre la chaîne amoureuse tragique typiquement racinienne : Oreste aime Hermione qui aime Pyrrhus qui aime Andromaque qui aime Hector.",
+          "moyen_mnemotechnique": "Andromaque = Amour impossible après Troie."
         },
         {
-          "categorie": "Histoire",
-          "question": "En 480 av. J.-C., dans quel défilé rocheux le roi spartiate Léonidas a-t-il freiné l'armée de Xerxès Ier avec ses 300 soldats ?",
-          "reponse": "La bataille des Thermopyles",
-          "explication": "Malgré leur sacrifice ultime après une trahison, Léonidas et ses hommes sont devenus le symbole universel du courage militaire.",
-          "moyen_mnemotechnique": "Thermopyles signifie 'portes chaudes' en grec."
+          "categorie": "Théâtre",
+          "question": "Dans quelle tragédie de 1677 l'épouse de Thésée brûle-t-elle d'une passion coupable pour son beau-fils Hippolyte ?",
+          "reponse": "Phèdre",
+          "explication": "Sommet du théâtre classique français, Phèdre explore la culpabilité, la fatalité et les ravages d'une passion ravageuse insoumise à la raison.",
+          "moyen_mnemotechnique": "Phèdre souffre pour Hippolyte."
         },
         {
-          "categorie": "Histoire",
-          "question": "En 331 av. J.-C., quelle bataille décisive permit à Alexandre le Grand de vaincre le roi perse Darius III et d'anéantir l'Empire achéménide ?",
-          "reponse": "La bataille de Gaugamèles",
-          "explication": "Se déroulant près de l'actuelle Erbil en Irak, cette victoire a scellé la conquête de la Perse par l'armée macédonienne.",
-          "moyen_mnemotechnique": "Gaugamèles a offert la Perse à Alexandre le Grand."
+          "categorie": "Théâtre",
+          "question": "Quelle pièce de Racine met en scène l'empereur Néron empoisonnant le fils légitime de Claude pour assurer son pouvoir ?",
+          "reponse": "Britannicus",
+          "explication": "Créée en 1669, la pièce dépeint la naissance politique d'un monstre, montrant la détérioration morale progressive du jeune empereur Néron.",
+          "moyen_mnemotechnique": "Britannicus subit le venin de Néron."
         },
         {
-          "categorie": "Histoire",
-          "question": "En 216 av. J.-C., quelle bataille d'Italie vit la victoire tactique écrasante de Hannibal Barca sur les légions romaines ?",
-          "reponse": "La bataille de Cannes",
-          "explication": "Grâce à une manœuvre d'encerclement en double enveloppement parfaite, le général carthaginois a anéanti l'armée romaine.",
-          "moyen_mnemotechnique": "Cannes est le chef-d'œuvre tactique du général Hannibal."
+          "categorie": "Théâtre",
+          "question": "Quelle tragédie de 1670 met en scène l'empereur Titus contraint par la raison d'État de renoncer à la reine de Judée qu'il aime ?",
+          "reponse": "Bérénice",
+          "explication": "Chef-d'œuvre de sobriété dramatique, la pièce est célèbre pour son ton élégiaque et sa formule 'invitus invitam' (contre son gré, contre le sien).",
+          "moyen_mnemotechnique": "Bérénice et Titus pleurent sans mourir."
         }
       ]
     },
     {
-      "titre": "Les romans des Rougon-Macquart d'Émile Zola",
-      "description": "Questions sur la célèbre fresque romanesque sous le Second Empire",
+      "titre": "Les grands navigateurs",
+      "description": "Les grands pères des grandes découvertes maritimes.",
       "questions": [
         {
-          "categorie": "Littérature",
-          "question": "Quel roman publié en 1885 décrit la grève dramatique des mineurs de fond dans le Nord de la France incarnés par Étienne Lantier ?",
-          "reponse": "Germinal",
-          "explication": "Germinal est le 13e roman de la série et tire son titre du mois du calendrier républicain associé au renouveau du printemps.",
-          "moyen_mnemotechnique": "Germinal fait germer la révolte des mineurs."
+          "categorie": "Histoire",
+          "question": "Quel navigateur génois au service de la couronne d'Espagne a atteint les Antilles en 1492 en cherchant la route des Indes ?",
+          "reponse": "Christophe Colomb",
+          "explication": "À bord de la Santa Maria, la Pinta et la Niña, Colomb accosta sur l'île de Guanahani le 12 octobre 1492, marquant le début de la colonisation européenne.",
+          "moyen_mnemotechnique": "1492 = Colomb découvre l'Amérique."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quel roman de 1877 raconte le déclin d'Gervaise Macquart Sommier ravagée par l'alcoolisme dans Paris ?",
-          "reponse": "L'Assommoir",
-          "explication": "Premier grand succès populaire de Zola, ce roman tire son nom de l'assommoir du père Colombe, débit de boisson du quartier de la Goutte d'Or.",
-          "moyen_mnemotechnique": "L'Assommoir assomme Gervaise par l'alcool."
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais fut le premier Européen à atteindre l'Inde par la mer en contournant l'Afrique en 1498 ?",
+          "reponse": "Vasco de Gama",
+          "explication": "En doublant le cap de Bonne-Espérance et en naviguant jusqu'à Calicut, Vasco de Gama ouvrit la route maritime des épices pour le Portugal.",
+          "moyen_mnemotechnique": "Vasco va tout au bout de l'Afrique jusqu'en Inde."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quel roman paru en 1883 met en scène l'essor des grands magasins parisiens à travers l'ascension d'Octave Mouret et de Denise Baudu ?",
-          "reponse": "Au Bonheur des Dames",
-          "explication": "Ce roman analyse les transformations du commerce moderne et la création du temple de la consommation à l'époque haussmannienne.",
-          "moyen_mnemotechnique": "Au Bonheur des Dames dépeint l'apparition des grands magasins."
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais a initié le premier voyage de circumnavigation autour de la Terre entre 1519 et 1522 ?",
+          "reponse": "Ferdinand de Magellan",
+          "explication": "Bien que tué aux Philippines lors de l'expédition, Magellan donna son nom au détroit du sud de l'Amérique et prouva la possibilité de faire le tour du globe.",
+          "moyen_mnemotechnique": "Magellan fait le tour de la Terre."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quel roman de 1890 met en scène le mécanicien de locomotive Jacques Lantier en proie à des pulsions meurtrières héréditaires ?",
-          "reponse": "La Bête humaine",
-          "explication": "Zola y mêle le drame passionnel et l'univers des chemins de fer en pleine expansion au XIXe siècle.",
-          "moyen_mnemotechnique": "La Bête humaine associe le meurtre à la locomotive."
+          "categorie": "Histoire",
+          "question": "Quel navigateur malouin a exploré le fleuve Saint-Laurent en 1534 et a pris possession du Canada au nom du roi François Ier ?",
+          "reponse": "Jacques Cartier",
+          "explication": "Au cours de trois voyages, Cartier explora le golfe du Saint-Laurent et posa les bases de la présence française en Amérique du Nord.",
+          "moyen_mnemotechnique": "Cartier trace la carte du Canada français."
         }
       ]
     }
   ],
   "face_a_face": [
     {
-      "categorie": "Architecture",
+      "categorie": "Personnage historique",
       "indices": [
-        "Érigé entre 1631 et 1648 sur la rive droite de la rivière Yamuna, je suis un chef-d'œuvre de l'architecture moghole.",
-        "Mon mausolée en marbre blanc incrusté de pierres précieuses a été construit sur ordre de l'empereur Shah Jahan.",
-        "Je suis situé dans la ville d'Agra et ai été édifié en mémoire de l'épouse favorite Mumtaz Mahal.",
-        "Considéré comme l'une des sept nouvelles merveilles du monde, je suis le plus célèbre monument d'Inde."
+        "J'ai été exécutée sur le bûcher à Rouen en 1431 à l'âge de 19 ans.",
+        "Surnommée la Pucelle d'Orléans, j'ai affirmé avoir entendu des voix célestes.",
+        "J'ai conduit les troupes françaises pour faire couronner Charles VII à Reims.",
+        "Héroïne nationale française et sainte, qui suis-je ?"
       ],
-      "reponse": "Le Taj Mahal",
-      "explication": "Le Taj Mahal est un mausolée d'une symétrie parfaite érigé à Agra par Shah Jahan pour rendre hommage à son épouse décédée en donnant naissance à leur 14e enfant.",
-      "moyen_mnemotechnique": "Taj Mahal rime avec Mumtaz Mahal, pour qui il fut construit à Agra."
+      "reponse": "Jeanne d'Arc",
+      "explication": "Jeanne d'Arc est une figure majeure de l'histoire de France qui a joué un rôle décisif dans le dénouement de la guerre de Cent Ans.",
+      "moyen_mnemotechnique": "Pucelle d'Orléans = Jeanne d'Arc."
     },
     {
-      "categorie": "Ingénierie",
+      "categorie": "Patrimoine architectural",
       "indices": [
-        "Diplômé de l'École centrale de Paris en 1855, j'ai commencé ma carrière par la réalisation du viaduc de Garabit.",
-        "J'ai conçu la charpente métallique interne de la Statue de la Liberté à New York.",
-        "Mon entreprise a construit une tour métallique de 300 mètres de hauteur pour l'Exposition universelle de 1889.",
-        "Mon nom de famille est indissociable du monument le plus fréquenté de Paris sur le Champ-de-Mars."
+        "Mon domaine comporte une célèbre Galerie des Glaces longue de 73 mètres.",
+        "Transformé par l'architecte Louis Le Vau et le jardinier André Le Nôtre.",
+        "J'ai servi de résidence principale aux rois de France de Louis XIV à la Révolution.",
+        "Célèbre château situé dans la région Île-de-France, qui suis-je ?"
       ],
-      "reponse": "Gustave Eiffel",
-      "explication": "Gustave Eiffel était un ingénieur français visionnaire spécialisé dans les structures métalliques. Il est l'auteur de la tour Eiffel et de la structure de la Statue de la Liberté.",
-      "moyen_mnemotechnique": "Eiffel comme la Tour Eiffel sur le Champ-de-Mars."
+      "reponse": "Le château de Versailles",
+      "explication": "Symbole de l'absolutisme royal et du rayonnement artistique français au XVIIe siècle, le château de Versailles est inscrit au patrimoine mondial de l'UNESCO.",
+      "moyen_mnemotechnique": "Galerie des Glaces + Le Nôtre = Versailles."
     },
     {
-      "categorie": "Ouvrage d'art",
+      "categorie": "Zoologie",
       "indices": [
-        "Conçu par l'architecte Norman Foster et l'ingénieur Michel Virlogeux, mon inauguration a eu lieu en décembre 2004.",
-        "Je suis un pont haubané franchissant la vallée du Tarn dans le département de l'Aveyron.",
-        "Mon pylône le plus haut culmine à 343 mètres, dépassant la hauteur de la tour Eiffel.",
-        "Permettant de relier Clermont-Ferrand à Béziers sur l'autoroute A75, je porte le nom de la sous-préfecture aveyronnaise proche."
+        "Mon petit naît d'une taille minuscule n'excédant pas 150 grammes et totalement rose.",
+        "Je suis un mammifère de l'ordre des carnivores bien que mon régime soit végétarien.",
+        "Je me nourris presque exclusivement de tiges de bambou dans les montagnes du centre de la Chine.",
+        "Symbole mondial du WWF au pelage noir et blanc, qui suis-je ?"
       ],
-      "reponse": "Le viaduc de Millau",
-      "explication": "Le viaduc de Millau est le pont le plus haut du monde. Cet ouvrage spectaculaire a désengorgé le centre-ville de Millau en franchissant le Tarn.",
-      "moyen_mnemotechnique": "Millau est le viaduc géant qui enjambe la vallée du Tarn."
+      "reponse": "Le panda géant",
+      "explication": "Le panda géant est un ursidé emblématique de la Chine et de la conservation de la biodiversité mondiale.",
+      "moyen_mnemotechnique": "Bambou + Noir et Blanc = Panda."
     },
     {
-      "categorie": "Sciences",
+      "categorie": "Physique",
       "indices": [
-        "Née Marie Skłodowska à Varsovie en 1867, j'ai poursuivi mes études supérieures en France.",
-        "J'ai découvert avec mon époux les éléments chimiques du polonium et du radium.",
-        "Je suis la première personne à avoir reçu deux prix Nobel dans deux domaines scientifiques différents.",
-        "Mes restes mortels reposent au Panthéon aux côtés de mon mari Pierre."
+        "J'ai obtenu le prix Nobel de physique en 1921 pour mon explication de l'effet photoélectrique.",
+        "Mon nom est à jamais associé à l'équation d'équivalence masse-énergie E=mc².",
+        "J'ai développé les théories de la relativité restreinte et de la relativité générale.",
+        "Célèbre physicien théoricien d'origine allemande célèbre pour sa chevelure ébouriffée, qui suis-je ?"
       ],
-      "reponse": "Marie Curie",
-      "explication": "Marie Curie a obtenu le prix Nobel de physique en 1903 et le prix Nobel de chimie en 1911 pour ses recherches pionnières sur la radioactivité.",
-      "moyen_mnemotechnique": "Marie Curie est la seule femme double Prix Nobel en sciences au Panthéon."
+      "reponse": "Albert Einstein",
+      "explication": "Albert Einstein a fondamentalement changé notre compréhension de l'espace, du temps, de la gravité et de la lumière au début du XXe siècle.",
+      "moyen_mnemotechnique": "E=mc² = Einstein."
     },
     {
-      "categorie": "Peinture",
+      "categorie": "Littérature mondiale",
       "indices": [
-        "Réalisée sur un panneau de bois de peuplier au début du XVIe siècle, je suis conservée au musée du Louvre.",
-        "Mon modèle présumé serait Lisa Gherardini, épouse du marchand florentin Francesco del Giocondo.",
-        "Peinte par Léonard de Vinci, ma technique du sfumato donne une douceur unique à mon regard et mon sourire.",
-        "Volée en 1911 par Vincenzo Peruggia, je suis l'œuvre d'art la plus célèbre du monde sous le nom de Mona Lisa."
+        "Mon auteur est l'écrivain espagnol Miguel de Cervantes.",
+        "Mon fidèle compagnon et écuyer se nomme Sancho Panza.",
+        "Je chevauche une vieille rossinante nommée Rossinante et j'aime Dulcinée du Toboso.",
+        "Chevalier à la triste figure qui combat des moulins à vent, qui suis-je ?"
       ],
-      "reponse": "La Joconde",
-      "explication": "La Joconde ou Mona Lisa est l'œuvre emblématique de Léonard de Vinci. Son mystérieux sourire attire des millions de visiteurs annuellement au Louvre.",
-      "moyen_mnemotechnique": "La Joconde est le chef-d'œuvre de Léonard de Vinci exposé au Louvre."
+      "reponse": "Don Quichotte",
+      "explication": "Considéré comme l'un des premiers romans modernes, Don Quichotte est un chef-d'œuvre de la littérature universelle parodiant les romans de chevalerie.",
+      "moyen_mnemotechnique": "Moulins à vent + Sancho Panza = Don Quichotte."
     },
     {
-      "categorie": "Patrimoine",
+      "categorie": "Géographie",
       "indices": [
-        "Situé dans une baie soumise aux plus grandes marées d'Europe, mon insularité varie selon les coefficients.",
-        "Couronné par une statue de l'archange saint Michel terrassant le dragon, mon abbaye médiévale est un haut lieu de pèlerinage.",
-        "Je suis un îlot rocheux granitique situé en Normandie, près de la frontière avec la Bretagne.",
-        "Surnommé la Merveille de l'Occident, je suis inscrit au patrimoine mondial de l'UNESCO depuis 1979."
+        "Mon centre historique est découpé en six quartiers appelés 'sestieri'.",
+        "Je suis célèbre pour mon pont du Rialto et le pont des Soupirs.",
+        "Surnommée la Sérénissimie, je suis bâtie sur 118 petites îles dans une lagune de la mer Adriatique.",
+        "Célèbre cité italienne parcourue de canaux et de gondoles, qui suis-je ?"
       ],
-      "reponse": "Le Mont-Saint-Michel",
-      "explication": "Le Mont-Saint-Michel est un îlot rocheux normand célèbre pour son abbaye bénédictine et ses marées spectaculaires.",
-      "moyen_mnemotechnique": "Le Mont-Saint-Michel porte l'archange saint Michel à son sommet."
+      "reponse": "Venise",
+      "explication": "Ancienne puissance maritime commerciale majeure, Venise est aujourd'hui l'une des villes touristiques les plus admirées du monde.",
+      "moyen_mnemotechnique": "Gondoles + Laguna = Venise."
     },
     {
-      "categorie": "Musique classique",
+      "categorie": "Musique",
       "indices": [
-        "Né à Busseto en 1813, je suis la figure majeure de l'opéra italien du XIXe siècle.",
-        "Mon nom a servi de ralliement politique lors du Risorgimento avec le slogan 'Viva V.E.R.D.I.'.",
-        "On me doit des chefs-d'œuvre lyriques tels que Nabucco, Rigoletto, La Traviata et Aïda.",
-        "Compositeur du fameux 'Va, pensiero', mon opéra 'Otello' est adapté de Shakespeare."
+        "Ses quatre cordes sont accordées en quintes : Sol, Ré, La, Mi.",
+        "Mon corps se compose d'une table d'harmonie percée de deux ouïes en forme de f.",
+        "Antonio Stradivari et Giuseppe Guarneri en ont fabriquer les spécimens les plus précieux.",
+        "Instrument à cordes frottées par un archet, le plus petit de sa famille, qui suis-je ?"
       ],
-      "reponse": "Giuseppe Verdi",
-      "explication": "Giuseppe Verdi est le maître absolu du drame lyrique italien, incarnation musicale de l'unité italienne sous Victor-Emmanuel II.",
-      "moyen_mnemotechnique": "Verdi rime avec la musique de l'Italie du XIXe siècle."
+      "reponse": "Le violon",
+      "explication": "Le violon est l'instrument roi de l'orchestre symphonique et de la musique de chambre depuis la Renaissance.",
+      "moyen_mnemotechnique": "Stradivarius fabrique des violons d'exception."
     },
     {
-      "categorie": "Astronomie",
+      "categorie": "Histoire de France",
       "indices": [
-        "Quatrième corps céleste en partant du Soleil, j'ai une orbite située entre celle de la Terre et celle de Jupiter.",
-        "Mes deux satellites naturels sont Phobos et Deimos, nommés d'après les figures de la Peur et de la Terreur.",
-        "Mon sol riche en oxyde de fer me donne une teinte rougeâtre caractéristique visible depuis la Terre.",
-        "Je porte le nom du dieu romain de la guerre et je suis explorée par les rovers Curiosity et Perseverance."
+        "Cet événement survenu à Paris s'est soldé par l'exécution du gouverneur Bernard-René Jordan de Launay.",
+        "Il a conduit à la démolition d'une forteresse médiévale servant de prison royale.",
+        "Considéré comme le symbole du renversement de l'absolutisme, il s'est déroulé le 14 juillet 1789.",
+        "Événement fondateur dont la date est devenue la fête nationale française, que suis-je ?"
       ],
-      "reponse": "Mars",
-      "explication": "Mars est la planète rouge du système solaire. Son atmosphère fine et ses conditions géologiques en font la cible prioritaire de l'exploration spatiale.",
-      "moyen_mnemotechnique": "Mars est la planète rouge comme le dieu de la guerre."
+      "reponse": "La prise de la Bastille",
+      "explication": "La prise de la Bastille le 14 juillet 1789 marque le début symbolique de la Révolution française et de la fin de l'Ancien Régime.",
+      "moyen_mnemotechnique": "14 juillet 1789 = Prise de la Bastille."
     }
   ]
 }
