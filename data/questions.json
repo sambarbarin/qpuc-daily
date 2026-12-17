@@ -1,326 +1,326 @@
 {
-  "date_generation": "2026-12-16",
-  "titre_session": "Édition du 16 décembre 2026 - Le Grand Jeu de Culture Générale",
+  "date_generation": "2026-12-17",
+  "titre_session": "Questions pour un champion - Édition du 17 décembre 2026",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "En 1859, quelle bataille remportée par l'armée française et les troupes sarde contre l'Autriche a inspiré à Henri Dunant la création de la Croix-Rouge ?",
-      "reponse": "La bataille de Solférino",
-      "explication": "Le spectacle désolant de milliers de blessés laissés sans soins après la bataille de Solférino le 24 juin 1859 incita le Suisse Henri Dunant à fonder le Comité international de la Croix-Rouge.",
-      "moyen_mnemotechnique": "Associer Solférino à Soins pour se rappeler l'origine de la Croix-Rouge."
+      "question": "En 1214, quelle bataille décisive remportée par Philippe Auguste consacra la défaite de la coalition menée par l'empereur Otton IV et Jean sans Terre ?",
+      "reponse": "La bataille de Bouvines",
+      "explication": "La bataille de Bouvines s'est déroulée le dimanche 27 juillet 1214 près de Lille et a renforcé l'autorité capétienne sur le royaume de France.",
+      "moyen_mnemotechnique": "Pensez au chiffre 1214 et au nom Bouvines : le roi capétien met les bœufs ('Bouv-') de la coalition au pas."
     },
     {
       "categorie": "Géographie",
-      "question": "Quelle ville est la capitale politique et administrative du Kenya depuis 1907 ?",
-      "reponse": "Nairobi",
-      "explication": "Initialement simple campement ferroviaire fondé en 1899, Nairobi s'est rapidement développée pour devenir la capitale de l'Afrique orientale britannique puis du Kenya indépendant.",
-      "moyen_mnemotechnique": "Nairobi commence par N comme la « Nature » des parcs kényans."
+      "question": "Quelle est la capitale officielle et le siège du gouvernement du royaume des Pays-Bas, bien qu'Amsterdam en soit la capitale constitutionnelle ?",
+      "reponse": "La Haye",
+      "explication": "Si la constitution néerlandaise désigne Amsterdam comme capitale, La Haye héberge les deux chambres du Parlement, la Cour suprême et les ambassades.",
+      "moyen_mnemotechnique": "La Haye héberge la loi (Cour internationale et Parlement)."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel métal léger, représenté par le symbole Mg et de numéro atomique 12, brûle avec une lumière blanche très vive ?",
-      "reponse": "Le magnésium",
-      "explication": "Le magnésium est un métal alcalino-terreux abondant dans la croûte terrestre et dans le corps humain. Il était autrefois utilisé dans les flashs photographiques.",
-      "moyen_mnemotechnique": "Mg = Magnésium = Magnesium Flash."
+      "question": "Quel élément chimique de numéro atomique 79 et de symbole Au est réputé pour sa malléabilité et son inaltérabilité ?",
+      "reponse": "L'or",
+      "explication": "L'or provient du latin aurum, d'où son symbole chimique Au. C'est un métal précieux très dense et résistant à la corrosion.",
+      "moyen_mnemotechnique": "Le symbole Au évoque l'Aurore dorée."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel roman de Victor Hugo paru en 1831 met en scène le sonneur de cloches Quasimodo et la bohémienne Esmeralda ?",
-      "reponse": "Notre-Dame de Paris",
-      "explication": "Chef-d'œuvre du roman historique romantique, Notre-Dame de Paris visait également à sensibiliser le public à la préservation du patrimoine architectural gothique.",
-      "moyen_mnemotechnique": "Quasimodo habite les tours de la cathédrale Notre-Dame."
+      "question": "Quel auteur français est le créateur du détective amateur et journaliste Joseph Rouletabille dans 'Le Mystère de la chambre jaune' paru en 1907 ?",
+      "reponse": "Gaston Leroux",
+      "explication": "Gaston Leroux a popularisé le roman d'énigme en chambre close avec les aventures de Rouletabille, avant de signer 'Le Fantôme de l'Opéra'.",
+      "moyen_mnemotechnique": "Leroux fait rouler Rouletabille dans ses intrigues à suspense."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur français figure emblématique de la Nouvelle Vague a dirigé 'Les Quatre Cents Coups' et 'Le Dernier Métro' ?",
-      "reponse": "François Truffaut",
-      "explication": "Critique aux Cahiers du cinéma puis réalisateur majeur, François Truffaut a marqué le cinéma français par son cycle dédié au personnage d'Antoine Doinel.",
-      "moyen_mnemotechnique": "Truffaut commence par T comme 'Tournage' et 'Truffes' de cinéma."
+      "question": "Quel cinéaste italien a réalisé les chefs-d'œuvre 'La dolce vita' en 1960 et 'Huit et demi' en 1963 ?",
+      "reponse": "Federico Fellini",
+      "explication": "Figure majeure du cinéma italien d'après-guerre, Fellini a marqué l'histoire du septième art par son univers baroque, onirique et carnavalesque.",
+      "moyen_mnemotechnique": "Deux 'l' dans Fellini comme la Dolce vita et 8 et demi."
     },
     {
-      "categorie": "Musique",
-      "question": "Quel compositeur russe du XIXe siècle a composé la musique des ballets 'Le Lac des cygnes' et 'Casse-Noisette' ?",
-      "reponse": "Pyotr Ilitch Tchaïkovski",
-      "explication": "Maître incontesté de la musique romantique russe, Tchaïkovski a révolutionné la musique de ballet en lui donnant une profondeur symphonique inédite.",
-      "moyen_mnemotechnique": "Tchaïkovski rhymes with Cygne dans la grande tradition russe."
+      "categorie": "Musique classique",
+      "question": "Quel compositeur polonais du XIXe siècle, surnommé le 'poète du piano', est célèbre pour ses nocturnes, mazurkas et polonaises ?",
+      "reponse": "Frédéric Chopin",
+      "explication": "Chopin a composé presque exclusivement pour le piano solo, révolutionnant la technique pianistique et la sensibilité romantique européenne.",
+      "moyen_mnemotechnique": "Chopin fait chanter le piano avec ses douces mélodies nocturnes."
     },
     {
       "categorie": "Arts",
-      "question": "Quel sculpteur français est l'auteur des célèbres œuvres en bronze 'Le Penseur' et 'Le Baiser' ?",
-      "reponse": "Auguste Rodin",
-      "explication": "Considéré comme l'un des pères de la sculpture moderne, Rodin a conçu 'Le Penseur' à l'origine pour faire partie de sa monumentale 'Porte de l'Enfer'.",
-      "moyen_mnemotechnique": "Rodin et sa Pense d'Or (Penseur)."
+      "question": "Quel peintre espagnol est l'auteur en 1656 de la célèbre toile de cour 'Les Ménines' conservée au musée du Prado à Madrid ?",
+      "reponse": "Diego Vélasquez",
+      "explication": "Diego Vélasquez était le peintre de cour du roi Philippe IV d'Espagne. 'Les Ménines' est une réflexion magistrale sur le regard et la perspective.",
+      "moyen_mnemotechnique": "Vélasquez veille sur les princesses de la cour d'Espagne."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quel dieu de la guerre sanguinaire correspond au Mars des Romains ?",
-      "reponse": "Arès",
-      "explication": "Fils de Zeus et d'Héra, Arès personnifie la violence brute et la fureur du combat, contrairement à sa sœur Athéna qui incarne la stratégie militaire.",
-      "moyen_mnemotechnique": "Arès aime les Armes et la fureur."
+      "question": "Dans la mythologie grecque, quelle déesse de la sagesse, de la guerre tactique et des artisans est sortie casquée et armée de la tête de Zeus ?",
+      "reponse": "Athéna",
+      "explication": "Fille de Métis et de Zeus, Athéna protectrice de la cité d'Athènes incarne l'intelligence stratégique, par opposition à la brutalité sanguinaire d'Arès.",
+      "moyen_mnemotechnique": "Athéna sort de la tête ('pensée') de Zeus pour incarner la sagesse."
     },
     {
       "categorie": "Sport",
-      "question": "Quel athlète américain a remporté 9 médailles d'or olympiques en sprint et saut en longueur entre 1984 et 1996 ?",
-      "reponse": "Carl Lewis",
-      "explication": "Surnommé 'Le Fils du Vent', Carl Lewis a égalé le record de Jesse Owens en remportant 4 médailles d'or lors des Jeux olympiques de Los Angeles en 1984.",
-      "moyen_mnemotechnique": "Lewis a des ailes d'or aux pieds."
+      "question": "Quel joueur de tennis suisse a remporté 20 tournois du Grand Chelem en simple, dont 8 titres sur le gazon de Wimbledon ?",
+      "reponse": "Roger Federer",
+      "explication": "Considéré comme l'un des plus grands stylistes de l'histoire du tennis, Roger Federer a dominé le circuit mondial des années 2000 et 2010.",
+      "moyen_mnemotechnique": "Federer rime avec gazon vert et précision helvétique."
     },
     {
       "categorie": "Anatomie",
-      "question": "Quel est le plus volumineux des organes internes du corps humain, responsable de la sécrétion de la bile ?",
-      "reponse": "Le foie",
-      "explication": "Le foie est une usine métabolique essentielle qui assure plus de 500 fonctions vitales, notamment la détoxification du sang et la production de bile.",
-      "moyen_mnemotechnique": "Le foie fait la bile (et c'est la plus grande usine du corps)."
+      "question": "Quel organe en forme de haricot assure chez l'être humain la filtration du sang et la production de l'urine ?",
+      "reponse": "Le rein",
+      "explication": "Les deux reins filtrent quotidiennement environ 180 litres de sang et maintiennent l'équilibre hydrique et électrolytique de l'organisme.",
+      "moyen_mnemotechnique": "Le mot rein se termine par 'in' comme urine."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel grand lac d'Afrique centrale est le plus long lac d'eau douce du monde ?",
-      "reponse": "Le lac Tanganyika",
-      "explication": "S'étendant sur environ 673 kilomètres de long, le lac Tanganyika bordé par quatre pays contient près de 18% des réserves mondiales d'eau douce de surface.",
-      "moyen_mnemotechnique": "Tanganyika est Long-ganyika (le plus long lac)."
+      "question": "Quel est le plus vaste océan de la surface terrestre, couvrant plus de 165 millions de kilomètres carrés ?",
+      "reponse": "L'océan Pacifique",
+      "explication": "L'océan Pacifique couvre environ un tiers de la surface de la Terre, dépassant à lui seul la superficie cumulée de toutes les terres émergées.",
+      "moyen_mnemotechnique": "Magellan l'a nommé Pacifique en raison du calme apparent de ses eaux."
     },
     {
       "categorie": "Histoire",
-      "question": "Quelle bataille décisive de 1066 a permis à Guillaume le Conquérant de monter sur le trône d'Angleterre ?",
-      "reponse": "La bataille de Hastings",
-      "explication": "Opposant les troupes normandes de Guillaume aux Anglo-Saxons du roi Harold II, la bataille de Hastings est immortalisée sur la célèbre tapisserie de Bayeux.",
-      "moyen_mnemotechnique": "Hastings a hissé Guillaume sur le trône."
+      "question": "Quel édit promulgué en 1598 par le roi Henri IV a accordé la liberté de conscience et des droits civils et religieux aux protestants français ?",
+      "reponse": "L'édit de Nantes",
+      "explication": "Signé en avril 1598, l'édit de Nantes a mis un terme aux guerres de Religion qui déchiraient la France depuis plusieurs décennies.",
+      "moyen_mnemotechnique": "Henri IV a dit 'Non' aux querelles religieuses à Nantes en 1598."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Capitales d'Afrique de l'Ouest",
-      "description": "Questions sur les villes capitales des nations ouest-africaines.",
+      "titre": "Les capitales d'Amérique du Sud",
+      "description": "Géographie politique des grandes métropoles sud-américaines",
       "questions": [
         {
           "categorie": "Géographie",
-          "question": "Quelle ville côtière est la capitale du Sénégal et la métropole la plus occidentale d'Afrique continentale ?",
-          "reponse": "Dakar",
-          "explication": "Dakar est située sur la presqu'île du Cap-Vert et constitue un port stratégique historique entre l'Europe, l'Afrique et les Amériques.",
-          "moyen_mnemotechnique": "Dakar est tout au bout du Cap-Vert à l'Ouest."
+          "question": "Quelle capitale sud-américaine perchée à 2 850 mètres d'altitude se situe à proximité immédiate de la ligne équatoriale ?",
+          "reponse": "Quito",
+          "explication": "Quito est la capitale de l'Équateur, bâtie sur les flancs du volcan Pichincha au cœur des Andes.",
+          "moyen_mnemotechnique": "Quito est presque sur la ligne équatoriale de l'Équateur."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle ville abritant la basilique Notre-Dame de la Paix est la capitale politique de la Côte d'Ivoire depuis 1983 ?",
-          "reponse": "Yamoussoukro",
-          "explication": "Ville natale du président Félix Houphouët-Boigny, Yamoussoukro est devenue la capitale politique officielle, bien qu'Abidjan demeure le cœur économique.",
-          "moyen_mnemotechnique": "Yamoussoukro = la Grande Basilique ivoirienne."
+          "question": "Quelle ville est la capitale de l'Uruguay, située sur la rive nord du Rio de la Plata en face de Buenos Aires ?",
+          "reponse": "Montevideo",
+          "explication": "Montevideo concentre près de la moitié de la population de l'Uruguay et constitue son principal pôle économique.",
+          "moyen_mnemotechnique": "Monte-video : 'Je vois une montagne' depuis les rives de l'Uruguay."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle ville traversée par le fleuve Niger est la capitale et la plus grande ville du Mali ?",
-          "reponse": "Bamako",
-          "explication": "Bamako signifie 'crocodile river' en bambara. C'est l'une des villes dont la croissance démographique est la plus rapide d'Afrique.",
-          "moyen_mnemotechnique": "Bamako sur le Niger au Mali."
+          "question": "Quelle est la capitale du Chili, dominée par la majestueuse cordillère des Andes ?",
+          "reponse": "Santiago",
+          "explication": "Fondée en 1541 par Pedro de Valdivia, Santiago regroupe environ 40 % de la population chilienne.",
+          "moyen_mnemotechnique": "Au Chili étiré en longueur, Santiago est le cœur névralgique."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle ville au nom poétique désignant 'là où on reçoit les honneurs' est la capitale du Burkina Faso ?",
-          "reponse": "Ouagadougou",
-          "explication": "Souvent abrégée en 'Ouaga', la capitale burkinabé est mondialement connue pour accueillir le FESPACO, grand festival du cinéma africain.",
-          "moyen_mnemotechnique": "Ouaga est le cœur culturel du Burkina Faso."
+          "question": "Quelle est la capitale constitutionnelle et historique de la Bolivie, tandis que La Paz est le siège du gouvernement ?",
+          "reponse": "Sucre",
+          "explication": "Sucre abrite la Cour suprême de justice bolivienne et a été baptisée ainsi en hommage au maréchal Antonio José de Sucre.",
+          "moyen_mnemotechnique": "La capitale historique de la Bolivie est douce comme le Sucre."
         }
       ]
     },
     {
-      "titre": "Les éléments halogènes",
-      "description": "Les éléments chimiques appartenant au groupe 17 du tableau périodique.",
+      "titre": "Les gaz nobles",
+      "description": "Chimie fondamentale des éléments du groupe 18",
       "questions": [
         {
-          "categorie": "Chimie",
-          "question": "Quel élément chimique le plus électronégatif du tableau périodique porte le symbole F et le numéro atomique 9 ?",
-          "reponse": "Le fluor",
-          "explication": "Le fluor est un gaz jaune pâle extrêmement réactif. Ses composés sont largement utilisés dans l'hygiène dentaire et l'industrie.",
-          "moyen_mnemotechnique": "F = Fluor = Fluide dentaire."
+          "categorie": "Sciences",
+          "question": "Quel gaz noble, le plus abondant de l'atmosphère terrestre avec près de 0,93 % en volume, a pour symbole Ar ?",
+          "reponse": "L'argon",
+          "explication": "L'argon est un gaz inerte très utilisé pour créer des atmosphères protectrices lors du soudage ou dans les ampoules.",
+          "moyen_mnemotechnique": "Ar comme Argon, l'ami inerte présent à 1 % dans l'air."
         },
         {
-          "categorie": "Chimie",
-          "question": "Quel halogène de symbole Cl et de numéro atomique 17 est couramment utilisé pour désinfecter l'eau des piscines ?",
-          "reponse": "Le chlore",
-          "explication": "Isolé par Carl Wilhelm Scheele en 1774, le chlore est un gaz verdâtre étouffant, indispensable à la production d'eau potable et d'eau de Javel.",
-          "moyen_mnemotechnique": "Cl = Chlore = Clair comme l'eau des piscines."
+          "categorie": "Sciences",
+          "question": "Dans quel groupe du tableau périodique de Mendeleïev sont classés les gaz nobles caractérisés par leur grande stabilité chimique ?",
+          "reponse": "Le groupe 18",
+          "explication": "La couche de valence saturée des atomes du groupe 18 (huit électrons périphériques, sauf l'hélium qui en a deux) explique leur inertie.",
+          "moyen_mnemotechnique": "18 est la dernière colonne, tout à droite du tableau périodique."
         },
         {
-          "categorie": "Chimie",
-          "question": "Quel est le seul élément non-métallique liquide à température ambiante, de symbole Br et de couleur rouge-brun ?",
-          "reponse": "Le brome",
-          "explication": "Découvert par Antoine-Jérôme Balard en 1826, le brome dégage des vapeurs suffocantes qui lui ont valu son nom dérivé du grec bromos signant puanteur.",
-          "moyen_mnemotechnique": "Br = Brome = Brun et Brûlant."
+          "categorie": "Sciences",
+          "question": "Quel chimiste écossais reçut le prix Nobel en 1904 pour sa découverte de l'argon, de l'hélium, du néon, du krypton et du xénon ?",
+          "reponse": "William Ramsay",
+          "explication": "Sir William Ramsay a isolé et caractérisé ces éléments avec Lord Rayleigh et Morris Travers, complétant ainsi le tableau périodique.",
+          "moyen_mnemotechnique": "Ramsay ramasse les gaz nobles pour décrocher le Nobel."
         },
         {
-          "categorie": "Chimie",
-          "question": "Quel halogène solide de couleur violet-noir, de symbole I et de numéro atomique 53, est essentiel au fonctionnement de la thyroïde ?",
-          "reponse": "L'iode",
-          "explication": "Découvert par Bernard Courtois dans les cendres d'algues marines, l'iode se sublime en une vapeur violette remarquable lorsqu'on le chauffe.",
-          "moyen_mnemotechnique": "Iode = V-I-olet et th-Y-roïde."
+          "categorie": "Sciences",
+          "question": "Quel élément synthétique très lourd, de numéro atomique 118 et de symbole Og, clôt la 7e période du tableau sous les gaz nobles ?",
+          "reponse": "L'oganesson",
+          "explication": "L'oganesson porte le nom du physicien nucléaire russe Youri Oganessian, l'un des rares scientifiques honorés de son vivant.",
+          "moyen_mnemotechnique": "Le 118 est le record actuel, dédié au professeur Oganessian."
         }
       ]
     },
     {
-      "titre": "Les tragédies de Jean Racine",
-      "description": "Les grands chefs-d'œuvre du théâtre classique du XVIIe siècle.",
+      "titre": "Les pièces de Molière",
+      "description": "Théâtre classique du maître de la comédie française",
       "questions": [
         {
-          "categorie": "Théâtre",
-          "question": "Quelle tragédie de Racine créée en 1667 raconte le dilemme de la veuve d'Hector pressée d'épouser Pyrrhus pour sauver son fils ?",
-          "reponse": "Andromaque",
-          "explication": "Cette pièce illustre la chaîne amoureuse tragique typiquement racinienne : Oreste aime Hermione qui aime Pyrrhus qui aime Andromaque qui aime Hector.",
-          "moyen_mnemotechnique": "Andromaque = Amour impossible après Troie."
+          "categorie": "Littérature",
+          "question": "Dans quelle comédie de Molière Monsieur Jourdain cherche-t-il maladroitement à acquérir les manières des gens de qualité ?",
+          "reponse": "Le Bourgeois gentilhomme",
+          "explication": "Créée à Chambord en 1670 sur une musique de Lully, cette comédie-ballet tourne en dérision les prétentions nobiliaires des marchands enrichis.",
+          "moyen_mnemotechnique": "Jourdain veut cesser d'être un simple bourgeois pour devenir gentilhomme."
         },
         {
-          "categorie": "Théâtre",
-          "question": "Dans quelle tragédie de 1677 l'épouse de Thésée brûle-t-elle d'une passion coupable pour son beau-fils Hippolyte ?",
-          "reponse": "Phèdre",
-          "explication": "Sommet du théâtre classique français, Phèdre explore la culpabilité, la fatalité et les ravages d'une passion ravageuse insoumise à la raison.",
-          "moyen_mnemotechnique": "Phèdre souffre pour Hippolyte."
+          "categorie": "Littérature",
+          "question": "Quel personnage obsédé par sa cassette et prêt à sacrifier le bonheur de ses enfants est au cœur de 'L'Avare' ?",
+          "reponse": "Harpagon",
+          "explication": "Harpagon est le prototype universel du grippe-sou dévoré par la cupidité et le soupçon permanent.",
+          "moyen_mnemotechnique": "Harpagon agrippe son argent de ses mains harponneuses."
         },
         {
-          "categorie": "Théâtre",
-          "question": "Quelle pièce de Racine met en scène l'empereur Néron empoisonnant le fils légitime de Claude pour assurer son pouvoir ?",
-          "reponse": "Britannicus",
-          "explication": "Créée en 1669, la pièce dépeint la naissance politique d'un monstre, montrant la détérioration morale progressive du jeune empereur Néron.",
-          "moyen_mnemotechnique": "Britannicus subit le venin de Néron."
+          "categorie": "Littérature",
+          "question": "Quel faux dévot abuse de la crédulité d'Orgon avant d'être démasqué dans une célèbre pièce censurée en 1664 ?",
+          "reponse": "Tartuffe",
+          "explication": "'Tartuffe ou l'Imposteur' a suscité une vive polémique avec la Compagnie du Saint-Sacrement avant d'être autorisée publiquement.",
+          "moyen_mnemotechnique": "Tartuffe étale son hypocrisie comme on tartine."
         },
         {
-          "categorie": "Théâtre",
-          "question": "Quelle tragédie de 1670 met en scène l'empereur Titus contraint par la raison d'État de renoncer à la reine de Judée qu'il aime ?",
-          "reponse": "Bérénice",
-          "explication": "Chef-d'œuvre de sobriété dramatique, la pièce est célèbre pour son ton élégiaque et sa formule 'invitus invitam' (contre son gré, contre le sien).",
-          "moyen_mnemotechnique": "Bérénice et Titus pleurent sans mourir."
+          "categorie": "Littérature",
+          "question": "Quelle est la toute dernière comédie-ballet jouée par Molière en 1673, lors de la quatrième représentation de laquelle il fit son malaise mortel ?",
+          "reponse": "Le Malade imaginaire",
+          "explication": "Molière y incarnait Argan, hypocondriaque tyrannisé par les médecins, avant de succomber le 17 février 1673 chez lui rue de Richelieu.",
+          "moyen_mnemotechnique": "Le Malade imaginaire a coûté la vie bien réelle à son auteur."
         }
       ]
     },
     {
-      "titre": "Les grands navigateurs",
-      "description": "Les grands pères des grandes découvertes maritimes.",
+      "titre": "Les peintres de la Renaissance italienne",
+      "description": "L'apogée artistique des XVe et XVIe siècles en Italie",
       "questions": [
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur génois au service de la couronne d'Espagne a atteint les Antilles en 1492 en cherchant la route des Indes ?",
-          "reponse": "Christophe Colomb",
-          "explication": "À bord de la Santa Maria, la Pinta et la Niña, Colomb accosta sur l'île de Guanahani le 12 octobre 1492, marquant le début de la colonisation européenne.",
-          "moyen_mnemotechnique": "1492 = Colomb découvre l'Amérique."
+          "categorie": "Arts",
+          "question": "Quel maître toscan a peint la 'Joconde' et dessiné l'Homme de Vitruve au tournant du XVIe siècle ?",
+          "reponse": "Léonard de Vinci",
+          "explication": "Léonard de Vinci incarnait l'idéal humaniste de l'artiste-ingénieur, maîtrisant à la fois la peinture, l'anatomie et l'architecture.",
+          "moyen_mnemotechnique": "Vinci a signé le sourire le plus célèbre du monde."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur portugais fut le premier Européen à atteindre l'Inde par la mer en contournant l'Afrique en 1498 ?",
-          "reponse": "Vasco de Gama",
-          "explication": "En doublant le cap de Bonne-Espérance et en naviguant jusqu'à Calicut, Vasco de Gama ouvrit la route maritime des épices pour le Portugal.",
-          "moyen_mnemotechnique": "Vasco va tout au bout de l'Afrique jusqu'en Inde."
+          "categorie": "Arts",
+          "question": "Quel sculpteur et peintre florentin a peint à fresque la voûte et le 'Jugement dernier' de la chapelle Sixtine à Rome ?",
+          "reponse": "Michel-Ange",
+          "explication": "Michel-Ange a exécuté ce chef-d'œuvre titanesque sur commande des papes Jules II et Clément VII entre 1508 et 1541.",
+          "moyen_mnemotechnique": "Michel-Ange a sculpté David et peint le plafond du Vatican."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur portugais a initié le premier voyage de circumnavigation autour de la Terre entre 1519 et 1522 ?",
-          "reponse": "Ferdinand de Magellan",
-          "explication": "Bien que tué aux Philippines lors de l'expédition, Magellan donna son nom au détroit du sud de l'Amérique et prouva la possibilité de faire le tour du globe.",
-          "moyen_mnemotechnique": "Magellan fait le tour de la Terre."
+          "categorie": "Arts",
+          "question": "Quel artiste d'Urbino est l'auteur de la célèbre fresque 'L'École d'Athènes' ornant les chambres du Vatican ?",
+          "reponse": "Raphaël",
+          "explication": "Raphaël (Raffaello Sanzio) symbolise l'harmonie classique et la perfection de la composition de la Haute Renaissance.",
+          "moyen_mnemotechnique": "Raphaël réunit Platon et Aristote à Athènes."
         },
         {
-          "categorie": "Histoire",
-          "question": "Quel navigateur malouin a exploré le fleuve Saint-Laurent en 1534 et a pris possession du Canada au nom du roi François Ier ?",
-          "reponse": "Jacques Cartier",
-          "explication": "Au cours de trois voyages, Cartier explora le golfe du Saint-Laurent et posa les bases de la présence française en Amérique du Nord.",
-          "moyen_mnemotechnique": "Cartier trace la carte du Canada français."
+          "categorie": "Arts",
+          "question": "Quel peintre florentin du Quattrocento a célébré la mythologie antique dans 'Le Printemps' et 'La Naissance de Vénus' ?",
+          "reponse": "Sandro Botticelli",
+          "explication": "Protégé de la famille Médicis, Botticelli a marqué la Renaissance florentine par ses figures féminines gracieuses et poétiques.",
+          "moyen_mnemotechnique": "Vénus sort de sa coquille sous le pinceau de Botticelli."
         }
       ]
     }
   ],
   "face_a_face": [
     {
-      "categorie": "Personnage historique",
+      "categorie": "Histoire",
       "indices": [
-        "J'ai été exécutée sur le bûcher à Rouen en 1431 à l'âge de 19 ans.",
-        "Surnommée la Pucelle d'Orléans, j'ai affirmé avoir entendu des voix célestes.",
-        "J'ai conduit les troupes françaises pour faire couronner Charles VII à Reims.",
-        "Héroïne nationale française et sainte, qui suis-je ?"
+        "Initié sous la dynastie des Shang et considérablement prolongé sous les Ming, je serpente sur des milliers de kilomètres.",
+        "Mon tracé stratégique visait à refouler les incursions des nomades Xiongnu et mongols.",
+        "Composée de briques, de pierres et de terre tassée, je suis jalonnée de milliers de tours de guet et de forteresses.",
+        "Je suis le monumental ouvrage militaire défensif chinois souvent qualifié de plus longue construction humaine au monde."
       ],
-      "reponse": "Jeanne d'Arc",
-      "explication": "Jeanne d'Arc est une figure majeure de l'histoire de France qui a joué un rôle décisif dans le dénouement de la guerre de Cent Ans.",
-      "moyen_mnemotechnique": "Pucelle d'Orléans = Jeanne d'Arc."
-    },
-    {
-      "categorie": "Patrimoine architectural",
-      "indices": [
-        "Mon domaine comporte une célèbre Galerie des Glaces longue de 73 mètres.",
-        "Transformé par l'architecte Louis Le Vau et le jardinier André Le Nôtre.",
-        "J'ai servi de résidence principale aux rois de France de Louis XIV à la Révolution.",
-        "Célèbre château situé dans la région Île-de-France, qui suis-je ?"
-      ],
-      "reponse": "Le château de Versailles",
-      "explication": "Symbole de l'absolutisme royal et du rayonnement artistique français au XVIIe siècle, le château de Versailles est inscrit au patrimoine mondial de l'UNESCO.",
-      "moyen_mnemotechnique": "Galerie des Glaces + Le Nôtre = Versailles."
-    },
-    {
-      "categorie": "Zoologie",
-      "indices": [
-        "Mon petit naît d'une taille minuscule n'excédant pas 150 grammes et totalement rose.",
-        "Je suis un mammifère de l'ordre des carnivores bien que mon régime soit végétarien.",
-        "Je me nourris presque exclusivement de tiges de bambou dans les montagnes du centre de la Chine.",
-        "Symbole mondial du WWF au pelage noir et blanc, qui suis-je ?"
-      ],
-      "reponse": "Le panda géant",
-      "explication": "Le panda géant est un ursidé emblématique de la Chine et de la conservation de la biodiversité mondiale.",
-      "moyen_mnemotechnique": "Bambou + Noir et Blanc = Panda."
-    },
-    {
-      "categorie": "Physique",
-      "indices": [
-        "J'ai obtenu le prix Nobel de physique en 1921 pour mon explication de l'effet photoélectrique.",
-        "Mon nom est à jamais associé à l'équation d'équivalence masse-énergie E=mc².",
-        "J'ai développé les théories de la relativité restreinte et de la relativité générale.",
-        "Célèbre physicien théoricien d'origine allemande célèbre pour sa chevelure ébouriffée, qui suis-je ?"
-      ],
-      "reponse": "Albert Einstein",
-      "explication": "Albert Einstein a fondamentalement changé notre compréhension de l'espace, du temps, de la gravité et de la lumière au début du XXe siècle.",
-      "moyen_mnemotechnique": "E=mc² = Einstein."
-    },
-    {
-      "categorie": "Littérature mondiale",
-      "indices": [
-        "Mon auteur est l'écrivain espagnol Miguel de Cervantes.",
-        "Mon fidèle compagnon et écuyer se nomme Sancho Panza.",
-        "Je chevauche une vieille rossinante nommée Rossinante et j'aime Dulcinée du Toboso.",
-        "Chevalier à la triste figure qui combat des moulins à vent, qui suis-je ?"
-      ],
-      "reponse": "Don Quichotte",
-      "explication": "Considéré comme l'un des premiers romans modernes, Don Quichotte est un chef-d'œuvre de la littérature universelle parodiant les romans de chevalerie.",
-      "moyen_mnemotechnique": "Moulins à vent + Sancho Panza = Don Quichotte."
+      "reponse": "La Grande Muraille de Chine",
+      "explication": "La Grande Muraille de Chine s'étend sur plus de 21 000 kilomètres en comptant l'ensemble de ses ramifications historiques.",
+      "moyen_mnemotechnique": "Le dragon de pierre qui protégeait l'Empire du Milieu."
     },
     {
       "categorie": "Géographie",
       "indices": [
-        "Mon centre historique est découpé en six quartiers appelés 'sestieri'.",
-        "Je suis célèbre pour mon pont du Rialto et le pont des Soupirs.",
-        "Surnommée la Sérénissimie, je suis bâtie sur 118 petites îles dans une lagune de la mer Adriatique.",
-        "Célèbre cité italienne parcourue de canaux et de gondoles, qui suis-je ?"
+        "S'élevant à 5 895 mètres d'altitude en Tanzanie, je suis le point culminant du continent africain.",
+        "Je suis un stratovolcan éteint constitué de trois cratères volcaniques nommés Shira, Mawenzi et Kibo.",
+        "Ernest Hemingway a rendu célèbres mes neiges éternelles menacées par le réchauffement climatique.",
+        "Je suis la plus haute montagne isolée du monde, dominant la savane est-africaine."
       ],
-      "reponse": "Venise",
-      "explication": "Ancienne puissance maritime commerciale majeure, Venise est aujourd'hui l'une des villes touristiques les plus admirées du monde.",
-      "moyen_mnemotechnique": "Gondoles + Laguna = Venise."
+      "reponse": "Le Kilimandjaro",
+      "explication": "Le Kilimandjaro se dresse majestueusement au nord-est de la Tanzanie et culmine au pic Uhuru sur le cratère Kibo.",
+      "moyen_mnemotechnique": "Kili-Afrique : le plus haut sommet du continent noir."
     },
     {
-      "categorie": "Musique",
+      "categorie": "Sciences",
       "indices": [
-        "Ses quatre cordes sont accordées en quintes : Sol, Ré, La, Mi.",
-        "Mon corps se compose d'une table d'harmonie percée de deux ouïes en forme de f.",
-        "Antonio Stradivari et Giuseppe Guarneri en ont fabriquer les spécimens les plus précieux.",
-        "Instrument à cordes frottées par un archet, le plus petit de sa famille, qui suis-je ?"
+        "Théorisée en 1687 dans les 'Philosophiae Naturalis Principia Mathematica', j'agis proportionnellement au produit des masses.",
+        "Elle diminue selon l'inverse du carré de la distance séparant deux corps célestes.",
+        "Elle explique le phénomène des marées océaniques ainsi que la trajectoire elliptique des planètes autour du Soleil.",
+        "Elle fut vulgarisée par l'anecdote légendaire de la pomme tombant sur la tête d'un savant anglais."
       ],
-      "reponse": "Le violon",
-      "explication": "Le violon est l'instrument roi de l'orchestre symphonique et de la musique de chambre depuis la Renaissance.",
-      "moyen_mnemotechnique": "Stradivarius fabrique des violons d'exception."
+      "reponse": "La gravitation universelle",
+      "explication": "La loi universelle de la gravitation formulée par Isaac Newton unifia la mécanique terrestre et l'astronomie céleste.",
+      "moyen_mnemotechnique": "La pomme qui tombe vers le sol illustre l'attraction universelle."
     },
     {
-      "categorie": "Histoire de France",
+      "categorie": "Littérature",
       "indices": [
-        "Cet événement survenu à Paris s'est soldé par l'exécution du gouverneur Bernard-René Jordan de Launay.",
-        "Il a conduit à la démolition d'une forteresse médiévale servant de prison royale.",
-        "Considéré comme le symbole du renversement de l'absolutisme, il s'est déroulé le 14 juillet 1789.",
-        "Événement fondateur dont la date est devenue la fête nationale française, que suis-je ?"
+        "Publié en 1943 à New York où son auteur s'était exilé, je suis l'ouvrage de fiction le plus traduit au monde.",
+        "Mon jeune héros habite l'astéroïde B 612 et prend grand soin d'une rose coquette et exigeante.",
+        "Mon texte renferme la maxime : 'On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux.'",
+        "Je raconte la rencontre dans le désert du Sahara entre un aviateur tombé en panne et un petit garçon aux cheveux d'or."
       ],
-      "reponse": "La prise de la Bastille",
-      "explication": "La prise de la Bastille le 14 juillet 1789 marque le début symbolique de la Révolution française et de la fin de l'Ancien Régime.",
-      "moyen_mnemotechnique": "14 juillet 1789 = Prise de la Bastille."
+      "reponse": "Le Petit Prince",
+      "explication": "Chef-d'œuvre poétique d'Antoine de Saint-Exupéry, ce conte philosophique aborde l'amitié, l'amour et le sens de l'existence.",
+      "moyen_mnemotechnique": "L'enfant de l'astéroïde qui demande : 'Dessine-moi un mouton'."
+    },
+    {
+      "categorie": "Cinéma",
+      "indices": [
+        "Né en 1889 à Londres, j'ai débuté sur scène dans la troupe de pantomime de Fred Karno avant de triompher à Hollywood.",
+        "J'ai bravé le parlant avec 'Les Lumières de la ville' et 'Les Temps modernes' avant de parodier Hitler dans 'Le Dictateur'.",
+        "Mon allure inimitable reposait sur un pantalon trop large, de grandes chaussures, une canne de jonc et un chapeau melon.",
+        "Je suis le créateur du personnage universellement célèbre de Charlot."
+      ],
+      "reponse": "Charlie Chaplin",
+      "explication": "Pionnier du burlesque, Charlie Chaplin a façonné le personnage mythique du vagabond tout en devenant un cinéaste complet et influent.",
+      "moyen_mnemotechnique": "Chaplin = Chapeau melon et pantomime géniale."
+    },
+    {
+      "categorie": "Musique classique",
+      "indices": [
+        "Organiste et claveciniste virtuose, j'ai passé les vingt-sept dernières années de ma vie comme cantor à l'église Saint-Thomas de Leipzig.",
+        "Père d'une vingtaine d'enfants dont plusieurs devinrent d'illustres compositeurs, j'ai porté l'art de la fugue à son sommet.",
+        "Parmi mes chefs-d'œuvre figurent 'Le Clavier bien tempéré', 'Les Concerts brandebourgeois' et la 'Passion selon saint Matthieu'.",
+        "Mort en 1750, je suis considéré comme le maître incontesté de la musique baroque allemande."
+      ],
+      "reponse": "Jean-Sébastien Bach",
+      "explication": "Jean-Sébastien Bach représente le point culminant de la polyphonie et du contrepoint dans la tradition musicale occidentale.",
+      "moyen_mnemotechnique": "Bach signifie 'ruisseau' en allemand, mais Beethoven disait de lui qu'il était un océan."
+    },
+    {
+      "categorie": "Arts",
+      "indices": [
+        "Découverte en morceaux en avril 1820 sur une île des Cyclades par un paysan grec nommé Yorgos Kentrotas, je date de l'époque hellénistique.",
+        "Acquise par la France grâce au marquis de Rivière, je fus offerte au roi Louis XVIII qui me confia au musée du Louvre.",
+        "Attribuée au sculpteur Alexandre d'Antioche, je représente très probablement la déesse Aphrodite.",
+        "Je suis une célèbre sculpture antique en marbre de Paros, universellement réputée pour être privée de ses deux bras."
+      ],
+      "reponse": "La Vénus de Milo",
+      "explication": "Chef-d'œuvre de l'art hellénistique exposé au Louvre, la Vénus de Milo séduit par son élégant contrapposto et son drapé raffiné.",
+      "moyen_mnemotechnique": "Milo est l'île grecque où cette déesse sans bras a été déterrée."
+    },
+    {
+      "categorie": "Mythologie",
+      "indices": [
+        "Fils de Léto et frère jumeau de la déesse chasseresse Artémis, je suis né sur l'île flottante de Délos.",
+        "Armé d'un arc d'argent, j'ai terrassé le serpent géant Python avant d'établir mon sanctuaire oraculaire à Delphes.",
+        "Dieu solaire conducteur du char du Soleil sous le nom de Phébus, je préside aux arts, à la poésie et à la divination.",
+        "Je suis le protecteur des neuf Muses, souvent représenté avec une lyre dorée offerte par Hermès."
+      ],
+      "reponse": "Apollon",
+      "explication": "Apollon est l'une des divinités majeures du panthéon gréco-romain, incarnant l'harmonie, la lumière, la musique et la prophétie.",
+      "moyen_mnemotechnique": "Apollon brille de mille feux à Delphes au son de sa lyre."
     }
   ]
 }
