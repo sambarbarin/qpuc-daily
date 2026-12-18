@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-18",
+  "titre_session": "Édition Magistrale du 18 Décembre 2026",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "En 1215, quel roi d'Angleterre a été contraint par ses barons révoltés d'apposer son sceau sur la Grande Charte, la Magna Carta ?",
+      "reponse": "Jean sans Terre",
+      "explication": "Jean sans Terre a scellé la Magna Carta le 15 juin 1215 à Runnymede, limitant l'arbitraire royal et posant les bases de l'habeas corpus et du parlementarisme britannique.",
+      "moyen_mnemotechnique": "Penser à Jean 'sans Terre' qui a dû céder du terrain face à ses barons en 1215."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle est la capitale administrative et le siège des institutions gouvernementales de la Bolivie, tandis que Sucre en demeure la capitale constitutionnelle ?",
+      "reponse": "La Paz",
+      "explication": "Située à plus de 3 600 mètres d'altitude, La Paz abrite le palais présidentiel et le Parlement bolivien, ce qui en fait la plus haute capitale administrative de la planète.",
+      "moyen_mnemotechnique": "La Paz apporte la 'paix' exécutive là-haut, tandis que Sucre garde le titre historique et judiciaire."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel organite cellulaire à double membrane est couramment qualifié de « centrale énergétique » de la cellule eucaryote grâce à la synthèse d'ATP ?",
+      "reponse": "La mitochondrie",
+      "explication": "La mitochondrie assure la respiration cellulaire en convertissant le glucose et l'oxygène en adénosine triphosphate (ATP), fournissant l'énergie vitale.",
+      "moyen_mnemotechnique": "Mito-CHON-drie : comme un moteur à combustion qui produit l'énergie cellulaire."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel dramaturge et poète français a écrit la tragédie en vers 'Cyrano de Bergerac', créée triomphalement au théâtre de la Porte-Saint-Martin en 1897 ?",
+      "reponse": "Edmond Rostand",
+      "explication": "Edmond Rostand composa ce chef-d'œuvre du théâtre héroïque français avec Coquelin dans le rôle-titre, immortalisant le panache et la tirade du nez.",
+      "moyen_mnemotechnique": "Rostand rime avec panache éclatant, l'âme de Cyrano."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur japonais a signé en 1954 le chef-d'œuvre 'Les Sept Samouraïs', ainsi que 'Rashōmon' et 'Kagemusha' ?",
+      "reponse": "Akira Kurosawa",
+      "explication": "Akira Kurosawa est un maître incontesté du cinéma mondial dont les récits de samouraïs et le sens du cadre ont profondément influencé le western et la culture hollywoodienne.",
+      "moyen_mnemotechnique": "Kurosawa commence par un K comme 'katana', l'arme des sept samouraïs."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur vénitien de l'époque baroque, surnommé le 'Prêtre roux', a composé le cycle de concertos pour violon intitulé 'Les Quatre Saisons' ?",
+      "reponse": "Antonio Vivaldi",
+      "explication": "Antonio Vivaldi a composé ce recueil virtuose vers 1723 au sein de son opus 8, 'Il cimento dell'armonia e dell'inventione'.",
+      "moyen_mnemotechnique": "Vivaldi évoque la vitalité printanière et les quatre saisons de Venise."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel peintre espagnol est l'auteur en 1937 de l'immense toile monochrome 'Guernica', dénonçant le bombardement de la ville basque ?",
+      "reponse": "Pablo Picasso",
+      "explication": "Pablo Picasso réalisa cette toile pour le pavillon de la République espagnole à l'Exposition universelle de Paris en 1937 pour dénoncer l'atrocité de la guerre.",
+      "moyen_mnemotechnique": "Picasso : le 'P' de peinture engagée et du cri perçant de Guernica."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quel monstre hybride à corps d'homme et tête de taureau était enfermé dans le labyrinthe conçu par Dédale ?",
+      "reponse": "Le Minotaure",
+      "explication": "Né des amours de Pasiphaé et du taureau de Crète, le Minotaure, nommé Astérion, dévorait les tributs athéniens avant d'être occis par Thésée.",
+      "moyen_mnemotechnique": "Minotaure = Minos + Taure (taureau du roi Minos)."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Quel joueur de tennis espagnol, surnommé le 'Roi de la terre battue', a remporté 14 fois le tournoi de simple messieurs de Roland-Garros ?",
+      "reponse": "Rafael Nadal",
+      "explication": "Rafael Nadal a dominé de façon insolente la terre battue parisienne entre 2005 et 2022, accumulant 22 titres du Grand Chelem sur l'ensemble de sa carrière.",
+      "moyen_mnemotechnique": "Nadal sur terre battue ne rate 'nada' (rien en espagnol)."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel gaz diatomique incolore et inodore représente approximativement 78 % du volume de l'atmosphère terrestre ?",
+      "reponse": "Le diazote",
+      "explication": "L'azote moléculaire ou diazote (N2) constitue près des quatre cinquièmes de notre atmosphère, jouant un rôle de modérateur inerte face à la réactivité du dioxygène.",
+      "moyen_mnemotechnique": "L'azote nous enveloppe à presque 80 % : l'air n'est pas fait que d'oxygène."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quel président américain a proclamé le 1er janvier 1863 la Proclamation d'émancipation abolissant l'esclavage dans les États confédérés pendant la guerre de Sécession ?",
+      "reponse": "Abraham Lincoln",
+      "explication": "Bien que Lincoln soit déjà connu pour avoir préservé l'Union et prononcé le discours de Gettysburg, cette émancipation a réorienté la guerre de Sécession vers une cause morale universelle.",
+      "moyen_mnemotechnique": "Lincoln rime avec libération des esclaves au cœur du XIXe siècle."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel fleuve d'Europe centrale prend sa source dans la Forêt-Noire en Allemagne et se jette dans la mer Noire après avoir traversé ou bordé dix pays ?",
+      "reponse": "Le Danube",
+      "explication": "Long de 2 850 km, le Danube est le deuxième plus long fleuve d'Europe après la Volga et la seule grande artère fluviale européenne s'écoulant d'ouest en est.",
+      "moyen_mnemotechnique": "Le Danube démarre en Allemagne et débouche dans la mer Noire à l'Est."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les grands navigateurs et explorateurs",
+      "description": "L'épopée des découvertes maritimes et terrestres à travers les siècles",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur vénitien du XIIIe siècle a dicté son périple en Chine et à la cour de Kubilai Khan dans 'Le Devisement du monde' ?",
+          "reponse": "Marco Polo",
+          "explication": "Parti en 1271 avec son père et son oncle, Marco Polo a passé près de vingt-quatre ans en Asie avant de raconter ses voyages en prison à Rustichello de Pise.",
+          "moyen_mnemotechnique": "Marco Polo : deux 'o' pour faire le tour de la terre jusqu'en Asie."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais a été le premier Européen à franchir le cap de Bonne-Espérance en 1488, ouvrant la route des Indes ?",
+          "reponse": "Bartolomeu Dias",
+          "explication": "Dias baptisa initialement cette pointe le 'cap des Tempêtes' avant que le roi Jean II de Portugal ne le renomme 'cap de Bonne-Espérance'.",
+          "moyen_mnemotechnique": "Dias a dit oui à l'extrême sud de l'Afrique avant Vasco de Gama."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur et cartographe britannique a cartographié la Nouvelle-Zélande et la côte orientale de l'Australie lors de son premier voyage à bord de l'Endeavour en 1769-1770 ?",
+          "reponse": "James Cook",
+          "explication": "Le capitaine James Cook a mené trois grandes expéditions dans l'océan Pacifique, améliorant considérablement les relevés maritimes et la prévention du scorbut.",
+          "moyen_mnemotechnique": "Cook a cuisiné ('cooked') les meilleures cartes maritimes du Pacifique sud."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur et explorateur norvégien a été le tout premier homme à atteindre le pôle Sud géographique le 14 décembre 1911 ?",
+          "reponse": "Roald Amundsen",
+          "explication": "Utilisant des chiens de traîneau et des méthodes inuites, Amundsen a devancé de quelques semaines la tragique expédition britannique de Robert Falcon Scott.",
+          "moyen_mnemotechnique": "Amundsen commence par 'A' comme le premier arrivé au Pôle Sud."
+        }
+      ]
+    },
+    {
+      "titre": "Les métaux et la chimie",
+      "description": "Propriétés, symboles et histoire des éléments chimiques métalliques",
+      "questions": [
+        {
+          "categorie": "Sciences",
+          "question": "Quel métal très malléable et conducteur, dont le minerai principal est la bauxite, est le métal le plus abondant de la croûte terrestre ?",
+          "reponse": "L'aluminium",
+          "explication": "L'aluminium (symbole Al, numéro atomique 13) représente environ 8 % de la masse de la croûte terrestre, extrait via le procédé Hall-Héroult.",
+          "moyen_mnemotechnique": "Aluminium vient de l'argile et de la bauxite : léger en poids mais lourd en présence sur Terre."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel métal lourd argenté, de symbole Hg, a pour particularité physique majeure d'être liquide aux conditions normales de température et de pression ?",
+          "reponse": "Le mercure",
+          "explication": "Aussi appelé vif-argent ou hydrargyrum, le mercure fond à -38,8 °C et était largement employé dans les thermomètres et baromètres avant d'être interdit pour sa toxicité.",
+          "moyen_mnemotechnique": "Mercure : la planète la plus rapide, le métal liquide qui file entre les doigts."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel métal de transition jaune-gris, de symbole W et au numéro atomique 74, possède le plus haut point de fusion de tous les métaux purs, à plus de 3 400 °C ?",
+          "reponse": "Le tungstène",
+          "explication": "Le tungstène (ou wolfram) servait historiquement à fabriquer les filaments des lampes à incandescence en raison de son exceptionnelle résistance thermique.",
+          "moyen_mnemotechnique": "Tungstène signifie 'pierre lourde' en suédois, symbolisé par W comme Wolfram."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel élément chimique de symbole Pb, exploité depuis l'Antiquité romaine pour la tuyauterie, provoque l'intoxication chronique appelée saturnisme ?",
+          "reponse": "Le plomb",
+          "explication": "Le plomb (numéro atomique 82, dérivé du latin plumbum) est un neurotoxique redoutable qui remplaçait jadis l'étain ou le cuivre dans les canalisations urbaines.",
+          "moyen_mnemotechnique": "Plomb = Plombier et Plumbum, lié à Saturne dans l'alchimie (saturnisme)."
+        }
+      ]
+    },
+    {
+      "titre": "Les capitales d'Europe centrale et orientale",
+      "description": "Géographie urbaine, patrimoine et souveraineté sur le continent européen",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale d'Europe centrale, traversée par la rivière Vltava, est célèbre pour son pont Charles et son château médiéval ?",
+          "reponse": "Prague",
+          "explication": "Capitale de la République tchèque, Prague est surnommée la 'Ville aux cent clochers' et présente un centre historique intact inscrit au patrimoine mondial de l'UNESCO.",
+          "moyen_mnemotechnique": "Prague et la Vltava sont inséparables, immortalisées par la musique de Smetana."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale de la Hongrie est née en 1873 de la fusion historique de deux cités séparées par le Danube ?",
+          "reponse": "Budapest",
+          "explication": "Buda, perchée sur la colline avec son château, et Pest, étalée dans la plaine commerçante, ont été réunies avec Óbuda pour former l'actuelle métropole hongroise.",
+          "moyen_mnemotechnique": "Buda à l'ouest + Pest à l'est = Budapest réunie sur le Danube."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale de la Pologne, presque totalement détruite lors de la Seconde Guerre mondiale puis minutieusement reconstruite, est baignée par la Vistule ?",
+          "reponse": "Varsovie",
+          "explication": "Varsovie (Warszawa) abrite le château royal et une vieille ville reconstituée pierre par pierre d'après les toiles du peintre Bernardo Bellotto.",
+          "moyen_mnemotechnique": "Varsovie vibre au bord de la Vistule avec le 'V'."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale de la Slovaquie est située à proximité immédiate des frontières de l'Autriche et de la Hongrie sur les rives du Danube ?",
+          "reponse": "Bratislava",
+          "explication": "Anciennement nommée Presbourg en français ou Pozsony en hongrois, Bratislava est la seule capitale nationale à border deux pays souverains distincts.",
+          "moyen_mnemotechnique": "Bratislava touche deux pays voisins comme deux bras ouverts."
+        }
+      ]
+    },
+    {
+      "titre": "Molière et ses comédies immortelles",
+      "description": "Les personnages, intrigues et répliques du chef de file du théâtre classique français",
+      "questions": [
+        {
+          "categorie": "Littérature",
+          "question": "Dans quelle comédie de 1666 le personnage d'Alceste déclare-t-il haïr l'humanité entière et refuse-t-il les faux compliments de courtisans ?",
+          "reponse": "Le Misanthrope",
+          "explication": "Dans 'Le Misanthrope ou l'Atrabilaire amoureux', Alceste exige une franchise absolue mais succombe ironiquement au charme de Célimène, une coquette invétérée.",
+          "moyen_mnemotechnique": "Misanthrope vient du grec 'misanthropos' : qui déteste les hommes, trait saillant d'Alceste."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel valet ingénieux s'écrie 'Qu'allait-il faire dans cette galère ?' en dupant le vieux Géronte dans une pièce créée en 1671 ?",
+          "reponse": "Scapin",
+          "explication": "Cette célèbre réplique comique est répétée avec jubilation par Géronte sous les manipulations de Scapin dans 'Les Fourberies de Scapin'.",
+          "moyen_mnemotechnique": "Scapin fait des fourberies et embarque les maîtres dans des galères imaginaires."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Dans quelle comédie satirique de 1659 Molière tourne-t-il en dérision les manières maniérées de Magdelon et Cathos venues de province à Paris ?",
+          "reponse": "Les Précieuses ridicules",
+          "explication": "Cette farce brillante se moque des excès du mouvement précieux de l'époque en mettant en scène deux jeunes femmes séduites par de faux marquis valets.",
+          "moyen_mnemotechnique": "Les manières alambiquées caractérisent les 'précieuses', rendues 'ridicules' par Molière."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel est le prénom du frère d'Orgon qui tente d'ouvrir les yeux de ce dernier sur l'hypocrisie de Tartuffe par des discours pleins de bon sens ?",
+          "reponse": "Cléante",
+          "explication": "Cléante incarne la voix de la raison et de la modération philosophique face à l'aveuglement fanatique d'Orgon dans 'Tartuffe'.",
+          "moyen_mnemotechnique": "Cléante apporte un éclairage 'clair' et lucide sur l'imposture."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Architecture et Patrimoine",
+      "indices": [
+        "Érigé au XVIIe siècle dans la ville d'Agra sur ordre de l'empereur moghol Shâh Jahân, mon chantier mobilisa plus de vingt mille artisans venus de toute l'Asie.",
+        "Joyau de marbre blanc immaculé flanqué de quatre minarets, j'intègre des incrustations complexes de pierres semi-précieuses formant des motifs floraux et calligraphiques.",
+        "Considéré comme l'une des sept nouvelles merveilles du monde, je me reflète majestueusement dans un vaste bassin bordé de jardins persans sur la rive sud de la Yamuna.",
+        "Je suis le plus célèbre mausolée d'Inde, édifié par un souverain inconsolable en mémoire de son épouse favorite Mumtaz Mahal."
+      ],
+      "reponse": "Le Taj Mahal",
+      "explication": "Le Taj Mahal est le chef-d'œuvre suprême de l'art indo-islamique, bâti entre 1632 et 1648 par Shâh Jahân en hommage posthume à sa bien-aimée Mumtaz Mahal.",
+      "moyen_mnemotechnique": "Taj Mahal rime avec Mumtaz Mahal, pour qui cette merveille d'Agra fut consacrée."
+    },
+    {
+      "categorie": "Physique et Chimie",
+      "indices": [
+        "Née à Varsovie en 1867, j'ai dû m'exiler en France pour poursuivre des études supérieures scientifiques interdites aux femmes dans mon pays natal.",
+        "Mes travaux pionniers sur le rayonnement de l'uranium et de la pechblende m'ont permis d'isoler avec mon époux deux nouveaux éléments chimiques fondamentaux.",
+        "Je suis à ce jour la seule personne de l'histoire à avoir reçu deux prix Nobel dans deux disciplines scientifiques distinctes, la physique et la chimie.",
+        "Première femme professeure à la Sorbonne et inhumée au Panthéon, je suis l'illustre savante associée pour l'éternité au radium et au polonium."
+      ],
+      "reponse": "Marie Curie",
+      "explication": "Marie Skłodowska-Curie reçut le prix Nobel de physique en 1903 (avec Pierre Curie et Henri Becquerel) et celui de chimie en 1911, révolutionnant notre compréhension de l'atome.",
+      "moyen_mnemotechnique": "Curie a 'guéri' la science des préjugés en décrochant deux prix Nobel majeurs."
+    },
+    {
+      "categorie": "Littérature mondiale",
+      "indices": [
+        "Publié en 1897 sous forme de roman épistolaire comprenant journaux intimes, télégrammes et coupures de presse, mon action débute dans les forêts brumeuses de Transylvanie.",
+        "Mon auteur irlandais s'est inspiré du folklore des Carpates ainsi que de la figure historique du voïvode sanguinaire Vlad III l'Empaleur.",
+        "Mon antagoniste craint les gousses d'ail, les crucifix et la lumière du soleil, tout en ayant la capacité de commander aux loups et de se transformer en chauve-souris.",
+        "Traqué jusqu'à son cercueil par le professeur Abraham Van Helsing, je suis l'archétype absolu du vampire littéraire inventé par Bram Stoker."
+      ],
+      "reponse": "Dracula",
+      "explication": "Le roman 'Dracula' de Bram Stoker a fondé les codes modernes du mythe vampirique, mettant aux prises le comte vampire avec Jonathan Harker, Mina Murray et Van Helsing.",
+      "moyen_mnemotechnique": "Dracula : 'D' comme dents acérées et sang ('cla' comme clarté fuie)."
+    },
+    {
+      "categorie": "Géographie et Astronomie",
+      "indices": [
+        "Situé dans la province d'Antofagasta, je suis délimité à l'est par la haute cordillère des Andes et à l'ouest par la chaîne de la Côte bordant le courant de Humboldt.",
+        "Considéré par les climatologues comme le désert non polaire le plus aride de la planète, certaines de mes stations météo n'ont jamais enregistré la moindre goutte de pluie.",
+        "En raison de mon altitude, de mon humidité quasi nulle et de l'absence totale de pollution lumineuse, j'accueille les plus puissants télescopes mondiaux tels que l'ALMA et le VLT.",
+        "Je suis le grand désert d'Amérique du Sud s'étendant principalement dans le nord du Chili."
+      ],
+      "reponse": "Le désert d'Atacama",
+      "explication": "Le désert d'Atacama est une bande hyperaride de près de 105 000 km², mondialement réputée pour ses paysages lunaires et ses observatoires astronomiques d'exception.",
+      "moyen_mnemotechnique": "Atacama : 'A-sec-ama', le désert le plus sec du monde au Chili."
+    },
+    {
+      "categorie": "Histoire médiévale",
+      "indices": [
+        "Couronné à Rome le jour de Noël de l'an 800 par le pape Léon III, j'ai restauré la dignité impériale en Occident plus de trois siècles après la chute de Rome.",
+        "Fils de Pépin le Bref et souverain carolingien, j'ai mené plus de cinquante campagnes militaires contre les Saxons, les Lombards, les Avars et les Sarrasins.",
+        "Ma cour installée à Aix-la-Chapelle fut le foyer d'une intense renaissance culturelle et scolaire animée par des lettrés érudits comme Alcuin.",
+        "Surnommé 'l'empereur à la barbe fleurie' et réputé à tort dans la chanson populaire pour avoir 'inventé l'école', je suis le souverain des Francs unificateur de l'Europe."
+      ],
+      "reponse": "Charlemagne",
+      "explication": "Carolus Magnus ou Charlemagne (742-814) a réuni sous sa bannière la majeure partie de l'Europe occidentale, posant les fondations politiques du Moyen Âge européen.",
+      "moyen_mnemotechnique": "Carolus Magnus = Grand Charles = Charlemagne couronné en 800 tout rond."
+    },
+    {
+      "categorie": "Beaux-Arts",
+      "indices": [
+        "Exposée au musée d'Orsay, je suis une huile sur toile de moyen format peinte à la fin du XIXe siècle dans la chambre d'un asile près de Saint-Rémy-de-Provence.",
+        "Mon ciel nocturne tourbillonnant est dominé par onze étoiles incandescents et un croissant de lune vibrant d'un jaune d'or incandescent.",
+        "Au premier plan à gauche se dresse la silhouette sombre et ondoyante d'un grand cyprès funéraire reliant la terre au firmament étoilé.",
+        "Chef-d'œuvre postimpressionniste exécuté en 1889, je suis l'un des tableaux les plus célèbres du maître néerlandais Vincent van Gogh."
+      ],
+      "reponse": "La Nuit étoilée",
+      "explication": "'La Nuit étoilée' (The Starry Night), aujourd'hui conservée au MoMA à New York (une autre version sur le Rhône étant à Orsay), exprime le mysticisme et la tourmente psychique de Van Gogh face à l'infini cosmique.",
+      "moyen_mnemotechnique": "Van Gogh a peint ses angoisses célestes dans les remous de 'La Nuit étoilée'."
+    },
+    {
+      "categorie": "Histoire moderne",
+      "indices": [
+        "Fille de l'empereur François Ier et de l'impératrice Marie-Thérèse d'Autriche, mon union matrimoniale en 1770 devait sceller la réconciliation franco-autrichienne.",
+        "Installée au Petit Trianon et au Hameau de la Reine, j'y fuyais l'étiquette pesante de la cour, m'attirant les foudres des pamphlétaires qui m'ont affublée du sobriquet de 'Madame Déficit'.",
+        "Éclaboussée sans en être coupable par le retentissant scandale de l'Affaire du collier en 1785, j'ai partagé la captivité de ma famille au Temple après l'assaut des Tuileries.",
+        "Épouse de Louis XVI, je fus condamnée par le Tribunal révolutionnaire et guillotinée sur la place de la Révolution le 16 octobre 1793."
+      ],
+      "reponse": "Marie-Antoinette d'Autriche",
+      "explication": "Marie-Antoinette (1755-1793), dernière reine de France de l'Ancien Régime, cristallisa la rancœur populaire contre la monarchie avant son exécution neuf mois après son mari.",
+      "moyen_mnemotechnique": "Marie-Antoinette : de Vienne à Versailles, puis le destin tragique de la guillotine."
+    },
+    {
+      "categorie": "Biologie et Anatomie",
+      "indices": [
+        "Composé d'environ 86 milliards de neurones interconnectés par des trillions de synapses, je consomme à moi seul près de 20 % de l'énergie métabolique du corps humain.",
+        "Baigné dans le liquide céphalo-rachidien et protégé par trois méninges ainsi que par la boîte crânienne, je me divise en deux hémisphères reliés par le corps calleux.",
+        "Mon cortex externe est subdivisé en quatre lobes fonctionnels spécialisés : frontal, pariétal, occipital et temporal.",
+        "Organe central du système nerveux, je suis le siège suprême de la conscience, de la mémoire, du langage et de la motricité."
+      ],
+      "reponse": "Le cerveau",
+      "explication": "Le cerveau humain constitue le sommet de la complexité biologique animale, orchestrant les fonctions cognitives, sensorielles, émotionnelles et régulatrices de l'organisme.",
+      "moyen_mnemotechnique": "Cerveau : le 'chef' (caput) qui pense et dirige l'ensemble de la machinerie humaine."
+    }
+  ]
+}
