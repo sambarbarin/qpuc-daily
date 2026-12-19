@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-19",
+  "titre_session": "Édition du 19 décembre 2026 : Des Lumières d'Europe aux confins du Système solaire",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "Quels traités signés en 1648 dans les villes de Münster et d'Osnabrück ont mis fin à la guerre de Trente Ans et redessiné la carte politique de l'Europe centrale ?",
+      "reponse": "Les traités de Westphalie",
+      "explication": "Signés en octobre 1648, les traités de Westphalie mettent un terme à la guerre de Trente Ans dans le Saint-Empire et à la guerre de Quatre-Vingts Ans entre l'Espagne et les Provinces-Unies. Ils consacrent le principe de souveraineté des États et posent les fondations de la diplomatie moderne en Europe.",
+      "moyen_mnemotechnique": "1648, la paix de Westphalie s'écrit avec deux villes : Münster pour les catholiques, Osnabrück pour les protestants."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle est la capitale de la Nouvelle-Zélande, située à la pointe méridionale de l'île du Nord sur le détroit de Cook ?",
+      "reponse": "Wellington",
+      "explication": "Devenue capitale en 1865 en remplacement d'Auckland pour sa position centrale dans l'archipel, Wellington est la capitale souveraine la plus méridionale du monde. Soumise aux vents forts des quarantièmes rugissants, elle est surnommée Windy City.",
+      "moyen_mnemotechnique": "Ne pas confondre Auckland la plus peuplée et Wellington le cœur politique situé au bord du détroit de Cook."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel élément chimique de symbole Fe et de numéro atomique 26 constitue, avec le nickel, la majeure partie du noyau terrestre ?",
+      "reponse": "Le fer",
+      "explication": "Le fer est le métal le plus abondant dans la composition globale de la Terre, principalement concentré dans son noyau interne solide et son noyau externe liquide, dont les mouvements génèrent le champ magnétique terrestre. Son symbole Fe vient du latin ferrum.",
+      "moyen_mnemotechnique": "Fe comme ferrum : le fer forme le cœur fort de notre planète."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel écrivain français, né à Nantes en 1828 et mort à Amiens en 1905, est l'auteur du roman d'anticipation « Vingt mille lieues sous les mers » ?",
+      "reponse": "Jules Verne",
+      "explication": "Publié en volume en 1870 après une parution en feuilleton, ce roman met en scène le mystérieux capitaine Némo à bord du sous-marin Nautilus. Jules Verne y conjugue rigueur scientifique et imaginaire romanesque au sein de son grand cycle des Voyages extraordinaires.",
+      "moyen_mnemotechnique": "Jules Verne est né à Nantes face à l'Atlantique, ce qui inspire ses voyages sous les mers."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur britannique, surnommé le « maître du suspense », a mis en scène « Sueurs froides » et « Psychose » ?",
+      "reponse": "Alfred Hitchcock",
+      "explication": "Maître incontesté du thriller psychologique, Alfred Hitchcock a bâti sa filmographie sur la tension dramatique, le montage précis et le célèbre procédé narratif du MacGuffin. Il aimait également apparaître furtivement en caméo dans la plupart de ses longs métrages.",
+      "moyen_mnemotechnique": "Hitchcock = l'homme aux caméos qui fait monter la tension jusqu'à la douche de Psychose."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur autrichien, enfant prodige né à Salzbourg en 1756, a composé l'opéra « La Flûte enchantée » ?",
+      "reponse": "Wolfgang Amadeus Mozart",
+      "explication": "Créé à Vienne en septembre 1791, quelques mois avant la mort prématurée du compositeur, ce singspiel mêle féerie maçonnique, humour populaire et virtuosité vocale, notamment dans le célèbre air de la Reine de la Nuit.",
+      "moyen_mnemotechnique": "Salzbourg, 1756, Mozart : une flûte enchantée qui conclut sa vie en 1791."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel peintre néerlandais du XVIIe siècle est célèbre pour son tableau monumental « La Ronde de nuit » et ses nombreux autoportraits en clair-obscur ?",
+      "reponse": "Rembrandt",
+      "explication": "Figure majeure du siècle d'or néerlandais, Rembrandt van Rijn a achevé La Ronde de nuit en 1642. Exposé au Rijksmuseum d'Amsterdam, ce portrait collectif d'une compagnie de la milice bourgeoise révolutionne le genre par son dynamisme théâtral et sa maîtrise dramatique de la lumière.",
+      "moyen_mnemotechnique": "Rembrandt rime avec clair-obscur et ronde de la nuit à Amsterdam."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quel dieu frère de Zeus et de Poséidon règne sur le monde souterrain des morts avec son épouse Perséphone ?",
+      "reponse": "Hadès",
+      "explication": "Après la victoire des Olympiens contre les Titans, les trois frères se partagent l'univers par tirage au sort : Zeus reçoit le ciel, Poséidon les mers et Hadès les Enfers. Souvent craint mais considéré comme juste et inflexible, il porte un casque d'invisibilité appelé la kunée.",
+      "moyen_mnemotechnique": "Le H de Hadès évoque les profondeurs de l'au-delà, tandis que Perséphone partage l'année entre terre et Enfers."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Quel nageur américain détient le record absolu de médailles olympiques avec vingt-huit récompenses, dont vingt-trois titres en or ?",
+      "reponse": "Michael Phelps",
+      "explication": "Surnommé le « Kid de Baltimore », Michael Phelps a marqué l'histoire des Jeux olympiques entre Athènes 2004 et Rio 2016. En 2008 à Pékin, il remporte huit médailles d'or en une seule édition, battant le record historique de Mark Spitz.",
+      "moyen_mnemotechnique": "Phelps : 28 médailles en tout, 23 en or, un palmarès hors catégorie dans les bassins."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel organe musculaire creux, situé entre les deux poumons dans le médiastin, assure la propulsion du sang dans l'ensemble du corps humain ?",
+      "reponse": "Le cœur",
+      "explication": "Divisé en quatre cavités, deux oreillettes et deux ventricules, le cœur fonctionne comme une double pompe infatigable. Il bat environ cent mille fois par jour afin d'oxygéner les tissus via la grande circulation et de recharger le sang en oxygène via la petite circulation.",
+      "moyen_mnemotechnique": "Quatre cavités comme les quatre points cardinaux pour envoyer le sang dans tout l'organisme."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel fleuve africain, formé par la réunion de deux branches issues de l'Afrique des Grands Lacs et des hauts plateaux d'Éthiopie, forme un vaste delta en mer Méditerranée ?",
+      "reponse": "Le Nil",
+      "explication": "Long de plus de six mille six cents kilomètres, le Nil naît de la confluence du Nil Blanc et du Nil Bleu à Khartoum, au Soudan, avant de traverser l'Égypte. Ses crues annuelles fertiles ont permis l'épanouissement de la civilisation pharaonique durant plusieurs millénaires.",
+      "moyen_mnemotechnique": "Nil Blanc + Nil Bleu se rejoignent à Khartoum avant de dessiner le delta triangulaire d'Égypte."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quelle reine d'Égypte, dernière souveraine de la dynastie lagide, s'est alliée successivement à Jules César puis à Marc Antoine ?",
+      "reponse": "Cléopâtre VII",
+      "explication": "Née en 69 avant notre ère, Cléopâtre VII Philopator fut une diplomate polyglotte qui tenta de préserver l'indépendance de l'Égypte face à l'expansion romaine. Après la défaite d'Actium en 31 avant notre ère face à Octave, son suicide scelle l'annexion de l'Égypte par Rome.",
+      "moyen_mnemotechnique": "Retenez le chiffre VII : elle est la septième Cléopâtre et la dernière reine grecque d'Égypte."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les grandes capitales asiatiques",
+      "description": "De l'Asie de l'Est à l'Asie centrale, quatre capitales emblématiques par leur géographie et leur histoire contemporaine.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale du Japon, ancienne cité d'Edo devenue la métropole au centre de la plus vaste aire urbaine du monde ?",
+          "reponse": "Tokyo",
+          "explication": "En 1868, lors de la restauration de Meiji, l'empereur quitte Kyoto pour s'installer à Edo, rebaptisée Tokyo, ce qui signifie littéralement « capitale de l'Est ».",
+          "moyen_mnemotechnique": "Kyoto signifie capitale, inversez les syllabes pour obtenir Tokyo."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale de la Thaïlande, dont le nom cérémoniel local commence par les mots « Krung Thep » ?",
+          "reponse": "Bangkok",
+          "explication": "Fondée en 1782 sur les rives du fleuve Chao Phraya, Bangkok porte un nom officiel de plus de cent soixante lettres, faisant d'elle la ville au nom complet le plus long du monde.",
+          "moyen_mnemotechnique": "Krung Thep, la cité des anges sur le fleuve Chao Phraya, correspond à Bangkok."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale du Vietnam, située sur les rives du fleuve Rouge dans la partie septentrionale du pays ?",
+          "reponse": "Hanoï",
+          "explication": "Située au nord du Vietnam, Hanoï est une cité millénaire marquée par ses lacs, dont le célèbre lac Hoan Kiem, et son architecture mêlant héritage impérial vietnamien et influence coloniale française.",
+          "moyen_mnemotechnique": "Hanoï est au Nord comme le fleuve Rouge, tandis que Hô Chi Minh-Ville est au Sud."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale du Kazakhstan, brièvement rebaptisée Noursoultan entre 2019 et 2022 avant de retrouver son nom ?",
+          "reponse": "Astana",
+          "explication": "Devenue capitale en 1997 à la place d'Almaty, Astana se distingue par son urbanisme futuriste dessiné notamment par Kisho Kurokawa et Norman Foster. Son nom signifie simplement « capitale » en kazakh.",
+          "moyen_mnemotechnique": "En kazakh, Astana veut dire capitale : elle a repris son nom simple en 2022."
+        }
+      ]
+    },
+    {
+      "titre": "Les sommets du roman réaliste et naturaliste français",
+      "description": "Quatre chefs-d'œuvre incontournables du XIXe siècle français signés Flaubert, Stendhal, Zola et Balzac.",
+      "questions": [
+        {
+          "categorie": "Littérature",
+          "question": "Quel roman de Gustave Flaubert, paru en volume en 1857, relate le destin tragique d'une épouse d'officier de santé normand ?",
+          "reponse": "Madame Bovary",
+          "explication": "À sa parution, le roman vaut à Flaubert un procès pour outrage à la morale publique et religieuse, finalement soldé par un acquittement. L'œuvre a donné naissance au terme « bovarysme » pour désigner l'insatisfaction romanesque chronique.",
+          "moyen_mnemotechnique": "Bovary rime avec ennui en Normandie et procès en 1857."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel roman de Stendhal, paru en 1830, suit l'ascension sociale et les passions de Julien Sorel sous la Restauration ?",
+          "reponse": "Le Rouge et le Noir",
+          "explication": "Sous-titré Chronique de 1830, ce roman d'apprentissage oppose souvent l'ambition militaire représentée par le rouge à la carrière ecclésiastique symbolisée par le noir. Julien Sorel incarne la fascination d'une génération pour la réussite napoléonienne.",
+          "moyen_mnemotechnique": "Julien Sorel hésite entre l'uniforme rouge du soldat et la soutane noire du prêtre."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel roman d'Émile Zola, treizième volet des Rougon-Macquart paru en 1885, décrit une grande grève de mineurs dans le Nord ?",
+          "reponse": "Germinal",
+          "explication": "Écrit après une enquête minutieuse de Zola dans les mines d'Anzin, Germinal peint les conditions de vie des houilleurs autour d'Étienne Lantier. Le titre reprend un mois printanier du calendrier républicain pour évoquer l'espoir d'un renouveau social.",
+          "moyen_mnemotechnique": "Germinal comme le germe de la révolte qui éclot sous terre en 1885."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel roman d'Honoré de Balzac, paru en 1835, met en scène la pension Vauquer et le célèbre défi « À nous deux maintenant ! » lancé par Rastignac ?",
+          "reponse": "Le Père Goriot",
+          "explication": "Roman charnière de La Comédie humaine, Le Père Goriot inaugure la technique du retour des personnages d'un ouvrage à l'autre. Il raconte le sacrifice absolu d'un ancien vermicellier ruiné par ses deux filles ingrates, Delphine et Anastasie.",
+          "moyen_mnemotechnique": "À la pension Vauquer, le pauvre Goriot s'éteint pendant que Rastignac défie Paris."
+        }
+      ]
+    },
+    {
+      "titre": "Voyage dans le Système solaire",
+      "description": "Planètes, lune singulière et planète naine aux frontières de notre environnement cosmique.",
+      "questions": [
+        {
+          "categorie": "Sciences",
+          "question": "Quelle planète, surnommée la « planète rouge » en raison des oxydes de fer qui tapissent sa surface, occupe le quatrième rang depuis le Soleil ?",
+          "reponse": "Mars",
+          "explication": "Plus petite que la Terre, Mars abrite le plus haut volcan connu du Système solaire, Olympus Mons, ainsi que l'immense canyon de Valles Marineris. Sa fine atmosphère est composée majoritairement de dioxyde de carbone.",
+          "moyen_mnemotechnique": "Mars, couleur rouille comme le fer, arrive juste après la Terre en quatrième position."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quelle est la plus volumineuse des planètes du Système solaire, aisément reconnaissable à son anticyclone appelé la Grande Tache rouge ?",
+          "reponse": "Jupiter",
+          "explication": "Géante gazeuse composée essentiellement d'hydrogène et d'hélium, Jupiter est plus massive à elle seule que l'ensemble des autres planètes réunies. Sa Grande Tache rouge est une tempête colossale observée depuis plusieurs siècles.",
+          "moyen_mnemotechnique": "Jupiter est le roi des dieux romains et la reine des planètes par la taille."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel est le plus grand satellite naturel de Saturne, seule lune du Système solaire dotée d'une atmosphère dense et brumeuse riche en azote ?",
+          "reponse": "Titan",
+          "explication": "Découvert par Christiaan Huygens en 1655, Titan possède un cycle liquide comparable à celui de la Terre, mais composé de méthane et d'éthane. La sonde européenne Huygens s'y est posée avec succès en janvier 2005.",
+          "moyen_mnemotechnique": "Sur le géant Saturne tourne une lune au nom de géant : Titan."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quelle planète naine de la ceinture de Kuiper a été survolée pour la toute première fois en juillet 2015 par la sonde New Horizons ?",
+          "reponse": "Pluton",
+          "explication": "Découverte en 1930 par Clyde Tombaugh et reclassée comme planète naine en 2006 par l'Union astronomique internationale, Pluton a révélé grâce à New Horizons une vaste plaine glacée en forme de cœur baptisée Tombaugh Regio.",
+          "moyen_mnemotechnique": "2015, New Horizons dévoile le cœur glacé de Pluton, l'ancienne neuvième planète."
+        }
+      ]
+    },
+    {
+      "titre": "Les révolutions impressionnistes et post-impressionnistes",
+      "description": "Quatre maîtres de la touche et de la lumière qui ont profondément renouvelé la peinture moderne entre 1870 et 1900.",
+      "questions": [
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre français a peint la série monumentale des « Nymphéas » dans son jardin de Giverny et donné indirectement son nom au mouvement impressionniste ?",
+          "reponse": "Claude Monet",
+          "explication": "C'est son tableau Impression, soleil levant, exposé en 1874, qui inspire par raillerie au critique Louis Leroy le mot impressionnisme. Installé à Giverny en 1883, Monet y consacre ses dernières décennies aux variations lumineuses de son bassin.",
+          "moyen_mnemotechnique": "Monet commence par un O comme l'eau de son bassin de Giverny."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre et sculpteur français est universellement célèbre pour ses pastels et toiles représentant les danseuses de l'Opéra de Paris ?",
+          "reponse": "Edgar Degas",
+          "explication": "Soucieux de saisir le mouvement sur le vif et adepte de cadrages photographiques audacieux, Degas a refusé l'étiquette d'impressionniste, préférant se définir comme réaliste. Il s'illustra également par sa sculpture en cire Petite Danseuse de quatorze ans.",
+          "moyen_mnemotechnique": "Degas commence par D comme danseuses de l'Opéra."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre originaire d'Aix-en-Provence, considéré comme un précurseur du cubisme, a peint à de multiples reprises la montagne Sainte-Victoire ?",
+          "reponse": "Paul Cézanne",
+          "explication": "En cherchant à traiter la nature par le cylindre, la sphère et le cône, Cézanne s'éloigne de l'instantanéité impressionniste pour construire l'espace par la couleur. Ses vues répétées de la Sainte-Victoire annoncent les recherches géométriques du XXe siècle.",
+          "moyen_mnemotechnique": "Cézanne, le maître d'Aix, géométrise la Sainte-Victoire comme des cubes avant l'heure."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre français, théoricien du pointillisme ou divisionnisme, est l'auteur de « Un dimanche après-midi à l'Île de la Grande Jatte » ?",
+          "reponse": "Georges Seurat",
+          "explication": "Mort à seulement trente et un ans en 1891, Georges Seurat applique les découvertes scientifiques sur la perception des couleurs en juxtaposant de minuscules touches pures que l'œil du spectateur mélange optiquement à distance.",
+          "moyen_mnemotechnique": "Seurat peint des milliers de petits points pour composer sa Grande Jatte."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Histoire",
+      "indices": [
+        "Né en 1769 sur une île méditerranéenne tout juste rattachée à la France, j'ai suivi mes études à l'école militaire de Brienne-le-Château.",
+        "Premier consul après le coup d'État du 18 Brumaire en 1799, je fais promulguer cinq ans plus tard un recueil législatif qui demeure la référence du droit civil français.",
+        "Sacré empereur des Français à Notre-Dame de Paris en décembre 1804, je subis ma défaite définitive dans la plaine de Waterloo en juin 1815.",
+        "Mort en exil sur l'île de Sainte-Hélène en 1821, je suis le plus célèbre général et empereur de l'histoire de France."
+      ],
+      "reponse": "Napoléon Bonaparte",
+      "explication": "Chef de guerre d'exception et réformateur de l'État, Napoléon Bonaparte crée les lycées, les préfets, la Banque de France et la Légion d'honneur. Son œuvre militaire et juridique a durablement transformé l'Europe du XIXe siècle.",
+      "moyen_mnemotechnique": "Retenez le pont chronologique : 1769 naissance en Corse, 1804 sacre, 1815 Waterloo, 1821 Sainte-Hélène."
+    },
+    {
+      "categorie": "Patrimoine",
+      "indices": [
+        "Assemblé en un peu plus de deux ans grâce à dix-huit mille pièces de fer puddlé et deux millions et demi de rivets, je devais initialement être démonté au bout de vingt ans.",
+        "Conçu par les ingénieurs Maurice Koechlin et Émile Nouguier pour commémorer le centenaire de la Révolution française, je fus la plus haute structure humaine pendant quarante et un ans.",
+        "Inauguré pour l'Exposition universelle de 1889, je domine le Champ-de-Mars à plus de trois cents mètres de hauteur.",
+        "Surnommé la « Dame de fer », je suis le monument payant le plus emblématique de Paris."
+      ],
+      "reponse": "La tour Eiffel",
+      "explication": "Sauvée de la destruction grâce à son intérêt stratégique pour la télégraphie sans fil et la météorologie, la tour Eiffel incarne la prouesse industrielle de la fin du XIXe siècle et rayonne aujourd'hui comme le symbole mondial de la capitale française.",
+      "moyen_mnemotechnique": "1889 = centenaire de la Révolution = inauguration de la Dame de fer."
+    },
+    {
+      "categorie": "Sciences",
+      "indices": [
+        "Né à Pise en 1564, j'aurais observé dès ma jeunesse l'isochronisme des oscillations d'une lampe suspendue dans la cathédrale de ma ville.",
+        "Perfectionnant une lunette optique en 1609, j'observe les reliefs lunaires et découvre quatre grands satellites de Jupiter que je baptise astres médicéens.",
+        "Condamné par l'Inquisition romaine en 1633 pour avoir défendu l'héliocentrisme de Copernic, la légende m'attribue la célèbre formule « Et pourtant elle tourne ».",
+        "Grand physicien et astronome italien, je suis tenu pour l'un des pères fondateurs de la science expérimentale moderne."
+      ],
+      "reponse": "Galilée",
+      "explication": "Galileo Galilei a rompu avec la physique aristotélicienne en combinant observation instrumentale et formulation mathématique. Ses travaux sur la chute des corps et l'astronomie ouvrent la voie directe à la mécanique classique.",
+      "moyen_mnemotechnique": "1564 à Pise, 1609 lunette vers Jupiter, 1633 procès à Rome."
+    },
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Né à Stratford-upon-Avon en 1564, j'épouse Anne Hathaway à dix-huit ans avant de m'illustrer sur les scènes londoniennes.",
+        "Actionnaire de la troupe des Hommes du roi, je fais représenter mes pièces dans le théâtre circulaire du Globe sur la rive sud de la Tamise.",
+        "Auteur de cent cinquante-quatre sonnets, j'ai donné vie à des figures tragiques universelles telles que Hamlet, Othello et Macbeth.",
+        "Surnommé le « Barde d'Avon », je suis le plus illustre dramaturge de langue anglaise, créateur de « Roméo et Juliette »."
+      ],
+      "reponse": "William Shakespeare",
+      "explication": "Mort en 1616, William Shakespeare a enrichi la langue anglaise de centaines d'expressions courantes. Ses comédies, drames historiques et tragédies explorent avec une acuité intacte l'ambition, la jalousie, la folie et le pouvoir.",
+      "moyen_mnemotechnique": "1564 comme Galilée, mais à Stratford-upon-Avon au bord de l'Avon."
+    },
+    {
+      "categorie": "Musique",
+      "indices": [
+        "Issu d'une lignée européenne comprenant la vihuela espagnole, j'acquiers mes proportions acoustiques modernes au XIXe siècle sous l'impulsion du luthier Antonio de Torres.",
+        "Muni d'une caisse échancrée percée d'une rosace et d'un manche muni de frettes, je suis généralement accordé en mi, la, ré, sol, si, mi.",
+        "Indispensable au flamenco autant qu'au blues, au folk et au rock, j'existe en version classique, acoustique ou électrifiée.",
+        "Instrument polyphonique à cordes pincées magnifié par Paco de Lucía comme par Jimi Hendrix."
+      ],
+      "reponse": "La guitare",
+      "explication": "Popularisée dans le monde entier pour sa portabilité et sa richesse harmonique, la guitare s'adapte à presque tous les répertoires savants et populaires. L'apparition des micros électromagnétiques dans les années 1930 a transformé la musique contemporaine.",
+      "moyen_mnemotechnique": "Six cordes accordées mi-la-ré-sol-si-mi : de Torres à Hendrix."
+    },
+    {
+      "categorie": "Géographie",
+      "indices": [
+        "Mon nom dérive d'un terme arabe signifiant littéralement « désert », et j'abrite des massifs volcaniques anciens tels que le Hoggar et le Tibesti.",
+        "Alternant mers de sable nommées ergs et plateaux caillouteux appelés regs, j'ai connu il y a plusieurs millénaires un climat humide verdoyant.",
+        "S'étirant sur près de cinq mille kilomètres entre la mer Rouge et l'océan Atlantique, je traverse plus d'une dizaine d'États africains.",
+        "D'une superficie proche de neuf millions de kilomètres carrés, je suis le plus étendu des déserts chauds de la Terre."
+      ],
+      "reponse": "Le Sahara",
+      "explication": "Contrairement à l'image courante, les dunes de sable ne couvrent qu'une minorité de la surface du Sahara, dominé par les regs rocheux et les hamadas. Ses gravures rupestres du Tassili n'Ajjer témoignent de son passé préhistorique humide.",
+      "moyen_mnemotechnique": "Ergs de sable, regs de pierres : le plus grand désert chaud d'Afrique du Nord."
+    },
+    {
+      "categorie": "Arts",
+      "indices": [
+        "Édifié à l'origine comme forteresse défensive vers 1190 sous Philippe Auguste, mon sous-sol conserve encore aujourd'hui d'importantes fondations médiévales.",
+        "Demeure royale agrandie par François Ier avant le départ de la cour pour Versailles, j'ouvre officiellement mes galeries au public en 1793.",
+        "Ma cour centrale est ponctuée depuis 1989 d'une célèbre pyramide de verre et d'acier imaginée par l'architecte Ieoh Ming Pei.",
+        "Installé au cœur de Paris le long de la Seine, je suis le plus vaste musée d'art au monde et l'écrin de la Joconde."
+      ],
+      "reponse": "Le musée du Louvre",
+      "explication": "Créé sous le nom de Muséum central des arts de la République pendant la Révolution française, le Louvre rassemble des collections couvrant plus de neuf mille ans d'histoire, des antiquités orientales et égyptiennes jusqu'au XIXe siècle.",
+      "moyen_mnemotechnique": "1190 château fort, 1793 musée, 1989 pyramide de verre de Pei."
+    },
+    {
+      "categorie": "Sport",
+      "indices": [
+        "Créé en 1903 par le journaliste Géo Lefèvre pour stimuler les ventes du quotidien L'Auto dirigé par Henri Desgrange, ma première édition ne comptait que six étapes.",
+        "En 1919, mon premier au classement général endosse pour la première fois un vêtement distinctif inspiré par la couleur du papier du journal organisateur.",
+        "Des cols de légende tels que le Tourmalet, le Galibier ou l'Alpe d'Huez ont bâti ma mythologie montagnarde.",
+        "Disputé chaque mois de juillet pendant trois semaines et s'achevant traditionnellement sur les Champs-Élysées, je suis la plus prestigieuse course cycliste par étapes du monde."
+      ],
+      "reponse": "Le Tour de France",
+      "explication": "Événement populaire gratuit suivant les routes de l'Hexagone et parfois de pays voisins, la Grande Boucle récompense également le meilleur grimpeur, le meilleur sprinteur et le meilleur jeune grâce à ses maillots distinctifs.",
+      "moyen_mnemotechnique": "1903 pour lancer L'Auto jaune, 1919 pour le premier maillot jaune."
+    }
+  ]
+}
