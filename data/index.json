@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-21",
+      "titre": "Édition hivernale du 21 décembre : Lumières, sommets et destinées",
+      "file": "data/archives/2026-12-21.json"
+    },
+    {
       "date": "2026-12-20",
       "titre": "Édition d'hiver : des traités historiques à la conquête des étoiles",
       "file": "data/archives/2026-12-20.json"

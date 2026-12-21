@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-21",
+  "titre_session": "Édition hivernale du 21 décembre : Lumières, sommets et destinées",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "En octobre 732, quelle bataille permet à Charles Martel, maire du palais d'Austrasie, de stopper l'avancée des troupes omeyyades conduites par Abd al-Rahman ?",
+      "reponse": "La bataille de Poitiers",
+      "explication": "Livré entre Poitiers et Tours en octobre 732, cet affrontement met fin à l'expédition omeyyade au nord des Pyrénées. S'il ne marque pas l'arrêt définitif de la présence musulmane en Septimanie, il consolide durablement le pouvoir de Charles Martel et de la future dynastie carolingienne sur les royaumes francs.",
+      "moyen_mnemotechnique": "732 : à Poitiers, Charles fait un « marteau » (Martel) de son armée pour briser l'avancée."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle ville fédérale suisse abrite le siège du gouvernement et du Parlement de la Confédération helvétique ?",
+      "reponse": "Berne",
+      "explication": "La Suisse ne possède pas de capitale inscrite dans sa Constitution, mais le statut de « ville fédérale » fut attribué à Berne en 1848. Bien que Zurich soit la métropole économique et Genève un haut lieu diplomatique, le Palais fédéral siège sur l'Aar, à Berne.",
+      "moyen_mnemotechnique": "Berne a pour emblème l'ours (Bär en allemand), figure solide qui veille sur le Parlement suisse."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel élément chimique métallique, de numéro atomique 29 et connu depuis l'Antiquité pour sa teinte rougeâtre, porte le symbole Cu ?",
+      "reponse": "Le cuivre",
+      "explication": "Excellent conducteur électrique et thermique, le cuivre (du latin « cuprum », issu de l'île de Chypre où il était extrait) fut l'un des tout premiers métaux travaillés par l'humanité. Alliage majeur, il entre dans la composition du bronze (avec l'étain) et du laiton (avec le zinc).",
+      "moyen_mnemotechnique": "Cu comme Chypre (Cyprus), l'île antique où ce métal rougeâtre abondait."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel écrivain français, auteur des romans « L'Étranger » et « La Peste », a reçu le prix Nobel de littérature en 1957 ?",
+      "reponse": "Albert Camus",
+      "explication": "Né en Algérie en 1913, Albert Camus est récompensé par l'Académie suédoise à l'automne 1957 pour l'ensemble de son œuvre qui « met en lumière les problèmes qui se posent de nos jours à la conscience des hommes ». Il développe dans ses essais et romans les cycles de l'absurde puis de la révolte.",
+      "moyen_mnemotechnique": "Camus = C comme « Caligula », « Chute » et « Combat », le journal résistant qu'il dirigea."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel cinéaste français, fils d'un illustre peintre impressionniste, a réalisé « La Grande Illusion » en 1937 et « La Règle du jeu » en 1939 ?",
+      "reponse": "Jean Renoir",
+      "explication": "Deuxième fils d'Auguste Renoir, Jean Renoir est l'une des figures tutélaires du réalisme poétique et du cinéma mondial. « La Règle du jeu », fresque satirique sur la haute société française à la veille de la Seconde Guerre mondiale, est régulièrement classée parmi les plus grands films de l'histoire.",
+      "moyen_mnemotechnique": "Comme son père peignait la lumière sur toile, Jean Renoir filmait la lumière sur pellicule."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur allemand de l'époque baroque est l'auteur des « Variations Goldberg » et du monument contrapuntique inachevé « L'Art de la fugue » ?",
+      "reponse": "Jean-Sébastien Bach",
+      "explication": "Maître absolu du contrepoint et organiste virtuose, Jean-Sébastien Bach compose les « Variations Goldberg » (BWV 988) vers 1741 pour le clavecin, et consacre ses dernières années à « L'Art de la fugue » (BWV 1080), laissé interrompu à sa mort à Leipzig en 1750.",
+      "moyen_mnemotechnique": "Bach signifie « ruisseau » en allemand, mais son génie musical est un véritable océan de fugues."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel sculpteur français du tournant des XIXe et XXe siècles a conçu « Le Penseur » pour intégrer le tympan de sa monumentale « Porte de l'Enfer » ?",
+      "reponse": "Auguste Rodin",
+      "explication": "Initialement nommé « Le Poète » et censé représenter Dante méditant sur son œuvre, « Le Penseur » fut modelé dès 1880 par Auguste Rodin avant d'être agrandi et fondu en bronze comme sculpture autonome. Rodin ouvre la voie à la sculpture moderne par le travail expressif du modelé et du non-finito.",
+      "moyen_mnemotechnique": "Rodin rime avec « main » : il façonnait le bronze avec une puissance brute et réaliste."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quel messager des dieux, fils de Zeus et de la nymphe Maïa, se reconnaît à son chapeau à larges bords, ses sandales ailées et son caducée ?",
+      "reponse": "Hermès",
+      "explication": "Dieu des voyageurs, des commerçants, des voleurs et de l'éloquence, Hermès est aussi psychopompe : il conduit les âmes des défunts jusqu'aux Enfers. Chez les Romains, il est assimilé au dieu Mercure.",
+      "moyen_mnemotechnique": "Hermès a des ailes aux pieds pour livrer les messages, et son nom évoque l'« hermétisme »."
+    },
+    {
+      "categorie": "Sport",
+      "question": "En juillet 1976, lors des Jeux olympiques de Montréal, quelle gymnaste roumaine de quatorze ans est devenue la première athlète de l'histoire à obtenir la note parfaite de 10 ?",
+      "reponse": "Nadia Comăneci",
+      "explication": "À la suite de son exercice irréprochable aux barres asymétriques, le tableau d'affichage électronique de Montréal, conçu uniquement pour trois chiffres, afficha « 1.00 » au lieu de « 10.00 ». Nadia Comăneci obtint finalement sept fois la note maximale au cours de ces Jeux et remporta trois médailles d'or.",
+      "moyen_mnemotechnique": "Montréal 1976 : « 1.00 » sur le panneau, mais la perfection absolue de 10 pour Nadia."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel est le plus volumineux organe interne du corps humain, glande vitale qui pèse environ un kilogramme et demi chez l'adulte et sécrète la bile ?",
+      "reponse": "Le foie",
+      "explication": "Situé sous le diaphragme dans la partie supérieure droite de l'abdomen, le foie assure des centaines de fonctions essentielles : épuration du sang, synthèse de protéines, stockage du glycogène et production de la bile indispensable à la digestion des lipides. Il possède en outre une capacité remarquable de régénération.",
+      "moyen_mnemotechnique": "Le foie est le grand « laboratoire » interne qui filtre, stocke et digère les graisses."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel détroit long d'une trentaine de kilomètres sépare l'Europe de l'Asie à Istanbul tout en reliant la mer Noire à la mer de Marmara ?",
+      "reponse": "Le Bosphore",
+      "explication": "Axe stratégique et commercial majeur depuis l'Antiquité, le détroit du Bosphore coupe la métropole turque d'Istanbul en deux rives. Son nom provient du grec ancien « Bousporos », qui signifie le « passage de la vache », en référence au mythe d'Io métamorphosée en génisse par Zeus.",
+      "moyen_mnemotechnique": "Le Bosphore = le « passage du bœuf » qui relie deux mers et sépare deux continents à Istanbul."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quel traité fondateur, signé le 25 mars 1957 par six États européens dont la France, a institué la Communauté économique européenne ?",
+      "reponse": "Le traité de Rome",
+      "explication": "Conclu au Capitole par l'Allemagne de l'Ouest, la Belgique, la France, l'Italie, le Luxembourg et les Pays-Bas, le traité de Rome crée à la fois la CEE (marché commun) et la Communauté européenne de l'énergie atomique (Euratom). Il constitue la pierre angulaire de l'actuelle Union européenne.",
+      "moyen_mnemotechnique": "Six pays à Rome en 57 : tous les chemins de l'Europe moderne y ont mené."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les grands fleuves du monde",
+      "description": "Quatre cours d'eau emblématiques, de l'Europe à l'Afrique australe, en progression de difficulté.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quel fleuve du sud de l'Angleterre traverse le cœur de Londres avant de se jeter dans la mer du Nord ?",
+          "reponse": "La Tamise",
+          "explication": "Longue de 346 kilomètres, la Tamise a façonné l'essor commercial et portuaire de la capitale britannique. Elle franchit de célèbres ouvrages d'art comme le Tower Bridge ou le Westminster Bridge avant de former un vaste estuaire.",
+          "moyen_mnemotechnique": "La Tamise « s'étire » sous Big Ben et le Tower Bridge jusqu'à la mer du Nord."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel fleuve d'Amérique du Sud détient le record absolu du plus grand débit moyen au monde à son embouchure ?",
+          "reponse": "L'Amazone",
+          "explication": "Avec un débit moyen dépassant les 200 000 mètres cubes par seconde, l'Amazone déverse dans l'océan Atlantique environ un cinquième de l'eau douce fluviale de la planète. Son immense bassin couvre la majeure partie de la forêt amazonienne.",
+          "moyen_mnemotechnique": "Amazone = « A » comme Atlantique et « gigantesque » comme son débit inégalé."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel est le plus long fleuve du continent européen, dont le cours serpente sur plus de 3 500 kilomètres jusqu'à la mer Caspienne ?",
+          "reponse": "La Volga",
+          "explication": "Entièrement située en Russie européenne, la Volga prend sa source dans les collines de Valdaï et traverse de grandes cités comme Kazan, Samara et Volgograd avant de former un vaste delta débouchant dans la mer Caspienne, mer fermée.",
+          "moyen_mnemotechnique": "La Volga est la grande « mère » des fleuves russes : V comme vaste et 3 530 km."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel grand fleuve d'Afrique australe forme les spectaculaires chutes Victoria à la frontière entre la Zambie et le Zimbabwe avant de rejoindre l'océan Indien ?",
+          "reponse": "Le Zambèze",
+          "explication": "Quatrième plus long fleuve d'Afrique, le Zambèze plonge dans une faille de plus de cent mètres de profondeur aux chutes Victoria, surnommées localement « Mosi-oa-Tunya » (la fumée qui gronde). Il traverse également le barrage de Kariba et le Mozambique.",
+          "moyen_mnemotechnique": "Zambèze partage son préfixe « Zamb- » avec la Zambie et se jette à l'est dans l'océan Indien."
+        }
+      ]
+    },
+    {
+      "titre": "Maîtres de la Renaissance italienne",
+      "description": "Quatre figures majeures du Quattrocento et du Cinquecento italien et leurs chefs-d'œuvre incontournables.",
+      "questions": [
+        {
+          "categorie": "Arts",
+          "question": "Quel génie toscan, sculpteur du « David », a peint entre 1508 et 1512 les fresques monumentales de la voûte de la chapelle Sixtine au Vatican ?",
+          "reponse": "Michel-Ange",
+          "explication": "Commandée par le pape Jules II, cette fresque colossale couvre plus de 500 mètres carrés et met en scène les récits de la Genèse, dont la célèbre « Création d'Adam ». Michel-Ange y reviendra plus tard pour exécuter le « Jugement dernier » sur le mur d'autel.",
+          "moyen_mnemotechnique": "Michel-Ange a peint les anges au plafond de la Sixtine couché sur son échafaudage."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre florentin du Quattrocento est l'auteur de « La Naissance de Vénus » et du « Printemps », conservés à la galerie des Offices ?",
+          "reponse": "Sandro Botticelli",
+          "explication": "Protégé de la famille Médicis, Sandro Botticelli illustre à merveille l'humanisme néoplatonicien de Florence. Ses compositions élégantes, marquées par la sinuosité des lignes et la grâce des drapés, comptent parmi les sommets de la peinture profane de la Renaissance.",
+          "moyen_mnemotechnique": "Botticelli évoque la « beauté céleste » de Vénus sortie de son coquillage."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre originaire d'Urbino a exécuté dans les chambres du Vatican la célèbre fresque « L'École d'Athènes », réunissant Platon et Aristote ?",
+          "reponse": "Raphaël",
+          "explication": "Mort à seulement 37 ans, Raffaello Sanzio, dit Raphaël, incarne l'harmonie et la perfection classique de la Haute Renaissance. « L'École d'Athènes » orne la chambre de la Signature et rend hommage aux plus grands philosophes et savants de l'Antiquité.",
+          "moyen_mnemotechnique": "Raphaël rassemble à Rome la philosophie grecque dans un décor de perspective parfaite."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel grand coloriste vénitien, surnommé « le roi des peintres », a réalisé entre 1516 et 1518 le spectaculaire retable de « L'Assomption de la Vierge » de la basilique des Frari ?",
+          "reponse": "Titien",
+          "explication": "Tiziano Vecellio, connu en français sous le nom de Titien, domina la scène picturale vénitienne pendant plus de soixante ans. Son sens flamboyant de la couleur, en particulier du rouge lumineux dit « rouge titien », influença durablement Rubens, Vélasquez et Delacroix.",
+          "moyen_mnemotechnique": "Titien = un « titan » de la couleur rouge et or à Venise."
+        }
+      ]
+    },
+    {
+      "titre": "Figures du roman policier",
+      "description": "Détectives célèbres et écrivains fondateurs du genre policier, de l'Angleterre victorienne à la France du XIXe siècle.",
+      "questions": [
+        {
+          "categorie": "Littérature",
+          "question": "Quel célèbre détective consultant britannique, créé par Arthur Conan Doyle et doté d'une redoutable rigueur déductive, réside au 221B Baker Street à Londres ?",
+          "reponse": "Sherlock Holmes",
+          "explication": "Apparu pour la première fois en 1887 dans « Une étude en rouge », Sherlock Holmes mène ses enquêtes accompagné de son fidèle ami et chroniqueur, le docteur John Watson. Ses méthodes scientifiques et son observation minutieuse ont défini les codes du roman d'énigme.",
+          "moyen_mnemotechnique": "221B Baker Street : B comme britannique et comme la pipe courbe de Sherlock."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel commissaire français de la police judiciaire, amateur de pipe et de blanquette de veau, fut créé par l'écrivain belge Georges Simenon ?",
+          "reponse": "Jules Maigret",
+          "explication": "Révélé en 1931 avec « Pietr-le-Letton », le commissaire Maigret dirige la brigade criminelle du 36 quai des Orfèvres à Paris. Plutôt que par la pure logique mathématique, il résout ses affaires en s'imprégnant lentement de l'atmosphère et de la psychologie des suspects.",
+          "moyen_mnemotechnique": "Maigret « maîtrise » l'enquête avec calme, sa pipe à la bouche, quai des Orfèvres."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel romancier américain est le créateur du détective privé désabusé Philip Marlowe, héros du « Grand Sommeil » paru en 1939 ?",
+          "reponse": "Raymond Chandler",
+          "explication": "Figure majeure du roman noir américain (« hard-boiled »), Raymond Chandler fait évoluer Philip Marlowe dans un Los Angeles crépusculaire et corrompu. L'adaptation cinématographique du « Grand Sommeil » par Howard Hawks en 1946 immortalise Humphrey Bogart dans le rôle du détective.",
+          "moyen_mnemotechnique": "Chandler rime avec « thriller » : une écriture sèche et incisive sous les palmiers californiens."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel écrivain français du XIXe siècle est le créateur de l'enquêteur Monsieur Lecoq, considéré comme l'un des véritables précurseurs du roman policier moderne ?",
+          "reponse": "Émile Gaboriau",
+          "explication": "D'abord apparu en second rôle dans « L'Affaire Lerouge » en 1866 puis héros de « Monsieur Lecoq » en 1869, ce personnage fin limier de la Sûreté s'inspire en partie de Vidocq. Arthur Conan Doyle reconnaîtra lui-même l'influence d'Émile Gaboriau sur la naissance de Sherlock Holmes.",
+          "moyen_mnemotechnique": "Gaboriau a fait chanter le « coq » (Monsieur Lecoq) du polar français avant Sherlock."
+        }
+      ]
+    },
+    {
+      "titre": "Révolutions scientifiques du XXe siècle",
+      "description": "Quatre avancées majeures de la biologie et de la physique qui ont transformé le siècle dernier.",
+      "questions": [
+        {
+          "categorie": "Sciences",
+          "question": "Quel premier grand antibiotique naturel fut découvert accidentellement en septembre 1928 par le médecin écossais Alexander Fleming ?",
+          "reponse": "La pénicilline",
+          "explication": "En observant le développement d'une moisissure du genre Penicillium sur une boîte de culture de staphylocoques restée ouverte, Alexander Fleming constate la disparition des bactéries alentour. Développée à grande échelle durant la Seconde Guerre mondiale, la pénicilline sauva des millions de vies.",
+          "moyen_mnemotechnique": "La moisissure « Penicillium » a donné la pénicilline qui punit les bactéries."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quelle célèbre théorie physique, formulée en version restreinte en 1905 puis en version générale en 1915 par Albert Einstein, bouleverse nos conceptions de l'espace et du temps ?",
+          "reponse": "La relativité",
+          "explication": "La relativité restreinte établit l'invariance de la vitesse de la lumière dans le vide et l'équivalence masse-énergie (E=mc²). Dix ans plus tard, la relativité générale interprète la gravitation non plus comme une simple force à distance, mais comme la courbure de l'espace-temps provoquée par la masse.",
+          "moyen_mnemotechnique": "Einstein 1905 puis 1915 : « tout est relatif », sauf la vitesse de la lumière."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel phénomène quantique caractérisé par l'absence totale de résistance électrique à très basse température fut découvert par le Néerlandais Heike Kamerlingh Onnes en 1911 ?",
+          "reponse": "La supraconductivité",
+          "explication": "En refroidissant un fil de mercure à 4,2 kelvins grâce à l'hélium liquide, Kamerlingh Onnes remarque que sa résistance électrique chute brutalement à zéro. Ce phénomène permet aujourd'hui de créer les champs magnétiques intenses des appareils d'IRM ou des accélérateurs de particules.",
+          "moyen_mnemotechnique": "« Supra » signifie au-dessus : une conduction électrique au-dessus de toute résistance."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel physicien britannique a prouvé expérimentalement l'existence du neutron en 1932, découverte qui lui valut le prix Nobel de physique en 1935 ?",
+          "reponse": "James Chadwick",
+          "explication": "Travaillant au laboratoire Cavendish sous la direction d'Ernest Rutherford, James Chadwick identifie cette particule électriquement neutre présente dans le noyau atomique aux côtés des protons. Cette découverte fondamentale ouvrit la voie à la compréhension des isotopes et à la fission nucléaire.",
+          "moyen_mnemotechnique": "Chadwick a trouvé la particule « neutre » qui manquait au centre de l'atome."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Histoire",
+      "indices": [
+        "Mon nom demeure tragiquement lié au bûcher dressé sur la place du Vieux-Marché à Rouen, le 30 mai 1431.",
+        "Capturée par les Bourguignons devant Compiègne en 1430, je subis un procès politique présidé par l'évêque Pierre Cauchon.",
+        "Au printemps 1429, je parviens à lever le siège d'Orléans et conduis Charles VII jusqu'à son sacre à Reims.",
+        "Héroïne nationale de la guerre de Cent Ans surnommée la Pucelle d'Orléans, je suis canonisée en 1920 par le pape Benoît XV."
+      ],
+      "reponse": "Jeanne d'Arc",
+      "explication": "Originaire de Domrémy en Lorraine, Jeanne d'Arc redonne espoir au royaume de France alors menacé d'effondrement face aux Anglais et aux Bourguignons. Brûlée vive à l'âge d'environ dix-neuf ans à l'issue d'un procès inique, elle est réhabilitée en 1456 puis béatifiée et canonisée au XXe siècle.",
+      "moyen_mnemotechnique": "1429 Orléans et Reims, 1430 Compiègne, 1431 Rouen : la trajectoire fulgurante de la Pucelle."
+    },
+    {
+      "categorie": "Architecture",
+      "indices": [
+        "Édifié en marbre pentélique au Ve siècle avant J.-C., je mesure près de 69 mètres de long sur 30 de large et repose sur un socle à trois degrés.",
+        "Une partie majeure de mes frises et sculptures, conçues sous la direction de Phidias, a été transférée à Londres au début du XIXe siècle par Lord Elgin.",
+        "Construit entre 447 et 432 avant J.-C. sous l'impulsion de Périclès, j'abritais jadis une statue chryséléphantine géante.",
+        "Temple dorique emblématique dédié à la déesse protectrice de la cité grecque de la sagesse, je domine fièrement le plateau de l'Acropole."
+      ],
+      "reponse": "Le Parthénon",
+      "explication": "Chef-d'œuvre absolu de l'architecture dorique classique réalisé par les architectes Ictinos et Callicratès, le Parthénon doit son nom à l'épithète « Parthénos » (la Vierge) attribuée à la déesse tutélaire d'Athènes. Transformé successivement en église byzantine puis en mosquée, il fut gravement endommagé par l'explosion d'une poudrière ottomane en 1687.",
+      "moyen_mnemotechnique": "Parthénon = « maison de la Vierge » (Parthénos) couronnant l'Acropole athénienne."
+    },
+    {
+      "categorie": "Sciences",
+      "indices": [
+        "Élu membre du Parlement anglais en 1689, je fus aussi nommé à la tête de la Monnaie royale britannique où je luttai implacablement contre les faux-monnayeurs.",
+        "Mon traité fondamental, les « Philosophiæ naturalis principia mathematica », paraît à Londres en juillet 1687.",
+        "Je formule les trois lois du mouvement, conçois un télescope à miroir et démontre que la lumière blanche est composée de différentes couleurs.",
+        "Physicien et mathématicien anglais de génie, la légende attribue mon intuition de la gravitation universelle à la chute d'une pomme."
+      ],
+      "reponse": "Isaac Newton",
+      "explication": "Né dans le Lincolnshire en 1643 selon le calendrier julien, Isaac Newton unifie la mécanique terrestre et la mécanique céleste grâce à sa loi universelle de la gravitation. Co-inventeur du calcul infinitésimal avec Leibniz, il laisse l'une des empreintes les plus profondes de l'histoire scientifique.",
+      "moyen_mnemotechnique": "Newton = le « newton », l'unité de force qui nous rappelle la pomme tombant vers le sol."
+    },
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Fils d'un célèbre médecin hygiéniste et d'une mère issue de la grande bourgeoisie, je fréquente dans ma jeunesse les salons mondains du faubourg Saint-Germain.",
+        "Souffrant d'un asthme sévère, je vis cloîtré dans une chambre tapissée de liège boulevard Haussmann, rédigeant la majeure partie de mon œuvre la nuit.",
+        "Mon grand cycle romanesque en sept volumes décroche le prix Goncourt en 1919 grâce à son deuxième tome, « À l'ombre des jeunes filles en fleurs ».",
+        "Auteur d'« À la recherche du temps perdu », je reste universellement célèbre pour le souvenir involontaire déclenché par une madeleine trempée dans le thé."
+      ],
+      "reponse": "Marcel Proust",
+      "explication": "Né à Auteuil en 1871 et mort à Paris en 1922, Marcel Proust révolutionne le roman du XXe siècle par la longueur musicale de sa phrase, l'exploration de la mémoire affective et la peinture impitoyable de la société française de la Belle Époque.",
+      "moyen_mnemotechnique": "Proust = la « madeleine » qui fait remonter toute une enfance à Combray."
+    },
+    {
+      "categorie": "Musique",
+      "indices": [
+        "Né au XVIe siècle dans le nord de l'Italie sous la main de luthiers comme Andrea Amati, mon nom dérive de l'italien désignant un petit grand violon.",
+        "Je lis habituellement ma partition en clé de fa, tout en empruntant parfois la clé d'ut quatrième ligne ou la clé de sol dans les passages aigus.",
+        "Mon répertoire en solitaire a été porté au sommet par six suites de Jean-Sébastien Bach, remises en gloire au XXe siècle par Pablo Casals.",
+        "Instrument à cordes frottées, je repose au sol sur une pique métallique et suis maintenu entre les genoux du musicien assis."
+      ],
+      "reponse": "Le violoncelle",
+      "explication": "Intermédiaire en taille et en tessiture entre l'alto et la contrebasse, le violoncelle possède quatre cordes accordées à la quinte (do, sol, ré, la). Sa chaleur expressive et son registre proche de la voix humaine en font un pilier de l'orchestre symphonique et de la musique de chambre.",
+      "moyen_mnemotechnique": "Violoncelle : on joue assis, entre les genoux, en s'appuyant sur sa pique."
+    },
+    {
+      "categorie": "Cinéma",
+      "indices": [
+        "Né dans la grande précarité à Londres en 1889, je forge mon art burlesque au music-hall britannique au sein de la troupe de Fred Karno.",
+        "En 1919, je cofonde le studio indépendant United Artists en compagnie de Mary Pickford, Douglas Fairbanks et D. W. Griffith.",
+        "En 1940, je réalise ma première œuvre entièrement parlante, « Le Dictateur », dans laquelle j'interprète deux rôles radicalement opposés.",
+        "Icône universelle du cinéma muet, je suis immédiatement reconnaissable à mon costume étriqué, mon chapeau melon, ma canne en bambou et mon personnage de Charlot."
+      ],
+      "reponse": "Charlie Chaplin",
+      "explication": "Acteur, réalisateur, scénariste et compositeur complet, Charlie Chaplin allie comédie visuelle irrésistible et satire sociale poignante dans des chefs-d'œuvre tels que « Le Kid », « La Ruée vers l'or », « Les Lumières de la ville » et « Les Temps modernes ». Il reçoit un Oscar d'honneur en 1972 pour l'ensemble de sa carrière.",
+      "moyen_mnemotechnique": "Chaplin = le chapeau melon de Charlot et la satire géniale des « Temps modernes »."
+    },
+    {
+      "categorie": "Géographie",
+      "indices": [
+        "Ma monnaie nationale actuelle est instaurée en 1871 sous l'ère Meiji pour unifier et moderniser l'ancien système monétaire féodal.",
+        "Mon vaste archipel totalise officiellement plus de 14 000 îles, bien que l'immense majorité de ma population se concentre sur quatre d'entre elles.",
+        "Mon point culminant est un stratovolcan d'une symétrie remarquable s'élevant à 3 776 mètres d'altitude sur l'île principale de Honshū.",
+        "Pays du Soleil-Levant mondialement connu pour la floraison de ses cerisiers, le mont Fuji et ses trains à grande vitesse Shinkansen."
+      ],
+      "reponse": "Le Japon",
+      "explication": "État insulaire d'Asie de l'Est situé sur la ceinture de feu du Pacifique, le Japon marie traditions millénaires (théâtre nô, calligraphie, sanctuaires shinto) et haute technologie de pointe. Ses quatre grandes îles principales sont Honshū, Hokkaidō, Kyūshū et Shikoku.",
+      "moyen_mnemotechnique": "4 grandes îles, 3 776 m pour le mont Fuji, et le soleil rouge au cœur du drapeau."
+    },
+    {
+      "categorie": "Sport",
+      "indices": [
+        "En mai 1935, à Ann Arbor dans le Michigan, j'égale un record du monde et j'en bats trois autres en l'espace de seulement quarante-cinq minutes.",
+        "Ma fraternité fair-play avec le sauteur en longueur allemand Carl « Luz » Long est restée l'une des plus belles images de l'histoire du sport.",
+        "Au début du mois d'août 1936, j'enchaîne les victoires sur le 100 m, le 200 m, le saut en longueur et le relais 4 × 100 m.",
+        "Athlète afro-américain légendaire, je remporte quatre médailles d'or mémorables aux Jeux olympiques de Berlin de 1936."
+      ],
+      "reponse": "Jesse Owens",
+      "explication": "Fils de métayers de l'Alabama et petit-fils d'esclaves, Jesse Owens entre dans la légende en triomphant sur la piste berlinoise sous les yeux d'Adolf Hitler, ruinant ainsi le mythe de la supériorité raciale prôné par le régime nazi. Son palmarès reste l'un des plus symboliques de l'olympisme moderne.",
+      "moyen_mnemotechnique": "Berlin 1936 : Jesse Owens décroche un quadruplé d'or (100, 200, longueur, 4×100)."
+    }
+  ]
+}

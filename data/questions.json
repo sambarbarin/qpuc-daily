@@ -1,226 +1,226 @@
 {
-  "date_generation": "2026-12-20",
-  "titre_session": "Édition d'hiver : des traités historiques à la conquête des étoiles",
+  "date_generation": "2026-12-21",
+  "titre_session": "Édition hivernale du 21 décembre : Lumières, sommets et destinées",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "Quel traité signé le 7 juin 1494 partage les terres nouvellement découvertes entre les royaumes d'Espagne et de Portugal selon un méridien situé à 370 lieues à l'ouest des îles du Cap-Vert ?",
-      "reponse": "Le traité de Tordesillas",
-      "explication": "Conclu deux ans après le premier voyage de Christophe Colomb, le traité de Tordesillas prolonge et ajuste la bulle pontificale Inter caetera d'Alexandre VI. Il attribue les terres situées à l'ouest de la ligne de démarcation à la Castille et celles situées à l'est au Portugal, ce qui expliquera plus tard la colonisation portugaise du Brésil.",
-      "moyen_mnemotechnique": "Tordesillas comme « Tordre le sillon » : un trait qui sépare le monde en deux entre Espagne et Portugal en 1494."
+      "question": "En octobre 732, quelle bataille permet à Charles Martel, maire du palais d'Austrasie, de stopper l'avancée des troupes omeyyades conduites par Abd al-Rahman ?",
+      "reponse": "La bataille de Poitiers",
+      "explication": "Livré entre Poitiers et Tours en octobre 732, cet affrontement met fin à l'expédition omeyyade au nord des Pyrénées. S'il ne marque pas l'arrêt définitif de la présence musulmane en Septimanie, il consolide durablement le pouvoir de Charles Martel et de la future dynastie carolingienne sur les royaumes francs.",
+      "moyen_mnemotechnique": "732 : à Poitiers, Charles fait un « marteau » (Martel) de son armée pour briser l'avancée."
     },
     {
       "categorie": "Géographie",
-      "question": "Quelle capitale fédérale de l'hémisphère Sud, conçue comme compromis entre deux grandes métropoles rivales, a vu son parlement provisoire inauguré officiellement en mai 1927 ?",
-      "reponse": "Canberra",
-      "explication": "Choisie en 1908 pour mettre fin à la rivalité entre Sydney et Melbourne, Canberra fut bâtie sur un plan dessiné par les architectes américains Walter Burley Griffin et Marion Mahony Griffin. Son nom proviendrait d'un terme aborigène signifiant « lieu de rassemblement ».",
-      "moyen_mnemotechnique": "Canberra, « l'abri » politique entre les deux géantes Sydney et Melbourne."
+      "question": "Quelle ville fédérale suisse abrite le siège du gouvernement et du Parlement de la Confédération helvétique ?",
+      "reponse": "Berne",
+      "explication": "La Suisse ne possède pas de capitale inscrite dans sa Constitution, mais le statut de « ville fédérale » fut attribué à Berne en 1848. Bien que Zurich soit la métropole économique et Genève un haut lieu diplomatique, le Palais fédéral siège sur l'Aar, à Berne.",
+      "moyen_mnemotechnique": "Berne a pour emblème l'ours (Bär en allemand), figure solide qui veille sur le Parlement suisse."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel élément chimique alcalin de symbole K, indispensable à la transmission de l'influx nerveux et à la contraction musculaire, se trouve en grande quantité dans la banane et les légumes secs ?",
-      "reponse": "Le potassium",
-      "explication": "Isolé en 1807 par le chimiste britannique Humphry Davy par électrolyse de la potasse, le potassium porte le numéro atomique 19. Son symbole K vient du latin scientifique kalium, lui-même dérivé de l'arabe al-qalyah qui désigne les cendres végétales calcinées.",
-      "moyen_mnemotechnique": "K pour Kalium : souvenez-vous qu'un « K » de banane recharge le potassium."
+      "question": "Quel élément chimique métallique, de numéro atomique 29 et connu depuis l'Antiquité pour sa teinte rougeâtre, porte le symbole Cu ?",
+      "reponse": "Le cuivre",
+      "explication": "Excellent conducteur électrique et thermique, le cuivre (du latin « cuprum », issu de l'île de Chypre où il était extrait) fut l'un des tout premiers métaux travaillés par l'humanité. Alliage majeur, il entre dans la composition du bronze (avec l'étain) et du laiton (avec le zinc).",
+      "moyen_mnemotechnique": "Cu comme Chypre (Cyprus), l'île antique où ce métal rougeâtre abondait."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel écrivain russe est l'auteur de la fresque romanesque « Guerre et Paix », publiée intégralement en volume en 1869 et située à l'époque des campagnes napoléoniennes ?",
-      "reponse": "Léon Tolstoï",
-      "explication": "À travers les destins croisés des familles Rostov, Bolkonski et Bezoukhov, Léon Tolstoï peint un tableau monumental de la société russe entre 1805 et 1820. L'œuvre mêle fiction romanesque, récit militaire et réflexions philosophiques sur le libre arbitre et le cours de l'Histoire.",
-      "moyen_mnemotechnique": "Tolstoï, « tout le stoïcisme » russe réuni dans une fresque colossale entre guerre et paix."
+      "question": "Quel écrivain français, auteur des romans « L'Étranger » et « La Peste », a reçu le prix Nobel de littérature en 1957 ?",
+      "reponse": "Albert Camus",
+      "explication": "Né en Algérie en 1913, Albert Camus est récompensé par l'Académie suédoise à l'automne 1957 pour l'ensemble de son œuvre qui « met en lumière les problèmes qui se posent de nos jours à la conscience des hommes ». Il développe dans ses essais et romans les cycles de l'absurde puis de la révolte.",
+      "moyen_mnemotechnique": "Camus = C comme « Caligula », « Chute » et « Combat », le journal résistant qu'il dirigea."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel cinéaste suédois a réalisé à la fois « Le Septième Sceau » et « Les Fraises sauvages », deux chefs-d'œuvre sortis tous deux en 1957 ?",
-      "reponse": "Ingmar Bergman",
-      "explication": "Figure majeure du cinéma d'auteur mondial, Ingmar Bergman explore dans ces deux films la quête de sens, la foi et le temps qui passe. La célèbre partie d'échecs entre le chevalier Antonius Block et la Mort dans « Le Septième Sceau » figure parmi les scènes les plus marquantes de l'histoire du cinéma.",
-      "moyen_mnemotechnique": "Bergman en 1957 : le Nord, la glace et la partie d'échecs sous le septième sceau."
+      "question": "Quel cinéaste français, fils d'un illustre peintre impressionniste, a réalisé « La Grande Illusion » en 1937 et « La Règle du jeu » en 1939 ?",
+      "reponse": "Jean Renoir",
+      "explication": "Deuxième fils d'Auguste Renoir, Jean Renoir est l'une des figures tutélaires du réalisme poétique et du cinéma mondial. « La Règle du jeu », fresque satirique sur la haute société française à la veille de la Seconde Guerre mondiale, est régulièrement classée parmi les plus grands films de l'histoire.",
+      "moyen_mnemotechnique": "Comme son père peignait la lumière sur toile, Jean Renoir filmait la lumière sur pellicule."
     },
     {
       "categorie": "Musique",
-      "question": "Quel compositeur italien est l'auteur de l'opéra « La Traviata », créé à La Fenice de Venise en mars 1853 d'après la pièce « La Dame aux camélias » ?",
-      "reponse": "Giuseppe Verdi",
-      "explication": "Malgré un accueil initial mitigé lors de la première vénitienne, « La Traviata » est rapidement devenue l'un des opéras les plus joués au monde. Giuseppe Verdi y sublime le destin tragique de Violetta Valéry, une courtisane phtisique sacrifiée aux conventions bourgeoises.",
-      "moyen_mnemotechnique": "Verdi comme « vrai drame » : La Traviata, Rigoletto et Le Trouvère forment sa trilogie populaire."
+      "question": "Quel compositeur allemand de l'époque baroque est l'auteur des « Variations Goldberg » et du monument contrapuntique inachevé « L'Art de la fugue » ?",
+      "reponse": "Jean-Sébastien Bach",
+      "explication": "Maître absolu du contrepoint et organiste virtuose, Jean-Sébastien Bach compose les « Variations Goldberg » (BWV 988) vers 1741 pour le clavecin, et consacre ses dernières années à « L'Art de la fugue » (BWV 1080), laissé interrompu à sa mort à Leipzig en 1750.",
+      "moyen_mnemotechnique": "Bach signifie « ruisseau » en allemand, mais son génie musical est un véritable océan de fugues."
     },
     {
       "categorie": "Arts",
-      "question": "Quel peintre néerlandais du siècle d'or a réalisé vers 1665 le célèbre tableau « La Jeune Fille à la perle », aujourd'hui conservé au musée Mauritshuis de La Haye ?",
-      "reponse": "Johannes Vermeer",
-      "explication": "Souvent qualifié de « Joconde du Nord », ce tronie (étude de visage idéalisé) témoigne de la maîtrise exceptionnelle de Johannes Vermeer dans le rendu de la lumière et des pigments précieux, notamment le bleu outremer issu du lapis-lazuli pour le turban de la jeune femme.",
-      "moyen_mnemotechnique": "Vermeer, le « verre » et la « mer » de lumière qui font briller la perle."
+      "question": "Quel sculpteur français du tournant des XIXe et XXe siècles a conçu « Le Penseur » pour intégrer le tympan de sa monumentale « Porte de l'Enfer » ?",
+      "reponse": "Auguste Rodin",
+      "explication": "Initialement nommé « Le Poète » et censé représenter Dante méditant sur son œuvre, « Le Penseur » fut modelé dès 1880 par Auguste Rodin avant d'être agrandi et fondu en bronze comme sculpture autonome. Rodin ouvre la voie à la sculpture moderne par le travail expressif du modelé et du non-finito.",
+      "moyen_mnemotechnique": "Rodin rime avec « main » : il façonnait le bronze avec une puissance brute et réaliste."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quel héros, fils de Zeus et d'Alcmène, doit accomplir douze travaux expiatoires au service du roi Eurysthée ?",
-      "reponse": "Héraclès",
-      "explication": "Frappé de folie par la déesse Héra, Héraclès tue sa femme Mégara et leurs enfants. Pour purifier son crime, l'oracle de Delphes lui ordonne de servir pendant douze ans son cousin Eurysthée, qui lui impose des épreuves réputées impossibles telles que terrasser le lion de Némée ou capturer Cerbère. Les Romains l'appelleront Hercule.",
-      "moyen_mnemotechnique": "Héraclès signifie « gloire d'Héra » : ironique pour celui que la déesse persécuta sans relâche."
+      "question": "Dans la mythologie grecque, quel messager des dieux, fils de Zeus et de la nymphe Maïa, se reconnaît à son chapeau à larges bords, ses sandales ailées et son caducée ?",
+      "reponse": "Hermès",
+      "explication": "Dieu des voyageurs, des commerçants, des voleurs et de l'éloquence, Hermès est aussi psychopompe : il conduit les âmes des défunts jusqu'aux Enfers. Chez les Romains, il est assimilé au dieu Mercure.",
+      "moyen_mnemotechnique": "Hermès a des ailes aux pieds pour livrer les messages, et son nom évoque l'« hermétisme »."
     },
     {
       "categorie": "Sport",
-      "question": "Quel sprinteur jamaïcain a établi le record du monde du 100 mètres en 9 secondes 58 lors des championnats du monde d'athlétisme de Berlin en août 2009 ?",
-      "reponse": "Usain Bolt",
-      "explication": "Le 16 août 2009 au stade olympique de Berlin, Usain Bolt pulvérise son propre record mondial (9 s 69 établi à Pékin en 2008) de onze centièmes de seconde, atteignant une vitesse de pointe supérieure à 44 km/h. Surnommé « Lightning Bolt », il décroche huit médailles d'or olympiques au cours de sa carrière.",
-      "moyen_mnemotechnique": "Bolt signifie « éclair » en anglais : 9,58 secondes fulgurantes à Berlin en 2009."
+      "question": "En juillet 1976, lors des Jeux olympiques de Montréal, quelle gymnaste roumaine de quatorze ans est devenue la première athlète de l'histoire à obtenir la note parfaite de 10 ?",
+      "reponse": "Nadia Comăneci",
+      "explication": "À la suite de son exercice irréprochable aux barres asymétriques, le tableau d'affichage électronique de Montréal, conçu uniquement pour trois chiffres, afficha « 1.00 » au lieu de « 10.00 ». Nadia Comăneci obtint finalement sept fois la note maximale au cours de ces Jeux et remporta trois médailles d'or.",
+      "moyen_mnemotechnique": "Montréal 1976 : « 1.00 » sur le panneau, mais la perfection absolue de 10 pour Nadia."
     },
     {
-      "categorie": "Anatomie",
-      "question": "Quelle glande située dans l'abdomen, sous l'estomac, régule la glycémie en sécrétant à la fois l'insuline et le glucagon ?",
-      "reponse": "Le pancréas",
-      "explication": "Le pancréas est une glande mixte : sa fonction exocrine produit des enzymes digestives déversées dans le duodénum, tandis que sa fonction endocrine, assurée par les îlots de Langerhans, libère directement dans le sang l'insuline (hypoglycémiante) et le glucagon (hyperglycémiant).",
-      "moyen_mnemotechnique": "Pensez au « pain » et aux sucres : le pancréas gère l'équilibre du glucose dans le sang."
+      "categorie": "Sciences",
+      "question": "Quel est le plus volumineux organe interne du corps humain, glande vitale qui pèse environ un kilogramme et demi chez l'adulte et sécrète la bile ?",
+      "reponse": "Le foie",
+      "explication": "Situé sous le diaphragme dans la partie supérieure droite de l'abdomen, le foie assure des centaines de fonctions essentielles : épuration du sang, synthèse de protéines, stockage du glycogène et production de la bile indispensable à la digestion des lipides. Il possède en outre une capacité remarquable de régénération.",
+      "moyen_mnemotechnique": "Le foie est le grand « laboratoire » interne qui filtre, stocke et digère les graisses."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel bras de mer naturel, large d'environ quatorze kilomètres à son point le plus étroit, relie l'océan Atlantique à la mer Méditerranée entre l'Espagne et le Maroc ?",
-      "reponse": "Le détroit de Gibraltar",
-      "explication": "Connu dans l'Antiquité comme les colonnes d'Hercule, le détroit de Gibraltar tire son nom actuel de l'arabe Jabal Tariq (« la montagne de Tariq »), en référence au chef militaire omeyyade Tariq ibn Ziyad qui y débarqua en 711 pour conquérir la péninsule Ibérique.",
-      "moyen_mnemotechnique": "Gibraltar = Jabal Tariq, la porte d'entrée maritime entre Atlantique et Méditerranée."
+      "question": "Quel détroit long d'une trentaine de kilomètres sépare l'Europe de l'Asie à Istanbul tout en reliant la mer Noire à la mer de Marmara ?",
+      "reponse": "Le Bosphore",
+      "explication": "Axe stratégique et commercial majeur depuis l'Antiquité, le détroit du Bosphore coupe la métropole turque d'Istanbul en deux rives. Son nom provient du grec ancien « Bousporos », qui signifie le « passage de la vache », en référence au mythe d'Io métamorphosée en génisse par Zeus.",
+      "moyen_mnemotechnique": "Le Bosphore = le « passage du bœuf » qui relie deux mers et sépare deux continents à Istanbul."
     },
     {
       "categorie": "Histoire",
-      "question": "Quel nom donne-t-on à l'engagement solennel pris le 20 juin 1789 par les députés du tiers état à Versailles de ne pas se séparer avant d'avoir donné une Constitution à la France ?",
-      "reponse": "Le serment du Jeu de paume",
-      "explication": "Trouvant fermée la salle des Menus-Plaisirs où siégeaient les États généraux, les députés du tiers état se réunissent dans une salle de jeu de paume voisine sous la présidence de Jean Sylvain Bailly. Cet acte fondateur consacre le transfert de la souveraineté du monarque vers la Nation.",
-      "moyen_mnemotechnique": "Le 20 juin 1789, la balle change de camp : la Révolution naît dans la salle du Jeu de paume."
+      "question": "Quel traité fondateur, signé le 25 mars 1957 par six États européens dont la France, a institué la Communauté économique européenne ?",
+      "reponse": "Le traité de Rome",
+      "explication": "Conclu au Capitole par l'Allemagne de l'Ouest, la Belgique, la France, l'Italie, le Luxembourg et les Pays-Bas, le traité de Rome crée à la fois la CEE (marché commun) et la Communauté européenne de l'énergie atomique (Euratom). Il constitue la pierre angulaire de l'actuelle Union européenne.",
+      "moyen_mnemotechnique": "Six pays à Rome en 57 : tous les chemins de l'Europe moderne y ont mené."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les volcans célèbres du monde",
-      "description": "Quatre géants de feu qui ont marqué la géographie et l'histoire humaine par leurs éruptions majeures.",
+      "titre": "Les grands fleuves du monde",
+      "description": "Quatre cours d'eau emblématiques, de l'Europe à l'Afrique australe, en progression de difficulté.",
       "questions": [
         {
           "categorie": "Géographie",
-          "question": "Quel volcan italien dominant la baie de Naples a enseveli les cités romaines de Pompéi et d'Herculanum en l'an 79 de notre ère ?",
-          "reponse": "Le Vésuve",
-          "explication": "Seul volcan actif d'Europe continentale, le Vésuve connut en 79 une éruption explosive de type plinien, magistralement décrite par Pline le Jeune dans ses lettres à Tacite. Les cendres et coulées pyroclastiques figèrent la vie quotidienne romaine pour près de dix-sept siècles.",
-          "moyen_mnemotechnique": "Vésuve et Pline : le V comme la ville de Pompéi vaincue par la cendre."
+          "question": "Quel fleuve du sud de l'Angleterre traverse le cœur de Londres avant de se jeter dans la mer du Nord ?",
+          "reponse": "La Tamise",
+          "explication": "Longue de 346 kilomètres, la Tamise a façonné l'essor commercial et portuaire de la capitale britannique. Elle franchit de célèbres ouvrages d'art comme le Tower Bridge ou le Westminster Bridge avant de former un vaste estuaire.",
+          "moyen_mnemotechnique": "La Tamise « s'étire » sous Big Ben et le Tower Bridge jusqu'à la mer du Nord."
         },
         {
           "categorie": "Géographie",
-          "question": "Quel volcan sicilien, culminant à plus de 3 300 mètres d'altitude, est le plus haut volcan actif d'Europe ?",
-          "reponse": "L'Etna",
-          "explication": "Situé sur la côte orientale de la Sicile, près de Catane, l'Etna est l'un des volcans les plus actifs de la planète. Dans la mythologie grecque, ses grondements passaient pour être l'écho de la forge du dieu Héphaïstos et du géant Encelade emprisonné sous la montagne.",
-          "moyen_mnemotechnique": "L'Etna « étend » ses coulées de lave sur la Sicile, la plus haute bouche de feu d'Europe."
+          "question": "Quel fleuve d'Amérique du Sud détient le record absolu du plus grand débit moyen au monde à son embouchure ?",
+          "reponse": "L'Amazone",
+          "explication": "Avec un débit moyen dépassant les 200 000 mètres cubes par seconde, l'Amazone déverse dans l'océan Atlantique environ un cinquième de l'eau douce fluviale de la planète. Son immense bassin couvre la majeure partie de la forêt amazonienne.",
+          "moyen_mnemotechnique": "Amazone = « A » comme Atlantique et « gigantesque » comme son débit inégalé."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel est le plus long fleuve du continent européen, dont le cours serpente sur plus de 3 500 kilomètres jusqu'à la mer Caspienne ?",
+          "reponse": "La Volga",
+          "explication": "Entièrement située en Russie européenne, la Volga prend sa source dans les collines de Valdaï et traverse de grandes cités comme Kazan, Samara et Volgograd avant de former un vaste delta débouchant dans la mer Caspienne, mer fermée.",
+          "moyen_mnemotechnique": "La Volga est la grande « mère » des fleuves russes : V comme vaste et 3 530 km."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quel grand fleuve d'Afrique australe forme les spectaculaires chutes Victoria à la frontière entre la Zambie et le Zimbabwe avant de rejoindre l'océan Indien ?",
+          "reponse": "Le Zambèze",
+          "explication": "Quatrième plus long fleuve d'Afrique, le Zambèze plonge dans une faille de plus de cent mètres de profondeur aux chutes Victoria, surnommées localement « Mosi-oa-Tunya » (la fumée qui gronde). Il traverse également le barrage de Kariba et le Mozambique.",
+          "moyen_mnemotechnique": "Zambèze partage son préfixe « Zamb- » avec la Zambie et se jette à l'est dans l'océan Indien."
+        }
+      ]
+    },
+    {
+      "titre": "Maîtres de la Renaissance italienne",
+      "description": "Quatre figures majeures du Quattrocento et du Cinquecento italien et leurs chefs-d'œuvre incontournables.",
+      "questions": [
+        {
+          "categorie": "Arts",
+          "question": "Quel génie toscan, sculpteur du « David », a peint entre 1508 et 1512 les fresques monumentales de la voûte de la chapelle Sixtine au Vatican ?",
+          "reponse": "Michel-Ange",
+          "explication": "Commandée par le pape Jules II, cette fresque colossale couvre plus de 500 mètres carrés et met en scène les récits de la Genèse, dont la célèbre « Création d'Adam ». Michel-Ange y reviendra plus tard pour exécuter le « Jugement dernier » sur le mur d'autel.",
+          "moyen_mnemotechnique": "Michel-Ange a peint les anges au plafond de la Sixtine couché sur son échafaudage."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre florentin du Quattrocento est l'auteur de « La Naissance de Vénus » et du « Printemps », conservés à la galerie des Offices ?",
+          "reponse": "Sandro Botticelli",
+          "explication": "Protégé de la famille Médicis, Sandro Botticelli illustre à merveille l'humanisme néoplatonicien de Florence. Ses compositions élégantes, marquées par la sinuosité des lignes et la grâce des drapés, comptent parmi les sommets de la peinture profane de la Renaissance.",
+          "moyen_mnemotechnique": "Botticelli évoque la « beauté céleste » de Vénus sortie de son coquillage."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre originaire d'Urbino a exécuté dans les chambres du Vatican la célèbre fresque « L'École d'Athènes », réunissant Platon et Aristote ?",
+          "reponse": "Raphaël",
+          "explication": "Mort à seulement 37 ans, Raffaello Sanzio, dit Raphaël, incarne l'harmonie et la perfection classique de la Haute Renaissance. « L'École d'Athènes » orne la chambre de la Signature et rend hommage aux plus grands philosophes et savants de l'Antiquité.",
+          "moyen_mnemotechnique": "Raphaël rassemble à Rome la philosophie grecque dans un décor de perspective parfaite."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel grand coloriste vénitien, surnommé « le roi des peintres », a réalisé entre 1516 et 1518 le spectaculaire retable de « L'Assomption de la Vierge » de la basilique des Frari ?",
+          "reponse": "Titien",
+          "explication": "Tiziano Vecellio, connu en français sous le nom de Titien, domina la scène picturale vénitienne pendant plus de soixante ans. Son sens flamboyant de la couleur, en particulier du rouge lumineux dit « rouge titien », influença durablement Rubens, Vélasquez et Delacroix.",
+          "moyen_mnemotechnique": "Titien = un « titan » de la couleur rouge et or à Venise."
+        }
+      ]
+    },
+    {
+      "titre": "Figures du roman policier",
+      "description": "Détectives célèbres et écrivains fondateurs du genre policier, de l'Angleterre victorienne à la France du XIXe siècle.",
+      "questions": [
+        {
+          "categorie": "Littérature",
+          "question": "Quel célèbre détective consultant britannique, créé par Arthur Conan Doyle et doté d'une redoutable rigueur déductive, réside au 221B Baker Street à Londres ?",
+          "reponse": "Sherlock Holmes",
+          "explication": "Apparu pour la première fois en 1887 dans « Une étude en rouge », Sherlock Holmes mène ses enquêtes accompagné de son fidèle ami et chroniqueur, le docteur John Watson. Ses méthodes scientifiques et son observation minutieuse ont défini les codes du roman d'énigme.",
+          "moyen_mnemotechnique": "221B Baker Street : B comme britannique et comme la pipe courbe de Sherlock."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel commissaire français de la police judiciaire, amateur de pipe et de blanquette de veau, fut créé par l'écrivain belge Georges Simenon ?",
+          "reponse": "Jules Maigret",
+          "explication": "Révélé en 1931 avec « Pietr-le-Letton », le commissaire Maigret dirige la brigade criminelle du 36 quai des Orfèvres à Paris. Plutôt que par la pure logique mathématique, il résout ses affaires en s'imprégnant lentement de l'atmosphère et de la psychologie des suspects.",
+          "moyen_mnemotechnique": "Maigret « maîtrise » l'enquête avec calme, sa pipe à la bouche, quai des Orfèvres."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel romancier américain est le créateur du détective privé désabusé Philip Marlowe, héros du « Grand Sommeil » paru en 1939 ?",
+          "reponse": "Raymond Chandler",
+          "explication": "Figure majeure du roman noir américain (« hard-boiled »), Raymond Chandler fait évoluer Philip Marlowe dans un Los Angeles crépusculaire et corrompu. L'adaptation cinématographique du « Grand Sommeil » par Howard Hawks en 1946 immortalise Humphrey Bogart dans le rôle du détective.",
+          "moyen_mnemotechnique": "Chandler rime avec « thriller » : une écriture sèche et incisive sous les palmiers californiens."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel écrivain français du XIXe siècle est le créateur de l'enquêteur Monsieur Lecoq, considéré comme l'un des véritables précurseurs du roman policier moderne ?",
+          "reponse": "Émile Gaboriau",
+          "explication": "D'abord apparu en second rôle dans « L'Affaire Lerouge » en 1866 puis héros de « Monsieur Lecoq » en 1869, ce personnage fin limier de la Sûreté s'inspire en partie de Vidocq. Arthur Conan Doyle reconnaîtra lui-même l'influence d'Émile Gaboriau sur la naissance de Sherlock Holmes.",
+          "moyen_mnemotechnique": "Gaboriau a fait chanter le « coq » (Monsieur Lecoq) du polar français avant Sherlock."
+        }
+      ]
+    },
+    {
+      "titre": "Révolutions scientifiques du XXe siècle",
+      "description": "Quatre avancées majeures de la biologie et de la physique qui ont transformé le siècle dernier.",
+      "questions": [
+        {
+          "categorie": "Sciences",
+          "question": "Quel premier grand antibiotique naturel fut découvert accidentellement en septembre 1928 par le médecin écossais Alexander Fleming ?",
+          "reponse": "La pénicilline",
+          "explication": "En observant le développement d'une moisissure du genre Penicillium sur une boîte de culture de staphylocoques restée ouverte, Alexander Fleming constate la disparition des bactéries alentour. Développée à grande échelle durant la Seconde Guerre mondiale, la pénicilline sauva des millions de vies.",
+          "moyen_mnemotechnique": "La moisissure « Penicillium » a donné la pénicilline qui punit les bactéries."
         },
         {
           "categorie": "Sciences",
-          "question": "Quel volcan indonésien du détroit de la Sonde est entré en éruption cataclysmique en août 1883, provoquant un tsunami dévastateur et une détonation entendue à près de 5 000 kilomètres ?",
-          "reponse": "Le Krakatoa",
-          "explication": "Entre le 26 et le 27 août 1883, l'explosion du Krakatoa pulvérisa les deux tiers de l'île volcanique et projeta d'immenses quantités de cendres dans la stratosphère, abaissant temporairement la température mondiale et créant des couchers de soleil flamboyants à travers le globe.",
-          "moyen_mnemotechnique": "Krakatoa : le « krak » sonore le plus puissant entendu à travers l'océan Indien en 1883."
-        },
-        {
-          "categorie": "Histoire",
-          "question": "Quel volcan de l'île indonésienne de Sumbawa a connu en avril 1815 l'une des plus violentes éruptions de l'époque historique, provoquant « l'année sans été » en 1816 ?",
-          "reponse": "Le mont Tambora",
-          "explication": "Classée au niveau 7 sur l'indice d'explosivité volcanique, l'éruption du mont Tambora en avril 1815 fit chuter son sommet de plus de 4 000 à environ 2 850 mètres. Les aérosols soufrés refroidirent durablement le climat de l'hémisphère Nord, ruinant les récoltes européennes et nord-américaines en 1816.",
-          "moyen_mnemotechnique": "Tambora a « tambouriné » si fort en 1815 que le soleil s'est caché l'été 1816."
-        }
-      ]
-    },
-    {
-      "titre": "Les instruments de l'orchestre symphonique",
-      "description": "Quatre instruments issus des grandes familles orchestrales : cordes, bois, cuivres et percussions à clavier.",
-      "questions": [
-        {
-          "categorie": "Musique",
-          "question": "Quel est le plus grand et le plus grave des quatre principaux instruments à cordes frottées de l'orchestre symphonique ?",
-          "reponse": "La contrebasse",
-          "explication": "Héritière de la famille des violes et du violone, la contrebasse se distingue du violon, de l'alto et du violoncelle par ses épaules tombantes et son accord en quartes. Elle assure l'assise harmonique et rythmique de l'orchestre classique comme des ensembles de jazz.",
-          "moyen_mnemotechnique": "Contrebasse : tout simplement la « basse » la plus grave de la famille des cordes."
-        },
-        {
-          "categorie": "Musique",
-          "question": "Quel instrument à vent de la famille des bois, doté d'une anche double, donne traditionnellement le « la » de référence à l'ensemble de l'orchestre ?",
-          "reponse": "Le hautbois",
-          "explication": "Sa sonorité pénétrante, riche en harmoniques et particulièrement stable en hauteur rend le hautbois idéal pour accorder les autres pupitres. Il occupe dans l'orchestre un rôle soliste privilégié grâce à son timbre expressif et mélancolique.",
-          "moyen_mnemotechnique": "Le hautbois monte « haut » pour donner le « la » clair à tous les musiciens."
-        },
-        {
-          "categorie": "Musique",
-          "question": "Quel instrument de la famille des cuivres utilise une coulisse mobile en forme de U permettant de faire varier la longueur du tube et d'exécuter des glissandos ?",
-          "reponse": "Le trombone",
-          "explication": "Descendant de la sacqueboute de la Renaissance, le trombone est le seul grand cuivre moderne à régler la hauteur des notes sans pistons ni palettes, uniquement grâce à la précision du bras du musicien. Son timbre noble et puissant enrichit aussi bien les symphonies que les big bands.",
-          "moyen_mnemotechnique": "Trombone : pensez à la forme de l'attache métallique qui glisse comme la coulisse."
-        },
-        {
-          "categorie": "Musique",
-          "question": "Quel instrument à clavier et à percussion, breveté à Paris en 1886 par Auguste Mustel, produit des sons cristallins grâce à des marteaux frappant des lames d'acier munies de résonateurs en bois ?",
-          "reponse": "Le célesta",
-          "explication": "D'apparence proche d'un petit piano droit, le célesta offre un timbre féerique et limpide. Il fut immortalisé dès 1892 dans la « Danse de la Fée Dragée » du ballet « Casse-Noisette », avant d'être largement repris par Maurice Ravel, Béla Bartók et John Williams.",
-          "moyen_mnemotechnique": "Célesta évoque une musique « céleste » tombée du ciel sur des lames d'acier."
-        }
-      ]
-    },
-    {
-      "titre": "La littérature britannique du XIXe siècle",
-      "description": "Quatre romans majeurs publiés outre-Manche entre 1818 et 1891, devenus des piliers du patrimoine mondial.",
-      "questions": [
-        {
-          "categorie": "Littérature",
-          "question": "Quel roman gothique de Mary Shelley, paru anonymement en 1818, met en scène un jeune savant donnant vie à une créature faite de lambeaux humains ?",
-          "reponse": "Frankenstein (ou le Prométhée moderne)",
-          "explication": "Imaginé durant l'été pluvieux de 1816 sur les bords du lac Léman — conséquence climatique de l'éruption du mont Tambora — lors d'un concours d'histoires de fantômes avec Lord Byron et John Polidori, ce roman fonde à la fois la science-fiction moderne et le mythe contemporain de la démesure scientifique.",
-          "moyen_mnemotechnique": "Souvenez-vous : Frankenstein est le nom du savant créateur, pas celui de la créature."
-        },
-        {
-          "categorie": "Littérature",
-          "question": "Quel unique roman d'Oscar Wilde, publié en revue en 1890, raconte comment un dandy conserve sa jeunesse éternelle tandis que son tableau vieillit et se corrompt à sa place ?",
-          "reponse": "Le Portrait de Dorian Gray",
-          "explication": "Manifeste brillant de l'esthétisme de la fin du XIXe siècle, l'œuvre suit la chute morale du jeune Dorian sous l'influence cynique de Lord Henry Wotton, après que le peintre Basil Hallward a achevé son chef-d'œuvre. Elle provoqua un vif scandale lors de sa parution.",
-          "moyen_mnemotechnique": "Dorian « Gray » : le tableau devient gris et sinistre à mesure que l'âme noircit."
-        },
-        {
-          "categorie": "Littérature",
-          "question": "Quel unique roman d'Emily Brontë, paru en décembre 1847 sous le pseudonyme masculin d'Ellis Bell, explore la passion destructrice entre Heathcliff et Catherine Earnshaw sur les landes du Yorkshire ?",
-          "reponse": "Les Hauts de Hurlevent",
-          "explication": "Construit selon une narration enchâssée complexe autour de deux générations, « Les Hauts de Hurlevent » rompt avec le moralisme victorien pour dépeindre une passion sauvage, indissociable du vent et de la lande sauvage d'Angleterre du Nord.",
-          "moyen_mnemotechnique": "Hurlevent : imaginez le vent qui hurle sur la lande où crie le nom de Catherine."
-        },
-        {
-          "categorie": "Littérature",
-          "question": "Quel roman tragique de Thomas Hardy, publié en 1891, retrace le destin malheureux d'une jeune paysanne du Wessex séduite par Alec avant d'épouser Angel Clare ?",
-          "reponse": "Tess d'Urberville",
-          "explication": "Sous-titré « Une femme pure », ce chef-d'œuvre réaliste et fataliste dénonce avec audace l'hypocrisie de la morale victorienne face aux femmes et la disparition progressive du monde rural traditionnel en Angleterre. Il fut porté à l'écran par Roman Polanski en 1979.",
-          "moyen_mnemotechnique": "Tess subit le « T » tragique du destin entre Alec le séducteur et Angel l'idéaliste."
-        }
-      ]
-    },
-    {
-      "titre": "La conquête spatiale",
-      "description": "Quatre jalons historiques qui ont permis à l'humanité de franchir les frontières de notre atmosphère et du Système solaire.",
-      "questions": [
-        {
-          "categorie": "Histoire",
-          "question": "Quel est le nom du premier satellite artificiel mis en orbite autour de la Terre par l'Union soviétique le 4 octobre 1957 ?",
-          "reponse": "Spoutnik 1",
-          "explication": "Cette petite sphère d'aluminium polie de 58 centimètres de diamètre et pesant 83,6 kilogrammes émit pendant vingt et un jours un célèbre bip radio captable dans le monde entier. Son lancement déclencha la course à l'espace durant la guerre froide et mena à la création de la NASA l'année suivante.",
-          "moyen_mnemotechnique": "Spoutnik signifie « compagnon de voyage » en russe : le premier compagnon orbital de la Terre."
-        },
-        {
-          "categorie": "Histoire",
-          "question": "Quel cosmonaute soviétique est devenu le premier être humain à effectuer un vol dans l'espace le 12 avril 1961 à bord du vaisseau Vostok 1 ?",
-          "reponse": "Youri Gagarine",
-          "explication": "En accomplissant une révolution complète autour du globe en 108 minutes, le jeune pilote de 27 ans a marqué un tournant définitif dans l'histoire de l'exploration humaine. Son célèbre cri « Poïekhali ! » (« C'est parti ! ») au décollage est entré dans la légende.",
-          "moyen_mnemotechnique": "1961, Gagarine « gagne » la toute première orbite humaine autour de la Terre."
-        },
-        {
-          "categorie": "Histoire",
-          "question": "Quelle cosmonaute soviétique est devenue en juin 1963 la première femme à voler dans l'espace à bord de Vostok 6, demeurant à ce jour la seule à y être allée en solitaire ?",
-          "reponse": "Valentina Terechkova",
-          "explication": "Ouvrière du textile et parachutiste amateur passionnée, Valentina Terechkova fut sélectionnée par Sergueï Korolev parmi plus de quatre cents candidates. Du 16 au 19 juin 1963, elle réalisa 48 orbites terrestres en près de 71 heures de vol sous l'indicatif radio « Tchaïka » (« Mouette »).",
-          "moyen_mnemotechnique": "Terechkova : souvenez-vous de « V » comme Valentina, Vostok 6 et vol en solitaire."
+          "question": "Quelle célèbre théorie physique, formulée en version restreinte en 1905 puis en version générale en 1915 par Albert Einstein, bouleverse nos conceptions de l'espace et du temps ?",
+          "reponse": "La relativité",
+          "explication": "La relativité restreinte établit l'invariance de la vitesse de la lumière dans le vide et l'équivalence masse-énergie (E=mc²). Dix ans plus tard, la relativité générale interprète la gravitation non plus comme une simple force à distance, mais comme la courbure de l'espace-temps provoquée par la masse.",
+          "moyen_mnemotechnique": "Einstein 1905 puis 1915 : « tout est relatif », sauf la vitesse de la lumière."
         },
         {
           "categorie": "Sciences",
-          "question": "Quelle sonde spatiale américaine, lancée en septembre 1977 pour étudier Jupiter et Saturne, est devenue en août 2012 le premier objet conçu par l'homme à entrer dans l'espace interstellaire ?",
-          "reponse": "Voyager 1",
-          "explication": "Après avoir livré des clichés historiques des planètes géantes et de leurs satellites, Voyager 1 a franchi l'héliopause, limite où le vent solaire laisse place au milieu interstellaire. Elle emporte avec elle le « Golden Record », un disque en or gravé destiné à d'éventuelles civilisations extraterrestres.",
-          "moyen_mnemotechnique": "Voyager 1 porte bien son nom : c'est la plus lointaine voyageuse de l'humanité."
+          "question": "Quel phénomène quantique caractérisé par l'absence totale de résistance électrique à très basse température fut découvert par le Néerlandais Heike Kamerlingh Onnes en 1911 ?",
+          "reponse": "La supraconductivité",
+          "explication": "En refroidissant un fil de mercure à 4,2 kelvins grâce à l'hélium liquide, Kamerlingh Onnes remarque que sa résistance électrique chute brutalement à zéro. Ce phénomène permet aujourd'hui de créer les champs magnétiques intenses des appareils d'IRM ou des accélérateurs de particules.",
+          "moyen_mnemotechnique": "« Supra » signifie au-dessus : une conduction électrique au-dessus de toute résistance."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel physicien britannique a prouvé expérimentalement l'existence du neutron en 1932, découverte qui lui valut le prix Nobel de physique en 1935 ?",
+          "reponse": "James Chadwick",
+          "explication": "Travaillant au laboratoire Cavendish sous la direction d'Ernest Rutherford, James Chadwick identifie cette particule électriquement neutre présente dans le noyau atomique aux côtés des protons. Cette découverte fondamentale ouvrit la voie à la compréhension des isotopes et à la fission nucléaire.",
+          "moyen_mnemotechnique": "Chadwick a trouvé la particule « neutre » qui manquait au centre de l'atome."
         }
       ]
     }
@@ -229,98 +229,98 @@
     {
       "categorie": "Histoire",
       "indices": [
-        "Inauguré sous le règne de l'empereur Titus en l'an 80 par cent jours de jeux, son édification fut financée grâce au butin rapporté de la prise de Jérusalem.",
-        "De plan elliptique, cet édifice romain pouvait accueillir environ cinquante mille spectateurs répartis selon leur rang social et protégés du soleil par un immense vélum.",
-        "Son nom moderne dérive probablement d'une statue gigantesque de Néron érigée à proximité immédiate, bien qu'il porte à l'origine le nom d'amphithéâtre Flavien.",
-        "Vestige emblématique de la capitale italienne, il servait principalement aux combats de gladiateurs et aux chasses d'animaux sauvages sous l'Empire romain."
+        "Mon nom demeure tragiquement lié au bûcher dressé sur la place du Vieux-Marché à Rouen, le 30 mai 1431.",
+        "Capturée par les Bourguignons devant Compiègne en 1430, je subis un procès politique présidé par l'évêque Pierre Cauchon.",
+        "Au printemps 1429, je parviens à lever le siège d'Orléans et conduis Charles VII jusqu'à son sacre à Reims.",
+        "Héroïne nationale de la guerre de Cent Ans surnommée la Pucelle d'Orléans, je suis canonisée en 1920 par le pape Benoît XV."
       ],
-      "reponse": "Le Colisée",
-      "explication": "Commencé vers l'an 72 sous l'empereur Vespasien et achevé sous son fils Titus, le Colisée est le plus grand amphithéâtre jamais construit sous l'Empire romain. Malgré les séismes et le pillage de ses pierres à la Renaissance, il demeure le symbole incontournable de la Rome antique et l'une des sept nouvelles merveilles du monde.",
-      "moyen_mnemotechnique": "Colisée vient du « colosse » de Néron dressé tout près de l'arène romaine."
+      "reponse": "Jeanne d'Arc",
+      "explication": "Originaire de Domrémy en Lorraine, Jeanne d'Arc redonne espoir au royaume de France alors menacé d'effondrement face aux Anglais et aux Bourguignons. Brûlée vive à l'âge d'environ dix-neuf ans à l'issue d'un procès inique, elle est réhabilitée en 1456 puis béatifiée et canonisée au XXe siècle.",
+      "moyen_mnemotechnique": "1429 Orléans et Reims, 1430 Compiègne, 1431 Rouen : la trajectoire fulgurante de la Pucelle."
     },
     {
-      "categorie": "Géographie",
+      "categorie": "Architecture",
       "indices": [
-        "Traversée par la dorsale médio-atlantique qui sépare les plaques tectoniques eurasienne et nord-américaine, sa terre s'écarte d'environ deux centimètres par an.",
-        "Son parlement, l'Althing, fondé en 930 dans la plaine de Thingvellir, est considéré comme l'une des plus anciennes assemblées parlementaires du monde.",
-        "Dépourvue d'armée permanente, cette nation insulaire tire la quasi-totalité de son électricité de la géothermie et de l'hydroélectricité grâce à ses volcans et ses glaciers.",
-        "Surnommée la « terre de feu et de glace », cette île européenne de l'océan Atlantique Nord a pour capitale Reykjavik."
+        "Édifié en marbre pentélique au Ve siècle avant J.-C., je mesure près de 69 mètres de long sur 30 de large et repose sur un socle à trois degrés.",
+        "Une partie majeure de mes frises et sculptures, conçues sous la direction de Phidias, a été transférée à Londres au début du XIXe siècle par Lord Elgin.",
+        "Construit entre 447 et 432 avant J.-C. sous l'impulsion de Périclès, j'abritais jadis une statue chryséléphantine géante.",
+        "Temple dorique emblématique dédié à la déesse protectrice de la cité grecque de la sagesse, je domine fièrement le plateau de l'Acropole."
       ],
-      "reponse": "L'Islande",
-      "explication": "Colonisée principalement par des Vikings venus de Norvège à partir de la fin du IXe siècle, l'Islande abrite le plus vaste glacier d'Europe (le Vatnajökull) ainsi que des dizaines de systèmes volcaniques actifs. Indépendante du Danemark depuis 1944, elle offre un modèle unique de transition énergétique.",
-      "moyen_mnemotechnique": "Islande : « Ice land », la terre de glace posée juste sur le feu des volcans de l'Atlantique."
+      "reponse": "Le Parthénon",
+      "explication": "Chef-d'œuvre absolu de l'architecture dorique classique réalisé par les architectes Ictinos et Callicratès, le Parthénon doit son nom à l'épithète « Parthénos » (la Vierge) attribuée à la déesse tutélaire d'Athènes. Transformé successivement en église byzantine puis en mosquée, il fut gravement endommagé par l'explosion d'une poudrière ottomane en 1687.",
+      "moyen_mnemotechnique": "Parthénon = « maison de la Vierge » (Parthénos) couronnant l'Acropole athénienne."
     },
     {
       "categorie": "Sciences",
       "indices": [
-        "Né à Dole dans le Jura en 1822, il débute sa carrière scientifique par des travaux majeurs sur la dissymétrie moléculaire des cristaux d'acide tartrique.",
-        "Ses expériences réalisées avec des ballons à col de cygne réfutent définitivement la théorie de la génération spontanée au début des années 1860.",
-        "Il met au point un procédé de chauffage modéré permettant de détruire les micro-organismes indésirables afin de conserver le vin, la bière et plus tard le lait.",
-        "Chimiste et microbiologiste français célèbre, il est surtout entré dans l'Histoire en découvrant le vaccin contre la rage en 1885."
+        "Élu membre du Parlement anglais en 1689, je fus aussi nommé à la tête de la Monnaie royale britannique où je luttai implacablement contre les faux-monnayeurs.",
+        "Mon traité fondamental, les « Philosophiæ naturalis principia mathematica », paraît à Londres en juillet 1687.",
+        "Je formule les trois lois du mouvement, conçois un télescope à miroir et démontre que la lumière blanche est composée de différentes couleurs.",
+        "Physicien et mathématicien anglais de génie, la légende attribue mon intuition de la gravitation universelle à la chute d'une pomme."
       ],
-      "reponse": "Louis Pasteur",
-      "explication": "Pionnier de la microbiologie moderne, Louis Pasteur transforma en profondeur la médecine, l'hygiène et l'industrie agroalimentaire. Le 6 juillet 1885, il administra avec succès son vaccin antirabique au jeune Alsacien Joseph Meister, mordu par un chien enragé, suscitant la création de l'Institut Pasteur inauguré en 1888.",
-      "moyen_mnemotechnique": "Pasteur a « gardé le troupeau » humain sain et sauf grâce à la stérilisation et aux vaccins."
+      "reponse": "Isaac Newton",
+      "explication": "Né dans le Lincolnshire en 1643 selon le calendrier julien, Isaac Newton unifie la mécanique terrestre et la mécanique céleste grâce à sa loi universelle de la gravitation. Co-inventeur du calcul infinitésimal avec Leibniz, il laisse l'une des empreintes les plus profondes de l'histoire scientifique.",
+      "moyen_mnemotechnique": "Newton = le « newton », l'unité de force qui nous rappelle la pomme tombant vers le sol."
     },
     {
       "categorie": "Littérature",
       "indices": [
-        "Élu à l'Académie française en 1841 après trois échecs, il s'engage résolument contre le coup d'État du 2 décembre 1851, ce qui le contraint à près de vingt ans d'exil.",
-        "Chef de file du romantisme français, il théorise le drame moderne et le mélange du sublime et du grotesque dans la préface de sa pièce « Cromwell » en 1827.",
-        "Durant son séjour à Jersey puis à Guernesey, il compose des recueils poétiques majeurs tels que « Les Châtiments » et « Les Contemplations ».",
-        "Monument de la littérature française, il est l'illustre créateur de Jean Valjean, Cosette, Javert et Gavroche."
+        "Fils d'un célèbre médecin hygiéniste et d'une mère issue de la grande bourgeoisie, je fréquente dans ma jeunesse les salons mondains du faubourg Saint-Germain.",
+        "Souffrant d'un asthme sévère, je vis cloîtré dans une chambre tapissée de liège boulevard Haussmann, rédigeant la majeure partie de mon œuvre la nuit.",
+        "Mon grand cycle romanesque en sept volumes décroche le prix Goncourt en 1919 grâce à son deuxième tome, « À l'ombre des jeunes filles en fleurs ».",
+        "Auteur d'« À la recherche du temps perdu », je reste universellement célèbre pour le souvenir involontaire déclenché par une madeleine trempée dans le thé."
       ],
-      "reponse": "Victor Hugo",
-      "explication": "Poète, dramaturge, romancier et homme politique engagé, Victor Hugo a dominé la vie littéraire française du XIXe siècle. Son combat contre la peine de mort et la misère sociale traverse son œuvre immense, couronnée lors de sa mort en 1885 par des funérailles nationales qui accompagnèrent son entrée au Panthéon.",
-      "moyen_mnemotechnique": "Hugo : retenez les dates charnières 1802-1885, de l'aube romantique aux funérailles nationales."
+      "reponse": "Marcel Proust",
+      "explication": "Né à Auteuil en 1871 et mort à Paris en 1922, Marcel Proust révolutionne le roman du XXe siècle par la longueur musicale de sa phrase, l'exploration de la mémoire affective et la peinture impitoyable de la société française de la Belle Époque.",
+      "moyen_mnemotechnique": "Proust = la « madeleine » qui fait remonter toute une enfance à Combray."
     },
     {
       "categorie": "Musique",
       "indices": [
-        "Né à Bonn en 1770, il s'installe définitivement à Vienne en 1792 où il étudie brièvement la composition auprès de Joseph Haydn.",
-        "Atteint d'une surdité progressive qui se manifeste dès la fin de la vingtaine, il rédige en 1802 le poignant testament de Heiligenstadt exprimant son désespoir.",
-        "Il bouleverse la forme symphonique classique avec sa troisième symphonie, surnommée « Héroïque », et intègre des voix humaines dans le final de sa neuvième.",
-        "Auteur de l'« Ode à la joie », devenue l'hymne européen, et de la célèbre cinquième symphonie aux quatre notes impérieuses, ce génie allemand fait le pont entre classicisme et romantisme."
+        "Né au XVIe siècle dans le nord de l'Italie sous la main de luthiers comme Andrea Amati, mon nom dérive de l'italien désignant un petit grand violon.",
+        "Je lis habituellement ma partition en clé de fa, tout en empruntant parfois la clé d'ut quatrième ligne ou la clé de sol dans les passages aigus.",
+        "Mon répertoire en solitaire a été porté au sommet par six suites de Jean-Sébastien Bach, remises en gloire au XXe siècle par Pablo Casals.",
+        "Instrument à cordes frottées, je repose au sol sur une pique métallique et suis maintenu entre les genoux du musicien assis."
       ],
-      "reponse": "Ludwig van Beethoven",
-      "explication": "Combinant rigueur architecturale classique et intensité dramatique annonçant le romantisme, Ludwig van Beethoven composa ses plus grands chefs-d'œuvre — dont ses derniers quatuors et la Neuvième Symphonie créée en 1824 — alors qu'il était totalement sourd, guidé par sa seule oreille intérieure.",
-      "moyen_mnemotechnique": "Beethoven frappe le destin de ses 4 notes « pom-pom-pom-pom » et ouvre la porte du romantisme."
-    },
-    {
-      "categorie": "Arts",
-      "indices": [
-        "Né aux Pays-Bas en 1853, il exerce d'abord comme marchand d'art puis comme prédicateur laïc dans le bassin minier du Borinage avant de se consacrer tardivement à la peinture.",
-        "Sa correspondance assidue avec son frère Théo, qui le soutient financièrement tout au long de sa vie, constitue aujourd'hui une source inestimable sur sa démarche artistique.",
-        "En 1888, il s'installe dans la « Maison jaune » à Arles, dans le sud de la France, où il accueille brièvement Paul Gauguin avant de se mutiler l'oreille gauche.",
-        "Figure majeure du postimpressionnisme au destin tragique, il s'est illustré par ses touches tourmentées et des chefs-d'œuvre comme « Les Tournesols » et « La Chambre à Arles »."
-      ],
-      "reponse": "Vincent van Gogh",
-      "explication": "En à peine dix années de création fébrile, Vincent van Gogh réalisa près de neuf cents tableaux et plus de mille dessins, explorant la puissance émotionnelle de la couleur pure et du geste. Incompris de son vivant malgré le dévouement de son frère Théo, il meurt à Auvers-sur-Oise en juillet 1890 avant de devenir l'un des artistes les plus célébrés au monde.",
-      "moyen_mnemotechnique": "Van Gogh : le soleil d'Arles, l'or des tournesols et les lettres passionnées adressées à Théo."
+      "reponse": "Le violoncelle",
+      "explication": "Intermédiaire en taille et en tessiture entre l'alto et la contrebasse, le violoncelle possède quatre cordes accordées à la quinte (do, sol, ré, la). Sa chaleur expressive et son registre proche de la voix humaine en font un pilier de l'orchestre symphonique et de la musique de chambre.",
+      "moyen_mnemotechnique": "Violoncelle : on joue assis, entre les genoux, en s'appuyant sur sa pique."
     },
     {
       "categorie": "Cinéma",
       "indices": [
-        "Adapté d'une pièce de théâtre inédite intitulée « Everybody Comes to Rick's », ce long-métrage américain réalisé par Michael Curtiz est tourné entièrement en studio durant l'été 1942.",
-        "Sa première projection à New York est avancée au mois de novembre 1942 pour coïncider stratégiquement avec le débarquement allié en Afrique du Nord, et il remporte trois Oscars en mars 1944 dont celui du meilleur film.",
-        "Le pianiste Sam y interprète la mélodie « As Time Goes By », ravivant un amour passé entre deux amants séparés par la guerre lors de l'occupation de Paris.",
-        "Porté par le couple mythique Humphrey Bogart et Ingrid Bergman, ce classique d'Hollywood porte le nom de la grande métropole économique marocaine où se croisent espions et réfugiés."
+        "Né dans la grande précarité à Londres en 1889, je forge mon art burlesque au music-hall britannique au sein de la troupe de Fred Karno.",
+        "En 1919, je cofonde le studio indépendant United Artists en compagnie de Mary Pickford, Douglas Fairbanks et D. W. Griffith.",
+        "En 1940, je réalise ma première œuvre entièrement parlante, « Le Dictateur », dans laquelle j'interprète deux rôles radicalement opposés.",
+        "Icône universelle du cinéma muet, je suis immédiatement reconnaissable à mon costume étriqué, mon chapeau melon, ma canne en bambou et mon personnage de Charlot."
       ],
-      "reponse": "Casablanca",
-      "explication": "Mélange parfait de romance tragique, de suspense politique et de répliques devenues cultes, « Casablanca » illustre l'âge d'or des studios hollywoodiens (Warner Bros.). La scène finale sur le tarmac brumeux, où Rick Blaine sacrifie son amour au devoir de la résistance, reste l'un des sommets émotionnels du septième art.",
-      "moyen_mnemotechnique": "Casablanca : « la maison blanche » du cinéma où l'on joue toujours « As Time Goes By »."
+      "reponse": "Charlie Chaplin",
+      "explication": "Acteur, réalisateur, scénariste et compositeur complet, Charlie Chaplin allie comédie visuelle irrésistible et satire sociale poignante dans des chefs-d'œuvre tels que « Le Kid », « La Ruée vers l'or », « Les Lumières de la ville » et « Les Temps modernes ». Il reçoit un Oscar d'honneur en 1972 pour l'ensemble de sa carrière.",
+      "moyen_mnemotechnique": "Chaplin = le chapeau melon de Charlot et la satire géniale des « Temps modernes »."
     },
     {
-      "categorie": "Mythologie",
+      "categorie": "Géographie",
       "indices": [
-        "Fils de Laërte et d'Anticlée, il feint la folie en labourant un champ avec un bœuf et un âne et en y semant du sel pour tenter d'échapper à son départ pour la guerre.",
-        "Pour échapper au cyclope Polyphème qui les retient prisonniers dans une caverne, il lui offre du vin pur puis lui déclare se nommer « Personne ».",
-        "Protégé par la déesse aux yeux pers mais poursuivi par la colère de Poséidon, il met dix longues années après la chute de Troie pour regagner son foyer où l'attendent Pénélope et Télémaque.",
-        "Roi légendaire d'Ithaque célèbre pour son inventivité et la ruse du cheval de bois, il est le héros éponyme de l'une des deux grandes épopées attribuées à Homère."
+        "Ma monnaie nationale actuelle est instaurée en 1871 sous l'ère Meiji pour unifier et moderniser l'ancien système monétaire féodal.",
+        "Mon vaste archipel totalise officiellement plus de 14 000 îles, bien que l'immense majorité de ma population se concentre sur quatre d'entre elles.",
+        "Mon point culminant est un stratovolcan d'une symétrie remarquable s'élevant à 3 776 mètres d'altitude sur l'île principale de Honshū.",
+        "Pays du Soleil-Levant mondialement connu pour la floraison de ses cerisiers, le mont Fuji et ses trains à grande vitesse Shinkansen."
       ],
-      "reponse": "Ulysse",
-      "explication": "Archétype du héros rusé — qualifié par Homère de « polytropos », « l'homme aux mille tours » —, Ulysse (Odysseus en grec) triomphe par l'intelligence et la persévérance plutôt que par la seule force brute. Son voyage de retour jalonné d'épreuves (Sirènes, Circé, Charybde et Scylla) a donné naissance au mot commun « odyssée ».",
-      "moyen_mnemotechnique": "Ulysse = l'homme « aux mille ruses » : Personne face au cyclope, cheval de bois devant Troie."
+      "reponse": "Le Japon",
+      "explication": "État insulaire d'Asie de l'Est situé sur la ceinture de feu du Pacifique, le Japon marie traditions millénaires (théâtre nô, calligraphie, sanctuaires shinto) et haute technologie de pointe. Ses quatre grandes îles principales sont Honshū, Hokkaidō, Kyūshū et Shikoku.",
+      "moyen_mnemotechnique": "4 grandes îles, 3 776 m pour le mont Fuji, et le soleil rouge au cœur du drapeau."
+    },
+    {
+      "categorie": "Sport",
+      "indices": [
+        "En mai 1935, à Ann Arbor dans le Michigan, j'égale un record du monde et j'en bats trois autres en l'espace de seulement quarante-cinq minutes.",
+        "Ma fraternité fair-play avec le sauteur en longueur allemand Carl « Luz » Long est restée l'une des plus belles images de l'histoire du sport.",
+        "Au début du mois d'août 1936, j'enchaîne les victoires sur le 100 m, le 200 m, le saut en longueur et le relais 4 × 100 m.",
+        "Athlète afro-américain légendaire, je remporte quatre médailles d'or mémorables aux Jeux olympiques de Berlin de 1936."
+      ],
+      "reponse": "Jesse Owens",
+      "explication": "Fils de métayers de l'Alabama et petit-fils d'esclaves, Jesse Owens entre dans la légende en triomphant sur la piste berlinoise sous les yeux d'Adolf Hitler, ruinant ainsi le mythe de la supériorité raciale prôné par le régime nazi. Son palmarès reste l'un des plus symboliques de l'olympisme moderne.",
+      "moyen_mnemotechnique": "Berlin 1936 : Jesse Owens décroche un quadruplé d'or (100, 200, longueur, 4×100)."
     }
   ]
 }
