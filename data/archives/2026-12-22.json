@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-22",
+  "titre_session": "Édition spéciale du jeu télévisé - Culture générale du 22 décembre 2026",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "En 1515, quelle célèbre bataille remportée par François Ier a vu l'armée française défaire les mercenaires suisses en Italie ?",
+      "reponse": "La bataille de Marignan",
+      "explication": "La bataille de Marignan s'est déroulée les 13 et 14 septembre 1515 près de Milan, scellant la victoire du jeune roi François Ier et lui permettant de conquérir le duché de Milan.",
+      "moyen_mnemotechnique": "Pensez au rime mnémonique classique : François Ier - Marignan - 1515."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quelle ville située dans la province de l'Ontario est la capitale fédérale du Canada ?",
+      "reponse": "Ottawa",
+      "explication": "Choisie par la reine Victoria en 1857 pour sa position stratégique entre le Haut-Canada anglophone et le Bas-Canada francophone, Ottawa est la capitale officielle du pays.",
+      "moyen_mnemotechnique": "Retenez 'O-T-T-A-W-A' comme la ville de l'Ontario abritant la colline du Parlement."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel élément chimique de symbole Si et de numéro atomique 14 est le composant majeur des puces électroniques et du verre ?",
+      "reponse": "Le silicium",
+      "explication": "Deuxième élément le plus abondant dans la croûte terrestre après l'oxygène, le silicium est un semi-conducteur essentiel à l'industrie microélectronique.",
+      "moyen_mnemotechnique": "Associez Silicium à la Silicon Valley californienne, berceau de l'informatique."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel écrivain français du XIXe siècle est l'auteur des contes fantastiques Le Horla et de romans comme Bel-Ami ?",
+      "reponse": "Guy de Maupassant",
+      "explication": "Disciple de Gustave Flaubert, Guy de Maupassant est un maître de la nouvelle réaliste et fantastique, marqué par une production littéraire intense durant les années 1880.",
+      "moyen_mnemotechnique": "Associez Maupassant à Bel-Ami et au Horla en vous souvenant de la lettre M."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel réalisateur américain a dirigé les films d'exception 2001, l'Odyssée de l'espace, Shining et Orange mécanique ?",
+      "reponse": "Stanley Kubrick",
+      "explication": "Réalisateur perfectionniste et perfectionniste de la photographie, Stanley Kubrick a marqué l'histoire du cinéma par ses mises en scène novatrices et ses thèmes philosophiques.",
+      "moyen_mnemotechnique": "Pensez aux initiales S.K. associées aux chefs-d'œuvre de la science-fiction et du suspense."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur hongrois de la période romantique a créé les Rhapsodies hongroises et est considéré comme un virtuose d'exception du piano ?",
+      "reponse": "Franz Liszt",
+      "explication": "Franz Liszt est l'un des pianistes les plus célèbres du XIXe siècle, inventeur du récital de piano moderne et auteur de pièces d'une grande difficulté technique.",
+      "moyen_mnemotechnique": "Liszt commence comme Liste, la liste impressionnante des Rhapsodies hongroises."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel peintre français du XIXe siècle a suscité le scandale au Salon des refusés de 1863 avec son tableau Le Déjeuner sur l'herbe ?",
+      "reponse": "Édouard Manet",
+      "explication": "Considéré comme un pionnier de la peinture moderne, Édouard Manet a rompu avec le académico-classicisme en proposant des sujets contemporains sans idéalisme.",
+      "moyen_mnemotechnique": "Manet avec un A peignait des scènes d'extérieur modernes, à ne pas confondre avec Monet."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quelle déesse de la sagesse, de la stratégie militaire et des artisans est née armée de la tête de Zeus ?",
+      "reponse": "Athéna",
+      "explication": "Fille de Zeus et de Métis, Athéna est la protectrice de la cité d'Athènes, symbolisée par la chouette et la branche d'olivier.",
+      "moyen_mnemotechnique": "Athéna protège Athènes avec sa sagesse et sa chouette."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Quel athlète américain a remporté 9 médailles d'or olympiques en sprint et saut en longueur entre 1984 et 1996 ?",
+      "reponse": "Carl Lewis",
+      "explication": "Surnommé Le Fils du vent, Carl Lewis a dominé l'athlétisme mondial en remportant notamment quatre titres consécutifs au saut en longueur aux Jeux olympiques.",
+      "moyen_mnemotechnique": "Carl Lewis égale King Carl, roi du 100 mètres et de la longueur."
+    },
+    {
+      "categorie": "Biologie",
+      "question": "Quel organe du corps humain en forme de haricot est chargé de filtrer le sang pour produire l'urine ?",
+      "reponse": "Le rein",
+      "explication": "Le corps humain possède généralement deux reins, qui assurent la régulation de l'eau, des électrolytes et l'élimination des déchets métaboliques.",
+      "moyen_mnemotechnique": "Pensez au néphron, l'unité fonctionnelle du rein qui filtre les toxines."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Situé en Sibérie, quel lac russe est le plus profond du monde et contient environ 20 % des réserves mondiales d'eau douce liquide ?",
+      "reponse": "Le lac Baïkal",
+      "explication": "Surnommé la Perle de Sibérie, le lac Baïkal atteint une profondeur maximale de 1642 mètres et est inscrit au patrimoine mondial de l'UNESCO.",
+      "moyen_mnemotechnique": "Baïkal évoque un puits d'eau glacée au cœur de la Sibérie."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quel traité international signé en juin 1919 dans la galerie des Glaces a mis officiellement fin à la Première Guerre mondiale ?",
+      "reponse": "Le traité de Versailles",
+      "explication": "Négocié par les vainqueurs du conflit, le traité de Versailles a imposé de lourdes réparations financières et territoriales à l'Allemagne.",
+      "moyen_mnemotechnique": "Versailles accueille la fin de la Première Guerre mondiale dans sa célèbre galerie des Glaces."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Les capitales d'Afrique de l'Ouest",
+      "description": "Questions sur les villes sièges du pouvoir politique dans les États d'Afrique occidentale.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle ville côtière située sur la presqu'île du Cap-Vert est la capitale de la République du Sénégal ?",
+          "reponse": "Dakar",
+          "explication": "Dakar est le point le plus occidental du continent africain et la capitale politique et économique du Sénégal depuis 1960.",
+          "moyen_mnemotechnique": "Dakar est la porte d'entrée occidentale de l'Afrique sur l'Atlantique."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle métropole planifiée au centre du pays a remplacé Lagos comme capitale officielle du Nigeria en 1991 ?",
+          "reponse": "Abuja",
+          "explication": "Abuja a été choisie dans les années 1970 pour sa position géographique centrale et sa neutralité ethnique et religieuse.",
+          "moyen_mnemotechnique": "Abuja commence par A comme la nouvelle capitale Au centre du Nigeria."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle ville abritant la basilique Notre-Dame de la Paix est la capitale politique de la Côte d'Ivoire depuis 1983 ?",
+          "reponse": "Yamoussoukro",
+          "explication": "Ville natale du président Félix Houphouët-Boigny, Yamoussoukro est devenue la capitale politique, tandis qu'Abidjan reste la capitale économique.",
+          "moyen_mnemotechnique": "Yamoussoukro est célèbre pour sa gigantesque basilique construite par Houphouët-Boigny."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale et la plus grande ville du Burkina Faso, située au centre du pays ?",
+          "reponse": "Ouagadougou",
+          "explication": "Capitale historique du royaume mossi de Wogdgo, Ouagadougou accueille aujourd'hui les institutions politiques du Burkina Faso.",
+          "moyen_mnemotechnique": "Pensez aux W-O-U-A au début du nom de cette capitale mossi."
+        }
+      ]
+    },
+    {
+      "titre": "Les instruments à vent de l'orchestre symphonique",
+      "description": "Questions consacrées aux instruments de la famille des bois et des cuivres.",
+      "questions": [
+        {
+          "categorie": "Musique",
+          "question": "Quel instrument de la famille des bois, traditionnellement en métal ou en bois, se joue de manière traversière sans anche ?",
+          "reponse": "La flûte traversière",
+          "explication": "Contrairement au hautbois ou à la clarinette, la flûte traversière produit du son par le biseau du trou d'embouchure où le flûtiste souffle.",
+          "moyen_mnemotechnique": "Traversière indique qu'on la tient latéralement par rapport au visage."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Quel instrument à vent à anche simple possède un corps cylindrique en ébène et un pavillon évasé ?",
+          "reponse": "La clarinette",
+          "explication": "Perfectionnée par Johann Christoph Denner au début du XVIIIe siècle, la clarinette couvre un registre très étendu du grave à l'aigu.",
+          "moyen_mnemotechnique": "Clarinette se distingue du hautbois par son anche simple et son son clair."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Quel instrument grave de la famille des bois à double anche possède un très long tuyau replié sur lui-même ?",
+          "reponse": "Le basson",
+          "explication": "Le basson joue la basse continue ou les lignes mélodiques graves au sein du pupitre des bois dans l'orchestre symphonique.",
+          "moyen_mnemotechnique": "Basson est le membre le plus BAS (grave) des bois traditionnels de l'orchestre."
+        },
+        {
+          "categorie": "Musique",
+          "question": "Quel est le plus grand et le plus grave des instruments de la famille des cuivres dans un orchestre classique ?",
+          "reponse": "Le tuba",
+          "explication": "Inventé en Allemagne dans les années 1830, le tuba apporte l'assise grave indispensable au pupitre des cuivres.",
+          "moyen_mnemotechnique": "Tuba est un mot court pour l'instrument de cuivre le plus volumineux."
+        }
+      ]
+    },
+    {
+      "titre": "Les grands romans d'Alexandre Dumas",
+      "description": "Questions sur les chefs-d'œuvre romanesques d'Alexandre Dumas père.",
+      "questions": [
+        {
+          "categorie": "Littérature",
+          "question": "Dans quel roman d'Alexandre Dumas suit-on le jeune d'Artagnan venu à Paris pour intégrer la compagnie des gardes du roi ?",
+          "reponse": "Les Trois Mousquetaires",
+          "explication": "Publié en feuilleton en 1844, ce roman met en scène d'Artagnan, Athos, Porthos et Aramis luttant contre les intrigues du cardinal de Richelieu.",
+          "moyen_mnemotechnique": "Un pour tous, tous pour un est la devise emblématique des Trois Mousquetaires."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel roman raconte le destin d'Edmond Dantès, enfermé à tort au château d'If et revenant sous une fausse identité pour se venger ?",
+          "reponse": "Le Comte de Monte-Cristo",
+          "explication": "Écrit avec la collaboration d'Auguste Maquet, ce chef-d'œuvre retrace l'évasion d'Edmond Dantès et sa quête méthodique de justice envers ses persécuteurs.",
+          "moyen_mnemotechnique": "Monte-Cristo fait référence à l'île italienne où Dantès découvre un trésor fabuleux."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quel roman historique d'Alexandre Dumas a pour cadre le mariage d'Henri de Navarre et les massacres de la Saint-Barthélemy ?",
+          "reponse": "La Reine Margot",
+          "explication": "Ce roman paru en 1845 dépeint les guerres de Religion et les intrigues de la cour des Valois autour de Marguerite de Valois.",
+          "moyen_mnemotechnique": "Margot est le surnom affectif donné à la reine Marguerite de Valois."
+        },
+        {
+          "categorie": "Littérature",
+          "question": "Quelle est la suite directe du roman Les Trois Mousquetaires, se déroulant pendant la Fronde sous la minorité de Louis XIV ?",
+          "reponse": "Vingt Ans après",
+          "explication": "Publié en 1845, ce deuxième volet de la trilogie des mousquetaires retrouve les héros confrontés au cardinal Mazarin et au fils de Milady.",
+          "moyen_mnemotechnique": "Le titre indique exactement le laps de temps écoulé depuis la fin du premier volet."
+        }
+      ]
+    },
+    {
+      "titre": "La conquête spatiale du programme Apollo",
+      "description": "Questions consacrées aux missions lunaires habitées développées par la NASA.",
+      "questions": [
+        {
+          "categorie": "Histoire des sciences",
+          "question": "Quel astronome et pilote américain est devenu le premier homme à marcher sur la Lune le 21 juillet 1969 ?",
+          "reponse": "Neil Armstrong",
+          "explication": "Commandant de la mission Apollo 11, Neil Armstrong a prononcé la phrase historique : 'C'est un petit pas pour l'homme, un bond géant pour l'humanité'.",
+          "moyen_mnemotechnique": "Armstrong : l'homme au bras fort qui a posé le premier pied sur la Lune."
+        },
+        {
+          "categorie": "Histoire des sciences",
+          "question": "Quel est le nom précis de la mission spatiale de la NASA qui a réussi le premier atterrissage lunaire habité en 1969 ?",
+          "reponse": "Apollo 11",
+          "explication": "Lancée le 16 juillet 1969 par la fusée Saturn V, Apollo 11 transportait Neil Armstrong, Buzz Aldrin et Michael Collins.",
+          "moyen_mnemotechnique": "Le chiffre 11 marque le premier succès d'alunissage habité de la série Apollo."
+        },
+        {
+          "categorie": "Histoire des sciences",
+          "question": "Quel astronaute américain a rejoint Neil Armstrong sur la surface lunaire, devenant le deuxième homme à fouler le sol de la Lune ?",
+          "reponse": "Buzz Aldrin",
+          "explication": "Pilote du module lunaire Eagle, Buzz Aldrin est descendu sur la mer de la Tranquillité quelques minutes après Neil Armstrong.",
+          "moyen_mnemotechnique": "Buzz Aldrin a accompagné Armstrong en faisant le 'buzz' mondial."
+        },
+        {
+          "categorie": "Histoire des sciences",
+          "question": "Quelle mission lunaire de 1970 a subi l'explosion d'un réservoir d'oxygène et a réussi à ramener son équipage sain et sauf grâce à la formule 'Houston, we've had a problem' ?",
+          "reponse": "Apollo 13",
+          "explication": "Considérée comme un 'échec réussi', la mission Apollo 13 a contourné la Lune sans y atterrir pour préserver la vie des trois astronautes à bord.",
+          "moyen_mnemotechnique": "Apollo 13 est associée à la poisse du chiffre 13 surmontée avec succès."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Baptisé Jean-Baptiste Poquelin lors de sa naissance à Paris en 1622...",
+        "Comédien et chef de troupe soutenu par le roi Louis XIV...",
+        "Auteur de comédies célèbres comme L'Avare, Tartuffe et Le Misanthrope...",
+        "Considéré comme le plus grand dramaturge français, la langue française porte souvent son nom."
+      ],
+      "reponse": "Molière",
+      "explication": "Molière (1622-1673) est le dramaturge et comédien français le plus joué au monde, emblème de la comédie classique du Grand Siècle.",
+      "moyen_mnemotechnique": "La langue française est familièrement désignée comme la 'langue de Molière'."
+    },
+    {
+      "categorie": "Monuments",
+      "indices": [
+        "Mausolée de marbre blanc construit sur la rive droite de la rivière Yamuna...",
+        "Édifié entre 1631 et 1648 sur ordre de l'empereur moghol Shah Jahan...",
+        "Construit à Agra pour abriter la tombe de son épouse favorite Mumtaz Mahal...",
+        "Chef-d'œuvre de l'architecture indo-islamique mondialement connu situé en Inde."
+      ],
+      "reponse": "Le Taj Mahal",
+      "explication": "Le Taj Mahal est un mausolée en marbre blanc de renommée mondiale, symbole de l'amour de Shah Jahan pour son épouse Mumtaz Mahal.",
+      "moyen_mnemotechnique": "Taj Mahal se trouve en Inde et signifie 'Palais de la Couronne'."
+    },
+    {
+      "categorie": "Zoologie",
+      "indices": [
+        "Mammifère de l'ordre des carnivores bien qu'il soit quasi exclusivement végétarien...",
+        "Endémique des montagnes du centre de la Chine et doté d'un faux pouce adaptatif...",
+        "Son régime alimentaire se compose à plus de 99 % de tiges de bambou...",
+        "Célèbre pour son pelage noir et blanc et son statut d'embème du WWF."
+      ],
+      "reponse": "Le panda géant",
+      "explication": "Le panda géant est un ursidé originaire des forêts de bambous de Chine centrale, symbole mondial de la protection des espèces menacées.",
+      "moyen_mnemotechnique": "Panda équivaut à gros ours noir et blanc mangeur de bambou."
+    },
+    {
+      "categorie": "Peinture",
+      "indices": [
+        "Artiste peintre français né à Ornans en Franche-Comté en 1819...",
+        "Chef de file incontesté du mouvement réaliste en peinture au XIXe siècle...",
+        "Auteur d'œuvres monumentales comme Un enterrement à Ornans et L'Atelier du peintre...",
+        "Il suscita un immense scandale en 1866 avec sa toile intitulée L'Origine du monde."
+      ],
+      "reponse": "Gustave Courbet",
+      "explication": "Gustave Courbet (1819-1877) est le peintre français qui a rejeté l'académisme et le romantisme pour imposer un réalisme sans artifice.",
+      "moyen_mnemotechnique": "Courbet s'associait aux scènes réelles d'Ornans et à L'Origine du monde."
+    },
+    {
+      "categorie": "Géographie",
+      "indices": [
+        "Deuxième plus grand pays du monde par sa superficie totale...",
+        "Sa devise officielle en latin est 'A mari usque ad mare'...",
+        "Pays bilingue composé de dix provinces et trois territoires nordiques...",
+        "Sa capitale est Ottawa et son drapeau arbore une feuille d'érable rouge."
+      ],
+      "reponse": "Le Canada",
+      "explication": "Le Canada occupe le nord du continent américain et s'étend de l'océan Atlantique à l'océan Pacifique et jusqu'à l'océan Arctique.",
+      "moyen_mnemotechnique": "Le pays de la feuille d'érable et du sirop d'érable."
+    },
+    {
+      "categorie": "Opéra",
+      "indices": [
+        "Opéra-comique en quatre actes créé le 3 mars 1875 au théâtre de l'Opéra-Comique...",
+        "Ses livrettistes se sont inspirés d'une nouvelle éponyme de Prosper Mérimée...",
+        "Composé par Georges Bizet, il met en scène Don José et un toréador à Séville...",
+        "L'œuvre contient les célèbres airs L'amour est un oiseau rebelle et Votre toast, je peux vous le rendre."
+      ],
+      "reponse": "Carmen",
+      "explication": "Carmen est l'un des opéras les plus joués dans le monde, racontant la passion tragique entre la bohémienne Carmen et le brigadier Don José.",
+      "moyen_mnemotechnique": "Carmen = Georges Bizet + bohémienne espagnole + habanera."
+    },
+    {
+      "categorie": "Histoire",
+      "indices": [
+        "Événement historique survenu dans la nuit du 9 novembre 1989...",
+        "Provoqué par l'ouverture inattendue des points de passage de la frontière interallemande...",
+        "Il permit la libre circulation des citoyens entre la RDA et la RFA...",
+        "Le démantèlement de ce mur en béton a symbolisé la fin de la Guerre froide en Europe."
+      ],
+      "reponse": "La chute du mur de Berlin",
+      "explication": "La chute du mur de Berlin en novembre 1989 a scellé l'effondrement du bloc de l'Est et ouvert la voie à la réunification allemande en 1990.",
+      "moyen_mnemotechnique": "Berlin 1989 marque la destruction du 'Mur de la honte'."
+    },
+    {
+      "categorie": "Anatomie",
+      "indices": [
+        "Organe digestif en forme de J situé sous le diaphragme dans la cavité abdominale...",
+        "Il sécrète du sueur gastrique acide contenant de la pepsine pour traiter le bol alimentaire...",
+        "Ses contractions musculaires transforment les aliments en une pâte fluide appelée chyme...",
+        "Poche musculaire située entre l'œsophage et le duodénum."
+      ],
+      "reponse": "L'estomac",
+      "explication": "L'estomac est l'organe central du brassage et de la dégradation chimique initiale des aliments ingérés chez l'être humain.",
+      "moyen_mnemotechnique": "L'estomac est le grand réservoir acide de la digestion."
+    }
+  ]
+}
