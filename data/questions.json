@@ -1,326 +1,326 @@
 {
-  "date_generation": "2026-12-22",
-  "titre_session": "Édition spéciale du jeu télévisé - Culture générale du 22 décembre 2026",
+  "date_generation": "2026-12-23",
+  "titre_session": "Grande finale hivernale du savoir",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "En 1515, quelle célèbre bataille remportée par François Ier a vu l'armée française défaire les mercenaires suisses en Italie ?",
-      "reponse": "La bataille de Marignan",
-      "explication": "La bataille de Marignan s'est déroulée les 13 et 14 septembre 1515 près de Milan, scellant la victoire du jeune roi François Ier et lui permettant de conquérir le duché de Milan.",
-      "moyen_mnemotechnique": "Pensez au rime mnémonique classique : François Ier - Marignan - 1515."
+      "question": "En 1805, quelle grande victoire militaire de Napoléon Ier est également appelée la bataille des Trois Empereurs ?",
+      "reponse": "La bataille d'Austerlitz",
+      "explication": "Remportée le 2 décembre 1805 en Moravie, la bataille d'Austerlitz vit la Grande Armée de Napoléon Ier vaincre les forces combinées de l'empereur russe Alexandre Ier et de l'empereur autrichien François II.",
+      "moyen_mnemotechnique": "Penser à 1805 (2 décembre, anniversaire du sacre) et aux trois empereurs : Napoléon, Alexandre et François."
     },
     {
       "categorie": "Géographie",
-      "question": "Quelle ville située dans la province de l'Ontario est la capitale fédérale du Canada ?",
-      "reponse": "Ottawa",
-      "explication": "Choisie par la reine Victoria en 1857 pour sa position stratégique entre le Haut-Canada anglophone et le Bas-Canada francophone, Ottawa est la capitale officielle du pays.",
-      "moyen_mnemotechnique": "Retenez 'O-T-T-A-W-A' comme la ville de l'Ontario abritant la colline du Parlement."
+      "question": "Quelle capitale européenne, située sur l'estuaire du Tage, est célèbre pour sa tour de Belém et son tramway n°28 ?",
+      "reponse": "Lisbonne",
+      "explication": "Lisbonne est la capitale du Portugal. Établie au bord de l'océan Atlantique et du Tage, elle est réputée pour ses sept collines et son quartier historique de l'Alfama.",
+      "moyen_mnemotechnique": "Association : Tage, Belém et Fado ramènent toujours à Lisbonne au Portugal."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel élément chimique de symbole Si et de numéro atomique 14 est le composant majeur des puces électroniques et du verre ?",
-      "reponse": "Le silicium",
-      "explication": "Deuxième élément le plus abondant dans la croûte terrestre après l'oxygène, le silicium est un semi-conducteur essentiel à l'industrie microélectronique.",
-      "moyen_mnemotechnique": "Associez Silicium à la Silicon Valley californienne, berceau de l'informatique."
+      "question": "Quel élément chimique de symbole Na et de numéro atomique 11 s'enflamme violemment au contact de l'eau ?",
+      "reponse": "Le sodium",
+      "explication": "Le sodium est un métal alcalin très réactif. Son symbole Na provient du latin natrium. Associé au chlore, il forme le sel de table (NaCl).",
+      "moyen_mnemotechnique": "Na pour Natrium, d'où dérive la soupe de Sodium."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel écrivain français du XIXe siècle est l'auteur des contes fantastiques Le Horla et de romans comme Bel-Ami ?",
-      "reponse": "Guy de Maupassant",
-      "explication": "Disciple de Gustave Flaubert, Guy de Maupassant est un maître de la nouvelle réaliste et fantastique, marqué par une production littéraire intense durant les années 1880.",
-      "moyen_mnemotechnique": "Associez Maupassant à Bel-Ami et au Horla en vous souvenant de la lettre M."
+      "question": "Quel écrivain français du XIXe siècle a rédigé la fresque romanesque en 20 volumes des Rougon-Macquart ?",
+      "reponse": "Émile Zola",
+      "explication": "Chef de file du naturalisme, Émile Zola a dépeint la société du Second Empire à travers l'histoire d'une famille dans des chefs-d'œuvre comme Germinal, L'Assommoir ou Nana.",
+      "moyen_mnemotechnique": "Zola et Rougon-Macquart partagent le grand zèle du chef naturaliste."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur américain a dirigé les films d'exception 2001, l'Odyssée de l'espace, Shining et Orange mécanique ?",
-      "reponse": "Stanley Kubrick",
-      "explication": "Réalisateur perfectionniste et perfectionniste de la photographie, Stanley Kubrick a marqué l'histoire du cinéma par ses mises en scène novatrices et ses thèmes philosophiques.",
-      "moyen_mnemotechnique": "Pensez aux initiales S.K. associées aux chefs-d'œuvre de la science-fiction et du suspense."
+      "question": "Quel réalisateur américain a marqué l'histoire du cinéma en 1941 avec son premier long-métrage, Citizen Kane ?",
+      "reponse": "Orson Welles",
+      "explication": "Orson Welles n'avait que 25 ans lorsqu'il a coécrit, réalisé et interprété Citizen Kane, œuvre pionnière dans le domaine du montage et de la profondeur de champ.",
+      "moyen_mnemotechnique": "Orson Welles est le maître incontesté de Citizen Kane et de La Guerre des mondes à la radio."
     },
     {
       "categorie": "Musique",
-      "question": "Quel compositeur hongrois de la période romantique a créé les Rhapsodies hongroises et est considéré comme un virtuose d'exception du piano ?",
-      "reponse": "Franz Liszt",
-      "explication": "Franz Liszt est l'un des pianistes les plus célèbres du XIXe siècle, inventeur du récital de piano moderne et auteur de pièces d'une grande difficulté technique.",
-      "moyen_mnemotechnique": "Liszt commence comme Liste, la liste impressionnante des Rhapsodies hongroises."
+      "question": "Quel compositeur et pianiste virtuose d'origine polonaise a composé de nombreuses nocturnes, mazurkas et valses au XIXe siècle ?",
+      "reponse": "Frédéric Chopin",
+      "explication": "Né en Pologne en 1810 et mort à Paris en 1849, Frédéric Chopin est l'une des figures majeures de la musique romantique pour piano.",
+      "moyen_mnemotechnique": "Chopin est le Poète du piano et des Mazurkas polonaises."
     },
     {
       "categorie": "Arts",
-      "question": "Quel peintre français du XIXe siècle a suscité le scandale au Salon des refusés de 1863 avec son tableau Le Déjeuner sur l'herbe ?",
-      "reponse": "Édouard Manet",
-      "explication": "Considéré comme un pionnier de la peinture moderne, Édouard Manet a rompu avec le académico-classicisme en proposant des sujets contemporains sans idéalisme.",
-      "moyen_mnemotechnique": "Manet avec un A peignait des scènes d'extérieur modernes, à ne pas confondre avec Monet."
+      "question": "Quel peintre postimpressionniste français né à Aix-en-Provence a peint à de multiples reprises la montagne Sainte-Victoire ?",
+      "reponse": "Paul Cézanne",
+      "explication": "Paul Cézanne (1839-1906) est considéré comme le père de l'art moderne pour ses recherches géométriques qui ont ouvert la voie au cubisme.",
+      "moyen_mnemotechnique": "Cézanne à Aix-en-Provence : C comme Cézanne et Sainte-Victoire."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quelle déesse de la sagesse, de la stratégie militaire et des artisans est née armée de la tête de Zeus ?",
-      "reponse": "Athéna",
-      "explication": "Fille de Zeus et de Métis, Athéna est la protectrice de la cité d'Athènes, symbolisée par la chouette et la branche d'olivier.",
-      "moyen_mnemotechnique": "Athéna protège Athènes avec sa sagesse et sa chouette."
+      "question": "Dans la mythologie grecque, quel dieu de la mer et des ébranlements de la terre porte un trident forgé par les Cyclopes ?",
+      "reponse": "Poséidon",
+      "explication": "Frère de Zeus et d'Hadès, Poséidon règne sur le monde marin. Son équivalent dans la mythologie romaine est Neptune.",
+      "moyen_mnemotechnique": "Poséidon possède le trident des mers (P = Poissons/Profondeurs)."
     },
     {
       "categorie": "Sport",
-      "question": "Quel athlète américain a remporté 9 médailles d'or olympiques en sprint et saut en longueur entre 1984 et 1996 ?",
-      "reponse": "Carl Lewis",
-      "explication": "Surnommé Le Fils du vent, Carl Lewis a dominé l'athlétisme mondial en remportant notamment quatre titres consécutifs au saut en longueur aux Jeux olympiques.",
-      "moyen_mnemotechnique": "Carl Lewis égale King Carl, roi du 100 mètres et de la longueur."
+      "question": "Quelle athlète française a remporté deux médailles d'or (200 m et 400 m) aux Jeux olympiques d'Atlanta en 1996 ?",
+      "reponse": "Marie-José Pérec",
+      "explication": "Surnommée La Gazelle, Marie-José Pérec a également gagné l'or sur 400 m aux JO de Barcelone en 1992, s'imposant comme l'une des plus grandes courreuses de l'histoire du sprint français.",
+      "moyen_mnemotechnique": "Pérec égale le doublé historique 200 m-400 m à Atlanta en 1996."
     },
     {
       "categorie": "Biologie",
-      "question": "Quel organe du corps humain en forme de haricot est chargé de filtrer le sang pour produire l'urine ?",
-      "reponse": "Le rein",
-      "explication": "Le corps humain possède généralement deux reins, qui assurent la régulation de l'eau, des électrolytes et l'élimination des déchets métaboliques.",
-      "moyen_mnemotechnique": "Pensez au néphron, l'unité fonctionnelle du rein qui filtre les toxines."
+      "question": "Quels organes thoraciques paires assurent l'hématose en enrichissant le sang en oxygène et en en éliminant le dioxyde de carbone ?",
+      "reponse": "Les poumons",
+      "explication": "Les poumons constituent le centre du système respiratoire chez les vertébrés répirant de l'air. L'échange gazeux se produit dans les alvéoles pulmonaires.",
+      "moyen_mnemotechnique": "Poumons = Pneumonie = Échange gazeux et respiration."
     },
     {
-      "categorie": "Géographie",
-      "question": "Situé en Sibérie, quel lac russe est le plus profond du monde et contient environ 20 % des réserves mondiales d'eau douce liquide ?",
-      "reponse": "Le lac Baïkal",
-      "explication": "Surnommé la Perle de Sibérie, le lac Baïkal atteint une profondeur maximale de 1642 mètres et est inscrit au patrimoine mondial de l'UNESCO.",
-      "moyen_mnemotechnique": "Baïkal évoque un puits d'eau glacée au cœur de la Sibérie."
+      "categorie": "Astronomie",
+      "question": "Quelle quatrième planète du système solaire doit sa couleur rouge caractéristique à la présence d'oxyde de fer à sa surface ?",
+      "reponse": "Mars",
+      "explication": "Mars est une planète tellurique environ deux fois plus petite que la Terre. Elle possède deux satellites naturels, Phobos et Deimos.",
+      "moyen_mnemotechnique": "Mars est le dieu de la guerre lié au sang et à la couleur rouge."
     },
     {
       "categorie": "Histoire",
-      "question": "Quel traité international signé en juin 1919 dans la galerie des Glaces a mis officiellement fin à la Première Guerre mondiale ?",
-      "reponse": "Le traité de Versailles",
-      "explication": "Négocié par les vainqueurs du conflit, le traité de Versailles a imposé de lourdes réparations financières et territoriales à l'Allemagne.",
-      "moyen_mnemotechnique": "Versailles accueille la fin de la Première Guerre mondiale dans sa célèbre galerie des Glaces."
+      "question": "Quel traité signé en 1713 a mis fin à la guerre de Succession d'Espagne et consacré l'ascension de la Grande-Bretagne ?",
+      "reponse": "Le traité d'Utrecht",
+      "explication": "Les traités d'Utrecht (1713) ont redistribué les possessions espagnoles en Europe et assuré l'installation du petit-fils de Louis XIV sur le trône d'Espagne sous le nom de Philippe V.",
+      "moyen_mnemotechnique": "Utrecht 1713 : U pour Union européenne naissante des puissances contre Louis XIV épuisé."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les capitales d'Afrique de l'Ouest",
-      "description": "Questions sur les villes sièges du pouvoir politique dans les États d'Afrique occidentale.",
+      "titre": "Les grandes reines d'Angleterre",
+      "description": "Monarques féminines ayant régné en souveraines sur l'Angleterre ou la Grande-Bretagne.",
       "questions": [
         {
-          "categorie": "Géographie",
-          "question": "Quelle ville côtière située sur la presqu'île du Cap-Vert est la capitale de la République du Sénégal ?",
-          "reponse": "Dakar",
-          "explication": "Dakar est le point le plus occidental du continent africain et la capitale politique et économique du Sénégal depuis 1960.",
-          "moyen_mnemotechnique": "Dakar est la porte d'entrée occidentale de l'Afrique sur l'Atlantique."
+          "categorie": "Histoire",
+          "question": "Quelle souveraine de la dynastie Tudor a régné de 1558 à 1603 et vu la défaite de l'Invincible Armada espagnole ?",
+          "reponse": "Élisabeth Ière",
+          "explication": "Fille d'Henri VIII et d'Anne Boleyn, Élisabeth Ière est la dernière monarque de la dynastie Tudor. Son règne est qualifié d'ère élisabéthaine.",
+          "moyen_mnemotechnique": "Élisabeth Ière est la Reine Vierge du XVIe siècle contre l'Armada."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quelle métropole planifiée au centre du pays a remplacé Lagos comme capitale officielle du Nigeria en 1991 ?",
-          "reponse": "Abuja",
-          "explication": "Abuja a été choisie dans les années 1970 pour sa position géographique centrale et sa neutralité ethnique et religieuse.",
-          "moyen_mnemotechnique": "Abuja commence par A comme la nouvelle capitale Au centre du Nigeria."
+          "categorie": "Histoire",
+          "question": "Quelle reine britannique a régné pendant 63 ans au XIXe siècle et donné son nom à une célèbre époque de prospérité industrielle ?",
+          "reponse": "La reine Victoria",
+          "explication": "Montée sur le trône en 1837 et décédée en 1901, Victoria a incarné l'apogée de l'Empire britannique durant l'ère victorienne.",
+          "moyen_mnemotechnique": "Victoria rime avec Victoire de la révolution industrielle au XIXe siècle."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quelle ville abritant la basilique Notre-Dame de la Paix est la capitale politique de la Côte d'Ivoire depuis 1983 ?",
-          "reponse": "Yamoussoukro",
-          "explication": "Ville natale du président Félix Houphouët-Boigny, Yamoussoukro est devenue la capitale politique, tandis qu'Abidjan reste la capitale économique.",
-          "moyen_mnemotechnique": "Yamoussoukro est célèbre pour sa gigantesque basilique construite par Houphouët-Boigny."
+          "categorie": "Histoire",
+          "question": "Quelle fille aînée d'Henri VIII, fervente catholique, a été surnommée Marie la Sanglante pour sa persécution des protestants ?",
+          "reponse": "Marie Ière",
+          "explication": "Fille de Catherine d'Aragon, Marie Ière Tudor (Bloody Mary) a régné de 1553 à 1558 et tenté de rétablir brutalement le catholicisme en Angleterre.",
+          "moyen_mnemotechnique": "Marie Ière = Bloody Mary, sœur aînée d'Élisabeth Ière."
         },
         {
-          "categorie": "Géographie",
-          "question": "Quelle est la capitale et la plus grande ville du Burkina Faso, située au centre du pays ?",
-          "reponse": "Ouagadougou",
-          "explication": "Capitale historique du royaume mossi de Wogdgo, Ouagadougou accueille aujourd'hui les institutions politiques du Burkina Faso.",
-          "moyen_mnemotechnique": "Pensez aux W-O-U-A au début du nom de cette capitale mossi."
+          "categorie": "Histoire",
+          "question": "Quelle reine de la maison Stuart est devenue la première monarque de Grande-Bretagne lors de l'Acte d'Union de 1707 ?",
+          "reponse": "La reine Anne",
+          "explication": "Dernière souveraine de la maison Stuart, la reine Anne (1665-1714) a uni les royaumes d'Angleterre et d'Écosse pour former le Royaume-Uni de Grande-Bretagne.",
+          "moyen_mnemotechnique": "Anne réunit les royaumes en 1707 (A comme Acte d'Union)."
         }
       ]
     },
     {
-      "titre": "Les instruments à vent de l'orchestre symphonique",
-      "description": "Questions consacrées aux instruments de la famille des bois et des cuivres.",
+      "titre": "Les grands lacs africains",
+      "description": "Géographie des vastes étendues d'eau douce situées dans la région du rift est-africain.",
       "questions": [
         {
-          "categorie": "Musique",
-          "question": "Quel instrument de la famille des bois, traditionnellement en métal ou en bois, se joue de manière traversière sans anche ?",
-          "reponse": "La flûte traversière",
-          "explication": "Contrairement au hautbois ou à la clarinette, la flûte traversière produit du son par le biseau du trou d'embouchure où le flûtiste souffle.",
-          "moyen_mnemotechnique": "Traversière indique qu'on la tient latéralement par rapport au visage."
+          "categorie": "Géographie",
+          "question": "Quel lac d'Afrique de l'Est, partagé entre l'Ouganda, le Kenya et la Tanzanie, est le plus grand lac du continent ?",
+          "reponse": "Le lac Victoria",
+          "explication": "Avec une superficie d'environ 68 800 km², le lac Victoria est la source principale du Nil Blanc et le deuxième plus grand lac d'eau douce du monde par sa surface.",
+          "moyen_mnemotechnique": "Victoria est la reine absolue de la superficie des lacs africains."
         },
         {
-          "categorie": "Musique",
-          "question": "Quel instrument à vent à anche simple possède un corps cylindrique en ébène et un pavillon évasé ?",
-          "reponse": "La clarinette",
-          "explication": "Perfectionnée par Johann Christoph Denner au début du XVIIIe siècle, la clarinette couvre un registre très étendu du grave à l'aigu.",
-          "moyen_mnemotechnique": "Clarinette se distingue du hautbois par son anche simple et son son clair."
+          "categorie": "Géographie",
+          "question": "Quel lac très étiré du rift africain est le deuxième lac le plus profond du monde après le lac Baïkal ?",
+          "reponse": "Le lac Tanganyika",
+          "explication": "Bordé par quatre pays (RDC, Tanzanie, Burundi, Zambie), le lac Tanganyika atteint une profondeur maximale de 1 470 mètres.",
+          "moyen_mnemotechnique": "Tanganyika = Très profond, Touche quatre pays."
         },
         {
-          "categorie": "Musique",
-          "question": "Quel instrument grave de la famille des bois à double anche possède un très long tuyau replié sur lui-même ?",
-          "reponse": "Le basson",
-          "explication": "Le basson joue la basse continue ou les lignes mélodiques graves au sein du pupitre des bois dans l'orchestre symphonique.",
-          "moyen_mnemotechnique": "Basson est le membre le plus BAS (grave) des bois traditionnels de l'orchestre."
+          "categorie": "Géographie",
+          "question": "Quel troisième plus grand lac africain, autrefois appelé lac Nyassa, s'étend principalement au Malawi ?",
+          "reponse": "Le lac Malawi",
+          "explication": "Réputé pour sa biodiversité exceptionnelle en poissons cichlidés, le lac Malawi borde le Malawi, le Mozambique et la Tanzanie.",
+          "moyen_mnemotechnique": "Malawi / Nyassa : le lac aux mille espèces de poissons cichlidés."
         },
         {
-          "categorie": "Musique",
-          "question": "Quel est le plus grand et le plus grave des instruments de la famille des cuivres dans un orchestre classique ?",
-          "reponse": "Le tuba",
-          "explication": "Inventé en Allemagne dans les années 1830, le tuba apporte l'assise grave indispensable au pupitre des cuivres.",
-          "moyen_mnemotechnique": "Tuba est un mot court pour l'instrument de cuivre le plus volumineux."
+          "categorie": "Géographie",
+          "question": "Quel lac d'Afrique subsaharienne, partagé par l'Ouganda et la RDC, porte le nom du prince consort de la reine Victoria ?",
+          "reponse": "Le lac Albert",
+          "explication": "Nommé en l'honneur du prince Albert de Saxe-Cobourg-Gotha par l'explorateur Samuel Baker, ce lac appartient au réseau du Nil Blanc.",
+          "moyen_mnemotechnique": "Après Victoria vient son époux le prince Albert."
         }
       ]
     },
     {
-      "titre": "Les grands romans d'Alexandre Dumas",
-      "description": "Questions sur les chefs-d'œuvre romanesques d'Alexandre Dumas père.",
+      "titre": "Les éléments nommés d'après des savants",
+      "description": "Éléments chimiques synthétiques ou naturels du tableau périodique rendant hommage à de grands scientifiques.",
       "questions": [
         {
-          "categorie": "Littérature",
-          "question": "Dans quel roman d'Alexandre Dumas suit-on le jeune d'Artagnan venu à Paris pour intégrer la compagnie des gardes du roi ?",
-          "reponse": "Les Trois Mousquetaires",
-          "explication": "Publié en feuilleton en 1844, ce roman met en scène d'Artagnan, Athos, Porthos et Aramis luttant contre les intrigues du cardinal de Richelieu.",
-          "moyen_mnemotechnique": "Un pour tous, tous pour un est la devise emblématique des Trois Mousquetaires."
+          "categorie": "Sciences",
+          "question": "Quel élément chimique transuranien de symbole Cm et de numéro atomique 96 honore le couple de physiciens Marie et Pierre ?",
+          "reponse": "Le curium",
+          "explication": "Découvert en 1944 par Glenn Seaborg et son équipe à Berkeley, le curium a été nommé en l'honneur des pionniers de la radioactivité Marie et Pierre Curie.",
+          "moyen_mnemotechnique": "Cm = Curium = Curie."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quel roman raconte le destin d'Edmond Dantès, enfermé à tort au château d'If et revenant sous une fausse identité pour se venger ?",
-          "reponse": "Le Comte de Monte-Cristo",
-          "explication": "Écrit avec la collaboration d'Auguste Maquet, ce chef-d'œuvre retrace l'évasion d'Edmond Dantès et sa quête méthodique de justice envers ses persécuteurs.",
-          "moyen_mnemotechnique": "Monte-Cristo fait référence à l'île italienne où Dantès découvre un trésor fabuleux."
+          "categorie": "Sciences",
+          "question": "Quel élément de numéro atomique 100 et de symbole Fm honore le concepteur de la première pile atomique ?",
+          "reponse": "Le fermium",
+          "explication": "Le fermium a été découvert dans les débris de la première explosion d'une bombe à hydrogène (Ivy Mike) en 1952 et nommé d'après Enrico Fermi.",
+          "moyen_mnemotechnique": "Fm = Fermium = Enrico Fermi."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quel roman historique d'Alexandre Dumas a pour cadre le mariage d'Henri de Navarre et les massacres de la Saint-Barthélemy ?",
-          "reponse": "La Reine Margot",
-          "explication": "Ce roman paru en 1845 dépeint les guerres de Religion et les intrigues de la cour des Valois autour de Marguerite de Valois.",
-          "moyen_mnemotechnique": "Margot est le surnom affectif donné à la reine Marguerite de Valois."
+          "categorie": "Sciences",
+          "question": "Quel élément actinide de symbole Md et de numéro atomique 101 est dédié au créateur du tableau périodique ?",
+          "reponse": "Le mendélévium",
+          "explication": "Synthetisé en 1955, le mendélévium a été nommé d'après Dmitri Mendeleïev, le chimiste russe qui a publié le premier tableau périodique en 1869.",
+          "moyen_mnemotechnique": "Md = Mendélévium = Mendeleïev."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quelle est la suite directe du roman Les Trois Mousquetaires, se déroulant pendant la Fronde sous la minorité de Louis XIV ?",
-          "reponse": "Vingt Ans après",
-          "explication": "Publié en 1845, ce deuxième volet de la trilogie des mousquetaires retrouve les héros confrontés au cardinal Mazarin et au fils de Milady.",
-          "moyen_mnemotechnique": "Le titre indique exactement le laps de temps écoulé depuis la fin du premier volet."
+          "categorie": "Sciences",
+          "question": "Quel élément de symbole Bh et de numéro atomique 107 rend hommage au physicien danois concepteur d'un modèle atomique quantique ?",
+          "reponse": "Le bohrium",
+          "explication": "Nommé en l'honneur de Niels Bohr, le bohrium est un élément synthétique extrêmement radioactif synthétisé pour la première fois en Allemagne en 1981.",
+          "moyen_mnemotechnique": "Bh = Bohrium = Niels Bohr."
         }
       ]
     },
     {
-      "titre": "La conquête spatiale du programme Apollo",
-      "description": "Questions consacrées aux missions lunaires habitées développées par la NASA.",
+      "titre": "Les réalisateurs de la Nouvelle Vague",
+      "description": "Figures majeures du cinéma français qui ont révolutionné le septième art à la fin des années 1950.",
       "questions": [
         {
-          "categorie": "Histoire des sciences",
-          "question": "Quel astronome et pilote américain est devenu le premier homme à marcher sur la Lune le 21 juillet 1969 ?",
-          "reponse": "Neil Armstrong",
-          "explication": "Commandant de la mission Apollo 11, Neil Armstrong a prononcé la phrase historique : 'C'est un petit pas pour l'homme, un bond géant pour l'humanité'.",
-          "moyen_mnemotechnique": "Armstrong : l'homme au bras fort qui a posé le premier pied sur la Lune."
+          "categorie": "Cinéma",
+          "question": "Quel cinéaste a réalisé Les Quatre Cents Coups en 1959, premier film mettant en scène le personnage d'Antoine Doinel ?",
+          "reponse": "François Truffaut",
+          "explication": "François Truffaut est l'un des piliers de la Nouvelle Vague. Il a incarné la modernité cinématographique avec des films comme Jules et Jim ou La Nuit américaine.",
+          "moyen_mnemotechnique": "Truffaut a créé Antoine Doinel (Jean-Pierre Léaud) dans Les Quatre Cents Coups."
         },
         {
-          "categorie": "Histoire des sciences",
-          "question": "Quel est le nom précis de la mission spatiale de la NASA qui a réussi le premier atterrissage lunaire habité en 1969 ?",
-          "reponse": "Apollo 11",
-          "explication": "Lancée le 16 juillet 1969 par la fusée Saturn V, Apollo 11 transportait Neil Armstrong, Buzz Aldrin et Michael Collins.",
-          "moyen_mnemotechnique": "Le chiffre 11 marque le premier succès d'alunissage habité de la série Apollo."
+          "categorie": "Cinéma",
+          "question": "Quel réalisateur franco-suisse a marqué l'année 1960 avec À bout de souffle, interprété par Jean-Paul Belmondo et Jean Seberg ?",
+          "reponse": "Jean-Luc Godard",
+          "explication": "Jean-Luc Godard a déstructuré le langage cinématographique classique par l'usage des sautés au raccord (jump cuts) et de la voix off.",
+          "moyen_mnemotechnique": "Godard = À bout de souffle et le Mépris."
         },
         {
-          "categorie": "Histoire des sciences",
-          "question": "Quel astronaute américain a rejoint Neil Armstrong sur la surface lunaire, devenant le deuxième homme à fouler le sol de la Lune ?",
-          "reponse": "Buzz Aldrin",
-          "explication": "Pilote du module lunaire Eagle, Buzz Aldrin est descendu sur la mer de la Tranquillité quelques minutes après Neil Armstrong.",
-          "moyen_mnemotechnique": "Buzz Aldrin a accompagné Armstrong en faisant le 'buzz' mondial."
+          "categorie": "Cinéma",
+          "question": "Quel cinéaste, spécialiste du drame psychologique et des mystères de la bourgeoisie française, a réalisé Le Boucher et La Cérémonie ?",
+          "reponse": "Claude Chabrol",
+          "explication": "Claude Chabrol est considéré comme le premier à avoir sorti un long-métrage de la Nouvelle Vague avec Le Beau Serge en 1958.",
+          "moyen_mnemotechnique": "Chabrol = Le peintre des secrets de la province bourgeoise."
         },
         {
-          "categorie": "Histoire des sciences",
-          "question": "Quelle mission lunaire de 1970 a subi l'explosion d'un réservoir d'oxygène et a réussi à ramener son équipage sain et sauf grâce à la formule 'Houston, we've had a problem' ?",
-          "reponse": "Apollo 13",
-          "explication": "Considérée comme un 'échec réussi', la mission Apollo 13 a contourné la Lune sans y atterrir pour préserver la vie des trois astronautes à bord.",
-          "moyen_mnemotechnique": "Apollo 13 est associée à la poisse du chiffre 13 surmontée avec succès."
+          "categorie": "Cinéma",
+          "question": "Quel réalisateur et auteur a conçu les cycles cinématographiques des Contes des quatre saisons et des Six Contes moraux ?",
+          "reponse": "Éric Rohmer",
+          "explication": "Éric Rohmer (de son vrai nom Jean-Marie Maurice Schérer) se caractérise par la précision de ses dialogues et une mise en scène naturaliste de l'amour et de la séduction.",
+          "moyen_mnemotechnique": "Rohmer = Les Contes moraux et les dialogues littéraires."
         }
       ]
     }
   ],
   "face_a_face": [
     {
-      "categorie": "Littérature",
+      "categorie": "Patrimoine / Géographie",
       "indices": [
-        "Baptisé Jean-Baptiste Poquelin lors de sa naissance à Paris en 1622...",
-        "Comédien et chef de troupe soutenu par le roi Louis XIV...",
-        "Auteur de comédies célèbres comme L'Avare, Tartuffe et Le Misanthrope...",
-        "Considéré comme le plus grand dramaturge français, la langue française porte souvent son nom."
+        "Érigé sur un îlot rocheux granitique dans une baie balayée par des marées parmi les plus fortes d'Europe, mon site est inscrit au patrimoine mondial de l'UNESCO.",
+        "Sa statue dorée de l'archange saint Michel domine le sommet de son abbatiale à plus de 150 mètres de hauteur.",
+        "Situé aux confins de la Normandie et de la Bretagne, je suis relié au continent par une digue-route puis un pont passerelle.",
+        "Surnommé la Merveille de l'Occident, quel édifice religieux français est réputé pour son abbaye et sa baie ?"
       ],
-      "reponse": "Molière",
-      "explication": "Molière (1622-1673) est le dramaturge et comédien français le plus joué au monde, emblème de la comédie classique du Grand Siècle.",
-      "moyen_mnemotechnique": "La langue française est familièrement désignée comme la 'langue de Molière'."
+      "reponse": "Le Mont-Saint-Michel",
+      "explication": "Le Mont-Saint-Michel est une commune et un haut lieu d'irradiance touristique situé dans le département de la Manche en Normandie. Son abbaye médiévale est un chef-d'œuvre d'architecture religieuse.",
+      "moyen_mnemotechnique": "Penser à l'archange au sommet du rocher normand entouré par les marées."
     },
     {
-      "categorie": "Monuments",
+      "categorie": "Sciences",
       "indices": [
-        "Mausolée de marbre blanc construit sur la rive droite de la rivière Yamuna...",
-        "Édifié entre 1631 et 1648 sur ordre de l'empereur moghol Shah Jahan...",
-        "Construit à Agra pour abriter la tombe de son épouse favorite Mumtaz Mahal...",
-        "Chef-d'œuvre de l'architecture indo-islamique mondialement connu situé en Inde."
+        "Pendant un voyage de cinq ans à bord du navire HMS Beagle dans les années 1830, j'ai collecté d'innombrables spécimens naturalistes.",
+        "Mes observations des pinson de l'archipel des Galápagos ont alimenté mes réflexions sur l'adaptation des espèces à leur milieu.",
+        "En 1859, j'ai publié un ouvrage fondateur intitulé L'Origine des espèces.",
+        "Quel naturaliste britannique du XIXe siècle a formulé la théorie de l'évolution par la sélection naturelle ?"
       ],
-      "reponse": "Le Taj Mahal",
-      "explication": "Le Taj Mahal est un mausolée en marbre blanc de renommée mondiale, symbole de l'amour de Shah Jahan pour son épouse Mumtaz Mahal.",
-      "moyen_mnemotechnique": "Taj Mahal se trouve en Inde et signifie 'Palais de la Couronne'."
+      "reponse": "Charles Darwin",
+      "explication": "Charles Darwin (1809-1882) a révolutionné la biologie moderne en expliquant le mécanisme de la sélection naturelle guidant l'évolution des êtres vivants.",
+      "moyen_mnemotechnique": "Darwin = Beagle, Galápagos et Sélection naturelle."
     },
     {
-      "categorie": "Zoologie",
+      "categorie": "Peinture / Art",
       "indices": [
-        "Mammifère de l'ordre des carnivores bien qu'il soit quasi exclusivement végétarien...",
-        "Endémique des montagnes du centre de la Chine et doté d'un faux pouce adaptatif...",
-        "Son régime alimentaire se compose à plus de 99 % de tiges de bambou...",
-        "Célèbre pour son pelage noir et blanc et son statut d'embème du WWF."
+        "Peinte à l'huile sur un panneau de bois de peuplier au début du XVIe siècle, je suis conservée au musée du Louvre derrière un verre blindé.",
+        "Le paysage en arrière-plan utilise la technique picturale du sfumato développée par mon créateur.",
+        "Mon identité probable est Lisa Gherardini, épouse du marchand florentin Francesco del Giocondo.",
+        "Quel chef-d'œuvre de Léonard de Vinci est universellement célèbre pour son sourire énigmatique ?"
       ],
-      "reponse": "Le panda géant",
-      "explication": "Le panda géant est un ursidé originaire des forêts de bambous de Chine centrale, symbole mondial de la protection des espèces menacées.",
-      "moyen_mnemotechnique": "Panda équivaut à gros ours noir et blanc mangeur de bambou."
+      "reponse": "La Joconde",
+      "explication": "La Joconde, ou Portrait de Mona Lisa, est l'œuvre d'art la plus célèbre au monde. Réalisée par Léonard de Vinci entre 1503 et 1519, elle attire des millions de visiteurs par an au Louvre.",
+      "moyen_mnemotechnique": "Mona Lisa = La Joconde de Léonard de Vinci."
     },
     {
-      "categorie": "Peinture",
+      "categorie": "Littérature / Aviation",
       "indices": [
-        "Artiste peintre français né à Ornans en Franche-Comté en 1819...",
-        "Chef de file incontesté du mouvement réaliste en peinture au XIXe siècle...",
-        "Auteur d'œuvres monumentales comme Un enterrement à Ornans et L'Atelier du peintre...",
-        "Il suscita un immense scandale en 1866 avec sa toile intitulée L'Origine du monde."
+        "Pionnier de la Compagnie générale aéropostale, j'ai piloté des avions au-dessus du désert du Sahara et des Andes.",
+        "Pendant la Seconde Guerre mondiale, mon avion Lockheed P-38 Lightning s'est abîmé en mer Méditerranée lors d'une mission de reconnaissance en 1944.",
+        "Je suis l'auteur de romans inspirés par mes vols, comme Vol de nuit et Terre des hommes.",
+        "Quel écrivain et aviateur français est le créateur du conte poétique Le Petit Prince ?"
       ],
-      "reponse": "Gustave Courbet",
-      "explication": "Gustave Courbet (1819-1877) est le peintre français qui a rejeté l'académisme et le romantisme pour imposer un réalisme sans artifice.",
-      "moyen_mnemotechnique": "Courbet s'associait aux scènes réelles d'Ornans et à L'Origine du monde."
+      "reponse": "Antoine de Saint-Exupéry",
+      "explication": "Antoine de Saint-Exupéry (1900-1944) est l'un des écrivains français les plus lus dans le monde grâce au Petit Prince, conte philosophique paru en 1943 à New York.",
+      "moyen_mnemotechnique": "Saint-Exupéry = L'aviateur poète qui a inventé le Petit Prince."
     },
     {
       "categorie": "Géographie",
       "indices": [
-        "Deuxième plus grand pays du monde par sa superficie totale...",
-        "Sa devise officielle en latin est 'A mari usque ad mare'...",
-        "Pays bilingue composé de dix provinces et trois territoires nordiques...",
-        "Sa capitale est Ottawa et son drapeau arbore une feuille d'érable rouge."
+        "Mon altitude exacte a été réévaluée conjointement par le Népal et la Chine à 8 848,86 mètres en 2020.",
+        "Situé dans la chaîne de l'Himalaya, mon nom tibétain est Chomolungma et mon nom népalais Sagarmatha.",
+        "Edmund Hillary et Tenzing Norgay ont été les premiers hommes à atteindre mon sommet le 29 mai 1953.",
+        "Quel est le plus haut sommet de la Terre au-dessus du niveau de la mer ?"
       ],
-      "reponse": "Le Canada",
-      "explication": "Le Canada occupe le nord du continent américain et s'étend de l'océan Atlantique à l'océan Pacifique et jusqu'à l'océan Arctique.",
-      "moyen_mnemotechnique": "Le pays de la feuille d'érable et du sirop d'érable."
+      "reponse": "Le mont Everest",
+      "explication": "Le mont Everest est le point culminant de la planète. Situé sur la frontière entre le Népal et la Chine (Tibet), il attire les alpinistes du monde entier malgré des risques extrêmes.",
+      "moyen_mnemotechnique": "Everest = Toit du monde (8 848 mètres)."
     },
     {
-      "categorie": "Opéra",
+      "categorie": "Littérature / Théâtre",
       "indices": [
-        "Opéra-comique en quatre actes créé le 3 mars 1875 au théâtre de l'Opéra-Comique...",
-        "Ses livrettistes se sont inspirés d'une nouvelle éponyme de Prosper Mérimée...",
-        "Composé par Georges Bizet, il met en scène Don José et un toréador à Séville...",
-        "L'œuvre contient les célèbres airs L'amour est un oiseau rebelle et Votre toast, je peux vous le rendre."
+        "Acteur et actionnaire de la troupe de théâtre The King's Men, j'ai fait construire le théâtre du Globe sur les rives de la Tamise.",
+        "Mon œuvre poétique comprend un célèbre recueil de 154 sonnets publiés en 1609.",
+        "Parmi mes pièces tragiques les plus jouées figurent Macbeth, Othello, King Lear et Hamlet.",
+        "Quel dramaturge et poète anglais du XVIe siècle a écrit la tragédie passionnelle de Roméo et Juliette ?"
       ],
-      "reponse": "Carmen",
-      "explication": "Carmen est l'un des opéras les plus joués dans le monde, racontant la passion tragique entre la bohémienne Carmen et le brigadier Don José.",
-      "moyen_mnemotechnique": "Carmen = Georges Bizet + bohémienne espagnole + habanera."
+      "reponse": "William Shakespeare",
+      "explication": "William Shakespeare (1564-1616) est considéré comme le plus grand dramaturge de la langue anglaise et l'un des auteurs majeurs de la littérature mondiale.",
+      "moyen_mnemotechnique": "Shakespeare = Le Barde de Stratford-upon-Avon (Hamlet, Roméo et Juliette)."
     },
     {
-      "categorie": "Histoire",
+      "categorie": "Philosophie / Mathématiques",
       "indices": [
-        "Événement historique survenu dans la nuit du 9 novembre 1989...",
-        "Provoqué par l'ouverture inattendue des points de passage de la frontière interallemande...",
-        "Il permit la libre circulation des citoyens entre la RDA et la RFA...",
-        "Le démantèlement de ce mur en béton a symbolisé la fin de la Guerre froide en Europe."
+        "Je suis considéré comme l'un des fondateurs du rationalisme moderne et de la géométrie analytique grâce au repère cartésien.",
+        "Mon ouvrage majeur de 1637 s'intitule Discours de la méthode pour bien conduire sa raison.",
+        "Pour rebâtir le savoir sur des bases inébranlables, j'ai utilisé l'épreuve du doute méthodique.",
+        "Quel philosophe français du XVIIe siècle a formulé le célèbre principe « Je pense, donc je suis » ?"
       ],
-      "reponse": "La chute du mur de Berlin",
-      "explication": "La chute du mur de Berlin en novembre 1989 a scellé l'effondrement du bloc de l'Est et ouvert la voie à la réunification allemande en 1990.",
-      "moyen_mnemotechnique": "Berlin 1989 marque la destruction du 'Mur de la honte'."
+      "reponse": "René Descartes",
+      "explication": "René Descartes (1596-1650) a profondément influencé les sciences et la philosophie occidentales en posant le Cogito (Cogito ergo sum) comme vérité première.",
+      "moyen_mnemotechnique": "Descartes = Cartésien = Cogito ergo sum."
     },
     {
-      "categorie": "Anatomie",
+      "categorie": "Sciences",
       "indices": [
-        "Organe digestif en forme de J situé sous le diaphragme dans la cavité abdominale...",
-        "Il sécrète du sueur gastrique acide contenant de la pepsine pour traiter le bol alimentaire...",
-        "Ses contractions musculaires transforment les aliments en une pâte fluide appelée chyme...",
-        "Poche musculaire située entre l'œsophage et le duodénum."
+        "Née Maria Skłodowska à Varsovie, j'ai rejoint Paris pour effectuer des études supérieures à la Sorbonne.",
+        "Avec mon époux, j'ai découvert deux nouveaux éléments chimiques radioactifs : le polonium et le radium.",
+        "Je suis la première personne à avoir obtenu deux prix Nobel dans deux domaines scientifiques différents (Physique puis Chimie).",
+        "Quelle scientifique franco-polonaise a été la première femme à entrer au Panthéon pour ses propres mérites ?"
       ],
-      "reponse": "L'estomac",
-      "explication": "L'estomac est l'organe central du brassage et de la dégradation chimique initiale des aliments ingérés chez l'être humain.",
-      "moyen_mnemotechnique": "L'estomac est le grand réservoir acide de la digestion."
+      "reponse": "Marie Curie",
+      "explication": "Marie Curie (1867-1934) a obtenu le prix Nobel de physique en 1903 (avec Pierre Curie et Henri Becquerel) et le prix Nobel de chimie en 1911 pour ses travaux d'avant-garde sur la radioactivité.",
+      "moyen_mnemotechnique": "Marie Curie = Deux Prix Nobel (Physique 1903, Chimie 1911) et découverte du Radium."
     }
   ]
 }

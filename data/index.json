@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-23",
+      "titre": "Grande finale hivernale du savoir",
+      "file": "data/archives/2026-12-23.json"
+    },
+    {
       "date": "2026-12-22",
       "titre": "Édition spéciale du jeu télévisé - Culture générale du 22 décembre 2026",
       "file": "data/archives/2026-12-22.json"
