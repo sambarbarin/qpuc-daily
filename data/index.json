@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-24",
+      "titre": "Édition Spéciale du Réveillon de Noël",
+      "file": "data/archives/2026-12-24.json"
+    },
+    {
       "date": "2026-12-23",
       "titre": "Grande finale hivernale du savoir",
       "file": "data/archives/2026-12-23.json"
