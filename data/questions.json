@@ -1,326 +1,326 @@
 {
-  "date_generation": "2026-12-24",
-  "titre_session": "Édition Spéciale du Réveillon de Noël",
+  "date_generation": "2026-12-25",
+  "titre_session": "Édition spéciale de Noël - Questions pour un champion",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "En 1815, dans quelle commune de l'actuelle Belgique Napoléon Ier a-t-il subi sa défaite ultime face aux troupes coalisées de Wellington et Blücher ?",
-      "reponse": "La bataille de Waterloo",
-      "explication": "La bataille de Waterloo s'est déroulée le 18 juin 1815 au sud de Bruxelles, marquant la fin des Cent-Jours et du règne impérial de Napoléon Ier.",
-      "moyen_mnemotechnique": "Penser à 'Water-l'eau' pour se rappeler la déroute sous la pluie battante du 18 juin 1815."
+      "question": "En 1066, quelle bataille décisive permet à Guillaume le Conquérant de s'emparer de la couronne d'Angleterre face au roi Harold II ?",
+      "reponse": "La bataille d'Hastings",
+      "explication": "Le 14 octobre 1066, les troupes normandes de Guillaume battent les Anglo-Saxons du roi Harold près d'Hastings, marquant le début de la conquête normande immortalisée par la tapisserie de Bayeux.",
+      "moyen_mnemotechnique": "Pensez à 1066 : dix-sous-six-six, Guillaume 'hâte' la conquête à Hastings."
     },
     {
       "categorie": "Géographie",
-      "question": "Quelle capitale souveraine située la plus au nord du monde tire son nom d'un terme islandais signifiant 'baie des fumées' ?",
-      "reponse": "Reykjavik",
-      "explication": "Reykjavik est la capitale de l'Islande. Fondée par le viking Ingólfur Arnarson, elle doit son nom aux vapeurs géothermiques aperçues à son emplacement.",
-      "moyen_mnemotechnique": "Reyk signale la fumée géothermique islandaise ('rayons de vapeur')."
+      "question": "Quelle est la capitale officielle et le siège du gouvernement du royaume des Pays-Bas, bien qu'Amsterdam en soit la capitale constitutionnelle ?",
+      "reponse": "La Haye",
+      "explication": "La Haye (Den Haag) abrite le Parlement, la résidence royale et la Cour internationale de Justice, tandis qu'Amsterdam est la capitale désignée par la constitution.",
+      "moyen_mnemotechnique": "À La Haye, on tranche les lois comme on taille une haie."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel élément chimique de symbole Fe et de numéro atomique 26 est le composant principal du noyau terrestre ?",
-      "reponse": "Le fer",
-      "explication": "Le fer est un métal de transition extrêmement abondant dans l'univers, essentiel à la formation de l'acier et présent dans l'hémoglobine sanguine.",
-      "moyen_mnemotechnique": "Fe fait penser au mot 'Ferrure' ou 'Fer forgé'."
+      "question": "Quel gaz rare, de numéro atomique 2 et de symbole He, est le deuxième élément le plus abondant dans l'univers observable ?",
+      "reponse": "L'hélium",
+      "explication": "Découvert lors d'une éclipse solaire en 1868 grâce à l'analyse spectrale, l'hélium constitue environ 24 % de la masse de matière ordinaire de l'univers.",
+      "moyen_mnemotechnique": "Hélium vient d'Hélios, le dieu grec du Soleil, où il a été observé en premier."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel poète et dramaturge français a publié le recueil 'Les Châtiments' en 1853 pour dénoncer le coup d'État de Napoléon III ?",
-      "reponse": "Victor Hugo",
-      "explication": "Écrit durant son exil à Jersey, 'Les Châtiments' est une œuvre poétique satyrique visant directement le régime autoritaire de 'Napoléon le Petit'.",
-      "moyen_mnemotechnique": "Victor Hugo rime avec Hugo le Grand contre Napoléon le Petit."
+      "question": "Quel poète français est l'auteur du recueil 'Les Fleurs du mal', publié en 1857 et condamné pour outrage à la morale publique ?",
+      "reponse": "Charles Baudelaire",
+      "explication": "Chef-d'œuvre de la poésie moderne oscillant entre Spleen et Idéal, 'Les Fleurs du mal' valut à Baudelaire un procès retentissant et la censure de six pièces en 1857.",
+      "moyen_mnemotechnique": "Baudelaire flaire le mal : Baudelaire a écrit Les Fleurs du mal."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur britannique est surnommé 'le maître du suspense' pour des chefs-d'œuvre tels que 'Psychose' ou 'Sueurs froides' ?",
-      "reponse": "Alfred Hitchcock",
-      "explication": "Alfred Hitchcock a révolutionné le thriller cinématographique par l'utilisation novatrice du montage, du cadrage et de la gestion de la tension dramatique.",
-      "moyen_mnemotechnique": "Hitchcock s'associe immédiatement à la célèbre silhouette d'oiseau ou de douche."
+      "question": "Quel cinéaste italien a réalisé 'Huit et demi' et 'La dolce vita', deux œuvres majeures des années 1960 récompensées sur la scène internationale ?",
+      "reponse": "Federico Fellini",
+      "explication": "Fellini est l'une des figures majeures du cinéma mondial, célèbre pour son esthétique baroque, onirique et autobiographique aux côtés de Marcello Mastroianni.",
+      "moyen_mnemotechnique": "Les deux ailes de Fellini font voler le cinéma italien vers les sommets."
     },
     {
       "categorie": "Musique",
-      "question": "Quel compositeur allemand, sourd à la fin de sa vie, a composé la 9e Symphonie intégrant l'Hymne à la joie ?",
-      "reponse": "Ludwig van Beethoven",
-      "explication": "Compositeur charnière entre le classicisme et le romantisme, Beethoven a écrit sa dernière symphonie en 1824 sur un poème de Friedrich von Schiller.",
-      "moyen_mnemotechnique": "Beethoven commence par B comme Berlin où retentit souvent l'Hymne à la joie européen."
+      "question": "Quel compositeur autrichien a composé la célèbre sérénade en sol majeur connue sous le nom d'Une petite musique de nuit' en 1787 ?",
+      "reponse": "Wolfgang Amadeus Mozart",
+      "explication": "Composée à Vienne en août 1787 au catalogue Köchel 525, 'Eine kleine Nachtmusik' est l'une des pièces de musique de chambre les plus populaires au monde.",
+      "moyen_mnemotechnique": "Mozart berce la nuit de son génie précoce."
     },
     {
       "categorie": "Arts",
-      "question": "Quel peintre impressionniste a immortalisé les nénuphars de son jardin de Giverny dans une vaste série de toiles ?",
-      "reponse": "Claude Monet",
-      "explication": "Chef de file de l'impressionnisme (dont le nom découle de son tableau 'Impression, soleil levant'), Monet s'est consacré pendant près de 30 ans à la série des Nymphéas.",
-      "moyen_mnemotechnique": "Monet s'écrit avec un M comme 'Manoir de Giverny'."
+      "question": "Quel peintre espagnol est l'auteur en 1937 du monumental tableau en noir et blanc dénonçant le bombardement de la ville basque de Guernica ?",
+      "reponse": "Pablo Picasso",
+      "explication": "Commandée par la République espagnole pour l'Exposition universelle de Paris en 1937, cette toile cubiste monumentale est un symbole universel de la dénonciation de la guerre.",
+      "moyen_mnemotechnique": "Picasso pique notre conscience avec Guernica."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quel dieu de la lumière, de la musique et de la poésie est le frère jumeau d'Arcolis-Artémis ?",
-      "reponse": "Apollon",
-      "explication": "Fils de Zéus et de Léto, Apollon conduit le char solaire, préside le chœur des Muses et délivre ses oracles dans le sanctuaire de Delphes.",
-      "moyen_mnemotechnique": "Apollon se retient facilement grâce au programme spatial 'Apollo' qui visait le ciel clair."
+      "question": "Dans la mythologie grecque, quel titan a été condamné par Zeus à soutenir la voûte céleste pour l'éternité ?",
+      "reponse": "Atlas",
+      "explication": "Atlas, ayant combattu aux côtés des Titans contre les dieux de l'Olympe, reçut comme châtiment le fardeau de porter le ciel sur ses épaules à l'extrême occident.",
+      "moyen_mnemotechnique": "L'Atlas géographique porte le monde sur ses pages tout comme le Titan porte le ciel."
     },
     {
       "categorie": "Sport",
-      "question": "Quel nageur américain est l'athlète le plus titré des Jeux olympiques avec 23 médailles d'or remportées entre 2004 et 2016 ?",
-      "reponse": "Michael Phelps",
-      "explication": "Surnommé 'The Baltimore Bullet', Phelps détient le record absolu de podiums olympiques avec 28 médailles au total, dont 23 titres suprêmes.",
-      "moyen_mnemotechnique": "Phelps commence par P comme la 'Palme' de la natation."
+      "question": "Quel sprinter jamaïcain, octuple champion olympique, détient depuis 2009 les records du monde du 100 mètres en 9 s 58 et du 200 mètres en 19 s 19 ?",
+      "reponse": "Usain Bolt",
+      "explication": "Surnommé 'La Foudre' (Lightning Bolt), Usain Bolt a dominé les épreuves de sprint des Jeux olympiques de Pékin 2008, Londres 2012 et Rio 2016.",
+      "moyen_mnemotechnique": "Bolt signifie 'éclair' en anglais : il court à la vitesse de l'éclair."
     },
     {
-      "categorie": "Anatomie",
-      "question": "Quel organe musculaire creux à quatre cavités assure la circulation sanguine par contractions régulières chez l'être humain ?",
-      "reponse": "Le cœur",
-      "explication": "Situé dans le médiastin, le cœur pompe environ 5 litres de sang par minute au repos, propulsant le sang oxygéné vers les organes et le sang désoxygéné vers les poumons.",
-      "moyen_mnemotechnique": "Cœur = Cardiaque = Centrale de pompage du corps."
+      "categorie": "Biologie",
+      "question": "Quel organe du corps humain, situé dans l'hypochondre gauche, joue un rôle clé dans l'immunité et la destruction des globules rouges usés ?",
+      "reponse": "La rate",
+      "explication": "La rate filtre le sang, recycle le fer contenu dans l'hémoglobine des globules rouges âgés et sert de réservoir pour les cellules immunitaires.",
+      "moyen_mnemotechnique": "Pour courir sans point de côté, on 'dilaterait sa rate'."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel est le deuxième plus long fleuve d'Europe qui prend sa source dans la Forêt-Noire et se jette dans la mer Noire ?",
-      "reponse": "Le Danube",
-      "explication": "Traversant ou bordant 10 pays d'Europe centrale et orientale, le Danube s'étend sur 2850 km et passe par quatre capitales (Vienne, Bratislava, Budapest, Belgrade).",
-      "moyen_mnemotechnique": "Le Danube 'Danse' d'ouest en est à travers quatre capitales européennes."
+      "question": "Quel fleuve d'Amérique du Sud, le plus long et le plus puissant du monde par son débit, se jette dans l'océan Atlantique au nord du Brésil ?",
+      "reponse": "L'Amazone",
+      "explication": "Avec un débit moyen d'environ 209 000 mètres cubes par seconde, l'Amazone représente à lui seul un cinquième du débit fluvial total arrivant aux océans.",
+      "moyen_mnemotechnique": "A comme Amazone, A comme Atlantique, l'immensité absolue."
     },
     {
       "categorie": "Histoire",
-      "question": "Quel ensemble de traités signés en 1648 a mis fin à la guerre de Trente Ans en Europe ?",
-      "reponse": "Le traité de Westphalie",
-      "explication": "Signés à Münster et Osnabrück, les traités de Westphalie ont instauré un nouvel ordre politique fondé sur la souveraineté des États de l'Empire.",
-      "moyen_mnemotechnique": "Westphalie = Ouest de la Germanie, qui rétablit la paix en Europe occidentale."
+      "question": "Quel traité diplomatique, signé le 7 juin 1494, partage le Nouveau Monde à explorer entre les royaumes d'Espagne et de Portugal ?",
+      "reponse": "Le traité de Tordesillas",
+      "explication": "Sous l'égide de la papauté, ce traité fixe un méridien à 370 lieues à l'ouest des îles du Cap-Vert, attribuant les terres orientales au Portugal (dont le Brésil) et occidentales à l'Espagne.",
+      "moyen_mnemotechnique": "Tordesillas : deux royaumes 'tordent' la carte du monde en deux parts."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Capitales des pays baltes et scandinaves",
-      "description": "Questions sur les capitales d'Europe du Nord et de la mer Baltique.",
+      "titre": "Les grands navigateurs et explorateurs",
+      "description": "Les marins et explorateurs de l'époque moderne et contemporaine",
       "questions": [
         {
-          "categorie": "Géographie",
-          "question": "Quelle capitale du Danemark est située principalement sur l'île de Sjælland et fait face à la ville suédoise de Malmö ?",
-          "reponse": "Copenhague",
-          "explication": "Copenhague abrite la célèbre statue de La Petite Sirène et le palais de Amalienborg.",
-          "moyen_mnemotechnique": "Copenhague signifie littéralement 'le port des marchands'."
-        },
-        {
-          "categorie": "Géographie",
-          "question": "Quelle capitale de l'Estonie, située sur la côte du golfe de Finlande, possède une vieille ville médiévale classée par l'UNESCO ?",
-          "reponse": "Tallinn",
-          "explication": "Tallinn est la plus septentrionale des trois capitales baltes et fait face à Helsinki à 80 km de distance.",
-          "moyen_mnemotechnique": "Tallinn possède deux 'l' et deux 'n' comme une haute tour de château."
-        },
-        {
-          "categorie": "Géographie",
-          "question": "Quelle capitale de la Lituanie est traversée par la rivière Neris et réputée pour sa vieille ville baroque ?",
-          "reponse": "Vilnius",
-          "explication": "Vilnius est la seule capitale balte qui ne soit pas située directement sur la mer.",
-          "moyen_mnemotechnique": "Vilnius commence par V comme Vraiment à l'intérieur des terres."
-        },
-        {
-          "categorie": "Géographie",
-          "question": "Quelle est la capitale et la plus grande ville de la Lettonie, établie au bord du golfe du même nom ?",
-          "reponse": "Riga",
-          "explication": "Riga est célèbre pour sa concentration remarquable d'architecture de style Art nouveau.",
-          "moyen_mnemotechnique": "Riga est au milieu géographique des trois pays baltes."
-        }
-      ]
-    },
-    {
-      "titre": "La mythologie nordique",
-      "description": "Questions de culture générale sur la cosmogonie et les légendes scandinaves.",
-      "questions": [
-        {
-          "categorie": "Mythologie",
-          "question": "Quel dieu souverain de la mythologie scandinave est le père de Thor et possède un corbeau nommé Hugin et un autre Munin ?",
-          "reponse": "Odin",
-          "explication": "Dieu de la sagesse, de la guerre et de la poésie, Odin a sacrifié un œil à la fontaine de Mímir pour acquérir la connaissance universelle.",
-          "moyen_mnemotechnique": "Odin n'a qu'Un œil."
-        },
-        {
-          "categorie": "Mythologie",
-          "question": "Quel dieu du tonnerre manipule le marteau magique Mjöllnir pour affronter les géants ?",
-          "reponse": "Thor",
-          "explication": "Fils d'Odin et de Jörd, Thor est le protecteur des hommes et des dieux face au chaos représenté par le serpent Jörmungand.",
-          "moyen_mnemotechnique": "Thor = Tonnerre."
-        },
-        {
-          "categorie": "Mythologie",
-          "question": "Quel dieu de la tromperie et de la métamorphose est le père du loup Fenrir et du serpent Jörmungand ?",
-          "reponse": "Loki",
-          "explication": "Personnage ambigu du panthéon nordique, Loki est responsable de la mort du dieu Baldr, élément déclencheur du Ragnarök.",
-          "moyen_mnemotechnique": "Loki évoque 'Lock' (dissimulation) ou l'illusioniste du Asgard."
-        },
-        {
-          "categorie": "Mythologie",
-          "question": "Quel majestueux palais situé à Asgard accueille les guerriers valheureux morts au combat, conduits par les Valkyries ?",
-          "reponse": "Valhalla",
-          "explication": "Au Valhalla, les Einherjar (guerriers défunts) s'entraînent chaque jour et festoient chaque soir en attente du combat final du Ragnarök.",
-          "moyen_mnemotechnique": "Valhalla = La halle des valheureux tués."
-        }
-      ]
-    },
-    {
-      "titre": "Les grandes découvertes scientifiques",
-      "description": "Questions sur les chercheurs et savants ayant marqué l'histoire humaine.",
-      "questions": [
-        {
-          "categorie": "Sciences",
-          "question": "Quel chimiste français du XIXe siècle a mis au point le premier vaccin contre la rage en 1885 ?",
-          "reponse": "Louis Pasteur",
-          "explication": "Pionnier de la microbiologie, Pasteur a réfuté la génération spontanée et inventé la pasteurisation pour préserver les aliments.",
-          "moyen_mnemotechnique": "Pasteur = Pasteurisation et vaccin contre la rage."
-        },
-        {
-          "categorie": "Sciences",
-          "question": "Quel inventeur américain prolific a déposé le brevet commercialement exploitable de l'ampoule à incandescence en 1879 ?",
-          "reponse": "Thomas Edison",
-          "explication": "Fondateur de General Electric, Edison est crédité de plus de 1000 brevets dont le phonographe et le kinétoscope.",
-          "moyen_mnemotechnique": "Edison = Électricité et ampoule à Incandescence."
+          "categorie": "Histoire",
+          "question": "Quel navigateur génois au service de la couronne d'Espagne a atteint les Antilles le 12 octobre 1492 ?",
+          "reponse": "Christophe Colomb",
+          "explication": "Parti de Palos de la Frontera, Colomb débarque sur l'île de Guanahani croyant avoir atteint les Indes orientales par l'ouest.",
+          "moyen_mnemotechnique": "Colomb comme la colombe qui découvre une nouvelle terre."
         },
         {
           "categorie": "Histoire",
-          "question": "Quel imprimeur allemand du XVe siècle a développé l'imprimerie à caractères métalliques mobiles en Europe ?",
-          "reponse": "Johannes Gutenberg",
-          "explication": "Vers 1450 à Mayence, Gutenberg a imprimé la Bible à quarante-deux lignes, lançant la révolution de la diffusion des connaissances.",
-          "moyen_mnemotechnique": "Gutenberg = Guten Bible imprimée à Mayence."
+          "question": "Quel navigateur portugais est le premier Européen à atteindre l'Inde par voie maritime en doublant le cap de Bonne-Espérance en 1498 ?",
+          "reponse": "Vasco de Gama",
+          "explication": "Son expédition pionnière ouvre la route des épices directe vers l'Asie sans passer par les intermédiaires de la Méditerranée.",
+          "moyen_mnemotechnique": "Vasco va jusqu'à Calicut en ouvrant la gamme des routes maritimes."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel physicien allemand a reçu le premier prix Nobel de physique en 1901 pour sa découverte des rayons X ?",
-          "reponse": "Wilhelm Röntgen",
-          "explication": "En 1895, Röntgen a découvert ces rayonnements électromagnétiques capables de traverser la matière opaque, révolutionnant la médecine médicale.",
-          "moyen_mnemotechnique": "Röntgen a laissé son nom à la radiologie 'Rayons Röntgen'."
+          "categorie": "Histoire",
+          "question": "Quel marin malouin prend possession du territoire canadien au nom du roi François Ier lors de son voyage en 1534 ?",
+          "reponse": "Jacques Cartier",
+          "explication": "Cartier explore le golfe puis le fleuve Saint-Laurent, jetant les bases territoriales de la Nouvelle-France.",
+          "moyen_mnemotechnique": "Cartier a tracé la carte du Saint-Laurent."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais a initié le premier tour du monde en 1519, achevé après sa mort par Juan Sebastián Elcano en 1522 ?",
+          "reponse": "Fernand de Magellan",
+          "explication": "Mort aux Philippines lors du combat de Mactan en 1521, Magellan a donné son nom au détroit franchissant la pointe sud de l'Amérique.",
+          "moyen_mnemotechnique": "Magellan a ouvert le détroit magique vers l'océan Pacifique."
         }
       ]
     },
     {
-      "titre": "Le théâtre classique français",
-      "description": "Questions consacrées aux grands chefs-d'œuvre de la tragédie et de la comédie dramatique du XVIIe et XIXe siècles.",
+      "titre": "Les métaux du tableau périodique",
+      "description": "Propriétés et histoire de métaux remarquables",
       "questions": [
         {
-          "categorie": "Littérature",
-          "question": "Dans quelle tragédie comique de Pierre Corneille le personnage de Rodrigue s'exclame-t-il : 'À vaincre sans péril, on triomphe sans gloire' ?",
-          "reponse": "Le Cid",
-          "explication": "Jouée en 1637, la pièce relate le dilemme tragique de Rodrigue devant choisir entre l'honneur de sa famille et son amour pour Chimène.",
-          "moyen_mnemotechnique": "Le Cid = Chimène et Rodrigue."
+          "categorie": "Chimie",
+          "question": "Quel métal précieux jaune et inoxydable a pour symbole chimique Au, dérivé de son nom latin 'aurum' ?",
+          "reponse": "L'or",
+          "explication": "L'or est un métal de transition exceptionnellement ductile et malléable, étalon historique de valeur monétaire.",
+          "moyen_mnemotechnique": "Au = Aurum, la couleur de l'aurore dorée."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quelle tragédie de Jean Racine jouée en 1677 met en scène l'amour coupable et incestueux d'une reine pour son beau-fils Hippolyte ?",
-          "reponse": "Phèdre",
-          "explication": "Inspirée de la mythologie grecque et d'Euripide, 'Phèdre' est considérée comme l'un des sommets d'expression de la passion dévorante chez Racine.",
-          "moyen_mnemotechnique": "Phèdre souffre de la 'Fièvre' d'amour pour Hippolyte."
+          "categorie": "Chimie",
+          "question": "Quel métal, liquide à température et pression ambiantes, porte le symbole Hg et était autrefois nommé 'vif-argent' ?",
+          "reponse": "Le mercure",
+          "explication": "Hg provient du grec hydrargyrum (eau argentée). Il s'agit du seul métal pur liquide dans les conditions normales de température et de pression.",
+          "moyen_mnemotechnique": "Mercure coule vite comme le dieu messager aux pieds ailés."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quelle pièce en vers d'Edmond Rostand créée en 1897 met en scène un mousquetaire poète au nez démesuré amoureux de sa cousine Roxane ?",
-          "reponse": "Cyrano de Bergerac",
-          "explication": "Énorme succès théâtral mondial, la pièce immortalise la tirade des nez et la bravoure romantique du héros gascon.",
-          "moyen_mnemotechnique": "Cyrano = Célèbre grand Nez."
+          "categorie": "Chimie",
+          "question": "Quel métal blanc argenté, de symbole Ti et de numéro atomique 22, est réputé pour sa légèreté et sa résistance exceptionnelle à la corrosion ?",
+          "reponse": "Le titane",
+          "explication": "Nommé d'après les Titans mythologiques en raison de sa formidable résistance mécanique, le titane est très utilisé dans l'aéronautique.",
+          "moyen_mnemotechnique": "Une force de Titan pour un métal ultraléger."
         },
         {
-          "categorie": "Littérature",
-          "question": "Dans quelle tragédie de Racine la veuve d'Hector cherche-t-elle à protéger son fils Astyanax des exigences du roi Pyrrhus ?",
-          "reponse": "Andromaque",
-          "explication": "Créée en 1667, la pièce est bâtie sur une chaîne amoureuse tragique : Oreste aime Hermione, qui aime Pyrrhus, qui aime Andromaque, qui reste fidèle au souvenir d'Hector.",
-          "moyen_mnemotechnique": "Andromaque = Amour sacrificiel pour Astyanax."
+          "categorie": "Chimie",
+          "question": "Quel métal ductile et malléable, de numéro atomique 50 et de symbole Sn, entre avec le cuivre dans la composition du bronze ?",
+          "reponse": "L'étain",
+          "explication": "Le mot étain vient du bas-latin stannum (Sn). Allié au cuivre, il forme le bronze, premier alliage métallique forgé par l'humanité.",
+          "moyen_mnemotechnique": "Sn = Stannum = étain, l'allié indispensable du cuivre."
+        }
+      ]
+    },
+    {
+      "titre": "Les capitales d'Amérique du Sud",
+      "description": "Sièges administratifs et politiques du continent sud-américain",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle métropole située sur la rive droite du Río de la Plata est la capitale de l'Argentine ?",
+          "reponse": "Buenos Aires",
+          "explication": "Fondée au XVIe siècle, Buenos Aires concentre près d'un tiers de la population de l'Argentine avec son agglomération.",
+          "moyen_mnemotechnique": "L'air y est bon : Buenos Aires pour les Argentins."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale péruvienne, fondée en 1535 par Francisco Pizarro sous le nom de 'Cité des Rois', donne sur l'océan Pacifique ?",
+          "reponse": "Lima",
+          "explication": "Lima était la capitale de la vice-royauté du Pérou durant l'empire espagnol et demeure le centre économique du pays.",
+          "moyen_mnemotechnique": "Lima rime avec la civilisation précolombienne du Pérou."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale colombienne, située sur un haut plateau de la cordillère des Andes à plus de 2 600 mètres d'altitude, s'appelait autrefois Santa Fe ?",
+          "reponse": "Bogota",
+          "explication": "Bogota est une des capitales les plus hautes du monde, nichée sur la savane de Bogota dans les Andes orientales.",
+          "moyen_mnemotechnique": "Bogota culmine en haut comme son nom qui commence par un pic."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle ville planifiée, inaugurée en 1960 et dessinée par Lúcio Costa et Oscar Niemeyer, a remplacé Rio de Janeiro comme capitale du Brésil ?",
+          "reponse": "Brasília",
+          "explication": "Construite en plein centre du pays en forme d'avion pour rééquilibrer le territoire, Brasília est inscrite au patrimoine mondial de l'UNESCO.",
+          "moyen_mnemotechnique": "Brasília porte littéralement le nom de son pays au centre des terres."
+        }
+      ]
+    },
+    {
+      "titre": "Les grandes figures du romantisme pictural",
+      "description": "Maîtres de la peinture romantique européenne du XIXe siècle",
+      "questions": [
+        {
+          "categorie": "Beaux-Arts",
+          "question": "Quel peintre français a immortalisé la révolution des Trois Glorieuses dans son célèbre tableau 'La Liberté guidant le peuple' en 1830 ?",
+          "reponse": "Eugène Delacroix",
+          "explication": "Chef de file de l'école romantique française, Delacroix privilégie la couleur vibrante et le mouvement par opposition au néoclassicisme d'Ingres.",
+          "moyen_mnemotechnique": "La croix levée au combat : Delacroix et sa Liberté au drapeau tricolore."
+        },
+        {
+          "categorie": "Beaux-Arts",
+          "question": "Quel peintre français est l'auteur du saisissant tableau 'Le Radeau de La Méduse', exposé au Salon de 1819 ?",
+          "reponse": "Théodore Géricault",
+          "explication": "Géricault a étudié des cadavres à l'hôpital pour peindre avec un réalisme tragique les naufragés de la frégate La Méduse.",
+          "moyen_mnemotechnique": "Géricault a fait surgir le chaos du naufrage."
+        },
+        {
+          "categorie": "Beaux-Arts",
+          "question": "Quel peintre allemand est l'auteur de la célèbre toile romantique 'Le Voyageur contemplant une mer de nuages', peinte en 1818 ?",
+          "reponse": "Caspar David Friedrich",
+          "explication": "Friedrich est la figure de proue du romantisme allemand, célèbre pour ses personnages vus de dos contemplant des paysages infinis et mystiques.",
+          "moyen_mnemotechnique": "Friedrich peint la paix froide et mystique des cimes embrumées."
+        },
+        {
+          "categorie": "Beaux-Arts",
+          "question": "Quel peintre britannique, maître de la lumière atmosphérique, a peint 'Le Dernier Voyage du Téméraire' et 'Pluie, Vapeur et Vitesse' ?",
+          "reponse": "Joseph Mallord William Turner",
+          "explication": "Précurseur de l'impressionnisme par sa dissolution des formes dans la lumière et la couleur, Turner est surnommé le 'peintre de la lumière'.",
+          "moyen_mnemotechnique": "Turner fait tourner le tourbillon de vapeur et d'or."
         }
       ]
     }
   ],
   "face_a_face": [
     {
-      "categorie": "Géographie",
+      "categorie": "Monument",
       "indices": [
-        "Index 1 (4 pts) : Je suis un stratovolcan endormi dont la dernière éruption remonte au mois de décembre 1707.",
-        "Index 2 (3 pts) : Mon sommet enneigé culmine à 3 776 mètres d'altitude, constituant le point le plus haut de mon pays.",
-        "Index 3 (2 pts) : Montagne sacrée représentée sur la célèbre série d'estampes du peintre Hokusai, je suis un symbole culturel national.",
-        "Index 4 (1 pt) : Situé sur l'île de Honshu à l'ouest de Tokyo, je suis la montagne sacrée emblématique de l'archipel nippon."
+        "Inauguré en 1931 sur le mont Corcovado à plus de 700 mètres au-dessus du niveau de la mer.",
+        "Sculpté par le Français Paul Landowski avec l'ingénieur brésilien Heitor da Silva Costa.",
+        "Cette monumentale statue de béton armé et stéatite mesure 30 mètres de hauteur sans son piédestal.",
+        "Emblème religieux aux bras grands ouverts surplombant la baie de Rio de Janeiro."
       ],
-      "reponse": "Le mont Fuji",
-      "explication": "Le mont Fuji est un volcan d'une symétrie remarquable. Il est inscrit au patrimoine mondial de l'UNESCO sous le titre de site culturel inspirant les artistes depuis des siècles.",
-      "moyen_mnemotechnique": "Fuji = Point culminant du Japon (Japon / Fuji)."
+      "reponse": "Le Christ Rédempteur",
+      "explication": "Classé parmi les sept nouvelles merveilles du monde, le Christ Rédempteur domine Rio de Janeiro depuis le sommet du Corcovado depuis 1931.",
+      "moyen_mnemotechnique": "Sur le Corcovado, les bras ouverts du Rédempteur embrassent Rio."
     },
     {
-      "categorie": "Architecture & Histoire",
+      "categorie": "Histoire",
       "indices": [
-        "Index 1 (4 pts) : Ingénieur spécialiste des charpentes métalliques, j'ai conçu le viaduc de Garabit dans le Cantal.",
-        "Index 2 (3 pts) : J'ai conçu la structure porteuse interne en fer forgé de la Statue de la Liberté installée à New York.",
-        "Index 3 (2 pts) : Mon entreprise a construit pour l'Exposition universelle de 1889 une tour en fer puddlé d'une hauteur initiale de 300 mètres.",
-        "Index 4 (1 pt) : Mon nom de famille est définitivement attaché à la plus célèbre tour parisienne du Champ-de-Mars."
+        "Opposant la flotte combinée franco-espagnole de Villeneuve à la Royal Navy le 21 octobre 1805.",
+        "Le vice-amiral Horatio Nelson y applique une tactique d'encerclement en coupant la ligne ennemie en deux colonnes.",
+        "Mortellement blessé à bord du HMS Victory, le commandant britannique y assure l'hégémonie navale du Royaume-Uni pour un siècle.",
+        "Cette célèbre bataille maritime s'est déroulée au large du cap éponyme, au sud-ouest de l'Espagne."
       ],
-      "reponse": "Gustave Eiffel",
-      "explication": "Gustave Eiffel (1832-1923) était un ingénieur d'exception qui a marqué l'architecture industrielle du XIXe siècle par ses ponts et ses structures métalliques géantes.",
-      "moyen_mnemotechnique": "Eiffel = La Tour et l'Armature de la Liberté."
+      "reponse": "La bataille de Trafalgar",
+      "explication": "La victoire britannique de Trafalgar anéantit les espoirs de Napoléon d'envahir les îles britanniques et consacre la suprématie de la Royal Navy.",
+      "moyen_mnemotechnique": "Trafalgar : Nelson gagne au large de Cadix mais y trépasse."
     },
     {
-      "categorie": "Musique lyrique",
+      "categorie": "Personnalité historique",
       "indices": [
-        "Index 1 (4 pts) : Créé au théâtre La Fenice de Venise en mars 1853, cet opéra est une adaptation théâtrale de 'La Dame aux camélias'.",
-        "Index 2 (3 pts) : L'héroïne tragique de cet ouvrage lyrique est la courtisane parisienne Violetta Valéry.",
-        "Index 3 (2 pts) : Mon deuxième acte comporte le célèbre duo d'amour et le toast festif 'Brindisi' chanté par Alfredo et Violetta.",
-        "Index 4 (1 pt) : Écrit par Giuseppe Verdi, cet opéra italien est l'un des plus joués au monde."
+        "Né à Ajaccio en 1769, il s'illustre d'abord au siège de Toulon en 1793 en tant que capitaine d'artillerie.",
+        "Il prend le pouvoir lors du coup d'État du 18 Brumaire et promulgue le Code civil en 1804.",
+        "S'étant proclamé empereur des Français à Notre-Dame de Paris, il remporte les victoires d'Iéna et de Friedland.",
+        "Vaincu après les Cent-Jours, il meurt en exil sur l'île britannique de Sainte-Hélène en 1821."
       ],
-      "reponse": "La Traviata",
-      "explication": "'La Traviata' ('La Dévoyée') est l'un des opéras emblématiques du répertoire romantique italien de Verdi sur un livret de Francesco Maria Piave.",
-      "moyen_mnemotechnique": "La Traviata = Violetta Valéry chantée par Verdi."
-    },
-    {
-      "categorie": "Sciences",
-      "indices": [
-        "Index 1 (4 pts) : Proposé sous une forme première par le chimiste russe Dmitri Mendeleïev en 1869, je classe les éléments.",
-        "Index 2 (3 pts) : Je regroupe les corps simples selon leur numéro atomique croissant et la configuration de leurs électrons.",
-        "Index 3 (2 pts) : Organisé en colonnes (familles) et lignes (périodes), je compte aujourd'hui 118 éléments homologués.",
-        "Index 4 (1 pt) : Je suis la grille de référence affichée dans toutes les salles de cours de chimie du monde."
-      ],
-      "reponse": "Le tableau périodique des éléments",
-      "explication": "La classification périodique des éléments a permis de prédire l'existence et les propriétés d'éléments inconnus à l'époque de Mendeleïev.",
-      "moyen_mnemotechnique": "Mendeleïev = Tableau de Mendeleïev / Chimie."
-    },
-    {
-      "categorie": "Arts plastiques",
-      "indices": [
-        "Index 1 (4 pts) : Nous formons un ensemble d'environ 250 peintures à l'huile réalisées durant les trente dernières années de la vie de notre auteur.",
-        "Index 2 (3 pts) : Huit grandes compositions murales uniques sont exposées de manière permanente dans deux salles ovales du musée de l'Orangerie à Paris.",
-        "Index 3 (2 pts) : Notre sujet principal est le bassin d'eau et les plantes aquatiques du jardin de Giverny.",
-        "Index 4 (1 pt) : Nous sommes la série maîtresse représentant des fleurs d'eau peinte par Claude Monet."
-      ],
-      "reponse": "Les Nymphéas",
-      "explication": "Les Nymphéas offrent une méditation sur la lumière et le reflet, marquant le passage de l'impressionnisme vers l'abstraction picturale.",
-      "moyen_mnemotechnique": "Nymphéas = Nénuphars de Monet à l'Orangerie."
-    },
-    {
-      "categorie": "Sport",
-      "indices": [
-        "Index 1 (4 pts) : J'ai remporté mon premier titre du Grand Chelem en simple dames à l'US Open en 1999 à seulement 17 ans.",
-        "Index 2 (3 pts) : Avec ma sœur aînée Venus, j'ai également décroché 14 titres en double dames du Grand Chelem et 3 médailles d'or olympiques.",
-        "Index 3 (2 pts) : Je détiens 23 titres du Grand Chelem en simple, record de l'ère Open du tennis féminin.",
-        "Index 4 (1 pt) : Joueuse de tennis américaine incontournable des années 2000-2020, mon prénom est Serena."
-      ],
-      "reponse": "Serena Williams",
-      "explication": "Serena Williams est considérée comme l'une des plus grandes athlètes de tous les temps, ayant dominé le tennis mondial féminin pendant plus de deux décennies.",
-      "moyen_mnemotechnique": "Serena = Sœur de Venus et reine des 23 Grand Chelem."
-    },
-    {
-      "categorie": "Histoire & Patrimoine",
-      "indices": [
-        "Index 1 (4 pts) : Connu à l'origine sous le nom d'Amphithéâtre Flavien, ma construction débute sous l'empereur Vespasien en 70 apr. J.-C.",
-        "Index 2 (3 pts) : Pouvant accueillir jusqu'à 50 000 spectateurs, j'étais le théâtre de combats de gladiateurs et de chasses d'animaux sauvages.",
-        "Index 3 (2 pts) : Édifice emblématique situé au cœur de la capitale italienne, je suis un monument majeur de la Rome antique.",
-        "Index 4 (1 pt) : Gigantesque amphithéâtre en ruine situé près du Forum romain à Rome."
-      ],
-      "reponse": "Le Colisée",
-      "explication": "Le Colisée est le plus grand amphithéâtre jamais construit dans l'Empire romain, icône absolue de la Rome antique et symbole de son ingénierie architecturale.",
-      "moyen_mnemotechnique": "Colisée = Colossal amphithéâtre de Rome."
+      "reponse": "Napoléon Ier",
+      "explication": "Général puis Premier consul et enfin empereur, Napoléon Bonaparte a profondément réorganisé les institutions françaises et dominé militairement l'Europe.",
+      "moyen_mnemotechnique": "Né en Corse, couronné empereur, mort à Sainte-Hélène : le destin de Napoléon."
     },
     {
       "categorie": "Littérature",
       "indices": [
-        "Index 1 (4 pts) : Publié en deux parties en 1605 et 1615, ce chef-d'œuvre de Miguel de Cervantes inaugure le roman moderne.",
-        "Index 2 (3 pts) : Le héros de ce roman parcourt la Manche espagnole monté sur son destrier Rossinante.",
-        "Index 3 (2 pts) : Accompagné de son fidèle écuyer Sancho Panza, le personnage prend des moulins à vent pour de redoutables géants.",
-        "Index 4 (1 pt) : Célèbre chevalier à la triste figure amoureux de Dulcinée du Toboso."
+        "Paru en 1943 à New York avec les propres aquarelles poétiques de son auteur aviateur.",
+        "Il met en scène un monarque solitaire, un buveur, un géographe et un allumeur de réverbères sur de minuscules astéroïdes.",
+        "Le renard y confie son secret : 'On ne voit bien qu'avec le cœur. L'essentiel est invisible pour les yeux.'",
+        "Cet enfant blond aux cheveux dorés vit sur l'astéroïde B 612 où il chérit une rose unique."
       ],
-      "reponse": "Don Quichotte",
-      "explication": "'L'Ingénieux Hidalgo Don Quichotte de la Manche' satire les romans de chevalerie et dépeint l'affrontement entre l'idéalisme romanesque et la réalité du monde.",
-      "moyen_mnemotechnique": "Don Quichotte = Les moulins à vent et Sancho Panza."
+      "reponse": "Le Petit Prince",
+      "explication": "Ouvrage universel traduit en plusieurs centaines de langues et dialectes, ce conte philosophique poétique questionne le sens de l'amitié et de la vie adulte.",
+      "moyen_mnemotechnique": "B 612, la rose et le mouton : la signature du Petit Prince."
+    },
+    {
+      "categorie": "Astronomie",
+      "indices": [
+        "Sixième planète à partir du Soleil, cette géante gazeuse est la deuxième plus massive du système solaire.",
+        "Sa densité moyenne est inférieure à celle de l'eau, ce qui signifie qu'elle flotterait dans une baignoire géante.",
+        "Elle possède des dizaines de lunes dont la titanesque Titan et la glacée Encelade.",
+        "Elle est célèbre pour son spectaculaire et brillant système d'anneaux visibles avec une simple lunette."
+      ],
+      "reponse": "Saturne",
+      "explication": "Composée principalement d'hydrogène et d'hélium, Saturne est immédiatement reconnaissable à ses milliers d'anneaux faits de particules de glace et de roche.",
+      "moyen_mnemotechnique": "Saturne porte une couronne d'anneaux pour son statut de géante."
+    },
+    {
+      "categorie": "Musique classique",
+      "indices": [
+        "Composée en 1824 et créée à Vienne, elle intègre un chœur final sur un poème de Friedrich von Schiller.",
+        "Son auteur était alors totalement sourd lors de la première représentation triomphale.",
+        "Son mouvement final 'Ode à la joie' a été adopté en 1972 comme hymne officiel du Conseil de l'Europe puis de l'Union européenne.",
+        "C'est l'ultime symphonie achevée par le maître viennois, portant le chiffre 9."
+      ],
+      "reponse": "La Neuvième Symphonie de Beethoven",
+      "explication": "Œuvre révolutionnaire introduisant la voix humaine dans le genre symphonique, la Symphonie nº 9 en ré mineur, op. 125, culmine avec l'Hymne à la Joie.",
+      "moyen_mnemotechnique": "Neuf comme l'Union européenne : la 9e de Beethoven est l'hymne européen."
+    },
+    {
+      "categorie": "Géographie",
+      "indices": [
+        "Né sur le versant suisse du massif du Saint-Gothard, il traverse le lac de Constance.",
+        "Servant de frontière naturelle entre la France et l'Allemagne en Alsace, il borde des villes comme Bâle, Strasbourg, Mayence et Cologne.",
+        "Associé à la légende de la sirène Lorelei chantée par Heinrich Heine au passage d'un rocher escarpé.",
+        "Ce grand fleuve d'Europe occidentale se jette dans la mer du Nord par un vaste delta aux Pays-Bas."
+      ],
+      "reponse": "Le Rhin",
+      "explication": "Long de plus de 1 230 kilomètres, le Rhin est l'une des artères fluviales et commerciales les plus fréquentées et stratégiques d'Europe.",
+      "moyen_mnemotechnique": "Le Rhin arrose le pays rhénan et finit en mer du Nord."
+    },
+    {
+      "categorie": "Opéra",
+      "indices": [
+        "Créé au Caire en 1871 pour célébrer l'inauguration de l'Opéra khédival après le percement du canal de Suez.",
+        "Le compositeur italien Giuseppe Verdi y intègre la triomphale 'Marche des trompettes'.",
+        "L'intrigue relate l'amour tragique du général égyptien Radamès pour une princesse éthiopienne captive.",
+        "Les amants finissent emmurés vivants dans la crypte du temple de Ptah."
+      ],
+      "reponse": "Aida",
+      "explication": "Opéra spectaculaire en quatre actes de Giuseppe Verdi sur un livret d'Antonio Ghislanzoni, 'Aida' mêle drame intime et grand spectacle pharaonique.",
+      "moyen_mnemotechnique": "Aida : A comme Afrique, I comme Ismaïl Pacha, l'opéra égyptien de Verdi."
     }
   ]
 }

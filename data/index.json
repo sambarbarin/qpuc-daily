@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-25",
+      "titre": "Édition spéciale de Noël - Questions pour un champion",
+      "file": "data/archives/2026-12-25.json"
+    },
+    {
       "date": "2026-12-24",
       "titre": "Édition Spéciale du Réveillon de Noël",
       "file": "data/archives/2026-12-24.json"
