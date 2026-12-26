@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-26",
+      "titre": "Édition du 26 décembre 2026 : Lumières, Empires et Découvertes",
+      "file": "data/archives/2026-12-26.json"
+    },
+    {
       "date": "2026-12-25",
       "titre": "Édition spéciale de Noël - Questions pour un champion",
       "file": "data/archives/2026-12-25.json"
