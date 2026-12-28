@@ -1,326 +1,326 @@
 {
-  "date_generation": "2026-12-27",
-  "titre_session": "Édition du 27 décembre 2026 : Des splendeurs carolingiennes aux sommets du patrimoine mondial",
+  "date_generation": "2026-12-28",
+  "titre_session": "Édition du 28 décembre 2026 : des carrefours de l'Histoire aux horizons du savoir",
   "neuf_points": [
     {
       "categorie": "Histoire",
-      "question": "Quel souverain carolingien fut couronné empereur d'Occident par le pape Léon III à Rome, le jour de Noël de l'an 800 ?",
-      "reponse": "Charlemagne",
-      "explication": "Roi des Francs depuis 768 et des Lombards depuis 774, Charlemagne reçut la couronne impériale à la basilique Saint-Pierre le 25 décembre 800. Cet événement majeur scella l'alliance entre la papauté et le pouvoir franc tout en marquant symboliquement la restauration de l'Empire en Occident.",
-      "moyen_mnemotechnique": "800 est un chiffre parfaitement rond, comme le sacre impérial à Noël : « En 800, le roi devient empereur ». "
+      "question": "Quel roi de France, surnommé le Bel, a ordonné l'arrestation massive des chevaliers de l'ordre du Temple le vendredi 13 octobre 1307 ?",
+      "reponse": "Philippe IV le Bel",
+      "explication": "Soucieux de renforcer le pouvoir royal et de renflouer les caisses du royaume, Philippe IV fit arrêter simultanément les Templiers de France le 13 octobre 1307 avant d'obtenir la suppression de l'ordre par le pape Clément V en 1312 et l'exécution du grand maître Jacques de Molay en 1314.",
+      "moyen_mnemotechnique": "Le chiffre 4 de Philippe IV s'associe au célèbre vendredi 13 qui fit tomber le Temple."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel détroit sépare l'île du Nord de l'île du Sud en Nouvelle-Zélande et porte le nom d'un célèbre navigateur britannique ?",
-      "reponse": "Le détroit de Cook",
-      "explication": "Long de plusieurs dizaines de kilomètres et large d'environ 22 kilomètres à son point le plus étroit, ce bras de mer relie la mer de Tasman à l'océan Pacifique Sud. Il fut nommé en hommage à James Cook, qui le cartographia avec précision lors de son premier voyage en 1770.",
-      "moyen_mnemotechnique": "En Nouvelle-Zélande, Cook a séparé les deux îles comme un cuisinier (cook en anglais) coupe un gâteau en deux."
+      "question": "Quel détroit turc relie la mer Noire à la mer de Marmara tout en séparant les rives européenne et asiatique d'Istanbul ?",
+      "reponse": "Le détroit du Bosphore",
+      "explication": "Long d'environ 30 kilomètres, le Bosphore est un axe maritime stratégique majeur qui complète le détroit des Dardanelles, situé au sud-ouest de la mer de Marmara vers la mer Égée. Son nom grec signifie littéralement « passage de la vache », en référence au mythe de Io.",
+      "moyen_mnemotechnique": "Par ordre alphabétique depuis la mer Noire : le Bosphore d'abord, les Dardanelles ensuite."
     },
     {
       "categorie": "Sciences",
-      "question": "Quel gaz noble, de symbole chimique Ar, représente près de 0,93 % du volume de l'atmosphère terrestre sèche ?",
-      "reponse": "L'argon",
-      "explication": "Troisième constituant de l'air sec après le diazote et le dioxygène, l'argon est un gaz monoatomique incolore, inodore et chimiquement inerte. Découvert en 1894 par Lord Rayleigh et William Ramsay, son nom provient du grec « argos » qui signifie « paresseux » ou « inactif ».",
-      "moyen_mnemotechnique": "L'argon « reste assis sans rien faire » (argos = inactif) : c'est un gaz noble presque totalement inerte."
+      "question": "Quel gaz noble, de numéro atomique 10 et de symbole chimique Ne, émet une vive lumière rouge-orangé lorsqu'il est traversé par une décharge électrique ?",
+      "reponse": "Le néon",
+      "explication": "Découvert en 1898 par les chimistes britanniques William Ramsay et Morris Travers par distillation fractionnée de l'air liquide, le néon est un gaz incolore, inodore et chimiquement inerte. Sa luminescence rouge-orangé caractéristique est à l'origine de son usage emblématique dans les enseignes lumineuses.",
+      "moyen_mnemotechnique": "Le numéro 10 rond comme une enseigne lumineuse au néon."
     },
     {
       "categorie": "Littérature",
-      "question": "Quel écrivain russe est l'auteur du roman monumental « Crime et Châtiment », publié en feuilleton en 1866 ?",
-      "reponse": "Fiodor Dostoïevski",
-      "explication": "Chef-d'œuvre de la littérature psychologique, « Crime et Châtiment » retrace le tourment moral de l'ancien étudiant Rodion Raskolnikov après l'assassinat d'une vieille usurière à Saint-Pétersbourg. L'œuvre explore la culpabilité, la rédemption et la limite de l'orgueil humain.",
-      "moyen_mnemotechnique": "Associez les initiales doubles : Dostoïevski a écrit le Duel intérieur de Raskolnikov."
+      "question": "Quel écrivain et philosophe français de la Renaissance, qui fut maire de Bordeaux et auteur des « Essais », avait pour devise la question « Que sais-je ? » ?",
+      "reponse": "Michel de Montaigne",
+      "explication": "Retiré dans la tour de son château périgourdin à partir de 1571, Montaigne rédigea les « Essais », œuvre fondatrice de l'introspection moderne et de l'humanisme sceptique. Il fut également élu maire de Bordeaux à deux reprises, de 1581 à 1585.",
+      "moyen_mnemotechnique": "Montaigne écrit « Que sais-je ? » du haut de sa montagne de livres."
     },
     {
       "categorie": "Cinéma",
-      "question": "Quel réalisateur suédois a signé en 1957 les deux chefs-d'œuvre « Le Septième Sceau » et « Les Fraises sauvages » ?",
-      "reponse": "Ingmar Bergman",
-      "explication": "La même année, Ingmar Bergman marqua durablement le cinéma mondial : « Le Septième Sceau » met en scène un chevalier jouant aux échecs avec la Mort, tandis que « Les Fraises sauvages » suit le voyage nostalgique d'un vieux professeur faisant le bilan de son existence.",
-      "moyen_mnemotechnique": "Bergman = « Berg » (montagne) : il a atteint deux sommets du cinéma suédois la même année 1957."
+      "question": "Quel cinéaste français de la Nouvelle Vague a remporté en 1974 l'Oscar du meilleur film étranger pour son œuvre « La Nuit américaine » ?",
+      "reponse": "François Truffaut",
+      "explication": "Sorti en 1973, « La Nuit américaine » rend un hommage lumineux aux métiers du cinéma en suivant le tournage d'un film fictif aux studios de la Victorine à Nice. Truffaut y interprète lui-même le rôle du réalisateur Ferrand, remportant ainsi la plus haute distinction américaine.",
+      "moyen_mnemotechnique": "Dans la nuit américaine, Truffaut fait son trou jusqu'à Hollywood."
     },
     {
       "categorie": "Musique",
-      "question": "Quel compositeur tchèque a créé en 1893 sa neuvième symphonie, surnommée « Du Nouveau Monde » ?",
-      "reponse": "Antonín Dvořák",
-      "explication": "Composée durant le séjour de Dvořák à la tête du Conservatoire national de musique de New York, la Symphonie n° 9 en mi mineur fut créée avec un triomphe retentissant à Carnegie Hall en décembre 1893. Elle marie la tradition symphonique européenne aux accents des musiques amérindiennes et des spirituals.",
-      "moyen_mnemotechnique": "Dvořák a voyagé à New York en 1893 pour écrire sa 9e symphonie « Du Nouveau Monde »."
+      "question": "Quel compositeur romantique allemand du XIXe siècle est l'auteur des célèbres vingt et une « Danses hongroises », initialement écrites pour piano à quatre mains ?",
+      "reponse": "Johannes Brahms",
+      "explication": "Fasciné par la musique populaire tzigane et hongroise qu'il avait découverte auprès du violoniste Eduard Reményi, Brahms publia ces vingt et une danses entre 1869 et 1880. Contrairement aux « Rhapsodies hongroises » de Franz Liszt, ces pièces doivent leur notoriété mondiale aux arrangements orchestraux, notamment la célèbre danse numéro 5.",
+      "moyen_mnemotechnique": "Les Danses hongroises sont signées Brahms, les Rhapsodies hongroises reviennent à Liszt."
     },
     {
       "categorie": "Arts",
-      "question": "Quel sculpteur français est l'auteur des œuvres majeures « Les Bourgeois de Calais » et « Le Penseur » ?",
-      "reponse": "Auguste Rodin",
-      "explication": "Considéré comme l'un des pères de la sculpture moderne, Auguste Rodin bouleversa l'académisme par son modelé expressif et le réalisme saisissant de ses corps. « Le Penseur », initialement conçu pour « La Porte de l'Enfer », devint un symbole universel de la réflexion philosophique.",
-      "moyen_mnemotechnique": "Rodin rime avec « main », lui qui sut insuffler la vie brute dans la pierre et le bronze."
+      "question": "Quel peintre surréaliste belge est célèbre pour ses tableaux énigmatiques mettant en scène des hommes en chapeau melon, tel « Le Fils de l'homme » ?",
+      "reponse": "René Magritte",
+      "explication": "Figure majeure du surréalisme, René Magritte (1898-1967) jouait sur le décalage entre l'image, l'objet et le langage, comme dans « La Trahison des images » (« Ceci n'est pas une pipe »). Peint en 1964, « Le Fils de l'homme » présente un autoportrait au chapeau melon dont le visage est dissimulé par une pomme verte.",
+      "moyen_mnemotechnique": "Magritte rime avec « insolite » : la pomme verte et le chapeau melon."
     },
     {
       "categorie": "Mythologie",
-      "question": "Dans la mythologie grecque, quelle nymphe fut condamnée par Héra à ne pouvoir répéter que les dernières syllabes des phrases qu'elle entendait ?",
-      "reponse": "Écho",
-      "explication": "Oréade bavarde chargée par Zeus de distraire Héra pendant ses infidélités, Écho subit le courroux de la déesse qui lui retira l'usage spontané de la parole. Éprise de Narcisse mais incapable de lui déclarer son amour autrement qu'en répétant ses mots, elle se consuma jusqu'à ce qu'il ne reste d'elle que sa voix.",
-      "moyen_mnemotechnique": "Son nom désigne directement la répétition d'un son renvoyé par une paroi."
+      "question": "Dans la mythologie grecque, quel dieu ailé, fils de Zeus et de la Pléiade Maïa, remplit la fonction de messager des dieux de l'Olympe ?",
+      "reponse": "Hermès",
+      "explication": "Reconnaissable à ses sandales ailées, son pétase et son caducée, Hermès est le dieu du commerce, des voyageurs, des voleurs et des orateurs. Il joue également le rôle de psychopompe, accompagnant les âmes des défunts jusqu'au royaume d'Hadès.",
+      "moyen_mnemotechnique": "Hermès, aussi rapide que la maison de luxe ou le messager ailé des Olympiens."
     },
     {
       "categorie": "Sport",
-      "question": "Quel cycliste français, surnommé « Le Blaireau », a remporté cinq fois le Tour de France entre 1978 et 1985 ?",
-      "reponse": "Bernard Hinault",
-      "explication": "Avec ses victoires en 1978, 1979, 1981, 1982 et 1985, le champion breton figure parmi les recordmen de la Grande Boucle. Combatif et redoutable dans tous les terrains, il remporta également trois Tours d'Italie, deux Tours d'Espagne et le titre de champion du monde en 1980.",
-      "moyen_mnemotechnique": "« Le Blaireau » ne lâchait jamais rien : 5 Tours de France comme 5 doigts de la main sur le guidon."
+      "question": "Quel pilote automobile britannique a égalé en 2020 le record historique de sept titres de champion du monde de Formule 1 détenu par Michael Schumacher ?",
+      "reponse": "Lewis Hamilton",
+      "explication": "Sacre après sacre, Lewis Hamilton a conquis son premier titre mondial en 2008 avec McLaren, puis six autres avec l'écurie Mercedes (2014, 2015, 2017, 2018, 2019 et 2020). Il détient également le record absolu du nombre de victoires en Grand Prix et de pole positions.",
+      "moyen_mnemotechnique": "Hamilton : 7 couronnes mondiales, comme le numéro de l'agent secret britannique."
     },
     {
       "categorie": "Sciences",
-      "question": "Quelle glande mixte de l'abdomen, située derrière l'estomac, sécrète notamment l'insuline et le glucagon ?",
-      "reponse": "Le pancréas",
-      "explication": "Le pancréas remplit deux rôles essentiels : une fonction exocrine produisant des sucs digestifs déversés dans le duodénum, et une fonction endocrine assurée par les îlots de Langerhans. L'insuline abaisse la glycémie tandis que le glucagon la fait remonter, maintenant un équilibre vital.",
-      "moyen_mnemotechnique": "P comme Pancréas et comme « pilote » de la glycémie grâce à l'insuline et au glucagon."
+      "question": "Quel organe vital du corps humain, logé principalement dans l'hypocondre droit sous le diaphragme, est le seul à pouvoir se régénérer naturellement à partir d'une fraction de son tissu ?",
+      "reponse": "Le foie",
+      "explication": "Véritable usine métabolique assurant plus de cinq cents fonctions essentielles, dont la détoxification du sang, la sécrétion de la bile et le stockage du glycogène, le foie est capable de reconstituer son volume fonctionnel initial en quelques semaines après une ablation partielle.",
+      "moyen_mnemotechnique": "Le foie garde la foi dans sa régénération, tout comme le mythe de Prométhée."
     },
     {
       "categorie": "Géographie",
-      "question": "Quel grand fleuve d'Afrique de l'Ouest traverse Bamako et Niamey avant de se jeter dans le golfe de Guinée ?",
-      "reponse": "Le Niger",
-      "explication": "Long de plus de 4 100 kilomètres, le Niger prend sa source en Guinée, décrit une vaste boucle sahélienne au Mali, traverse le Niger puis le Nigeria où il forme un immense delta. C'est le troisième plus long fleuve d'Afrique après le Nil et le Congo.",
-      "moyen_mnemotechnique": "Retenez son arc sur la carte : il arrose trois capitales ou pays homonymes, passant par Bamako puis Niamey."
+      "question": "Quel fleuve, le plus long d'Europe avec plus de 3 500 kilomètres, traverse la ville russe d'Astrakhan avant de se jeter dans la mer Caspienne ?",
+      "reponse": "La Volga",
+      "explication": "Prenant sa source dans les collines de Valdaï au nord-ouest de Moscou, la Volga irrigue la plaine d'Europe orientale et forme un immense delta avant de rejoindre la mer Caspienne. Longtemps surnommée « Mère Volga », elle joue un rôle économique et historique central en Russie.",
+      "moyen_mnemotechnique": "La Volga va toujours plus loin : plus de 3 500 km jusqu'à la Caspienne."
     },
     {
       "categorie": "Histoire",
-      "question": "Quel accord de paix signé en 1659 entre la France et l'Espagne sur l'île des Faisans mit fin à la guerre franco-espagnole ?",
-      "reponse": "Le traité des Pyrénées",
-      "explication": "Négocié sur l'île des Faisans au milieu de la rivière frontalière de la Bidassoa par le cardinal Mazarin et don Luis de Haro, ce traité du 7 novembre 1659 rattacha notamment le Roussillon et l'Artois à la France. Il scella également le futur mariage de Louis XIV avec l'infante Marie-Thérèse d'Autriche.",
-      "moyen_mnemotechnique": "L'île des Faisans est sur la Bidassoa, au pied des Pyrénées : le lieu donne le nom du traité."
+      "question": "Quel traité de paix, signé le 25 mars 1802 entre la République française et le Royaume-Uni, a instauré une brève trêve de quatorze mois avant la reprise des hostilités ?",
+      "reponse": "Le traité d'Amiens",
+      "explication": "Conclu au nom du Premier consul Napoléon Bonaparte et du roi George III, le traité d'Amiens mit temporairement fin à la guerre de la Deuxième Coalition. Fragile dès l'origine en raison de désaccords coloniaux et européens, notamment sur l'île de Malte, cette trêve fut rompue par Londres en mai 1803.",
+      "moyen_mnemotechnique": "À Amiens, les ennemis ont joué aux amis pendant quatorze mois."
     }
   ],
   "quatre_a_la_suite": [
     {
-      "titre": "Les capitales africaines",
-      "description": "Un tour d'horizon géographique des capitales politiques et historiques du continent africain.",
+      "titre": "Capitales d'Europe",
+      "description": "Des rives de la Vltava à celles de la Ljubljanica, quatre grandes capitales européennes à identifier.",
       "questions": [
         {
           "categorie": "Géographie",
-          "question": "Quelle capitale d'Afrique du Nord, surnommée la « Ville blanche », borde la Méditerranée entre Oran et Constantine ?",
-          "reponse": "Alger",
-          "explication": "Capitale et plus grande ville d'Algérie, Alger doit son surnom à ses façades lumineuses descendant en amphithéâtre vers la baie. Sa casbah historique, perchée sur les hauteurs de la ville, est inscrite au patrimoine mondial de l'UNESCO.",
-          "moyen_mnemotechnique": "Alger = Algérie, la « Ville blanche » face à la Méditerranée."
+          "question": "Quelle ville, traversée par la Vltava et célèbre pour son horloge astronomique médiévale, est la capitale de la République tchèque ?",
+          "reponse": "Prague",
+          "explication": "Surnommée la « ville aux cent clochers », Prague fut le cœur historique du royaume de Bohême et abrite le célèbre pont Charles ainsi que l'horloge astronomique installée sur l'hôtel de ville de la Vieille Ville en 1410.",
+          "moyen_mnemotechnique": "Prague : la Vltava passe sous le pont Charles vers la Tchéquie."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle capitale d'Afrique de l'Ouest, située sur la presqu'île du Cap-Vert, fait face à l'île historique de Gorée ?",
-          "reponse": "Dakar",
-          "explication": "Positionnée à l'extrême ouest du continent africain, la capitale du Sénégal est un port stratégique majeur sur l'océan Atlantique. À quelques encablures se trouve l'île de Gorée, haut lieu de mémoire lié à l'histoire de la traite négrière.",
-          "moyen_mnemotechnique": "Dakar et l'île de Gorée forment un duo indissociable à la pointe ouest de l'Afrique."
+          "question": "Quelle capitale scandinave, dont le nom signifie littéralement « port des marchands », est établie sur les îles de Seeland et d'Amager ?",
+          "reponse": "Copenhague",
+          "explication": "Fondée autour d'un port de commerce au Moyen Âge, Copenhague tire son nom du danois København (« port des marchands »). Capitale du royaume de Danemark, elle est réputée pour son quartier de Nyhavn et la statue de la Petite Sirène.",
+          "moyen_mnemotechnique": "Køben (acheter/marchand) + havn (port) = Copenhague."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle capitale d'Afrique de l'Est, siège de l'Union africaine, porte un nom qui signifie « Nouvelle Fleur » en amharique ?",
-          "reponse": "Addis-Abeba",
-          "explication": "Fondée à la fin du XIXe siècle par l'empereur Ménélik II et son épouse Taytu Betul, Addis-Abeba culmine à près de 2 400 mètres d'altitude. Capitale de l'Éthiopie, elle accueille depuis 1963 le siège de l'Organisation de l'unité africaine devenue Union africaine.",
-          "moyen_mnemotechnique": "Addis (nouvelle) + Abeba (fleur) : retenez la « fleur d'altitude » d'Éthiopie."
+          "question": "Quelle capitale européenne, la plus peuplée des trois capitales baltes, est mondialement reconnue pour son exceptionnel patrimoine Art nouveau ?",
+          "reponse": "Riga",
+          "explication": "Située à l'embouchure de la Daugava sur la mer Baltique, la capitale de la Lettonie conserve plus de huit cents bâtiments de style Art nouveau (Jugendstil), concentrés notamment autour de la rue Alberta, héritage d'une période de forte prospérité au tournant du XXe siècle.",
+          "moyen_mnemotechnique": "Riga rime avec « gala » : le gala architectural de l'Art nouveau balte."
         },
         {
           "categorie": "Géographie",
-          "question": "Quelle ville nouvelle inaugurée officiellement en décembre 1991 a succédé à Lagos comme capitale fédérale du Nigeria ?",
-          "reponse": "Abuja",
-          "explication": "Conçue dès les années 1970 pour décongestionner Lagos et occuper une position géographique plus centrale entre les différentes régions du pays, Abuja est devenue la capitale officielle du Nigeria le 12 décembre 1991.",
-          "moyen_mnemotechnique": "Lagos est sur la côte, Abuja est au cœur du Nigeria comme la lettre A au milieu du mot « Nigeria »."
+          "question": "Quelle capitale de l'Union européenne, traversée par la rivière Ljubljanica, arbore un dragon vert sur son blason officiel ?",
+          "reponse": "Ljubljana",
+          "explication": "Capitale de la Slovénie, Ljubljana est étroitement liée à la légende de Jason et des Argonautes, qui y auraient terrassé un dragon monstrueux. Cet animal mythique veille aujourd'hui sur la ville depuis le célèbre pont des Dragons.",
+          "moyen_mnemotechnique": "Ljubljana porte le nom de sa rivière Ljubljanica et la marque du dragon."
         }
       ]
     },
     {
-      "titre": "Les écrivains français du XIXe siècle",
-      "description": "Romanciers, nouvellistes et poètes qui ont façonné le paysage littéraire français entre 1800 et 1900.",
+      "titre": "Grands physiciens et chimistes",
+      "description": "Quatre esprits brillants qui ont révolutionné notre compréhension de la matière, du vivant et de l'énergie.",
       "questions": [
         {
-          "categorie": "Littérature",
-          "question": "Quel romancier français, architecte de « La Comédie humaine », a signé « Le Père Goriot » et « Eugénie Grandet » ?",
-          "reponse": "Honoré de Balzac",
-          "explication": "Maître du réalisme français, Balzac regroupa près d'une centaine de romans et nouvelles dans « La Comédie humaine » afin de peindre l'ensemble de la société post-napoléonienne. Son invention des personnages reparaissants créa un univers littéraire d'une cohérence inédite.",
-          "moyen_mnemotechnique": "Balzac a bâti une cathédrale sociale entière avec « La Comédie humaine »."
+          "categorie": "Sciences",
+          "question": "Quel chimiste et microbiologiste français a administré avec succès le premier vaccin contre la rage en 1885 et donné son nom à un procédé de conservation alimentaire ?",
+          "reponse": "Louis Pasteur",
+          "explication": "Après avoir réfuté la théorie de la génération spontanée, Louis Pasteur mit au point la pasteurisation et plusieurs vaccins décisifs. En juillet 1885, il sauva le jeune Alsacien Joseph Meister, mordu par un chien enragé, ouvrant l'ère de l'immunologie moderne.",
+          "moyen_mnemotechnique": "Pasteur : il a pasteurisé le lait et vaincu la rage."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quel écrivain grenoblois a créé le personnage ambitieux de Julien Sorel dans « Le Rouge et le Noir », publié en 1830 ?",
-          "reponse": "Stendhal",
-          "explication": "De son vrai nom Henri Beyle, Stendhal choisit un pseudonyme évoquant une ville allemande. « Le Rouge et le Noir » analyse les tensions de la Restauration à travers l'ascension sociale et tragique de Julien Sorel, partagé entre l'armée (le rouge) et le clergé (le noir).",
-          "moyen_mnemotechnique": "Rouge (armée) + Noir (Église) = le grand roman de Stendhal."
+          "categorie": "Sciences",
+          "question": "Quel chimiste russe a publié en 1869 la première classification périodique des éléments chimiques ordonnés selon leur masse atomique ?",
+          "reponse": "Dmitri Mendeleïev",
+          "explication": "En rangeant les soixante-trois éléments connus à son époque dans un tableau cohérent, Mendeleïev eut le génie de laisser des cases vides pour des éléments encore non découverts, prédisant avec une précision remarquable les propriétés du gallium, du scandium et du germanium.",
+          "moyen_mnemotechnique": "Mendeleïev a mis l'ordre mondial des atomes en tableau en 1869."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quel écrivain normand, disciple de Flaubert, est l'auteur du roman « Bel-Ami » et de la nouvelle fantastique « Le Horla » ?",
-          "reponse": "Guy de Maupassant",
-          "explication": "Entre 1880 et 1890, Maupassant composa six romans et environ trois cents nouvelles d'une précision remarquable. « Bel-Ami » dépeint le cynisme de la presse parisienne, tandis que « Le Horla » traduit la montée vertigineuse de l'angoisse et de la folie.",
-          "moyen_mnemotechnique": "Maupassant était le maître « passant » aisément du réalisme journalistique de Bel-Ami à l'effroi du Horla."
+          "categorie": "Sciences",
+          "question": "Quel physicien et chimiste britannique du XIXe siècle a découvert le phénomène d'induction électromagnétique en 1831 et laissé son nom à l'unité de capacité électrique ?",
+          "reponse": "Michael Faraday",
+          "explication": "Autodidacte génial formé à la Royal Institution, Faraday démontra qu'un champ magnétique variable engendre un courant électrique dans un conducteur, ouvrant la voie aux dynamos et aux générateurs modernes. L'unité SI de capacité électrique, le farad (F), honore sa mémoire.",
+          "moyen_mnemotechnique": "Faraday a donné le Farad et fait jaillir le courant d'un aimant."
         },
         {
-          "categorie": "Littérature",
-          "question": "Quel poète né à Metz, figure majeure du symbolisme, a publié les recueils « Poèmes saturniens » et « Fêtes galantes » ?",
-          "reponse": "Paul Verlaine",
-          "explication": "Maître de la musicalité du vers impair, Paul Verlaine défendit un art poétique tout en nuances et en suggestions (« De la musique avant toute chose »). Sa vie tumultueuse fut profondément marquée par sa rencontre avec le jeune Arthur Rimbaud.",
-          "moyen_mnemotechnique": "Verlaine fait « vibrer la musique des vers » : Poèmes saturniens et Fêtes galantes."
+          "categorie": "Sciences",
+          "question": "Quelle physicienne autrichienne, collaboratrice de longue date d'Otto Hahn, a co-formulé l'explication théorique de la fission nucléaire en 1939 et donné son nom à l'élément chimique 109 ?",
+          "reponse": "Lise Meitner",
+          "explication": "Contraint à l'exil en Suède à cause des lois nazies, Lise Meitner interpréta avec son neveu Otto Frisch les expériences chimiques d'Otto Hahn et Fritz Strassmann, prouvant que le noyau d'uranium se scindait en libérant une énergie considérable. L'élément 109 a été baptisé meitnérium (Mt) en son honneur.",
+          "moyen_mnemotechnique": "Meitner = meitnérium (109), l'esprit théoricien derrière la fission."
         }
       ]
     },
     {
-      "titre": "Les grands physiciens",
-      "description": "Des lois universelles de la mécanique classique aux mystères de l'atome et de la relativité.",
+      "titre": "Grands dramaturges français",
+      "description": "Du Grand Siècle au XXe siècle, quatre piliers du répertoire théâtral de langue française.",
       "questions": [
         {
-          "categorie": "Sciences",
-          "question": "Quel savant anglais a formulé en 1687 la loi universelle de la gravitation dans ses « Principia Mathematica » ?",
-          "reponse": "Isaac Newton",
-          "explication": "Isaac Newton unifia la mécanique céleste et la mécanique terrestre en énonçant les trois lois du mouvement et la loi d'attraction gravitationnelle. Son œuvre monumentale posa les fondements de la physique classique pendant plus de deux siècles.",
-          "moyen_mnemotechnique": "Retenez la pomme légendaire de Newton tombant sous l'effet de la gravitation."
+          "categorie": "Littérature",
+          "question": "Quel comédien et dramaturge français du XVIIe siècle, mort peu après une représentation du « Malade imaginaire », est l'auteur de « Tartuffe » et de « L'Avare » ?",
+          "reponse": "Molière",
+          "explication": "Né Jean-Baptiste Poquelin en 1622, Molière a porté la comédie française à son apogée en ridiculisant les travers de son époque sous le patronage de Louis XIV. Victime d'un malaise sur scène le 17 février 1673 lors de la quatrième représentation du « Malade imaginaire », il s'éteignit à son domicile quelques heures plus tard.",
+          "moyen_mnemotechnique": "La langue française est appelée la langue de Molière."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel physicien d'origine allemande est célèbre pour sa théorie de la relativité et sa formule E = mc² ?",
-          "reponse": "Albert Einstein",
-          "explication": "En 1905, durant son « annus mirabilis », Albert Einstein publia la relativité restreinte et l'explication de l'effet photoélectrique, qui lui valut le prix Nobel en 1921. Dix ans plus tard, il compléta son édifice avec la relativité générale.",
-          "moyen_mnemotechnique": "E = mc² et les Initiales A.E. = Albert Einstein."
+          "categorie": "Littérature",
+          "question": "Quel poète et dramaturge français, né à La Ferté-Milon et formé à Port-Royal, a composé les tragédies « Andromaque », « Britannicus » et « Phèdre » ?",
+          "reponse": "Jean Racine",
+          "explication": "Maître absolu de la tragédie classique, Jean Racine (1639-1699) se distingue par la pureté de ses alexandrins et la rigueur implacable de ses passions fatales, marquées par l'influence janséniste de Port-Royal où il fut éduqué.",
+          "moyen_mnemotechnique": "Les passions tragiques prennent racine dans les vers de Jean Racine."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quelle physicienne et chimiste franco-polonaise a découvert le polonium et le radium, remportant deux prix Nobel dans deux disciplines différentes ?",
-          "reponse": "Marie Curie",
-          "explication": "Première femme lauréate d'un prix Nobel (physique en 1903 avec Pierre Curie et Henri Becquerel), Marie Skłodowska-Curie obtint un second prix Nobel en chimie en 1911. Ses travaux pionniers sur la radioactivité ouvrirent la voie à la médecine nucléaire moderne.",
-          "moyen_mnemotechnique": "Deux Nobel distincts (Physique 1903, Chimie 1911) pour la pionnière de la radioactivité."
+          "categorie": "Littérature",
+          "question": "Quel écrivain et dramaturge français du XVIIIe siècle, horloger de formation, est le créateur de la trilogie théâtrale mettant en scène Figaro ?",
+          "reponse": "Beaumarchais",
+          "explication": "Pierre-Augustin Caron de Beaumarchais fut successivement horloger du roi, espion, financier et armateur pour les insurgés américains. Sa trilogie composée du « Barbier de Séville », du « Mariage de Figaro » et de « La Mère coupable » exerça une influence politique majeure à la veille de la Révolution française.",
+          "moyen_mnemotechnique": "L'horloger Beaumarchais réglait le temps de Figaro avec précision."
         },
         {
-          "categorie": "Sciences",
-          "question": "Quel physicien danois a proposé en 1913 un modèle quantifié de l'atome d'hydrogène et reçu le prix Nobel de physique en 1922 ?",
-          "reponse": "Niels Bohr",
-          "explication": "En introduisant l'idée que les électrons occupent des orbites stationnaires aux niveaux d'énergie quantifiés, Niels Bohr résolut l'instabilité du modèle atomique de Rutherford et expliqua le spectre lumineux de l'hydrogène. Il devint ensuite l'une des figures tutélaires de l'interprétation de Copenhague.",
-          "moyen_mnemotechnique": "Bohr = « orBite » quantifiée des électrons autour du noyau."
+          "categorie": "Littérature",
+          "question": "Quel poète et dramaturge français du XXe siècle, qui fut diplomate de carrière et académicien, a écrit « L'Annonce faite à Marie » et « Le Soulier de satin » ?",
+          "reponse": "Paul Claudel",
+          "explication": "Frère de la sculptrice Camille Claudel, Paul Claudel (1868-1955) a bâti une œuvre théâtrale monumentale inspirée par le catholicisme et son célèbre verset lyrique. « Le Soulier de satin », vaste fresque baroque créée en version scénique à la Comédie-Française en 1943, constitue son sommet dramatique.",
+          "moyen_mnemotechnique": "Claudel marche d'un pas lyrique avec son Soulier de satin."
         }
       ]
     },
     {
-      "titre": "Les joyaux du patrimoine mondial",
-      "description": "Quatre chefs-d'œuvre architecturaux et archéologiques majeurs inscrits au patrimoine mondial de l'UNESCO.",
+      "titre": "Grands sites antiques",
+      "description": "De Rome aux rives du Nil, quatre monuments millénaires qui témoignent du génie bâtisseur de l'Antiquité.",
       "questions": [
         {
-          "categorie": "Géographie",
-          "question": "Quelle ancienne citadelle inca perchée à plus de 2 400 mètres d'altitude domine la vallée sacrée de l'Urubamba au Pérou ?",
-          "reponse": "Le Machu Picchu",
-          "explication": "Édifié au XVe siècle sous le règne de l'empereur Pachacutec, le site associe terrasses agricoles, sanctuaires et résidences dans une remarquable maîtrise de la taille de pierre sans mortier. Redécouvert scientifiquement par Hiram Bingham en 1911, il demeure l'emblème du Pérou.",
-          "moyen_mnemotechnique": "Machu Picchu signifie « Vieille Montagne » en quechua, au sommet des Andes péruviennes."
+          "categorie": "Histoire",
+          "question": "Quel immense amphithéâtre romain de forme elliptique, inauguré en l'an 80 sous l'empereur Titus, domine le cœur historique de Rome ?",
+          "reponse": "Le Colisée",
+          "explication": "Initialement appelé amphithéâtre Flavien, le Colisée fut commencé sous Vespasien et achevé sous Titus. Pouvant accueillir au moins cinquante mille spectateurs, il devait son surnom populaire à la statue colossale de Néron qui se dressait à proximité.",
+          "moyen_mnemotechnique": "Le Colisée tient son nom du colosse voisin qui dominait la place."
         },
         {
           "categorie": "Histoire",
-          "question": "Quelle cité antique nabatéenne de Jordanie, célèbre pour sa façade rupestre appelée le Khazneh, est surnommée la « cité rose » ?",
-          "reponse": "Pétra",
-          "explication": "Carrefour caravanier prospère entre l'Arabie, l'Égypte et la Méditerranée à partir du IVe siècle avant notre ère, Pétra fut directement taillée dans les falaises de grès coloré. Son monument le plus célèbre, le Khazneh ou « Trésor », se dévoile au débouché de l'étroit canyon du Sîq.",
-          "moyen_mnemotechnique": "Pétra vient du grec « petra » (roche) : toute la cité est sculptée dans la pierre rose."
-        },
-        {
-          "categorie": "Arts",
-          "question": "Quel vaste complexe temple du XIIe siècle constitue le plus grand monument religieux du Cambodge ?",
-          "reponse": "Angkor Vat",
-          "explication": "Construit sous le règne du roi khmer Suryavarman II et initialement dédié au dieu hindou Vishnou avant de devenir un sanctuaire bouddhiste, Angkor Vat symbolise le mont Meru, centre mythique de l'univers. Sa silhouette à cinq tours figure au centre du drapeau cambodgien.",
-          "moyen_mnemotechnique": "Angkor Vat = « Cité-Temple », emblème figurant sur le drapeau du Cambodge."
+          "question": "Quel temple antique grec dédié à la déesse protectrice Athéna, chef-d'œuvre d'ordre dorique, couronne l'Acropole d'Athènes ?",
+          "reponse": "Le Parthénon",
+          "explication": "Édifié entre 447 et 432 avant J.-C. sous l'impulsion de Périclès par les architectes Ictinos et Callicratès, le Parthénon abritait la statue chryséléphantine d'Athéna Parthénos réalisée par Phidias. Ses célèbres frises et métopes marquent l'apogée de l'art classique grec.",
+          "moyen_mnemotechnique": "Parthénon vient de Parthénos (la Vierge), épithète d'Athéna."
         },
         {
           "categorie": "Histoire",
-          "question": "Quel palais et forteresse nasride dominant la ville espagnole de Grenade tire son nom d'une expression arabe signifiant « le château rouge » ?",
-          "reponse": "L'Alhambra",
-          "explication": "Développé principalement aux XIIIe et XIVe siècles par les souverains nasrides, l'Alhambra est célèbre pour le raffinement de ses stucs ciselés, ses plafonds à muqarnas et sa cour des Lions. L'ensemble palatin forme avec les jardins du Generalife un sommet absolu de l'architecture islamique en Europe.",
-          "moyen_mnemotechnique": "De l'arabe « al-Qal'a al-Hamra » : la forteresse rouge qui domine Grenade."
+          "question": "Quel site mégalithique du sud de l'Angleterre, inscrit au patrimoine mondial de l'UNESCO, est célèbre pour son grand cercle de menhirs et de trilithes néolithiques ?",
+          "reponse": "Stonehenge",
+          "explication": "Situé dans le comté du Wiltshire, Stonehenge a été érigé par phases entre environ 3000 et 1500 avant J.-C. L'alignement remarquable de ses blocs de grès et de pierres bleues sur le lever du soleil au solstice d'été témoigne de connaissances astronomiques élaborées.",
+          "moyen_mnemotechnique": "En anglais, Stonehenge associe « stone » (pierre) et un cercle suspendu de trilithes."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel ensemble de deux temples rupestres égyptiens, édifié en Nubie sous le règne de Ramsès II, a été intégralement déplacé dans les années 1960 pour échapper à la montée des eaux du lac Nasser ?",
+          "reponse": "Abou Simbel",
+          "explication": "Taillés directement dans la falaise gréseuse au XIIIe siècle avant J.-C., le grand temple de Ramsès II et le petit temple dédié à la reine Néfertari menaçaient d'être submergés lors de la construction du haut barrage d'Assouan. Une spectaculaire campagne internationale menée par l'UNESCO permit de les découper et de les reconstruire 65 mètres plus haut entre 1964 et 1968.",
+          "moyen_mnemotechnique": "Abou Simbel a été sauvé d'Assouan : deux noms nubiens liés par le Nil."
         }
       ]
     }
   ],
   "face_a_face": [
     {
-      "categorie": "Histoire",
-      "indices": [
-        "Née vers 1412 dans un village aux confins du duché de Bar et du royaume de France, je convainquis le capitaine Robert de Baudricourt de m'accorder une escorte.",
-        "Après avoir été interrogée par des théologiens à Poitiers, je pris la tête d'une armée royale pour secourir une cité assiégée sur les bords de la Loire en mai 1429.",
-        "Je conduisis ensuite Charles VII jusqu'à la cathédrale de Reims pour qu'il y soit sacré, avant d'être capturée devant Compiègne par les Bourguignons.",
-        "Surnommée la Pucelle d'Orléans, je fus jugée à Rouen pour hérésie et brûlée vive sur le bûcher le 30 mai 1431."
-      ],
-      "reponse": "Jeanne d'Arc",
-      "explication": "Figure emblématique de la guerre de Cent Ans, Jeanne d'Arc redonna confiance au dauphin Charles à un moment critique où une large part du royaume échappait à son contrôle. Réhabilitée en 1456 après un second procès ordonné par Charles VII, elle fut canonisée en 1920 par le pape Benoît XV.",
-      "moyen_mnemotechnique": "Retenez son triptyque chronologique : 1429 (Orléans et Reims), 1430 (Compiègne), 1431 (Rouen)."
-    },
-    {
       "categorie": "Littérature",
       "indices": [
-        "Fils d'un général républicain originaire de Saint-Domingue, j'entrai en 1823 comme expéditionnaire au secrétariat du duc d'Orléans grâce à la beauté de ma calligraphie.",
-        "Collaborant étroitement avec Auguste Maquet pour bâtir mes intrigues, je publiai de célèbres romans-feuilletons dans la presse parisienne des années 1840.",
-        "Je fis édifier près de Saint-Germain-en-Laye le château néo-Renaissance de Monte-Cristo, avant de connaître des revers financiers.",
-        "Auteur prolifique entré au Panthéon en 2002, je suis le créateur d'Edmond Dantès et des Trois Mousquetaires."
+        "Œuvre publiée en deux parties en 1605 et 1615, souvent considérée comme le premier roman moderne de la littérature occidentale.",
+        "Son protagoniste principal, un hidalgo de la Manche nommé Alonso Quijano, perd la raison à force de lire des récits de chevalerie.",
+        "Monté sur une vieille rosse appelée Rossinante et accompagné de son fidèle écuyer Sancho Panza, il poursuit l'idéal de Dulcinée.",
+        "Célèbre roman de Miguel de Cervantès dont le héros est resté fameux pour s'être battu contre des moulins à vent."
       ],
-      "reponse": "Alexandre Dumas",
-      "explication": "Surnommé Dumas père pour le distinguer de son fils auteur de « La Dame aux camélias », il fut d'abord un grand dramaturge romantique avec « Henri III et sa cour » avant de révolutionner le roman populaire historique. Son souffle narratif et son sens du dialogue ont conquis des générations de lecteurs à travers le monde.",
-      "moyen_mnemotechnique": "« Un pour tous, tous pour un » : la devise des Mousquetaires résume l'immense succès populaire d'Alexandre Dumas."
+      "reponse": "Don Quichotte",
+      "explication": "Chef-d'œuvre fondateur du Siècle d'or espagnol, « L'Ingénieux Hidalgo Don Quichotte de la Manche » parodie les romans de chevalerie tout en interrogeant avec une profonde humanité la frontière entre rêve et réalité. La rencontre entre l'idéalisme du maître et le bon sens pragmatique de Sancho Panza demeure l'un des plus grands duos de la fiction mondiale.",
+      "moyen_mnemotechnique": "La Manche espagnole + Sancho Panza + les moulins = l'idéaliste Don Quichotte."
     },
     {
-      "categorie": "Arts",
+      "categorie": "Histoire",
       "indices": [
-        "Apprenti dans l'atelier florentin d'Andrea del Verrocchio, je conçus plus tard des engins militaires et des études hydrauliques pour Ludovic Sforza à Milan.",
-        "Passionné d'anatomie, je pratiquai de nombreuses dissections et consignai des milliers de croquis accompagnés d'une écriture spéculaire inversée dans mes carnets.",
-        "Invité en France par François Ier en 1516, j'achevai ma vie au manoir du Clos Lucé, tout près du château d'Amboise.",
-        "Génie universel de la Renaissance italienne, je suis l'auteur de La Cène, de L'Homme de Vitruve et de La Joconde."
+        "Dernière souveraine active de la dynastie lagide, elle est la seule de sa lignée à avoir appris et parlé couramment la langue égyptienne.",
+        "Montée sur le trône en 51 avant J.-C. aux côtés de son frère Ptolémée XIII, elle doit d'abord s'enfuir avant de reconquérir Alexandrie.",
+        "Son destin politique et amoureux est indissociablement lié au général romain Marc Antoine, avec lequel elle subit la défaite navale d'Actium.",
+        "Légendaire reine d'Égypte qui se serait donné la mort par la morsure d'un aspic en 30 avant J.-C."
       ],
-      "reponse": "Léonard de Vinci",
-      "explication": "Incarner l'idéal humaniste de l'« homo universalis », telle fut la marque de Léonard de Vinci, peintre, sculpteur, architecte, botaniste et ingénieur. Sa maîtrise du « sfumato », ce modelé vaporeux estompant les contours, donne à ses tableaux un mystère inégalé.",
-      "moyen_mnemotechnique": "De Vinci a relié l'Italie à la France : Florence, Milan, puis Amboise et le Clos Lucé."
+      "reponse": "Cléopâtre VII",
+      "explication": "Femme d'État cultivée et polyglotte, Cléopâtre VII Philopator fut la dernière pharaonne de l'Égypte antique avant l'annexion du royaume par Octave (le futur empereur Auguste) en 30 avant J.-C. Sa disparition clôt à la fois la dynastie ptolémaïque fondée trois siècles plus tôt et l'époque hellénistique.",
+      "moyen_mnemotechnique": "Numéro VII : la dernière reine lagide qui savait parler à son peuple."
     },
     {
       "categorie": "Sciences",
       "indices": [
-        "Étudiant à Pise, j'aurais remarqué la régularité des oscillations d'un lustre suspendu dans la cathédrale avant d'enseigner les mathématiques à l'université de Padoue.",
-        "En perfectionnant une lunette optique apparue aux Pays-Bas, je découvris en 1610 les quatre principaux satellites de Jupiter et les reliefs de la Lune.",
-        "Mon ouvrage « Dialogue sur les deux grands systèmes du monde », publié en 1632, me valut un retentissant procès devant le tribunal du Saint-Office à Rome.",
-        "Savant italien célèbre pour avoir défendu l'héliocentrisme copernicien, la légende m'attribue la fameuse formule « Et pourtant elle tourne ! »."
+        "Sa magnétosphère gigantesque et son champ magnétique sont les plus puissants de toutes les planètes du système solaire.",
+        "Elle accomplit une rotation complète sur elle-même en un peu moins de dix heures, ce qui en fait la planète tournant le plus vite.",
+        "Elle est escortée de quatre grandes lunes découvertes dès 1610, dont Europe et Ganymède, et abrite un anticyclone géant surnommé la Grande Tache rouge.",
+        "C'est la cinquième planète en partant du Soleil et la plus massive de toutes les géantes gazeuses du système solaire."
       ],
-      "reponse": "Galilée",
-      "explication": "Pionnier de la méthode expérimentale et de la mathématisation de la physique, Galileo Galilei étudia la chute des corps et transforma l'astronomie par l'observation instrumentale. Condamné à abjurer en 1633, il fut assigné à résidence à Arcetri jusqu'à sa mort en 1642.",
-      "moyen_mnemotechnique": "1610 : lunette pointée sur Jupiter ; 1633 : procès romain et légendaire « Et pourtant elle tourne ! »."
-    },
-    {
-      "categorie": "Géographie",
-      "indices": [
-        "Colonisée à la fin du IXe siècle par des navigateurs scandinaves emmenés par Ingólfr Arnarson, je possède le plus ancien parlement du monde fondé à Þingvellir en 930.",
-        "Située à cheval sur la dorsale médio-atlantique, je vois s'écarter les plaques tectoniques eurasienne et nord-américaine sous mes champs de lave.",
-        "Tirant l'essentiel de mon électricité de la géothermie et de l'hydroélectricité, j'abrite le vaste glacier du Vatnajökull et le célèbre volcan Eyjafjallajökull.",
-        "Île volcanique de l'Atlantique Nord proche du cercle polaire arctique, ma capitale est la plus septentrionale d'un État souverain."
-      ],
-      "reponse": "L'Islande",
-      "explication": "Surnommée la terre de glace et de feu, l'Islande se distingue par ses geysers, ses fjords et son intense activité volcanique liée au rift médio-atlantique. Sa culture demeure très attachée à la langue vieux norroise et aux célèbres sagas médiévales.",
-      "moyen_mnemotechnique": "Islande = « Ice » (glace) et « Land » (terre), mais chauffée de l'intérieur par les volcans et les geysers."
+      "reponse": "Jupiter",
+      "explication": "Plus massive à elle seule que l'ensemble des autres planètes réunies multiplié par deux et demi, Jupiter est principalement composée d'hydrogène et d'hélium. Ses bandes nuageuses parallèles, sa Grande Tache rouge persistante depuis des siècles et son cortège de plus de quatre-vingt-dix satellites en font un véritable système solaire en miniature.",
+      "moyen_mnemotechnique": "Jupiter est le roi des dieux et la reine des planètes par la taille."
     },
     {
       "categorie": "Musique",
       "indices": [
-        "Né en 1813 dans le hameau de Le Roncole, alors rattaché à l'Empire français, je fus recalé dans ma jeunesse à l'examen d'entrée du conservatoire de Milan.",
-        "Après la perte tragique de mes deux enfants et de mon épouse Margherita Barezzi, je connus mon premier triomphe à la Scala en 1842 grâce au chœur « Va, pensiero ».",
-        "Mon nom devint sous le Risorgimento un acronyme patriotique clandestin soutenant le futur roi Victor-Emmanuel II d'Italie.",
-        "Maître incontesté de l'opéra romantique italien, je suis le compositeur de « Nabucco », de « Rigoletto » et du célèbre « Requiem » créé en 1874."
+        "Inspiré d'une nouvelle de Prosper Mérimée, cet opéra-comique reçut un accueil très réservé lors de sa création à Paris en mars 1875.",
+        "Son compositeur, Georges Bizet, succomba à une crise cardiaque trois mois seulement après la première représentation, sans connaître son triomphe universel.",
+        "L'intrigue se déroule à Séville et oppose le brigadier Don José, le toréador Escamillo et une cigarière farouchement éprise de liberté.",
+        "Opéra français célèbre dans le monde entier pour sa « Habanera » et son « Air du toréador »."
       ],
-      "reponse": "Giuseppe Verdi",
-      "explication": "Pendant près de soixante ans, Giuseppe Verdi domina la scène lyrique italienne en renouvelant la puissance dramatique du mélodrame. Le cri « Viva VERDI ! » était utilisé par les patriotes italiens comme acronyme de « Vittorio Emanuele Re D'Italia » durant la lutte pour l'unification.",
-      "moyen_mnemotechnique": "V.E.R.D.I. : un nom devenu slogan politique pour l'unité italienne."
+      "reponse": "Carmen",
+      "explication": "Jugé scandaleux lors de sa création en raison du réalisme brutal de son livret et de l'indépendance rebelle de son héroïne, « Carmen » est rapidement devenu l'un des opéras les plus joués sur la planète. La partition étincelante de Georges Bizet, mariant couleur locale espagnole et dramaturgie implacable, marque un sommet de l'art lyrique français.",
+      "moyen_mnemotechnique": "À Séville, Bizet met le feu à la scène avec la cigarière Carmen."
+    },
+    {
+      "categorie": "Géographie",
+      "indices": [
+        "Elle abrite le plus vaste récif corallien de la planète, classé à l'UNESCO depuis 1981, ainsi qu'un célèbre monolithe de grès rouge nommé Uluru.",
+        "La grande majorité de ses habitants vit sur les côtes orientale et méridionale, tandis que l'intérieur aride est surnommé l'Outback.",
+        "Fédération regroupant six États et deux territoires continentaux majeurs, elle a pour capitale fédérale Canberra et non Sydney ou Melbourne.",
+        "Immense île-continent de l'hémisphère Sud, patrie emblématique des kangourous et des koalas."
+      ],
+      "reponse": "L'Australie",
+      "explication": "Sixième plus grand pays du monde par sa superficie, l'Australie occupe un continent entier entre l'océan Indien et l'océan Pacifique. Sa biodiversité exceptionnelle, riche en marsupiaux et en monotrèmes, résulte d'un isolement géographique très ancien. Canberra fut choisie en 1908 comme capitale de compromis entre les deux métropoles rivales de Sydney et Melbourne.",
+      "moyen_mnemotechnique": "Australis signifie « du Sud » : la grande terre australe."
+    },
+    {
+      "categorie": "Arts",
+      "indices": [
+        "Avant de se consacrer pleinement au dessin et à la peinture à vingt-sept ans, il exerça comme marchand d'art puis comme prédicateur auprès des mineurs du Borinage.",
+        "Sa correspondance abondante, principalement adressée à son frère cadet Théo, constitue un témoignage bouleversant sur sa vie et sa recherche esthétique.",
+        "Installé à Arles en 1888 dans la « Maison jaune », il vécut une brève et tumultueuse colocation artistique avec Paul Gauguin.",
+        "Peintre postimpressionniste néerlandais, célèbre pour ses « Tournesols » et « La Nuit étoilée », mort à Auvers-sur-Oise en 1890."
+      ],
+      "reponse": "Vincent van Gogh",
+      "explication": "En une décennie d'activité créatrice intense, Vincent van Gogh (1853-1890) réalisa plus de huit cents tableaux et un millier de dessins. Son emploi audacieux des couleurs complémentaires et sa touche nerveuse tourbillonnante ont profondément influencé l'expressionnisme et le fauvisme au début du XXe siècle.",
+      "moyen_mnemotechnique": "De la toile jaune d'Arles aux Tournesols, la couleur vibrante signe van Gogh."
+    },
+    {
+      "categorie": "Histoire",
+      "indices": [
+        "Cet événement décisif fut précipité par une annonce imprécise formulée en direct lors d'une conférence de presse par le porte-parole Günter Schabowski.",
+        "Dans la nuit du 9 au 10 novembre 1989, des milliers de citoyens se pressèrent aux postes-frontières, dont celui de Bornholmer Straße.",
+        "Il ouvrit directement la voie à la réunification allemande, officiellement proclamée le 3 octobre de l'année suivante.",
+        "Épisode emblématique de la fin de la Guerre froide, durant lequel la population abattit la barrière divisant la capitale allemande depuis 1961."
+      ],
+      "reponse": "La chute du mur de Berlin",
+      "explication": "Érigé dans la nuit du 12 au 13 août 1961 par la République démocratique allemande pour endiguer l'exode vers l'Ouest, le mur de Berlin demeura pendant vingt-huit ans le symbole le plus concret du Rideau de fer. Sa chute pacifique le 9 novembre 1989 précipita l'effondrement du bloc soviétique en Europe centrale et orientale.",
+      "moyen_mnemotechnique": "Le 9/11/89 : la date charnière où le rideau de béton est tombé."
     },
     {
       "categorie": "Sport",
       "indices": [
-        "Repéré très jeune par le joueur Waldemar de Brito, je signai mon premier contrat professionnel à l'âge de quinze ans au club de Santos.",
-        "Auteur d'un but spectaculaire en finale au stade Råsunda de Solna en 1958, je demeure le plus jeune buteur de l'histoire d'une finale de Coupe du monde.",
-        "Ma carrière fut jalonnée par plus d'un millier de buts officiels et non officiels, le millième étant inscrit sur penalty au stade Maracanã en 1969.",
-        "Surnommé « Le Roi », je suis le seul footballeur de l'histoire à avoir remporté trois Coupes du monde, en 1958, 1962 et 1970, avec le Brésil."
+        "Créée en 1903 par le journaliste Henri Desgrange pour stimuler les ventes du quotidien « L'Auto », sa première édition fut remportée par Maurice Garin.",
+        "Depuis 1919, le leader de son classement général endosse une tunique distinctive inspirée de la couleur du papier du journal fondateur.",
+        "Exceptionnellement achevée à Nice en 2024 à cause des Jeux olympiques, son arrivée finale se juge traditionnellement sur l'avenue des Champs-Élysées depuis 1975.",
+        "Plus prestigieuse course cycliste par étapes au monde, disputée chaque année au mois de juillet sur les routes de l'Hexagone."
       ],
-      "reponse": "Pelé",
-      "explication": "De son vrai nom Edson Arantes do Nascimento, Pelé marqua l'histoire du football par son génie technique, sa vision du jeu et sa longévité exceptionnelle. Fidèle presque toute sa carrière au Santos FC avant une fin de parcours au New York Cosmos, il fut désigné « Athlète du siècle » par le CIO en 1999.",
-      "moyen_mnemotechnique": "3 étoiles mondiales (58, 62, 70) pour un seul Roi du football : Pelé."
-    },
-    {
-      "categorie": "Mythologie",
-      "indices": [
-        "Fils mortel d'Alcmène né à Thèbes, j'étouffai dès mon berceau deux serpents envoyés par une déesse jalouse pour me tuer.",
-        "Formé à la musique par Linos et à l'archerie par Eurytos, je fus frappé d'une crise de folie qui me poussa à expier mon crime auprès du roi Eurysthée.",
-        "Armé de ma massue d'olivier et vêtu de la dépouille du lion de Némée, j'accomplis au fil de mes errances les célèbres exploits qui m'ouvrirent l'Olympe.",
-        "Héros majeur de la mythologie grecque, connu chez les Romains sous le nom d'Hercule, je suis resté célèbre pour mes douze travaux."
-      ],
-      "reponse": "Héraclès",
-      "explication": "Fils de Zeus et d'Alcmène, Héraclès porte paradoxalement un nom qui signifie « gloire d'Héra », la déesse qui ne cessa pourtant de le poursuivre de sa haine. Du lion de Némée à la capture de Cerbère aux Enfers, ses douze travaux constituent l'un des cycles épiques les plus fameux de l'Antiquité.",
-      "moyen_mnemotechnique": "Héraclès est grec (avec le suffixe -clès, comme Périclès ou Sophocle) ; Hercule est son équivalent romain."
+      "reponse": "Le Tour de France",
+      "explication": "Devenu l'un des événements sportifs les plus suivis au monde, le Tour de France parcourt chaque été quelque trois mille cinq cents kilomètres répartis en une vingtaine d'étapes de plaine, de contre-la-montre et de haute montagne. Le maillot jaune, apparu en 1919 sur les épaules d'Eugène Christophe, reste le trophée symbolique le plus convoité du cyclisme sur route.",
+      "moyen_mnemotechnique": "Le journal L'Auto était imprimé sur papier jaune, d'où le maillot du leader."
     }
   ]
 }

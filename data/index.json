@@ -1,6 +1,11 @@
 {
   "sessions": [
     {
+      "date": "2026-12-28",
+      "titre": "Édition du 28 décembre 2026 : des carrefours de l'Histoire aux horizons du savoir",
+      "file": "data/archives/2026-12-28.json"
+    },
+    {
       "date": "2026-12-27",
       "titre": "Édition du 27 décembre 2026 : Des splendeurs carolingiennes aux sommets du patrimoine mondial",
       "file": "data/archives/2026-12-27.json"
