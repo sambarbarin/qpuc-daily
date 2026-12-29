@@ -66,7 +66,7 @@
       "moyen_mnemotechnique": "Bolt signifie éclair en anglais, idéal pour le sprinter le plus rapide de l'histoire."
     },
     {
-      "categorie": "Anatomie",
+      "categorie": "Sciences",
       "question": "Quel organe pair de l'appareil respiratoire humain est logé dans la cavité thoracique et assure les échanges gazeux entre l'air et le sang?",
       "reponse": "Le poumon",
       "explication": "Les poumons permettent d'absorber le dioxygène nécessaire aux cellules et d'éliminer le dioxyde de carbone rejeté par l'organisme.",
@@ -127,28 +127,28 @@
       "description": "Questions portant sur des éléments métalliques identifiables par leurs propriétés et symboles.",
       "questions": [
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel métal précieux inaltérable, de symbole Pt et de numéro atomique 78, est couramment utilisé en bijouterie et dans les pots catalytiques?",
           "reponse": "Le platine",
           "explication": "Le platine est un métal de transition dense, résistant à la corrosion et extrêmement prisé dans l'industrie chimique et le luxe.",
           "moyen_mnemotechnique": "Platine a pour symbole Pt (les deux premières lettres du mot)."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel métal léger et très résistant à la corrosion, de symbole Ti, porte le nom des géants de la mythologie grecque?",
           "reponse": "Le titane",
           "explication": "Découvert en 1791, le titane est largement utilisé dans l'aéronautique et la médecine pour la fabrication de prothèses.",
           "moyen_mnemotechnique": "Titane fait référence aux Titans de la mythologie pour sa grande solidité."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel métal précieux brillant de symbole Ag possède la meilleure conductivité thermique et électrique de tous les métaux?",
           "reponse": "L'argent",
           "explication": "L'argent vient du latin argentum qui a également donné le symbole chimique Ag.",
           "moyen_mnemotechnique": "Ag comme Argentum."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel métal alcalin très réactif au contact de l'eau porte le symbole Na et forme le sel de table lorsqu'il est associé au chlore?",
           "reponse": "Le sodium",
           "explication": "Le symbole Na vient du latin natrium. Le chlorure de sodium (NaCl) est le composant principal du sel alimentaire.",
@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Personnage historique",
+      "categorie": "Histoire",
       "indices": [
         "Je suis un homme d'État nord-américain du XIXe siècle dont la présidence a été marquée par une guerre civile dévastatrice.",
         "Grand orateur, j'ai prononcé le célèbre discours de Gettysburg en 1863 pour honorer les soldats tombés au combat.",
@@ -239,7 +239,7 @@
       "moyen_mnemotechnique": "Lincoln est le 16e président, associé au chapeau haut-de-forme et à l'abolition de l'esclavage."
     },
     {
-      "categorie": "Monument",
+      "categorie": "Arts",
       "indices": [
         "Inaugurée à la fin du XIXe siècle pour célébrer le centenaire de la Révolution française, je fus la plus haute structure au monde pendant 41 ans.",
         "Mon concepteur est un ingénieur dijonnais renommé qui a également conçu le viaduc de Garabit.",
@@ -263,7 +263,7 @@
       "moyen_mnemotechnique": "Monte-Cristo évoque l'île italienne où est caché le trésor d'Edmond Dantès."
     },
     {
-      "categorie": "Zoologie",
+      "categorie": "Sciences",
       "indices": [
         "Je suis un oiseau marin de grande taille vivant exclusivement dans le continent le plus froid du globe.",
         "Capable de plonger à plus de 500 mètres de profondeur pour chasser des poissons, je ne peux absolument pas voler.",
@@ -299,7 +299,7 @@
       "moyen_mnemotechnique": "9 novembre 1989 (9/11/89) : la nuit de l'ouverture du mur."
     },
     {
-      "categorie": "Instrument de musique",
+      "categorie": "Musique",
       "indices": [
         "Instrument à vent de la famille des bois, je suis fabriqué le plus souvent en bois d'ébène et muni de clés en métal.",
         "Mon invention au début du XVIIIe siècle à Nuremberg par Johann Christoph Denner dérive du chalumeau.",

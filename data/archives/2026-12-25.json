@@ -66,7 +66,7 @@
       "moyen_mnemotechnique": "Bolt signifie 'éclair' en anglais : il court à la vitesse de l'éclair."
     },
     {
-      "categorie": "Biologie",
+      "categorie": "Sciences",
       "question": "Quel organe du corps humain, situé dans l'hypochondre gauche, joue un rôle clé dans l'immunité et la destruction des globules rouges usés ?",
       "reponse": "La rate",
       "explication": "La rate filtre le sang, recycle le fer contenu dans l'hémoglobine des globules rouges âgés et sert de réservoir pour les cellules immunitaires.",
@@ -127,28 +127,28 @@
       "description": "Propriétés et histoire de métaux remarquables",
       "questions": [
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel métal précieux jaune et inoxydable a pour symbole chimique Au, dérivé de son nom latin 'aurum' ?",
           "reponse": "L'or",
           "explication": "L'or est un métal de transition exceptionnellement ductile et malléable, étalon historique de valeur monétaire.",
           "moyen_mnemotechnique": "Au = Aurum, la couleur de l'aurore dorée."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel métal, liquide à température et pression ambiantes, porte le symbole Hg et était autrefois nommé 'vif-argent' ?",
           "reponse": "Le mercure",
           "explication": "Hg provient du grec hydrargyrum (eau argentée). Il s'agit du seul métal pur liquide dans les conditions normales de température et de pression.",
           "moyen_mnemotechnique": "Mercure coule vite comme le dieu messager aux pieds ailés."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel métal blanc argenté, de symbole Ti et de numéro atomique 22, est réputé pour sa légèreté et sa résistance exceptionnelle à la corrosion ?",
           "reponse": "Le titane",
           "explication": "Nommé d'après les Titans mythologiques en raison de sa formidable résistance mécanique, le titane est très utilisé dans l'aéronautique.",
           "moyen_mnemotechnique": "Une force de Titan pour un métal ultraléger."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel métal ductile et malléable, de numéro atomique 50 et de symbole Sn, entre avec le cuivre dans la composition du bronze ?",
           "reponse": "L'étain",
           "explication": "Le mot étain vient du bas-latin stannum (Sn). Allié au cuivre, il forme le bronze, premier alliage métallique forgé par l'humanité.",
@@ -195,28 +195,28 @@
       "description": "Maîtres de la peinture romantique européenne du XIXe siècle",
       "questions": [
         {
-          "categorie": "Beaux-Arts",
+          "categorie": "Arts",
           "question": "Quel peintre français a immortalisé la révolution des Trois Glorieuses dans son célèbre tableau 'La Liberté guidant le peuple' en 1830 ?",
           "reponse": "Eugène Delacroix",
           "explication": "Chef de file de l'école romantique française, Delacroix privilégie la couleur vibrante et le mouvement par opposition au néoclassicisme d'Ingres.",
           "moyen_mnemotechnique": "La croix levée au combat : Delacroix et sa Liberté au drapeau tricolore."
         },
         {
-          "categorie": "Beaux-Arts",
+          "categorie": "Arts",
           "question": "Quel peintre français est l'auteur du saisissant tableau 'Le Radeau de La Méduse', exposé au Salon de 1819 ?",
           "reponse": "Théodore Géricault",
           "explication": "Géricault a étudié des cadavres à l'hôpital pour peindre avec un réalisme tragique les naufragés de la frégate La Méduse.",
           "moyen_mnemotechnique": "Géricault a fait surgir le chaos du naufrage."
         },
         {
-          "categorie": "Beaux-Arts",
+          "categorie": "Arts",
           "question": "Quel peintre allemand est l'auteur de la célèbre toile romantique 'Le Voyageur contemplant une mer de nuages', peinte en 1818 ?",
           "reponse": "Caspar David Friedrich",
           "explication": "Friedrich est la figure de proue du romantisme allemand, célèbre pour ses personnages vus de dos contemplant des paysages infinis et mystiques.",
           "moyen_mnemotechnique": "Friedrich peint la paix froide et mystique des cimes embrumées."
         },
         {
-          "categorie": "Beaux-Arts",
+          "categorie": "Arts",
           "question": "Quel peintre britannique, maître de la lumière atmosphérique, a peint 'Le Dernier Voyage du Téméraire' et 'Pluie, Vapeur et Vitesse' ?",
           "reponse": "Joseph Mallord William Turner",
           "explication": "Précurseur de l'impressionnisme par sa dissolution des formes dans la lumière et la couleur, Turner est surnommé le 'peintre de la lumière'.",
@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Monument",
+      "categorie": "Arts",
       "indices": [
         "Inauguré en 1931 sur le mont Corcovado à plus de 700 mètres au-dessus du niveau de la mer.",
         "Sculpté par le Français Paul Landowski avec l'ingénieur brésilien Heitor da Silva Costa.",
@@ -251,7 +251,7 @@
       "moyen_mnemotechnique": "Trafalgar : Nelson gagne au large de Cadix mais y trépasse."
     },
     {
-      "categorie": "Personnalité historique",
+      "categorie": "Histoire",
       "indices": [
         "Né à Ajaccio en 1769, il s'illustre d'abord au siège de Toulon en 1793 en tant que capitaine d'artillerie.",
         "Il prend le pouvoir lors du coup d'État du 18 Brumaire et promulgue le Code civil en 1804.",
@@ -275,7 +275,7 @@
       "moyen_mnemotechnique": "B 612, la rose et le mouton : la signature du Petit Prince."
     },
     {
-      "categorie": "Astronomie",
+      "categorie": "Sciences",
       "indices": [
         "Sixième planète à partir du Soleil, cette géante gazeuse est la deuxième plus massive du système solaire.",
         "Sa densité moyenne est inférieure à celle de l'eau, ce qui signifie qu'elle flotterait dans une baignoire géante.",
@@ -287,7 +287,7 @@
       "moyen_mnemotechnique": "Saturne porte une couronne d'anneaux pour son statut de géante."
     },
     {
-      "categorie": "Musique classique",
+      "categorie": "Musique",
       "indices": [
         "Composée en 1824 et créée à Vienne, elle intègre un chœur final sur un poème de Friedrich von Schiller.",
         "Son auteur était alors totalement sourd lors de la première représentation triomphale.",
@@ -311,7 +311,7 @@
       "moyen_mnemotechnique": "Le Rhin arrose le pays rhénan et finit en mer du Nord."
     },
     {
-      "categorie": "Opéra",
+      "categorie": "Musique",
       "indices": [
         "Créé au Caire en 1871 pour célébrer l'inauguration de l'Opéra khédival après le percement du canal de Suez.",
         "Le compositeur italien Giuseppe Verdi y intègre la triomphale 'Marche des trompettes'.",

@@ -38,14 +38,14 @@
       "moyen_mnemotechnique": "Scorsese s'associe historiquement aux rôles majeurs de Robert De Niro."
     },
     {
-      "categorie": "Musique classique",
+      "categorie": "Musique",
       "question": "Quel compositeur baroque italien a composé le recueil de douze concertos 'L'Estro armonico' ainsi que 'Les Quatre Saisons' ?",
       "reponse": "Antonio Vivaldi",
       "explication": "Surnommé le 'Prêtre roux', Antonio Vivaldi est le maître incontesté du concerto baroque à Venise.",
       "moyen_mnemotechnique": "Vivaldi fait vibrer les Quatre Saisons à Venise."
     },
     {
-      "categorie": "Beaux-Arts",
+      "categorie": "Arts",
       "question": "Quel peintre espagnol du Siècle d'or est l'auteur du célèbre chef-d'œuvre 'Les Ménines', conservé au musée du Prado ?",
       "reponse": "Diego Vélasquez",
       "explication": "Peintre officiel de la cour de Philippe IV, Diego Vélasquez a peint 'Les Ménines' en 1656, chef-d'œuvre de mise en abyme picturale.",
@@ -93,28 +93,28 @@
       "description": "L'histoire des affrontements maritimes majeurs de l'Antiquité à l'époque contemporaine.",
       "questions": [
         {
-          "categorie": "Histoire militaire",
+          "categorie": "Histoire",
           "question": "En 1805, au large de quel cap espagnol la flotte franco-espagnole de Villeneuve fut-elle anéantie par l'amiral Horatio Nelson ?",
           "reponse": "Le cap Trafalgar",
           "explication": "La bataille de Trafalgar, disputée le 21 octobre 1805, assura l'hégémonie navale britannique pour plus d'un siècle.",
           "moyen_mnemotechnique": "Trafalgar : Nelson y meurt mais triomphe."
         },
         {
-          "categorie": "Histoire militaire",
+          "categorie": "Histoire",
           "question": "En 480 avant J.-C., dans quel détroit maritime la flotte grecque commandée par Thémistocle écrasa-t-elle l'armada perse de Xerxès Ier ?",
           "reponse": "Salamine",
           "explication": "La bataille de Salamine opposa la flotte perse aux trières grecques, dont l'agilité dans un passage étroit fut décisive.",
           "moyen_mnemotechnique": "Salamine : la ruse de Thémistocle dans le goulet marin."
         },
         {
-          "categorie": "Histoire militaire",
+          "categorie": "Histoire",
           "question": "En 1571, dans le golfe de Patras, quelle coalition chrétienne menée par Don Juan d'Autriche a défait la flotte ottomane ?",
           "reponse": "La Sainte-Ligue",
           "explication": "La bataille de Lépante vit s'affronter galères ottomanes et chrétiennes réunies sous l'égide de la Sainte-Ligue promue par Pie V.",
           "moyen_mnemotechnique": "Lépante : la Sainte-Ligue stoppe l'avancée maritime ottomane."
         },
         {
-          "categorie": "Histoire militaire",
+          "categorie": "Histoire",
           "question": "En juin 1942, quelle bataille aéronavale du Pacifique a vu les États-Unis couler quatre porte-avions de la marine impériale japonaise ?",
           "reponse": "La bataille de Midway",
           "explication": "Grâce au décryptage des codes japonais, la flotte de l'US Navy infligea une perte irrémédiable aux forces aéronavales nippones autour de l'atoll de Midway.",
@@ -195,28 +195,28 @@
       "description": "Les grandes créations et compositeurs lyriques de la péninsule italienne.",
       "questions": [
         {
-          "categorie": "Musique classique",
+          "categorie": "Musique",
           "question": "Quel maître de l'opéra italien a composé 'La Traviata', 'Rigoletto' et 'Le Trouvère' ?",
           "reponse": "Giuseppe Verdi",
           "explication": "Verdi est la figure de proue du Risorgimento et le compositeur lyrique le plus populaire d'Italie au XIXe siècle.",
           "moyen_mnemotechnique": "Viva V.E.R.D.I. : acronyme patriote et maître de l'opéra."
         },
         {
-          "categorie": "Musique classique",
+          "categorie": "Musique",
           "question": "Quel compositeur italien a créé l'opéra 'Le Barbier de Séville' en 1816 en seulement quelques semaines ?",
           "reponse": "Gioachino Rossini",
           "explication": "Rossini a révolutionné le bel canto et l'opera buffa avec sa vivacité orchestrale légendaire, avant de composer 'Guillaume Tell'.",
           "moyen_mnemotechnique": "Le crescendo rossinien dans Figaro."
         },
         {
-          "categorie": "Musique classique",
+          "categorie": "Musique",
           "question": "Quel opéra inachevé de Giacomo Puccini, situé dans une Chine légendaire, contient le célébrissime air 'Nessun dorma' ?",
           "reponse": "Turandot",
           "explication": "Puccini mourut en 1924 avant d'achever Turandot, dont la fin fut complétée par Franco Alfano.",
           "moyen_mnemotechnique": "La princesse Turandot veille pendant que 'personne ne dort'."
         },
         {
-          "categorie": "Musique classique",
+          "categorie": "Musique",
           "question": "Quel compositeur de la Renaissance et du premier baroque a composé 'L'Orfeo' en 1607 à Mantoue, considéré comme le premier grand chef-d'œuvre de l'histoire de l'opéra ?",
           "reponse": "Claudio Monteverdi",
           "explication": "Claudio Monteverdi a défini les bases du théâtre musical moderne en unissant polyphonie madrilène et monodie expressive.",
@@ -299,7 +299,7 @@
       "moyen_mnemotechnique": "Corleone, Coppola et Marlon Brando composent la trilogie du Parrain."
     },
     {
-      "categorie": "Beaux-Arts",
+      "categorie": "Arts",
       "indices": [
         "Achevé vers 1504 après trois années de labeur acharné, ce bloc de marbre de Carrare avait été délaissé par le sculpteur Agostino di Duccio.",
         "Haute de plus de cinq mètres avec son socle, cette statue colossale incarnait la liberté républicaine de Florence face aux tyrans.",

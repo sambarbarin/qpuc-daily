@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Célébrité",
+      "categorie": "Histoire",
       "indices": [
         "Je suis un astronome et physicien italien né à Pise en 1564.",
         "J'ai perfectionné la lunette astronomique pour observer les lunes de Jupiter et les phases de Vénus.",
@@ -239,7 +239,7 @@
       "moyen_mnemotechnique": "Associer la tour de Pise à la ville natale de Galilée."
     },
     {
-      "categorie": "Monument",
+      "categorie": "Arts",
       "indices": [
         "Je suis un chef-d'œuvre de l'architecture gothique situé sur l'île de la Cité à Paris.",
         "Sa construction a débuté au XIIe siècle sous l'impulsion de l'évêque Maurice de Sully.",
@@ -263,7 +263,7 @@
       "moyen_mnemotechnique": "Victor Frankenstein est le créateur et non le monstre."
     },
     {
-      "categorie": "Invention",
+      "categorie": "Sciences",
       "indices": [
         "Brevetée au milieu du XIXe siècle aux États-Unis, je révolutionne la confection textile.",
         "Je fonctionne grâce à un mécanisme liant un fil d'aiguille et un fil de canette.",
@@ -275,7 +275,7 @@
       "moyen_mnemotechnique": "Penser au point de couture mécanique entraîné par la canette."
     },
     {
-      "categorie": "Animal",
+      "categorie": "Sciences",
       "indices": [
         "Je suis un oiseau marin adapté à la vie aquatique appartenant à la famille des sphéniscidés.",
         "Incapable de voler dans les airs, je vis principalement dans l'hémisphère sud et en Antarctique.",
@@ -311,7 +311,7 @@
       "moyen_mnemotechnique": "Fleurs coupées orientées vers le soleil peintes en jaune pur."
     },
     {
-      "categorie": "Pays",
+      "categorie": "Géographie",
       "indices": [
         "Je suis un État insulaire composé de plus de 6 800 îles le long de l'océan Pacifique.",
         "Surnommé le pays du Soleil-Levant, ma monnaie nationale est le yen.",

@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Monuments",
+      "categorie": "Arts",
       "indices": [
         "Édifice de marbre blanc achevé vers 1648 sur la rive sud de la rivière Yamuna...",
         "Commandé par l'empereur moghol Shah Jahan en mémoire de son épouse défunte Mumtaz...",
@@ -239,7 +239,7 @@
       "moyen_mnemotechnique": "Taj Mahal associe l'Inde au marbre blanc parfait."
     },
     {
-      "categorie": "Peinture",
+      "categorie": "Arts",
       "indices": [
         "Peint sur un panneau de bois de peuplier au tout début du XVIe siècle...",
         "Célèbre pour la technique du sfumato et l'atmosphère mystérieuse de son paysage de fond...",
@@ -251,7 +251,7 @@
       "moyen_mnemotechnique": "La Joconde sourit toujours au Louvre."
     },
     {
-      "categorie": "Architecture",
+      "categorie": "Arts",
       "indices": [
         "Construit au Ier siècle de notre ère pour franchir le Gardon et alimenter Nîmes en eau...",
         "Composé de trois niveaux d'arches superposées atteignant près de 49 mètres de hauteur...",
@@ -263,7 +263,7 @@
       "moyen_mnemotechnique": "Le pont du Gard franchit la rivière Gardon dans le Gard."
     },
     {
-      "categorie": "Histoire de France",
+      "categorie": "Histoire",
       "indices": [
         "Souverain ayant accédé au trône à l'âge de quatre ans sous la régence de sa mère Anne d'Autriche...",
         "Mon règne de 72 ans et 110 jours est le plus long enregistré dans l'histoire de France...",
@@ -275,7 +275,7 @@
       "moyen_mnemotechnique": "Louis XIV = Soleil = Versailles."
     },
     {
-      "categorie": "Patrimoine français",
+      "categorie": "Géographie",
       "indices": [
         "Érigée sur le Champ-de-Mars à Paris pour célébrer le centenaire de la Révolution française lors de l'Exposition universelle de 1889...",
         "Conçue par les ingénieurs Maurice Koechlin et Émile Nouguier avant le rachat de son brevet...",
@@ -287,7 +287,7 @@
       "moyen_mnemotechnique": "Gustave Eiffel a donné son nom à la grande Tour en fer de Paris."
     },
     {
-      "categorie": "Zoologie",
+      "categorie": "Sciences",
       "indices": [
         "Félidé du genre Panthera dont le mâle arbore une imposante crinière entourant sa tête...",
         "Vivant principalement dans les savanes d'Afrique subsaharienne et dans la forêt de Gir en Inde...",
@@ -299,7 +299,7 @@
       "moyen_mnemotechnique": "Le Lion porte la couronne royale avec sa crinière."
     },
     {
-      "categorie": "Astronomie",
+      "categorie": "Sciences",
       "indices": [
         "Astre situé à une distance moyenne de 384 400 kilomètres de la Terre...",
         "Responsable principale du phénomène des marées par l'effet de son attraction gravitationnelle...",

@@ -7,6 +7,9 @@ on:
     paths:
       - 'index.html'
       - 'app.js'
+      - 'manifest.webmanifest'
+      - 'icon.svg'
+      - 'sw.js'
       - 'data/**'
       - '.github/workflows/deploy-pages.yml'
   workflow_run:
@@ -35,7 +38,7 @@ jobs:
       - name: Préparation de l'archive Pages (artifact.tar)
         run: |
           mkdir -p _site/data
-          cp index.html app.js _site/
+          cp index.html app.js manifest.webmanifest icon.svg sw.js _site/
           cp -r data/* _site/data/
           tar --dereference --hard-dereference -cvf artifact.tar -C _site .
 

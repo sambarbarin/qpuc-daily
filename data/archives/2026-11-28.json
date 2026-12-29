@@ -66,7 +66,7 @@
       "moyen_mnemotechnique": "6 pays européens majeurs du rugby du Nord = 6 Nations."
     },
     {
-      "categorie": "Astronomie",
+      "categorie": "Sciences",
       "question": "Quelle lune glacée de Saturne est célèbre pour ses géysers de vapeur d'eau éjectés depuis son océan sous-glaciaire au pôle Sud ?",
       "reponse": "Encelade",
       "explication": "Découverte en 1789 par William Herschel, Encelade est l'un des objets les plus réfléchissants du système solaire et un candidat majeur pour la recherche de vie extraterrestre.",
@@ -93,7 +93,7 @@
       "description": "Questions sur la géographie et l'histoire des grands phares de la planète.",
       "questions": [
         {
-          "categorie": "Histoire antique",
+          "categorie": "Histoire",
           "question": "Quel phare de l'Antiquité, construit sur une île face à l'Égypte, figurait parmi les Sept Merveilles du monde ?",
           "reponse": "Le phare d'Alexandrie",
           "explication": "Érigé au IIIe siècle av. J.-C. sous la dynastie ptolémaïque, il servit de guide aux marins pendant plus d'un millénaire avant d'être détruit par des séismes.",
@@ -107,14 +107,14 @@
           "moyen_mnemotechnique": "Ouessant = Ouest extrême de la Bretagne."
         },
         {
-          "categorie": "Patrimoine",
+          "categorie": "Histoire",
           "question": "Quel phare situé à l'embouchure de la Gironde est le plus ancien de France encore en activité et est classé à l'UNESCO ?",
           "reponse": "Le phare de Cordouan",
           "explication": "Surnommé le Versailles des mers, le phare de Cordouan a été construit entre 1584 et 1611 à l'initiative d'Henri III puis d'Henri IV.",
           "moyen_mnemotechnique": "Cordouan = Roi des phares (Versailles de la mer)."
         },
         {
-          "categorie": "Histoire maritime",
+          "categorie": "Histoire",
           "question": "Quel ingénieur britannique a conçu en 1698 la toute première tour en bois du célèbre phare d'Eddystone ?",
           "reponse": "Henry Winstanley",
           "explication": "Henry Winstanley périt tragiquement dans son propre phare lors de la Grande Tempête de 1703 qui détruisit entièrement la structure.",
@@ -127,28 +127,28 @@
       "description": "Questions sur le grand répertoire lyrique italien du XIXe et XXe siècle.",
       "questions": [
         {
-          "categorie": "Musique classique",
+          "categorie": "Musique",
           "question": "Quel compositeur romantique italien est l'auteur des opéras emblématiques \"La Traviata\" et \"Rigoletto\" ?",
           "reponse": "Giuseppe Verdi",
           "explication": "Verdi est la figure centrale de l'opéra italien du XIXe siècle, symbole culturel et politique du Risorgimento.",
           "moyen_mnemotechnique": "Verdi = Viva V.E.R.D.I. (symbole de l'Italie)."
         },
         {
-          "categorie": "Musique lyrique",
+          "categorie": "Musique",
           "question": "Dans quel opéra inachevé de Giacomo Puccini entend-on le célébrissime air pour ténor \"Nessun dorma\" ?",
           "reponse": "Turandot",
           "explication": "Se déroulant en Chine, cet opéra raconte l'histoire du prince Calaf cherchant à conquérir le cœur de la cruelle princesse Turandot.",
           "moyen_mnemotechnique": "Turandot = Nessun dorma."
         },
         {
-          "categorie": "Musique classique",
+          "categorie": "Musique",
           "question": "Quel malicieux personnage principal donne son nom à l'opéra \"Le Barbier de Séville\" de Gioachino Rossini ?",
           "reponse": "Figaro",
           "explication": "Valet rusé et inventif, Figaro aide le comte Almaviva à séduire la jeune Rosine malgré l'opposition du docteur Bartolo.",
           "moyen_mnemotechnique": "Figaro = Le Barbier."
         },
         {
-          "categorie": "Musique lyrique",
+          "categorie": "Musique",
           "question": "Quel opéra bel cantiste tragique composé par Vincenzo Bellini en 1831 contient la célèbre prière \"Casta Diva\" ?",
           "reponse": "Norma",
           "explication": "Norma retrace l'histoire d'une grande prêtresse druidique en Gaule romaine déchirée entre son devoir et son amour secret pour un Romain.",
@@ -195,7 +195,7 @@
       "description": "Questions relatives à l'identification des éléments chimiques et des pionniers de la matière.",
       "questions": [
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel gas noble ultra-léger, identifié d'abord dans le spectre du Soleil en 1868, porte le symbole He ?",
           "reponse": "L'hélium",
           "explication": "L'hélium a été détecté par l'astronome Jules Janssen lors d'une éclipse solaire avant d'être isolé sur Terre par William Ramsay.",
@@ -209,14 +209,14 @@
           "moyen_mnemotechnique": "Lavoisier = Rien ne se perd, tout se transforme."
         },
         {
-          "categorie": "Histoire des sciences",
+          "categorie": "Sciences",
           "question": "Quel physicien britannique a identifié en 1766 l'élément hydrogène, qu'il appelait alors « air inflammable » ?",
           "reponse": "Henry Cavendish",
           "explication": "Cavendish est également resté célèbre pour son expérience de 1798 ayant permis de mesurer la masse volumique moyenne de la Terre.",
           "moyen_mnemotechnique": "Cavendish = Air inflammable (Hydrogène)."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel métalloïde toxique de numéro atomique 33 a été isolé vers 1250 par le savant médiéval Albert le Grand ?",
           "reponse": "L'arsenic",
           "explication": "Longtemps utilisé comme poison redoutable (« la poudre de succession »), l'arsenic possède le symbole chimique As.",
@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Personnalité scientifique",
+      "categorie": "Sciences",
       "indices": [
         "J'ai reçu le prix Nobel de physique en 1903 conjointement avec mon époux et Henri Becquerel.",
         "D'origine polonaise, j'ai mené la majeure partie de mes travaux de recherche en France à la Sorbonne.",
@@ -239,7 +239,7 @@
       "moyen_mnemotechnique": "Marie Curie = Radium + Double Prix Nobel."
     },
     {
-      "categorie": "Patrimoine mondial",
+      "categorie": "Géographie",
       "indices": [
         "Construite au XVe siècle sous le règne de l'empereur Pachacútec, je suis perchée à 2 430 mètres d'altitude.",
         "Mes vestiges archéologiques ont été révélés au monde occidental en 1911 par l'explorateur américain Hiram Bingham.",
@@ -251,7 +251,7 @@
       "moyen_mnemotechnique": "Machu Picchu = Cité inca au Pérou."
     },
     {
-      "categorie": "Littérature jeunesse",
+      "categorie": "Littérature",
       "indices": [
         "Mon récit débute par un dessin de serpent boa ayant avalé un éléphant, que les adultes prennent pour un chapeau.",
         "Publié à New York en 1943, mon livre a été traduit dans plus de 500 langues et dialectes à travers le monde.",
@@ -263,7 +263,7 @@
       "moyen_mnemotechnique": "Petit Prince = Astéroïde B 612 et Saint-Exupéry."
     },
     {
-      "categorie": "Histoire contemporaine",
+      "categorie": "Histoire",
       "indices": [
         "J'ai pris un tournant décisif dans la nuit du 9 au 10 novembre 1989 à la suite d'une annonce du porte-parole Günter Schabowski.",
         "Mon élément central était une fortification de 155 kilomètres de long érigée à partir d'août 1961.",
@@ -275,7 +275,7 @@
       "moyen_mnemotechnique": "Chute du mur = Berlin 1989."
     },
     {
-      "categorie": "Peinture",
+      "categorie": "Arts",
       "indices": [
         "Conservée au musée du Mauritshuis à La Haye, cette peinture à l'huile sur toile date d'environ 1665.",
         "Surnommée parfois « La Joconde du Nord », cette œuvre est un tronie représentant une jeune femme coiffée d'un turban oriental.",
@@ -287,7 +287,7 @@
       "moyen_mnemotechnique": "Jeune Fille à la perle = Vermeer et La Haye."
     },
     {
-      "categorie": "Musique et Instruments",
+      "categorie": "Musique",
       "indices": [
         "Descendant de la chalemie médiévale, je suis un instrument à vent de la famille des bois à perce conique.",
         "Dans le conte musical \"Pierre et le Loup\" de Sergueï Prokofiev, mon timbre incarne le personnage du Canard.",
@@ -299,7 +299,7 @@
       "moyen_mnemotechnique": "Hautbois = Donneur du \"La\" et timbre du Canard."
     },
     {
-      "categorie": "Zoologie",
+      "categorie": "Sciences",
       "indices": [
         "Possédant le plus gros cerveau de tout le règne animal, je suis le plus grand prédateur à dents vivant sur Terre.",
         "Je suis capable d'effectuer des plongées apnéiques à plus de 2 000 mètres de profondeur pour chasser des calamars géants.",
@@ -311,7 +311,7 @@
       "moyen_mnemotechnique": "Cachalot = Moby Dick et plongeur profond."
     },
     {
-      "categorie": "Mythologie grecque",
+      "categorie": "Mythologie",
       "indices": [
         "Fils du Titan Japet et de l'Océanide Clymène, mon nom grec signifie « celui qui réfléchit à l'avance ».",
         "Pour avoir trompé Zeus lors du partage du sacrifice de Mékoné, j'ai subi le châtiment du mont Caucase.",

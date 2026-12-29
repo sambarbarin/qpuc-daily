@@ -66,7 +66,7 @@
       "moyen_mnemotechnique": "Phelps commence par P comme la 'Palme' de la natation."
     },
     {
-      "categorie": "Anatomie",
+      "categorie": "Sciences",
       "question": "Quel organe musculaire creux à quatre cavités assure la circulation sanguine par contractions régulières chez l'être humain ?",
       "reponse": "Le cœur",
       "explication": "Situé dans le médiastin, le cœur pompe environ 5 litres de sang par minute au repos, propulsant le sang oxygéné vers les organes et le sang désoxygéné vers les poumons.",
@@ -239,7 +239,7 @@
       "moyen_mnemotechnique": "Fuji = Point culminant du Japon (Japon / Fuji)."
     },
     {
-      "categorie": "Architecture & Histoire",
+      "categorie": "Histoire",
       "indices": [
         "Index 1 (4 pts) : Ingénieur spécialiste des charpentes métalliques, j'ai conçu le viaduc de Garabit dans le Cantal.",
         "Index 2 (3 pts) : J'ai conçu la structure porteuse interne en fer forgé de la Statue de la Liberté installée à New York.",
@@ -251,7 +251,7 @@
       "moyen_mnemotechnique": "Eiffel = La Tour et l'Armature de la Liberté."
     },
     {
-      "categorie": "Musique lyrique",
+      "categorie": "Musique",
       "indices": [
         "Index 1 (4 pts) : Créé au théâtre La Fenice de Venise en mars 1853, cet opéra est une adaptation théâtrale de 'La Dame aux camélias'.",
         "Index 2 (3 pts) : L'héroïne tragique de cet ouvrage lyrique est la courtisane parisienne Violetta Valéry.",
@@ -275,7 +275,7 @@
       "moyen_mnemotechnique": "Mendeleïev = Tableau de Mendeleïev / Chimie."
     },
     {
-      "categorie": "Arts plastiques",
+      "categorie": "Arts",
       "indices": [
         "Index 1 (4 pts) : Nous formons un ensemble d'environ 250 peintures à l'huile réalisées durant les trente dernières années de la vie de notre auteur.",
         "Index 2 (3 pts) : Huit grandes compositions murales uniques sont exposées de manière permanente dans deux salles ovales du musée de l'Orangerie à Paris.",
@@ -299,7 +299,7 @@
       "moyen_mnemotechnique": "Serena = Sœur de Venus et reine des 23 Grand Chelem."
     },
     {
-      "categorie": "Histoire & Patrimoine",
+      "categorie": "Histoire",
       "indices": [
         "Index 1 (4 pts) : Connu à l'origine sous le nom d'Amphithéâtre Flavien, ma construction débute sous l'empereur Vespasien en 70 apr. J.-C.",
         "Index 2 (3 pts) : Pouvant accueillir jusqu'à 50 000 spectateurs, j'étais le théâtre de combats de gladiateurs et de chasses d'animaux sauvages.",

@@ -127,28 +127,28 @@
       "description": "Questions sur les lunes et corps célestes en orbite autour des planètes du système solaire.",
       "questions": [
         {
-          "categorie": "Astronomie",
+          "categorie": "Sciences",
           "question": "Quel est le nom du seul satellite naturel de la Terre ?",
           "reponse": "La Lune",
           "explication": "La Lune est le cinquième plus grand satellite du système solaire et le seul corps céleste hors de la Terre visité par l'humain.",
           "moyen_mnemotechnique": "C'est notre unique compagnon nocturne observable à l'œil nu."
         },
         {
-          "categorie": "Astronomie",
+          "categorie": "Sciences",
           "question": "Quel est le plus grand satellite naturel de Jupiter et de tout le système solaire ?",
           "reponse": "Ganymède",
           "explication": "Découvert par Galilée en 1610, Ganymède est plus grand que la planète Mercure et possède son propre champ magnétique.",
           "moyen_mnemotechnique": "Ganymède est le 'Géant' parmi les lunes joviennes."
         },
         {
-          "categorie": "Astronomie",
+          "categorie": "Sciences",
           "question": "Quel satellite de Saturne possède une atmosphère dense et des lacs d'hydrocarbures liquides ?",
           "reponse": "Titan",
           "explication": "Titan est la seule lune connue possédant une atmosphère épaisse constituée principalement de diazote, avec de la pluie et des lacs de méthane.",
           "moyen_mnemotechnique": "Titan porte un nom titanesque car c'est la plus grosse lune de Saturne."
         },
         {
-          "categorie": "Astronomie",
+          "categorie": "Sciences",
           "question": "Quel satellite majeur d'Uranus porte le nom de la reine des fées dans 'Le Songe d'une nuit d'été' de Shakespeare ?",
           "reponse": "Titania",
           "explication": "Titania est le plus grand satellite d'Uranus. Toutes les lunes d'Uranus portent le nom de personnages de William Shakespeare ou d'Alexander Pope.",
@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Personnage historique",
+      "categorie": "Histoire",
       "indices": [
         "Née vers 1412 à Domrémy, j'affirme entendre dès l'âge de treize ans les voix célestes de Saint Michel et de Sainte Catherine.",
         "Reçue par le dauphin Charles VII à Chinon en 1429, j'obtiens une armée et parviens à faire lever le siège d'Orléans.",
@@ -263,7 +263,7 @@
       "moyen_mnemotechnique": "Pensez au domaine de Nohant et aux romans champêtres signés du prénom masculin George."
     },
     {
-      "categorie": "Musique classique",
+      "categorie": "Musique",
       "indices": [
         "Né en 1685 à Eisenach en Thuringe, je suis issu d'une vaste lignée de musiciens et j'exerce comme organiste à Weimar et Cöthen.",
         "Nommé cantor à l'église Saint-Thomas de Leipzig en 1723, j'y compose chaque semaine des cantates religieuses.",
@@ -275,7 +275,7 @@
       "moyen_mnemotechnique": "Bach est le maître ultime du contrepoint baroque et du Clavier bien tempéré."
     },
     {
-      "categorie": "Astronomie",
+      "categorie": "Sciences",
       "indices": [
         "Recherchée théoriquement par Percival Lowell dès la fin du XIXe siècle, je suis observée pour la première fois en 1930 par Clyde Tombaugh.",
         "Possédant cinq satellites connus dont Charon, mon orbite très excentrique me rapproche parfois du Soleil plus que Neptune.",
@@ -287,7 +287,7 @@
       "moyen_mnemotechnique": "Pluton a perdu son statut de 9e planète principale en 2006."
     },
     {
-      "categorie": "Peinture",
+      "categorie": "Arts",
       "indices": [
         "Peintre et sculpteur espagnol né en 1904 à Figueras en Catalogne, je me rapproche du groupe des surréalistes parisiens en 1929.",
         "Théoricien de la méthode d'exploration artistique dite 'paranoïaque-critique', je suis célèbre pour mes moustaches extravagantes.",
@@ -299,7 +299,7 @@
       "moyen_mnemotechnique": "Les montres molles et la moustache relevée sont les signatures indiscutables de Dalí."
     },
     {
-      "categorie": "Architecture",
+      "categorie": "Arts",
       "indices": [
         "Initiée en 1163 sous l'impulsion de l'évêque Maurice de Sully, ma construction sur l'île de la Cité s'étend sur près de deux siècles.",
         "Joyau de l'architecture gothique, mes deux tours carrées en façade culminent à 69 mètres de hauteur et abritent d'imposantes cloches.",
@@ -311,7 +311,7 @@
       "moyen_mnemotechnique": "Cathédrale gothique de l'île de la Cité rendue immortelle par Victor Hugo."
     },
     {
-      "categorie": "Anatomie",
+      "categorie": "Sciences",
       "indices": [
         "Organe musculaire creux pesant environ 300 grammes, je suis situé au centre de la cage thoracique dans le médiastin.",
         "Divisé en quatre cavités distinctes comprenant deux oreillettes et deux ventricules, je suis irrigué par les artères coronaires.",

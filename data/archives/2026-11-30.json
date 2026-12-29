@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Personnage historique",
+      "categorie": "Histoire",
       "indices": [
         "Né à Épinal en 1858, je suis considéré comme l'un des pères fondateurs de la sociologie française moderne.",
         "J'ai théorisé les concepts majeurs de fait social, d'anomie et de solidarité mécanique ou organique.",
@@ -239,7 +239,7 @@
       "moyen_mnemotechnique": "Durkheim a fondé la Durabilité de la sociologie."
     },
     {
-      "categorie": "Patrimoine mondial",
+      "categorie": "Géographie",
       "indices": [
         "Située sur une colline surplombant la ville espagnole de Grenade, je suis une majestueuse cité palatiale nasride.",
         "Mon enceinte abrite la cour des Lions, la salle des Abencérages et les splendides jardins de la Generalife.",
@@ -311,7 +311,7 @@
       "moyen_mnemotechnique": "Ulysse accomplit une Odyssée de dix ans pour revoir Ithaque."
     },
     {
-      "categorie": "Chimie / Matière",
+      "categorie": "Sciences",
       "indices": [
         "Élément chimique précieux de symbole Au et de numéro atomique 79, je suis un métal de transition particulièrement inaltérable.",
         "Ductile et malléable, je ne me dissous naturellement que dans un mélange d'acides appelé l'eau régale.",

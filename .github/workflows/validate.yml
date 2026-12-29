@@ -1,0 +1,74 @@
+name: 3. Validation (CI)
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'scripts/**'
+      - 'data/**'
+      - 'index.html'
+      - 'app.js'
+      - 'manifest.webmanifest'
+      - 'sw.js'
+      - '.github/workflows/**'
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout du dépôt
+        uses: actions/checkout@v4
+
+      - name: Configuration de Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Installation de pydantic
+        run: pip install --quiet pydantic google-genai
+
+      - name: Validation Python & données JSON
+        run: |
+          python -m py_compile scripts/generate_quiz.py
+          python - <<'EOF'
+          import json, pathlib, sys
+          sys.path.insert(0, str(pathlib.Path("scripts").resolve()))
+          import generate_quiz as gq
+
+          data_dir = pathlib.Path("data")
+          latest = json.loads((data_dir / "questions.json").read_text("utf-8"))
+          check = gq.validate_session(latest, check_quality=False)
+          assert not check["fatal_errors"], f"questions.json invalide : {check['fatal_errors']}"
+
+          idx = json.loads((data_dir / "index.json").read_text("utf-8"))
+          sessions = idx.get("sessions", [])
+          assert len(sessions) > 0, "index.json vide"
+          for s in sessions:
+              assert pathlib.Path(s["file"]).exists(), f"Archive manquante : {s['file']}"
+
+          world = json.loads((data_dir / "world.json").read_text("utf-8"))
+          assert len(world) == 195, f"world.json attendu 195 pays, trouvé {len(world)}"
+
+          manifest = json.loads(pathlib.Path("manifest.webmanifest").read_text("utf-8"))
+          assert manifest.get("name"), "manifest.webmanifest invalide"
+
+          print(f"OK : questions.json valide, {len(sessions)} archives indexées, {len(world)} pays.")
+          EOF
+
+      - name: Validation syntaxe JavaScript
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Vérification app.js et sw.js
+        run: |
+          node --check app.js
+          node --check sw.js

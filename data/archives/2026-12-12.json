@@ -66,7 +66,7 @@
       "moyen_mnemotechnique": "Six pays européens du ballon ovale forment le Tournoi des Six Nations."
     },
     {
-      "categorie": "Anatomie",
+      "categorie": "Sciences",
       "question": "Quel organe glandulaire situé derrière l'estomac sécrète à la fois le suc pancréatique et des hormones vitales comme l'insuline et le glucagon ?",
       "reponse": "Le pancréas",
       "explication": "Le pancréas est une glande amphicrine : sa fonction exocrine aide à la digestion tandis que sa fonction endocrine régule rigoureusement la glycémie sanguine via les îlots de Langerhans.",
@@ -127,28 +127,28 @@
       "description": "Les éléments non-métalliques de la dix-septième colonne du tableau périodique",
       "questions": [
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel gaz jaune verdâtre très réactif et toxique, de numéro atomique 9 et de symbole F, est le plus électronégatif de tous les éléments ?",
           "reponse": "Le fluor",
           "explication": "Le fluor réagit spontanément avec la quasi-totalité des corps simples, y compris le verre et certains gaz nobles. On le retrouve dans les dentifrices sous forme d'ions fluorure.",
           "moyen_mnemotechnique": "Fluor commence par F comme 'Forte' électronégativité, le numéro 1 en attraction électronique."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel halogène de numéro atomique 17, utilisé historiquement comme gaz de combat sous le nom de bertholite, sert massivement à la désinfection des eaux ?",
           "reponse": "Le chlore",
           "explication": "Isolé par Carl Wilhelm Scheele en 1774, le chlore est un gaz suffoquant jaune-vert à l'origine de l'eau de Javel découverte par Claude-Louis Berthollet.",
           "moyen_mnemotechnique": "Chlore évoque l'odeur caractéristique de l'eau de la piscine."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel halogène de symbole Br et de numéro atomique 35 est l'un des deux seuls corps simples liquides à température et pression ambiantes avec le mercure ?",
           "reponse": "Le brome",
           "explication": "Découvert par Antoine-Jérôme Balard en 1826, le brome est un liquide dense d'une couleur brun-rougeâtre fétide qui émet des vapeurs suffocantes.",
           "moyen_mnemotechnique": "Le Brome est Brun et Brûlant sous forme liquide."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel halogène solide de numéro atomique 53, produisant de spectaculaires vapeurs violettes par sublimation, est essentiel au bon fonctionnement de la glande thyroïde ?",
           "reponse": "L'iode",
           "explication": "Son nom vient du grec 'iodes' qui signifie violet. Une carence en iode provoque l'apparition d'un goitre ou des retards de développement autrefois appelés crétinisme.",
@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Personnalité historique",
+      "categorie": "Histoire",
       "indices": [
         "Premier lord de l'Amirauté lors de la Première Guerre mondiale, j'ai subi le désastre militaire des Dardanelles.",
         "Lauréat du prix Nobel de littérature en 1953 pour mes écrits historiques, je fus un orateur d'exception.",
@@ -239,7 +239,7 @@
       "moyen_mnemotechnique": "Associer Churchill au célèbre 'V' de la victoire et au cigare de combat."
     },
     {
-      "categorie": "Géographie urbaine",
+      "categorie": "Géographie",
       "indices": [
         "Bordée par la mer de Marmara et la mer Noire, je suis traversée par la Corne d'Or.",
         "Anciennement connue sous les noms de Byzance puis de Constantinople, j'ai été la capitale de l'Empire byzantin puis de l'Empire ottoman.",
@@ -263,7 +263,7 @@
       "moyen_mnemotechnique": "Don Quichotte charge les moulins à vent avec sa lance."
     },
     {
-      "categorie": "Anatomie",
+      "categorie": "Sciences",
       "indices": [
         "Situé dans l'hypochondre gauche sous le diaphragme, mon parenchyme est divisé en pulpe rouge et pulpe blanche.",
         "Je joue un rôle clé dans l'immunité adaptative et sers de principal réservoir de plaquettes sanguines.",
@@ -275,7 +275,7 @@
       "moyen_mnemotechnique": "La rate épure le sang et son ablation fait courir comme un dératé."
     },
     {
-      "categorie": "Architecture et Monuments",
+      "categorie": "Arts",
       "indices": [
         "Érigé sous la supervision du sculpteur Phidias au Ve siècle avant notre ère sur des plans d'Ictinos et Callicratès, je suis un chef-d'œuvre de l'ordre dorique.",
         "Ayant servi d'église chrétienne puis de mosquée, j'ai été gravement endommagé en 1687 par l'explosion d'un dépôt de poudre lors d'un siège vénitien.",
@@ -287,7 +287,7 @@
       "moyen_mnemotechnique": "Parthénon = Parthénos (la Vierge), grand temple sommital de l'Acropole."
     },
     {
-      "categorie": "Beaux-Arts",
+      "categorie": "Arts",
       "indices": [
         "Né à Malaga en 1881 et mort à Mougins en 1973, j'ai traversé des périodes créatives qualifiées de bleue puis de rose.",
         "En 1907, ma toile novatrice représentant cinq prostituées de Barcelone marque une rupture radicale avec la perspective classique.",
@@ -299,7 +299,7 @@
       "moyen_mnemotechnique": "Picasso = Cubisme, périodes bleue et rose, et le chef-d'œuvre engagé Guernica."
     },
     {
-      "categorie": "Histoire diplomatique",
+      "categorie": "Histoire",
       "indices": [
         "Négocié par le 'Conseil des Quatre' composé de Clemenceau, Lloyd George, Wilson et Orlando, je fus préparé pendant six mois.",
         "Signé exactement cinq ans après l'attentat de Sarajevo dans la même ville où fut proclamé l'Empire allemand en 1871, je crée la Société des Nations.",
@@ -311,7 +311,7 @@
       "moyen_mnemotechnique": "Galerie des Glaces à Versailles : là où la Grande Guerre est officiellement scellée."
     },
     {
-      "categorie": "Astronomie",
+      "categorie": "Sciences",
       "indices": [
         "Planète gazeuse géante, je possède le champ magnétique le plus intense et le plus étendu de tout le système planétaire.",
         "Ma période de rotation sur moi-même est la plus rapide de toutes les planètes, s'effectuant en un peu moins de dix heures.",

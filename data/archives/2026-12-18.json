@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Architecture et Patrimoine",
+      "categorie": "Arts",
       "indices": [
         "Érigé au XVIIe siècle dans la ville d'Agra sur ordre de l'empereur moghol Shâh Jahân, mon chantier mobilisa plus de vingt mille artisans venus de toute l'Asie.",
         "Joyau de marbre blanc immaculé flanqué de quatre minarets, j'intègre des incrustations complexes de pierres semi-précieuses formant des motifs floraux et calligraphiques.",
@@ -239,7 +239,7 @@
       "moyen_mnemotechnique": "Taj Mahal rime avec Mumtaz Mahal, pour qui cette merveille d'Agra fut consacrée."
     },
     {
-      "categorie": "Physique et Chimie",
+      "categorie": "Sciences",
       "indices": [
         "Née à Varsovie en 1867, j'ai dû m'exiler en France pour poursuivre des études supérieures scientifiques interdites aux femmes dans mon pays natal.",
         "Mes travaux pionniers sur le rayonnement de l'uranium et de la pechblende m'ont permis d'isoler avec mon époux deux nouveaux éléments chimiques fondamentaux.",
@@ -251,7 +251,7 @@
       "moyen_mnemotechnique": "Curie a 'guéri' la science des préjugés en décrochant deux prix Nobel majeurs."
     },
     {
-      "categorie": "Littérature mondiale",
+      "categorie": "Littérature",
       "indices": [
         "Publié en 1897 sous forme de roman épistolaire comprenant journaux intimes, télégrammes et coupures de presse, mon action débute dans les forêts brumeuses de Transylvanie.",
         "Mon auteur irlandais s'est inspiré du folklore des Carpates ainsi que de la figure historique du voïvode sanguinaire Vlad III l'Empaleur.",
@@ -263,7 +263,7 @@
       "moyen_mnemotechnique": "Dracula : 'D' comme dents acérées et sang ('cla' comme clarté fuie)."
     },
     {
-      "categorie": "Géographie et Astronomie",
+      "categorie": "Géographie",
       "indices": [
         "Situé dans la province d'Antofagasta, je suis délimité à l'est par la haute cordillère des Andes et à l'ouest par la chaîne de la Côte bordant le courant de Humboldt.",
         "Considéré par les climatologues comme le désert non polaire le plus aride de la planète, certaines de mes stations météo n'ont jamais enregistré la moindre goutte de pluie.",
@@ -275,7 +275,7 @@
       "moyen_mnemotechnique": "Atacama : 'A-sec-ama', le désert le plus sec du monde au Chili."
     },
     {
-      "categorie": "Histoire médiévale",
+      "categorie": "Histoire",
       "indices": [
         "Couronné à Rome le jour de Noël de l'an 800 par le pape Léon III, j'ai restauré la dignité impériale en Occident plus de trois siècles après la chute de Rome.",
         "Fils de Pépin le Bref et souverain carolingien, j'ai mené plus de cinquante campagnes militaires contre les Saxons, les Lombards, les Avars et les Sarrasins.",
@@ -287,7 +287,7 @@
       "moyen_mnemotechnique": "Carolus Magnus = Grand Charles = Charlemagne couronné en 800 tout rond."
     },
     {
-      "categorie": "Beaux-Arts",
+      "categorie": "Arts",
       "indices": [
         "Exposée au musée d'Orsay, je suis une huile sur toile de moyen format peinte à la fin du XIXe siècle dans la chambre d'un asile près de Saint-Rémy-de-Provence.",
         "Mon ciel nocturne tourbillonnant est dominé par onze étoiles incandescents et un croissant de lune vibrant d'un jaune d'or incandescent.",
@@ -299,7 +299,7 @@
       "moyen_mnemotechnique": "Van Gogh a peint ses angoisses célestes dans les remous de 'La Nuit étoilée'."
     },
     {
-      "categorie": "Histoire moderne",
+      "categorie": "Histoire",
       "indices": [
         "Fille de l'empereur François Ier et de l'impératrice Marie-Thérèse d'Autriche, mon union matrimoniale en 1770 devait sceller la réconciliation franco-autrichienne.",
         "Installée au Petit Trianon et au Hameau de la Reine, j'y fuyais l'étiquette pesante de la cour, m'attirant les foudres des pamphlétaires qui m'ont affublée du sobriquet de 'Madame Déficit'.",
@@ -311,7 +311,7 @@
       "moyen_mnemotechnique": "Marie-Antoinette : de Vienne à Versailles, puis le destin tragique de la guillotine."
     },
     {
-      "categorie": "Biologie et Anatomie",
+      "categorie": "Sciences",
       "indices": [
         "Composé d'environ 86 milliards de neurones interconnectés par des trillions de synapses, je consomme à moi seul près de 20 % de l'énergie métabolique du corps humain.",
         "Baigné dans le liquide céphalo-rachidien et protégé par trois méninges ainsi que par la boîte crânienne, je me divise en deux hémisphères reliés par le corps calleux.",

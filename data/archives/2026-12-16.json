@@ -66,7 +66,7 @@
       "moyen_mnemotechnique": "Lewis a des ailes d'or aux pieds."
     },
     {
-      "categorie": "Anatomie",
+      "categorie": "Sciences",
       "question": "Quel est le plus volumineux des organes internes du corps humain, responsable de la sécrétion de la bile ?",
       "reponse": "Le foie",
       "explication": "Le foie est une usine métabolique essentielle qui assure plus de 500 fonctions vitales, notamment la détoxification du sang et la production de bile.",
@@ -127,28 +127,28 @@
       "description": "Les éléments chimiques appartenant au groupe 17 du tableau périodique.",
       "questions": [
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel élément chimique le plus électronégatif du tableau périodique porte le symbole F et le numéro atomique 9 ?",
           "reponse": "Le fluor",
           "explication": "Le fluor est un gaz jaune pâle extrêmement réactif. Ses composés sont largement utilisés dans l'hygiène dentaire et l'industrie.",
           "moyen_mnemotechnique": "F = Fluor = Fluide dentaire."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel halogène de symbole Cl et de numéro atomique 17 est couramment utilisé pour désinfecter l'eau des piscines ?",
           "reponse": "Le chlore",
           "explication": "Isolé par Carl Wilhelm Scheele en 1774, le chlore est un gaz verdâtre étouffant, indispensable à la production d'eau potable et d'eau de Javel.",
           "moyen_mnemotechnique": "Cl = Chlore = Clair comme l'eau des piscines."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel est le seul élément non-métallique liquide à température ambiante, de symbole Br et de couleur rouge-brun ?",
           "reponse": "Le brome",
           "explication": "Découvert par Antoine-Jérôme Balard en 1826, le brome dégage des vapeurs suffocantes qui lui ont valu son nom dérivé du grec bromos signant puanteur.",
           "moyen_mnemotechnique": "Br = Brome = Brun et Brûlant."
         },
         {
-          "categorie": "Chimie",
+          "categorie": "Sciences",
           "question": "Quel halogène solide de couleur violet-noir, de symbole I et de numéro atomique 53, est essentiel au fonctionnement de la thyroïde ?",
           "reponse": "L'iode",
           "explication": "Découvert par Bernard Courtois dans les cendres d'algues marines, l'iode se sublime en une vapeur violette remarquable lorsqu'on le chauffe.",
@@ -161,28 +161,28 @@
       "description": "Les grands chefs-d'œuvre du théâtre classique du XVIIe siècle.",
       "questions": [
         {
-          "categorie": "Théâtre",
+          "categorie": "Littérature",
           "question": "Quelle tragédie de Racine créée en 1667 raconte le dilemme de la veuve d'Hector pressée d'épouser Pyrrhus pour sauver son fils ?",
           "reponse": "Andromaque",
           "explication": "Cette pièce illustre la chaîne amoureuse tragique typiquement racinienne : Oreste aime Hermione qui aime Pyrrhus qui aime Andromaque qui aime Hector.",
           "moyen_mnemotechnique": "Andromaque = Amour impossible après Troie."
         },
         {
-          "categorie": "Théâtre",
+          "categorie": "Littérature",
           "question": "Dans quelle tragédie de 1677 l'épouse de Thésée brûle-t-elle d'une passion coupable pour son beau-fils Hippolyte ?",
           "reponse": "Phèdre",
           "explication": "Sommet du théâtre classique français, Phèdre explore la culpabilité, la fatalité et les ravages d'une passion ravageuse insoumise à la raison.",
           "moyen_mnemotechnique": "Phèdre souffre pour Hippolyte."
         },
         {
-          "categorie": "Théâtre",
+          "categorie": "Littérature",
           "question": "Quelle pièce de Racine met en scène l'empereur Néron empoisonnant le fils légitime de Claude pour assurer son pouvoir ?",
           "reponse": "Britannicus",
           "explication": "Créée en 1669, la pièce dépeint la naissance politique d'un monstre, montrant la détérioration morale progressive du jeune empereur Néron.",
           "moyen_mnemotechnique": "Britannicus subit le venin de Néron."
         },
         {
-          "categorie": "Théâtre",
+          "categorie": "Littérature",
           "question": "Quelle tragédie de 1670 met en scène l'empereur Titus contraint par la raison d'État de renoncer à la reine de Judée qu'il aime ?",
           "reponse": "Bérénice",
           "explication": "Chef-d'œuvre de sobriété dramatique, la pièce est célèbre pour son ton élégiaque et sa formule 'invitus invitam' (contre son gré, contre le sien).",
@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Personnage historique",
+      "categorie": "Histoire",
       "indices": [
         "J'ai été exécutée sur le bûcher à Rouen en 1431 à l'âge de 19 ans.",
         "Surnommée la Pucelle d'Orléans, j'ai affirmé avoir entendu des voix célestes.",
@@ -239,7 +239,7 @@
       "moyen_mnemotechnique": "Pucelle d'Orléans = Jeanne d'Arc."
     },
     {
-      "categorie": "Patrimoine architectural",
+      "categorie": "Arts",
       "indices": [
         "Mon domaine comporte une célèbre Galerie des Glaces longue de 73 mètres.",
         "Transformé par l'architecte Louis Le Vau et le jardinier André Le Nôtre.",
@@ -251,7 +251,7 @@
       "moyen_mnemotechnique": "Galerie des Glaces + Le Nôtre = Versailles."
     },
     {
-      "categorie": "Zoologie",
+      "categorie": "Sciences",
       "indices": [
         "Mon petit naît d'une taille minuscule n'excédant pas 150 grammes et totalement rose.",
         "Je suis un mammifère de l'ordre des carnivores bien que mon régime soit végétarien.",
@@ -263,7 +263,7 @@
       "moyen_mnemotechnique": "Bambou + Noir et Blanc = Panda."
     },
     {
-      "categorie": "Physique",
+      "categorie": "Sciences",
       "indices": [
         "J'ai obtenu le prix Nobel de physique en 1921 pour mon explication de l'effet photoélectrique.",
         "Mon nom est à jamais associé à l'équation d'équivalence masse-énergie E=mc².",
@@ -275,7 +275,7 @@
       "moyen_mnemotechnique": "E=mc² = Einstein."
     },
     {
-      "categorie": "Littérature mondiale",
+      "categorie": "Littérature",
       "indices": [
         "Mon auteur est l'écrivain espagnol Miguel de Cervantes.",
         "Mon fidèle compagnon et écuyer se nomme Sancho Panza.",
@@ -311,7 +311,7 @@
       "moyen_mnemotechnique": "Stradivarius fabrique des violons d'exception."
     },
     {
-      "categorie": "Histoire de France",
+      "categorie": "Histoire",
       "indices": [
         "Cet événement survenu à Paris s'est soldé par l'exécution du gouverneur Bernard-René Jordan de Launay.",
         "Il a conduit à la démolition d'une forteresse médiévale servant de prison royale.",

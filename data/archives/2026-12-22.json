@@ -66,7 +66,7 @@
       "moyen_mnemotechnique": "Carl Lewis égale King Carl, roi du 100 mètres et de la longueur."
     },
     {
-      "categorie": "Biologie",
+      "categorie": "Sciences",
       "question": "Quel organe du corps humain en forme de haricot est chargé de filtrer le sang pour produire l'urine ?",
       "reponse": "Le rein",
       "explication": "Le corps humain possède généralement deux reins, qui assurent la régulation de l'eau, des électrolytes et l'élimination des déchets métaboliques.",
@@ -195,28 +195,28 @@
       "description": "Questions consacrées aux missions lunaires habitées développées par la NASA.",
       "questions": [
         {
-          "categorie": "Histoire des sciences",
+          "categorie": "Sciences",
           "question": "Quel astronome et pilote américain est devenu le premier homme à marcher sur la Lune le 21 juillet 1969 ?",
           "reponse": "Neil Armstrong",
           "explication": "Commandant de la mission Apollo 11, Neil Armstrong a prononcé la phrase historique : 'C'est un petit pas pour l'homme, un bond géant pour l'humanité'.",
           "moyen_mnemotechnique": "Armstrong : l'homme au bras fort qui a posé le premier pied sur la Lune."
         },
         {
-          "categorie": "Histoire des sciences",
+          "categorie": "Sciences",
           "question": "Quel est le nom précis de la mission spatiale de la NASA qui a réussi le premier atterrissage lunaire habité en 1969 ?",
           "reponse": "Apollo 11",
           "explication": "Lancée le 16 juillet 1969 par la fusée Saturn V, Apollo 11 transportait Neil Armstrong, Buzz Aldrin et Michael Collins.",
           "moyen_mnemotechnique": "Le chiffre 11 marque le premier succès d'alunissage habité de la série Apollo."
         },
         {
-          "categorie": "Histoire des sciences",
+          "categorie": "Sciences",
           "question": "Quel astronaute américain a rejoint Neil Armstrong sur la surface lunaire, devenant le deuxième homme à fouler le sol de la Lune ?",
           "reponse": "Buzz Aldrin",
           "explication": "Pilote du module lunaire Eagle, Buzz Aldrin est descendu sur la mer de la Tranquillité quelques minutes après Neil Armstrong.",
           "moyen_mnemotechnique": "Buzz Aldrin a accompagné Armstrong en faisant le 'buzz' mondial."
         },
         {
-          "categorie": "Histoire des sciences",
+          "categorie": "Sciences",
           "question": "Quelle mission lunaire de 1970 a subi l'explosion d'un réservoir d'oxygène et a réussi à ramener son équipage sain et sauf grâce à la formule 'Houston, we've had a problem' ?",
           "reponse": "Apollo 13",
           "explication": "Considérée comme un 'échec réussi', la mission Apollo 13 a contourné la Lune sans y atterrir pour préserver la vie des trois astronautes à bord.",
@@ -239,7 +239,7 @@
       "moyen_mnemotechnique": "La langue française est familièrement désignée comme la 'langue de Molière'."
     },
     {
-      "categorie": "Monuments",
+      "categorie": "Arts",
       "indices": [
         "Mausolée de marbre blanc construit sur la rive droite de la rivière Yamuna...",
         "Édifié entre 1631 et 1648 sur ordre de l'empereur moghol Shah Jahan...",
@@ -251,7 +251,7 @@
       "moyen_mnemotechnique": "Taj Mahal se trouve en Inde et signifie 'Palais de la Couronne'."
     },
     {
-      "categorie": "Zoologie",
+      "categorie": "Sciences",
       "indices": [
         "Mammifère de l'ordre des carnivores bien qu'il soit quasi exclusivement végétarien...",
         "Endémique des montagnes du centre de la Chine et doté d'un faux pouce adaptatif...",
@@ -263,7 +263,7 @@
       "moyen_mnemotechnique": "Panda équivaut à gros ours noir et blanc mangeur de bambou."
     },
     {
-      "categorie": "Peinture",
+      "categorie": "Arts",
       "indices": [
         "Artiste peintre français né à Ornans en Franche-Comté en 1819...",
         "Chef de file incontesté du mouvement réaliste en peinture au XIXe siècle...",
@@ -287,7 +287,7 @@
       "moyen_mnemotechnique": "Le pays de la feuille d'érable et du sirop d'érable."
     },
     {
-      "categorie": "Opéra",
+      "categorie": "Musique",
       "indices": [
         "Opéra-comique en quatre actes créé le 3 mars 1875 au théâtre de l'Opéra-Comique...",
         "Ses livrettistes se sont inspirés d'une nouvelle éponyme de Prosper Mérimée...",
@@ -311,7 +311,7 @@
       "moyen_mnemotechnique": "Berlin 1989 marque la destruction du 'Mur de la honte'."
     },
     {
-      "categorie": "Anatomie",
+      "categorie": "Sciences",
       "indices": [
         "Organe digestif en forme de J situé sous le diaphragme dans la cavité abdominale...",
         "Il sécrète du sueur gastrique acide contenant de la pepsine pour traiter le bol alimentaire...",

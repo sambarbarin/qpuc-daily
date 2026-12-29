@@ -66,14 +66,14 @@
       "moyen_mnemotechnique": "Pérec égale le doublé historique 200 m-400 m à Atlanta en 1996."
     },
     {
-      "categorie": "Biologie",
+      "categorie": "Sciences",
       "question": "Quels organes thoraciques paires assurent l'hématose en enrichissant le sang en oxygène et en en éliminant le dioxyde de carbone ?",
       "reponse": "Les poumons",
       "explication": "Les poumons constituent le centre du système respiratoire chez les vertébrés répirant de l'air. L'échange gazeux se produit dans les alvéoles pulmonaires.",
       "moyen_mnemotechnique": "Poumons = Pneumonie = Échange gazeux et respiration."
     },
     {
-      "categorie": "Astronomie",
+      "categorie": "Sciences",
       "question": "Quelle quatrième planète du système solaire doit sa couleur rouge caractéristique à la présence d'oxyde de fer à sa surface ?",
       "reponse": "Mars",
       "explication": "Mars est une planète tellurique environ deux fois plus petite que la Terre. Elle possède deux satellites naturels, Phobos et Deimos.",
@@ -227,7 +227,7 @@
   ],
   "face_a_face": [
     {
-      "categorie": "Patrimoine / Géographie",
+      "categorie": "Géographie",
       "indices": [
         "Érigé sur un îlot rocheux granitique dans une baie balayée par des marées parmi les plus fortes d'Europe, mon site est inscrit au patrimoine mondial de l'UNESCO.",
         "Sa statue dorée de l'archange saint Michel domine le sommet de son abbatiale à plus de 150 mètres de hauteur.",
@@ -251,7 +251,7 @@
       "moyen_mnemotechnique": "Darwin = Beagle, Galápagos et Sélection naturelle."
     },
     {
-      "categorie": "Peinture / Art",
+      "categorie": "Arts",
       "indices": [
         "Peinte à l'huile sur un panneau de bois de peuplier au début du XVIe siècle, je suis conservée au musée du Louvre derrière un verre blindé.",
         "Le paysage en arrière-plan utilise la technique picturale du sfumato développée par mon créateur.",
@@ -263,7 +263,7 @@
       "moyen_mnemotechnique": "Mona Lisa = La Joconde de Léonard de Vinci."
     },
     {
-      "categorie": "Littérature / Aviation",
+      "categorie": "Littérature",
       "indices": [
         "Pionnier de la Compagnie générale aéropostale, j'ai piloté des avions au-dessus du désert du Sahara et des Andes.",
         "Pendant la Seconde Guerre mondiale, mon avion Lockheed P-38 Lightning s'est abîmé en mer Méditerranée lors d'une mission de reconnaissance en 1944.",
@@ -287,7 +287,7 @@
       "moyen_mnemotechnique": "Everest = Toit du monde (8 848 mètres)."
     },
     {
-      "categorie": "Littérature / Théâtre",
+      "categorie": "Littérature",
       "indices": [
         "Acteur et actionnaire de la troupe de théâtre The King's Men, j'ai fait construire le théâtre du Globe sur les rives de la Tamise.",
         "Mon œuvre poétique comprend un célèbre recueil de 154 sonnets publiés en 1609.",
@@ -299,7 +299,7 @@
       "moyen_mnemotechnique": "Shakespeare = Le Barde de Stratford-upon-Avon (Hamlet, Roméo et Juliette)."
     },
     {
-      "categorie": "Philosophie / Mathématiques",
+      "categorie": "Sciences",
       "indices": [
         "Je suis considéré comme l'un des fondateurs du rationalisme moderne et de la géométrie analytique grâce au repère cartésien.",
         "Mon ouvrage majeur de 1637 s'intitule Discours de la méthode pour bien conduire sa raison.",

@@ -1,6 +1,7 @@
 let quizData = null;
 let currentSourceFile = "data/questions.json";
 let isViewingArchive = false;
+let archiveSessions = [];
 
 let state = {
   date: null,
@@ -42,6 +43,10 @@ document.addEventListener("DOMContentLoaded", async () => {
 
   await loadArchiveIndex();
   await loadQuiz("data/questions.json", false);
+
+  if ("serviceWorker" in navigator && (location.protocol === "https:" || location.protocol === "http:")) {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+  }
 });
 
 // --- ICONES & BADGES VISUELS PAR CATEGORIE ---
@@ -111,43 +116,70 @@ function toggleSound() {
 }
 
 // --- GESTION DES ARCHIVES & SELECTEUR DE DATE ---
-function setupArchiveControls() {
-  const selector = document.getElementById("archive-selector");
-  if (selector) {
-    selector.addEventListener("change", async (e) => {
-      const val = e.target.value;
-      if (val === "latest") {
-        await loadQuiz("data/questions.json", false);
-      } else {
-        await loadQuiz(val, true);
-      }
-    });
+function syncArchiveSelectors(value) {
+  ["archive-selector", "archive-selector-mobile"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el && el.value !== value) el.value = value;
+  });
+}
+
+async function handleArchiveSelection(val) {
+  syncArchiveSelectors(val);
+  if (val === "latest") {
+    await loadQuiz("data/questions.json", false);
+  } else {
+    await loadQuiz(val, true);
   }
+}
+
+async function loadRandomArchive() {
+  if (archiveSessions.length === 0) return;
+  const currentDate = quizData?.date_generation;
+  const pool = archiveSessions.filter((s) => s.date !== currentDate);
+  const candidates = pool.length > 0 ? pool : archiveSessions;
+  const pick = candidates[Math.floor(Math.random() * candidates.length)];
+  await handleArchiveSelection(pick.file);
+}
+
+function setupArchiveControls() {
+  ["archive-selector", "archive-selector-mobile"].forEach((id) => {
+    const selector = document.getElementById(id);
+    if (selector) {
+      selector.addEventListener("change", (e) => handleArchiveSelection(e.target.value));
+    }
+  });
+
+  ["random-archive-btn", "random-archive-btn-mobile"].forEach((id) => {
+    const btn = document.getElementById(id);
+    if (btn) btn.addEventListener("click", loadRandomArchive);
+  });
 
   const backBtn = document.getElementById("back-to-latest-btn");
   if (backBtn) {
-    backBtn.addEventListener("click", async () => {
-      if (selector) selector.value = "latest";
-      await loadQuiz("data/questions.json", false);
-    });
+    backBtn.addEventListener("click", () => handleArchiveSelection("latest"));
   }
 }
 
 async function loadArchiveIndex() {
-  const selector = document.getElementById("archive-selector");
-  if (!selector) return;
+  const selectors = ["archive-selector", "archive-selector-mobile"]
+    .map((id) => document.getElementById(id))
+    .filter(Boolean);
+  if (selectors.length === 0) return;
+
   try {
     const res = await fetch(`data/index.json?t=${Date.now()}`);
     if (!res.ok) return;
     const data = await res.json();
-    const sessions = data.sessions || [];
+    archiveSessions = data.sessions || [];
 
-    selector.innerHTML = `<option value="latest">📅 Édition du jour</option>`;
-    sessions.forEach((s) => {
-      const opt = document.createElement("option");
-      opt.value = s.file;
-      opt.textContent = `📁 ${s.date} — ${s.titre}`;
-      selector.appendChild(opt);
+    selectors.forEach((selector) => {
+      selector.innerHTML = `<option value="latest">📅 Édition du jour</option>`;
+      archiveSessions.forEach((s) => {
+        const opt = document.createElement("option");
+        opt.value = s.file;
+        opt.textContent = `📁 ${s.date} — ${s.titre}`;
+        selector.appendChild(opt);
+      });
     });
   } catch (_) {}
 }
@@ -216,9 +248,25 @@ function recordCategoryStat(category, isCorrect) {
   saveProfile();
 }
 
+function buildMistakeId(item) {
+  const raw = `${item.question || ""}|${item.reponse || ""}`
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  let hash = 2166136261;
+  for (let i = 0; i < raw.length; i++) {
+    hash ^= raw.charCodeAt(i);
+    hash = Math.imul(hash, 16777619);
+  }
+  return `m_${(hash >>> 0).toString(36)}`;
+}
+
 function addToMistakeDeck(item) {
-  const id = item.question.slice(0, 60);
-  const exists = profile.mistakeDeck.some((m) => m.id === id);
+  const id = buildMistakeId(item);
+  const legacyId = (item.question || "").slice(0, 60);
+  const exists = profile.mistakeDeck.some((m) => m.id === id || m.id === legacyId);
   if (!exists) {
     profile.mistakeDeck.push({
       id,
@@ -405,6 +453,7 @@ async function loadQuiz(sourcePath, archiveMode) {
     }
 
     loadSavedStateForDate(quizData.date_generation);
+    reconcileCareerPoints();
     renderAll();
   } catch (err) {
     const banner = document.getElementById("error-banner");
@@ -440,6 +489,7 @@ function resetSession() {
   stopActiveBuzzer();
   state = { date: quizData.date_generation, m1: {}, m2: {}, m3: {} };
   saveState();
+  reconcileCareerPoints();
   renderAll();
 }
 
@@ -551,6 +601,7 @@ window.scoreM1 = (idx, isCorrect) => {
     addToMistakeDeck(quizData.neuf_points[idx]);
   }
   saveState();
+  reconcileCareerPoints();
   renderManche1();
 };
 
@@ -683,6 +734,7 @@ window.scoreM2 = (key, isCorrect, tIdx) => {
     addToMistakeDeck(questionObj);
   }
   saveState();
+  reconcileCareerPoints();
   renderManche2();
 };
 
@@ -879,6 +931,7 @@ window.scoreM3 = (idx, pts) => {
     });
   }
   saveState();
+  reconcileCareerPoints();
   renderManche3();
 };
 
@@ -901,19 +954,20 @@ function computeScores() {
   const answeredM2 = Object.values(state.m2).filter((v) => v.correct !== null && v.correct !== undefined).length;
   const answeredM3 = Object.values(state.m3).filter((v) => v.points !== null && v.points !== undefined).length;
   const completionPct = Math.round(((answeredM1 + answeredM2 + answeredM3) / Math.max(1, totalQuestions)) * 100);
-
-  if (quizData && quizData.date_generation) {
-    const d = quizData.date_generation;
-    const prevAwarded = profile.awardedByDate[d] || 0;
-    const diff = total - prevAwarded;
-    if (diff !== 0) {
-      profile.totalCareerPoints = Math.max(0, profile.totalCareerPoints + diff);
-      profile.awardedByDate[d] = total;
-      saveProfile();
-    }
-  }
-
   return { m1Score, m1Max, m2Score, m2Max, m3Score, m3Max, total, maxTotal, completionPct };
+}
+
+function reconcileCareerPoints() {
+  if (!quizData || !quizData.date_generation) return;
+  const { total } = computeScores();
+  const d = quizData.date_generation;
+  const prevAwarded = profile.awardedByDate[d] || 0;
+  const diff = total - prevAwarded;
+  if (diff !== 0) {
+    profile.totalCareerPoints = Math.max(0, profile.totalCareerPoints + diff);
+    profile.awardedByDate[d] = total;
+    saveProfile();
+  }
 }
 
 function updateScoreUI() {
@@ -975,6 +1029,46 @@ function renderBilan() {
         }).join("")}
       </div>`;
 
+  const historyEntries = Object.entries(profile.awardedByDate || {})
+    .filter(([, pts]) => typeof pts === "number" && pts >= 0)
+    .sort(([a], [b]) => a.localeCompare(b))
+    .slice(-14);
+
+  const historyChartHtml = historyEntries.length === 0
+    ? `<p class="text-xs text-slate-400">Joue au moins une édition pour suivre ta courbe de progression sur 14 jours.</p>`
+    : (() => {
+        const scores = historyEntries.map(([, pts]) => pts);
+        const avg = Math.round(scores.reduce((a, b) => a + b, 0) / scores.length);
+        const best = Math.max(...scores);
+        const scaleMax = Math.max(60, maxTotal, best);
+        return `
+          <div class="space-y-3">
+            <div class="flex flex-wrap items-center gap-3 text-xs text-slate-300">
+              <span class="bg-slate-950 border border-slate-800 px-2.5 py-1 rounded-lg">Éditions jouées : <strong class="text-white">${Object.keys(profile.awardedByDate).length}</strong></span>
+              <span class="bg-slate-950 border border-slate-800 px-2.5 py-1 rounded-lg">Moyenne (14j) : <strong class="text-amber-400">${avg} pts</strong></span>
+              <span class="bg-slate-950 border border-slate-800 px-2.5 py-1 rounded-lg">Record : <strong class="text-emerald-400">${best} pts</strong></span>
+            </div>
+            <div class="bg-slate-950/90 border border-slate-800 rounded-xl p-4">
+              <div class="flex items-end gap-1.5 sm:gap-2 h-28">
+                ${historyEntries.map(([dateStr, pts]) => {
+                  const pct = Math.max(4, Math.round((pts / scaleMax) * 100));
+                  const isCurrent = dateStr === quizData.date_generation;
+                  const barColor = isCurrent ? "bg-amber-400" : pts >= avg ? "bg-emerald-400/80" : "bg-blue-400/70";
+                  const shortDate = dateStr.slice(5).replace("-", "/");
+                  return `
+                    <div class="flex-1 flex flex-col items-center justify-end gap-1 h-full min-w-0" title="${escapeHtml(dateStr)} : ${pts} pts">
+                      <span class="text-[9px] font-bold text-slate-400 hidden sm:block">${pts}</span>
+                      <div class="w-full max-w-[28px] rounded-t-md ${barColor} transition-all" style="height: ${pct}%"></div>
+                      <span class="text-[9px] text-slate-500 truncate w-full text-center">${escapeHtml(shortDate)}</span>
+                    </div>
+                  `;
+                }).join("")}
+              </div>
+            </div>
+          </div>
+        `;
+      })();
+
   container.innerHTML = `
     <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-6">
       <div class="flex flex-wrap items-center justify-between gap-2 border-b border-slate-800 pb-4">
@@ -998,6 +1092,16 @@ function renderBilan() {
           <div class="text-xs uppercase tracking-wider text-slate-400 font-semibold">Face-à-face</div>
           <div class="text-xl font-bold text-white mt-1">${m3Score} / ${m3Max}</div>
         </div>
+      </div>
+
+      <div class="pt-2 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h3 class="text-base font-bold text-white">📈 Évolution des scores (14 dernières éditions jouées)</h3>
+          <button type="button" onclick="loadRandomArchive()" class="text-xs font-bold bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 px-3 py-1.5 rounded-lg transition">
+            🎲 Rejouer une archive aléatoire
+          </button>
+        </div>
+        ${historyChartHtml}
       </div>
 
       <div class="pt-2 space-y-3">
@@ -1124,7 +1228,8 @@ let worldConfig = {
   continent: "Tous",
   mode: "flag-to-country",
   input: "qcm",
-  length: "10"
+  length: "10",
+  unmasteredOnly: false
 };
 
 let worldSession = {
@@ -1162,6 +1267,14 @@ function updateWorldMasteryUI() {
   if (badge) {
     badge.textContent = `${worldMastered.size} / 195 maîtrisés`;
   }
+  const unmasteredEl = document.getElementById("world-unmastered-count");
+  if (unmasteredEl && worldCountries.length > 0) {
+    const scope = worldConfig.continent === "Tous"
+      ? worldCountries
+      : worldCountries.filter((c) => c.continent === worldConfig.continent);
+    const remaining = scope.filter((c) => !worldMastered.has(c.code)).length;
+    unmasteredEl.textContent = `(${remaining} restant${remaining > 1 ? "s" : ""})`;
+  }
 }
 
 async function ensureWorldDataLoaded() {
@@ -1169,6 +1282,7 @@ async function ensureWorldDataLoaded() {
 
   if (Array.isArray(window.WORLD_COUNTRIES) && window.WORLD_COUNTRIES.length > 0) {
     worldCountries = window.WORLD_COUNTRIES;
+    updateWorldMasteryUI();
     renderAtlasGrid();
     return;
   }
@@ -1177,6 +1291,7 @@ async function ensureWorldDataLoaded() {
     const res = await fetch(`data/world.json?t=${Date.now()}`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     worldCountries = await res.json();
+    updateWorldMasteryUI();
     renderAtlasGrid();
   } catch (err) {
     alert(`Impossible de charger la base des 195 pays (${err.message}).`);
@@ -1251,6 +1366,14 @@ function setupWorldModule() {
     });
   });
 
+  const unmasteredToggle = document.getElementById("world-unmastered-toggle");
+  if (unmasteredToggle) {
+    unmasteredToggle.addEventListener("change", (e) => {
+      worldConfig.unmasteredOnly = e.target.checked;
+      updateWorldConfigSummary();
+    });
+  }
+
   document.getElementById("world-start-btn").addEventListener("click", startWorldQuiz);
   document.getElementById("world-quit-btn").addEventListener("click", () => {
     document.getElementById("world-play-panel").classList.add("hidden");
@@ -1283,8 +1406,10 @@ function updateWorldConfigSummary() {
   };
   const inputLabel = worldConfig.input === "qcm" ? "QCM (4 choix)" : "Écriture libre";
   const lenLabel = worldConfig.length === "all" ? "Tout le continent" : `${worldConfig.length} questions`;
+  const filterLabel = worldConfig.unmasteredOnly ? " • Non maîtrisés" : "";
   document.getElementById("world-config-summary").textContent =
-    `Sélection : ${worldConfig.continent} • ${modeLabels[worldConfig.mode]} • ${inputLabel} • ${lenLabel}`;
+    `Sélection : ${worldConfig.continent} • ${modeLabels[worldConfig.mode]} • ${inputLabel} • ${lenLabel}${filterLabel}`;
+  updateWorldMasteryUI();
 }
 
 function shuffleArray(arr) {
@@ -1300,9 +1425,17 @@ async function startWorldQuiz() {
   await ensureWorldDataLoaded();
   if (worldCountries.length === 0) return;
 
-  const pool = worldConfig.continent === "Tous"
+  let pool = worldConfig.continent === "Tous"
     ? [...worldCountries]
     : worldCountries.filter((c) => c.continent === worldConfig.continent);
+
+  if (worldConfig.unmasteredOnly) {
+    pool = pool.filter((c) => !worldMastered.has(c.code));
+    if (pool.length === 0) {
+      alert(`Bravo ! Tous les pays de la zone « ${worldConfig.continent} » sont déjà maîtrisés.`);
+      return;
+    }
+  }
 
   const shuffled = shuffleArray(pool);
   const count = worldConfig.length === "all" ? shuffled.length : Math.min(Number(worldConfig.length), shuffled.length);
