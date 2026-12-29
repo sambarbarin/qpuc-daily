@@ -1,0 +1,326 @@
+{
+  "date_generation": "2026-12-29",
+  "titre_session": "Grande édition de fin d'année : des traités de Westphalie à la note parfaite de Montréal",
+  "neuf_points": [
+    {
+      "categorie": "Histoire",
+      "question": "Quelle paix, scellée en octobre 1648 par deux traités signés dans les villes de Münster et d'Osnabrück, met fin à la guerre de Trente Ans ?",
+      "reponse": "La paix de Westphalie",
+      "explication": "Conclue en 1648 entre l'Empire des Habsbourg, la France, la Suède et leurs alliés respectifs, la paix de Westphalie redessine la carte politique de l'Europe centrale. Elle consacre la souveraineté territoriale des États et marque la naissance de la diplomatie multilatérale moderne.",
+      "moyen_mnemotechnique": "Westphalie se termine en -ie comme diplomatie : c'est l'acte de naissance de la diplomatie européenne moderne en 1648."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel détroit, situé entre la Tasmanie et le continent australien, porte le nom d'un médecin et explorateur britannique de la fin du XVIIIe siècle ?",
+      "reponse": "Le détroit de Bass",
+      "explication": "Traversé par George Bass et Matthew Flinders en 1798-1799, ce bras de mer relie l'océan Indien à la mer de Tasman. Large d'environ 240 kilomètres à son point le plus étroit, il est réputé pour ses courants violents et ses nombreuses épaves.",
+      "moyen_mnemotechnique": "La Tasmanie est tout en « bas » de la carte de l'Australie, d'où le détroit de Bass."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel élément chimique de symbole W et de numéro atomique 74 possède le point de fusion le plus élevé de tous les métaux ?",
+      "reponse": "Le tungstène",
+      "explication": "Avec un point de fusion de 3 422 °C, le tungstène résiste à des chaleurs extrêmes, ce qui explique son usage historique dans les filaments d'ampoules à incandescence et dans les alliages industriels ou aérospatiaux. Son symbole W vient de son autre nom, le wolfram.",
+      "moyen_mnemotechnique": "Le W de wolfram rappelle le « W » d'une ampoule électrique au filament incandescent de tungstène."
+    },
+    {
+      "categorie": "Littérature",
+      "question": "Quel écrivain français, lauréat du prix Nobel de littérature en 1957, a écrit le roman « L'Étranger » et l'essai philosophique « Le Mythe de Sisyphe » ?",
+      "reponse": "Albert Camus",
+      "explication": "Né en Algérie en 1913 et mort en 1960, Albert Camus développe dans son cycle de l'absurde (« L'Étranger », « Le Mythe de Sisyphe », « Caligula ») puis dans son cycle de la révolte (« La Peste », « L'Homme révolté ») une pensée humaniste d'une grande rigueur morale.",
+      "moyen_mnemotechnique": "Camus, c'est l'auteur qui a « l'absurde » dans la plume et qui obtient le Nobel en 57, à seulement 44 ans."
+    },
+    {
+      "categorie": "Cinéma",
+      "question": "Quel cinéaste américain perfectionniste a réalisé « 2001, l'Odyssée de l'espace », « Orange mécanique » et « Shining » ?",
+      "reponse": "Stanley Kubrick",
+      "explication": "Installé en Angleterre dès les années 1960, Stanley Kubrick (1928-1999) a exploré presque tous les genres cinématographiques, du film de guerre (« Les Sentiers de la gloire », « Full Metal Jacket ») à la science-fiction et au film d'horreur, avec une maîtrise technique légendaire.",
+      "moyen_mnemotechnique": "Kubrick comme « cube » : des cadres géométriques d'une symétrie absolue dans tous ses films."
+    },
+    {
+      "categorie": "Musique",
+      "question": "Quel compositeur russe appartenant au Groupe des Cinq est l'auteur de la suite pour piano « Tableaux d'une exposition », plus tard orchestrée par Maurice Ravel ?",
+      "reponse": "Modeste Moussorgski",
+      "explication": "Composée en 1874 en hommage à son ami peintre et architecte Viktor Hartmann, cette œuvre relie dix pièces musicales inspirées de toiles et de dessins par un célèbre thème récurrent appelé « Promenade ». L'orchestration réalisée par Maurice Ravel en 1922 l'a rendue immensément populaire.",
+      "moyen_mnemotechnique": "Moussorgski se « promène » au musée : ses « Tableaux » sont reliés par le thème de la Promenade."
+    },
+    {
+      "categorie": "Arts",
+      "question": "Quel chef de file du romantisme pictural français a peint « La Liberté guidant le peuple » en 1830 et « La Mort de Sardanapale » en 1827 ?",
+      "reponse": "Eugène Delacroix",
+      "explication": "Eugène Delacroix (1798-1863) s'oppose au néoclassicisme rigide d'Ingres en privilégiant la puissance de la couleur, le mouvement et l'exaltation des passions. Sa toile « La Liberté guidant le peuple », inspirée de la révolution des Trois Glorieuses, est devenue une icône républicaine.",
+      "moyen_mnemotechnique": "Delacroix porte la « croix » du romantisme : couleur flamboyante et drapeau tricolore levé en 1830."
+    },
+    {
+      "categorie": "Mythologie",
+      "question": "Dans la mythologie grecque, quel fleuve des Enfers faisait tout oublier aux âmes des défunts qui buvaient de son eau ?",
+      "reponse": "Le Léthé",
+      "explication": "Le mot grec « lèthè » signifie littéralement « oubli ». Dans les croyances antiques, les morts devaient s'abreuver à ses eaux afin d'effacer tout souvenir de leur existence terrestre avant leur réincarnation ou leur séjour éternel aux Enfers.",
+      "moyen_mnemotechnique": "On retrouve la racine de Léthé dans « léthargie », l'état d'engourdissement et de perte de conscience."
+    },
+    {
+      "categorie": "Sport",
+      "question": "Quel athlète américain a remporté quatre médailles d'or aux Jeux olympiques de Berlin en 1936, sur 100 m, 200 m, relais 4 x 100 m et saut en longueur ?",
+      "reponse": "Jesse Owens",
+      "explication": "Fils de métayers et petit-fils d'esclaves, Jesse Owens marque l'histoire olympique en triomphant sous les yeux d'Adolf Hitler. Son duel fraternel au saut en longueur avec l'athlète allemand Luz Long demeure l'un des plus grands symboles d'esprit sportif.",
+      "moyen_mnemotechnique": "En 1936, Jesse Owens rafle les 4 médailles d'or : 100, 200, relais 4x100 et saut en longueur."
+    },
+    {
+      "categorie": "Sciences",
+      "question": "Quel os de l'oreille moyenne, articulé entre l'enclume et la fenêtre ovale, est le plus petit os du corps humain ?",
+      "reponse": "L'étrier",
+      "explication": "D'une longueur moyenne d'environ 3 millimètres et d'une masse de quelques milligrammes, l'étrier (ou stapes) fait partie de la chaîne des trois osselets avec le marteau et l'enclume. Il transmet les vibrations sonores du tympan vers l'oreille interne.",
+      "moyen_mnemotechnique": "L'oreille abrite l'atelier d'un cavalier forgeron : le marteau frappe sur l'enclume avant de monter à l'étrier."
+    },
+    {
+      "categorie": "Géographie",
+      "question": "Quel fleuve d'Europe centrale, le deuxième plus long du continent, a la particularité de traverser quatre capitales : Vienne, Bratislava, Budapest et Belgrade ?",
+      "reponse": "Le Danube",
+      "explication": "Prenant sa source dans la Forêt-Noire en Allemagne, le Danube parcourt environ 2 850 kilomètres avant de se jeter dans la mer Noire par un vaste delta situé principalement en Roumanie. Il traverse ou borde dix pays européens.",
+      "moyen_mnemotechnique": "Les 4 capitales du Danube commencent par V-B-B-B : Vienne, Bratislava, Budapest, Belgrade."
+    },
+    {
+      "categorie": "Histoire",
+      "question": "Quelle bataille de la guerre de Cent Ans, livrée le 26 août 1346 en Picardie, vit les archers anglais d'Édouard III écraser la chevalerie française de Philippe VI ?",
+      "reponse": "La bataille de Crécy",
+      "explication": "À Crécy-en-Ponthieu, la puissance des arcs longs gallois (longbows) et l'organisation défensive anglaise mettent en déroute les charges désordonnées des chevaliers français et les arbalétriers génois. Cette défaite ouvre à Édouard III la route du siège de Calais.",
+      "moyen_mnemotechnique": "Crécy en 1346, c'est le début de la série noire pour la chevalerie française (suivie de Poitiers en 1356 et d'Azincourt en 1415)."
+    }
+  ],
+  "quatre_a_la_suite": [
+    {
+      "titre": "Capitales d'Amérique du Sud",
+      "description": "Des grandes métropoles emblématiques aux capitales plus méconnues du continent sud-américain.",
+      "questions": [
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale fédérale du Brésil, inaugurée en avril 1960, a été dessinée par l'urbaniste Lúcio Costa avec des bâtiments signés Oscar Niemeyer ?",
+          "reponse": "Brasilia",
+          "explication": "Construite ex nihilo au cœur du plateau central pour remplacer Rio de Janeiro et rééquilibrer le développement du pays, Brasilia adopte un plan en forme d'avion ou d'oiseau aux ailes déployées. Elle est inscrite au patrimoine mondial de l'UNESCO depuis 1987.",
+          "moyen_mnemotechnique": "Brasilia commence comme Brésil et son plan vu du ciel forme un oiseau tourné vers l'intérieur du pays."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale sud-américaine, fondée en 1535 par le conquistador Francisco Pizarro sous le nom de « Ciudad de los Reyes », est située sur la côte Pacifique ?",
+          "reponse": "Lima",
+          "explication": "Capitale du Pérou fondée le jour de l'Épiphanie (d'où le surnom de « Cité des Rois »), Lima fut longtemps le centre névralgique de la vice-royauté espagnole en Amérique du Sud. Son centre historique conserve une remarquable architecture coloniale.",
+          "moyen_mnemotechnique": "Lima est située sur le fleuve Rímac, dont la déformation phonétique a donné le nom de la capitale péruvienne."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle capitale andine, perchée à environ 2 850 mètres d'altitude sur les pentes du volcan Pichincha, se trouve à seulement quelques kilomètres de la ligne de l'équateur ?",
+          "reponse": "Quito",
+          "explication": "Capitale de l'Équateur, Quito est la deuxième capitale nationale la plus haute du monde en termes de siège officiel après La Paz. Son centre colonial, remarquablement préservé, a figuré parmi les tout premiers sites classés par l'UNESCO en 1978.",
+          "moyen_mnemotechnique": "Quito ressemble à « équateur » : elle se dresse juste au sud de la ligne imaginaire."
+        },
+        {
+          "categorie": "Géographie",
+          "question": "Quelle est la capitale du Suriname, ancienne colonie néerlandaise située sur les rives du fleuve Suriname ?",
+          "reponse": "Paramaribo",
+          "explication": "Unique pays indépendant d'Amérique du Sud ayant le néerlandais pour langue officielle, le Suriname a pour capitale Paramaribo, dont le centre historique se distingue par ses bâtiments en bois aux façades coloniales blanches.",
+          "moyen_mnemotechnique": "Suriname se termine par -ame, Paramaribo commence par Para- : un duo de noms à consonance mélodique au nord-est du continent."
+        }
+      ]
+    },
+    {
+      "titre": "Les grands explorateurs",
+      "description": "Navigateurs et aventuriers qui ont repoussé les frontières connues du globe.",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur génois, financé par les Rois catholiques d'Espagne, atteint les îles des Caraïbes en octobre 1492 en cherchant une route occidentale vers les Indes ?",
+          "reponse": "Christophe Colomb",
+          "explication": "Parti de Palos de la Frontera avec la Pinta, la Niña et la Santa María, Christophe Colomb débarque le 12 octobre 1492 à San Salvador dans les Bahamas. Il effectue quatre voyages transatlantiques sans jamais admettre qu'il a découvert un nouveau continent.",
+          "moyen_mnemotechnique": "1492, Christophe Colomb : neuf lettres dans Christophe, et quatre voyages vers l'ouest."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais est le premier Européen à rallier les Indes par voie maritime en contournant l'Afrique, accostant à Calicut en mai 1498 ?",
+          "reponse": "Vasco de Gama",
+          "explication": "Appuyé sur la découverte du cap de Bonne-Espérance par Bartolomeu Dias en 1488, Vasco de Gama ouvre la route directe des épices vers l'océan Indien. Ce périple place le Portugal au cœur du commerce maritime mondial au XVIe siècle.",
+          "moyen_mnemotechnique": "Vasco de Gama ouvre la « gamme » des épices indiennes dès 1498."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel navigateur portugais au service de la couronne d'Espagne lance en 1519 l'expédition qui accomplira le premier tour du monde, achevé par Juan Sebastián Elcano en 1522 ?",
+          "reponse": "Fernand de Magellan",
+          "explication": "Magellan découvre en 1520 le passage reliant l'Atlantique au Pacifique au sud de l'Amérique du Sud, détroit qui porte aujourd'hui son nom. Il trouve la mort aux Philippines en avril 1521, mais son lieutenant Elcano ramène la caraque Victoria en Espagne.",
+          "moyen_mnemotechnique": "Magellan a baptisé l'océan « Pacifique » en raison de ses eaux calmes à la sortie du détroit."
+        },
+        {
+          "categorie": "Histoire",
+          "question": "Quel explorateur norvégien atteint le premier le pôle Sud le 14 décembre 1911, un mois avant son rival britannique Robert Falcon Scott ?",
+          "reponse": "Roald Amundsen",
+          "explication": "Déjà célèbre pour avoir franchi le premier le passage du Nord-Ouest entre 1903 et 1906, Roald Amundsen doit son triomphe antarctique à une préparation minutieuse, au recours aux chiens de traîneau et à l'usage de skis maîtrisés par son équipe.",
+          "moyen_mnemotechnique": "Amundsen commence par un A comme Antarctique, qu'il vainc le premier en 1911."
+        }
+      ]
+    },
+    {
+      "titre": "Pionniers des communications et du calcul",
+      "description": "Inventeurs et visionnaires qui ont transformé la transmission du savoir et de l'information.",
+      "questions": [
+        {
+          "categorie": "Histoire",
+          "question": "Quel artisan imprimeur allemand de Mayence met au point vers 1450 la typographie à caractères mobiles métalliques en Europe ?",
+          "reponse": "Johannes Gutenberg",
+          "explication": "Grâce à un alliage de plomb, d'étain et d'antimoine et à l'adaptation d'une presse à vis, Johannes Gutenberg imprime sa célèbre Bible à quarante-deux lignes vers 1455. Cette innovation accélère considérablement la diffusion des idées de la Renaissance.",
+          "moyen_mnemotechnique": "La « galaxie Gutenberg » désigne l'ère de l'imprimé ouverte au milieu du XVe siècle."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel inventeur d'origine écossaise dépose en février 1876 le célèbre brevet américain du téléphone électrique ?",
+          "reponse": "Alexander Graham Bell",
+          "explication": "Professeur pour sourds et passionné d'acoustique, Alexander Graham Bell dépose son brevet quelques heures avant son concurrent Elisha Gray. Le succès commercial de la Bell Telephone Company fera de l'appareil un objet du quotidien en quelques décennies.",
+          "moyen_mnemotechnique": "« Bell » signifie « cloche » en anglais, comme la sonnerie du tout premier téléphone."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quel physicien et ingénieur italien réalise en décembre 1901 la première transmission radio transatlantique et reçoit le prix Nobel de physique en 1909 ?",
+          "reponse": "Guglielmo Marconi",
+          "explication": "S'appuyant sur les travaux de Heinrich Hertz sur les ondes électromagnétiques, Marconi développe la télégraphie sans fil (TSF). Le 12 décembre 1901, il capte à Terre-Neuve le signal en morse de la lettre « S » émis depuis les Cornouailles anglaises.",
+          "moyen_mnemotechnique": "Marconi a « marqué » l'océan Atlantique en y envoyant le premier signal sans fil en 1901."
+        },
+        {
+          "categorie": "Sciences",
+          "question": "Quelle mathématicienne britannique du XIXe siècle, fille du poète Lord Byron, a écrit le premier algorithme destiné à être exécuté par la machine analytique de Charles Babbage ?",
+          "reponse": "Ada Lovelace",
+          "explication": "En 1843, dans ses notes traduisant un article sur la machine analytique de Babbage, Ada Lovelace détaille un procédé permettant de calculer les nombres de Bernoulli. Elle pressent déjà que ces machines pourront manipuler bien plus que des chiffres, notamment de la musique.",
+          "moyen_mnemotechnique": "Le langage informatique « Ada », créé à la fin des années 1970, a été nommé en son honneur."
+        }
+      ]
+    },
+    {
+      "titre": "Maîtres de l'impressionnisme et du postimpressionnisme",
+      "description": "Peintres majeurs qui ont révolutionné la lumière, la touche et la couleur à la fin du XIXe siècle.",
+      "questions": [
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre français réalise en 1872 le tableau « Impression, soleil levant », dont le titre donnera son nom au mouvement impressionniste ?",
+          "reponse": "Claude Monet",
+          "explication": "Représentant le port du Havre dans la brume matinale, la toile est exposée chez le photographe Nadar en 1874. Un critique railleur, Louis Leroy, reprend le terme d'« impressionnistes » pour se moquer du groupe, sans imaginer qu'il entrerait dans l'histoire de l'art.",
+          "moyen_mnemotechnique": "Monet peint les « moments » fugaces de lumière : une seule lettre distingue Monet de Manet, et c'est le O comme « soleil »."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre et sculpteur français, célèbre pour ses scènes de danseuses de l'Opéra de Paris, est l'auteur de « La Petite Danseuse de quatorze ans » ?",
+          "reponse": "Edgar Degas",
+          "explication": "Proche des impressionnistes sans jamais s'adonner vraiment au plein air, Edgar Degas privilégie les intérieurs, les coulisses de théâtre, les cafés-concerts et les champs de courses. Il excelle dans l'art du pastel et la saisie des cadrages inspirés par la photographie.",
+          "moyen_mnemotechnique": "Degas rime avec « opéra » et « dégagé », un pas classique de danse."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre provençal, auteur de dizaines de vues de la montagne Sainte-Victoire, est souvent qualifié de père de l'art moderne et de précurseur du cubisme ?",
+          "reponse": "Paul Cézanne",
+          "explication": "Retiré près d'Aix-en-Provence, Paul Cézanne cherche à « traiter la nature par le cylindre, la sphère, le cône ». Ses recherches sur la géométrie des volumes et la multiplication des points de vue inspirent directement Georges Braque et les premiers cubistes.",
+          "moyen_mnemotechnique": "Cézanne voulait refaire Poussin sur nature : sa montagne fétiche est Sainte-Victoire près d'Aix."
+        },
+        {
+          "categorie": "Arts",
+          "question": "Quel peintre néo-impressionniste français invente la technique scientifique du pointillisme et signe la toile monumentale « Un dimanche après-midi à l'Île de la Grande Jatte » ?",
+          "reponse": "Georges Seurat",
+          "explication": "Mort prématurément à trente et un ans en 1891, Georges Seurat applique les théories optiques de Michel-Eugène Chevreul sur le contraste simultané des couleurs. Il juxtapose de minuscules touches pures que l'œil du spectateur mélange naturellement à distance.",
+          "moyen_mnemotechnique": "Seurat « sature » la toile de points de couleur pure : c'est le maître du pointillisme."
+        }
+      ]
+    }
+  ],
+  "face_a_face": [
+    {
+      "categorie": "Littérature",
+      "indices": [
+        "Écrite pendant la Seconde Guerre mondiale à New York, cette œuvre est publiée pour la première fois en 1943 aux États-Unis, à la fois en français et en anglais, avant sa parution en France en 1946.",
+        "Son narrateur, un aviateur contraint à un atterrissage forcé dans le Sahara, y dialogue avec un visiteur venu de l'astéroïde B 612 qui possède une rose et trois volcans.",
+        "Célèbre pour ses aquarelles dessinées par l'auteur lui-même, notamment un serpent boa ayant avalé un éléphant, ce conte philosophique affirme que « l'essentiel est invisible pour les yeux ».",
+        "Traduit dans des centaines de langues et dialectes, c'est l'ouvrage le plus célèbre d'Antoine de Saint-Exupéry."
+      ],
+      "reponse": "Le Petit Prince",
+      "explication": "Paru en avril 1943 aux éditions Reynal & Hitchcock, « Le Petit Prince » est à la fois un conte pour enfants et une méditation poignante sur l'amitié, la responsabilité et la solitude des adultes. Antoine de Saint-Exupéry y transpose sa propre expérience d'aviateur, notamment son accident dans le désert libyen en 1935.",
+      "moyen_mnemotechnique": "Astéroïde B 612, un mouton dessiné dans une caisse et une rose capricieuse : les trois emblèmes de l'œuvre."
+    },
+    {
+      "categorie": "Histoire",
+      "indices": [
+        "Fils de Celtillos, un notable exécuté pour avoir tenté de restaurer la royauté, ce jeune noble arverne est d'abord chassé de Gergovie par son oncle Gobannitio avant de prendre le pouvoir en 52 avant notre ère.",
+        "Appliquant une stratégie de la terre brûlée, il remporte un succès majeur en défendant sa place forte d'Auvergne face aux légions romaines, avant d'être encerclé sur le plateau du Mont-Auxois.",
+        "Emprisonné à Rome durant près de six ans dans la prison Mamertine, il est exhibé lors du triomphe de son vainqueur en 46 avant notre ère puis exécuté.",
+        "Chef de la coalition gauloise qui rendit les armes à Alésia, il est la figure emblématique de la résistance face aux conquêtes de Jules César."
+      ],
+      "reponse": "Vercingétorix",
+      "explication": "Le nom de ce chef arverne signifie vraisemblablement « grand roi des guerriers ». Vainqueur devant Gergovie au printemps 52 avant notre ère, il est finalement contraint à la reddition à Alésia face aux fortifications romaines doubles. Sa figure est redécouverte et magnifiée en France au XIXe siècle sous le Second Empire.",
+      "moyen_mnemotechnique": "Gergovie c'est la victoire, Alésia c'est la défaite : l'année charnière est -52, date facile à retenir comme les 52 semaines de l'année."
+    },
+    {
+      "categorie": "Sciences",
+      "indices": [
+        "Unique planète du Système solaire dont la densité moyenne, inférieure à 0,7 gramme par centimètre cube, est moindre que celle de l'eau liquide.",
+        "Son pôle Nord abrite un immense courant-jet persistant prenant la forme remarquable d'un hexagone, photographié en détail par la sonde Cassini.",
+        "Deuxième plus grande planète autour du Soleil, cette géante gazeuse compte plus d'une centaine de lunes connues, dont Encelade et sa lune géante à atmosphère dense.",
+        "Sixième planète du Système solaire, elle doit sa célébrité à son spectaculaire système d'anneaux composés principalement de glace et de roches."
+      ],
+      "reponse": "Saturne",
+      "explication": "Observés pour la première fois par Galilée en 1610 mais identifiés comme un système d'anneaux par Christiaan Huygens en 1655, les anneaux de Saturne s'étendent sur près de 282 000 kilomètres de diamètre pour une épaisseur souvent inférieure à quelques dizaines de mètres. La mission Cassini-Huygens a étudié la planète de 2004 à 2017.",
+      "moyen_mnemotechnique": "Saturne flotte sur l'eau (densité 0,69) et porte un hexagone au pôle Nord comme la forme de la France."
+    },
+    {
+      "categorie": "Géographie",
+      "indices": [
+        "Composé de plus de quatorze mille îles selon un recomptage officiel publié en 2023, cet archipel est traversé par la ceinture de feu du Pacifique et compte plus de cent volcans actifs.",
+        "Les quatre îles principales de cet État insulaire d'Asie de l'Est sont Honshu, Hokkaido, Kyushu et Shikoku.",
+        "Berceau du shintoïsme, du théâtre kabuki et de l'art du pliage appelé origami, ce pays est dominé par la silhouette symétrique du mont Fuji.",
+        "Surnommé le « pays du Soleil-Levant », cette monarchie constitutionnelle a pour capitale une gigantesque métropole de la baie du Kanto."
+      ],
+      "reponse": "Le Japon",
+      "explication": "Situé à l'extrême est du continent asiatique, le Japon est l'une des principales puissances économiques et technologiques mondiales. Son nom local, Nihon ou Nippon, signifie littéralement « origine du soleil », rappelant sa position orientale vue depuis la Chine ancienne.",
+      "moyen_mnemotechnique": "Du nord au sud, les 4 grandes îles se mémorisent par Ho-Ho-Shi-Kyu : Hokkaido, Honshu, Shikoku, Kyushu."
+    },
+    {
+      "categorie": "Musique",
+      "indices": [
+        "Né à Bonn en décembre 1770, il s'installe définitivement à Vienne en 1792, où il étudie notamment le contrepoint auprès d'Antonio Salieri et brièvement auprès de Joseph Haydn.",
+        "En 1802, bouleversé par l'aggravation inexorable de son handicap auditif, il rédige une lettre émouvante restée célèbre sous le nom de « Testament de Heiligenstadt ».",
+        "Il dédie initialement sa Troisième Symphonie à Napoléon Bonaparte avant d'effacer avec colère le nom du général lorsque celui-ci se proclame empereur.",
+        "Compositeur allemand génial devenu sourd, il est l'auteur du célèbre motif de la Cinquième Symphonie et de l'« Hymne à la joie » concluant la Neuvième."
+      ],
+      "reponse": "Ludwig van Beethoven",
+      "explication": "Charpente majeure reliant le classicisme viennois au romantisme musical, Beethoven (1770-1827) a révolutionné la symphonie, la sonate pour piano et le quatuor à cordes. Malgré une surdité devenue totale dans la dernière décennie de sa vie, il compose alors ses œuvres les plus audacieuses, dont la « Missa Solemnis » et la « Neuvième Symphonie ».",
+      "moyen_mnemotechnique": "Les 4 notes de la Cinquième Symphonie (trois brèves, une longue) forment la lettre « V » en morse : V comme la Vème symphonie et comme Vienne."
+    },
+    {
+      "categorie": "Arts",
+      "indices": [
+        "Entrepris en 1882 par l'architecte diocésain Francisco de Paula del Villar dans un style néogothique, ce chantier est repris dès l'année suivante par un jeune maître catalan qui en transforme radicalement les plans.",
+        "Son concepteur s'inspire de la géométrie naturelle, recourant notamment aux voûtes hyperboloïdes et aux piliers arborescents, et y vit ses dernières années comme un ascète avant d'être renversé par un tramway en 1926.",
+        "Consacrée basilique mineure en 2010 par le pape Benoît XVI, elle comporte trois grandes façades dédiées à la Nativité, à la Passion et à la Gloire.",
+        "Édifice emblématique de Barcelone demeuré longtemps inachevé, c'est l'œuvre la plus célèbre d'Antoni Gaudí."
+      ],
+      "reponse": "La Sagrada Família",
+      "explication": "Chef-d'œuvre du modernisme catalan, la basilique expiatoire de la Sagrada Família combine des références gothiques et Art nouveau avec une ingénierie biomimétique d'avant-garde. La partie édifiée du vivant d'Antoni Gaudí, dont la façade de la Nativité et la crypte, est classée au patrimoine mondial de l'UNESCO depuis 1984.",
+      "moyen_mnemotechnique": "Les 3 façades racontent la vie du Christ dans l'ordre : Nativité, Passion, Gloire."
+    },
+    {
+      "categorie": "Cinéma",
+      "indices": [
+        "À seulement vingt-trois ans, il provoque une vague d'émoi aux États-Unis lors de la veille de la Toussaint 1938 avec l'adaptation radiophonique réaliste de « La Guerre des mondes » au sein du Mercury Theatre.",
+        "Il adapte William Shakespeare à plusieurs reprises pour le grand écran, livrant des versions personnelles de « Macbeth », d'« Othello » et de « Falstaff », et tient le rôle de Harry Lime dans « Le Troisième Homme » de Carol Reed.",
+        "Sa maîtrise innovante de la profondeur de champ et des contre-plongées marque durablement l'esthétique du septième art dès son tout premier long métrage sorti en 1941.",
+        "Acteur et réalisateur américain prodige, il reste à jamais associé à l'énigme du mot « Rosebud » dans son chef-d'œuvre « Citizen Kane »."
+      ],
+      "reponse": "Orson Welles",
+      "explication": "Homme de théâtre, de radio et de cinéma à la personnalité hors norme, Orson Welles (1915-1985) signe à vingt-cinq ans « Citizen Kane », régulièrement cité comme l'un des plus grands films de l'histoire. Malgré des démêlés constants avec les studios hollywoodiens, il laisse une filmographie visionnaire incluant « La Splendeur des Amberson » et « La Soif du mal ».",
+      "moyen_mnemotechnique": "Orson Welles, ce sont les deux coups de tonnerre de jeunesse : 1938 la radio avec « La Guerre des mondes », 1941 le cinéma avec « Citizen Kane »."
+    },
+    {
+      "categorie": "Sport",
+      "indices": [
+        "Repérée dès l'âge de six ans par l'entraîneur Béla Károlyi dans la ville roumaine d'Onești, elle s'illustre d'abord aux championnats d'Europe de Skien en 1975 en remportant quatre médailles d'or.",
+        "Lors du concours par équipes des Jeux olympiques de 1976, le tableau d'affichage électronique de la marque Omega, incapable d'inscrire deux chiffres avant la virgule, affiche un énigmatique « 1.00 » après son passage aux barres asymétriques.",
+        "Elle décroche au total sept notes parfaites lors de l'édition montréalaise de 1976 avant d'ajouter deux nouvelles médailles d'or olympiques à son palmarès à Moscou en 1980.",
+        "Gymnaste roumaine devenue une légende mondiale à l'âge de quatorze ans, elle est la première à avoir obtenu la note maximale de 10 sur 10 aux Jeux olympiques."
+      ],
+      "reponse": "Nadia Comăneci",
+      "explication": "Le 18 juillet 1976, au Forum de Montréal, Nadia Comăneci réalise un exercice parfait aux barres asymétriques et bouleverse l'histoire de la gymnastique artistique. Le constructeur du tableau d'affichage n'ayant pas prévu la note 10,00, le score s'affiche comme « 1.00 » sous les applaudissements stupéfaits du public.",
+      "moyen_mnemotechnique": "10 sur 10, affiché 1.00 à Montréal en 1976 : c'est la légende éternelle de Nadia Comăneci."
+    }
+  ]
+}
