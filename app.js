@@ -183,11 +183,20 @@ function updateProfileUI() {
   if (rankBadge) rankBadge.textContent = `${rank} • ${profile.totalCareerPoints} pts`;
 }
 
+function getLocalDateKey(dateObj = new Date()) {
+  const y = dateObj.getFullYear();
+  const m = String(dateObj.getMonth() + 1).padStart(2, "0");
+  const d = String(dateObj.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
 function recordActivityForStreak() {
-  const today = new Date().toISOString().slice(0, 10);
+  const today = getLocalDateKey();
   if (profile.lastActiveDate === today) return;
 
-  const yesterday = new Date(Date.now() - 86400000).toISOString().slice(0, 10);
+  const yDate = new Date();
+  yDate.setDate(yDate.getDate() - 1);
+  const yesterday = getLocalDateKey(yDate);
   if (profile.lastActiveDate === yesterday) {
     profile.streak += 1;
   } else {
@@ -344,6 +353,13 @@ function setupKeyboardShortcuts() {
       buzzM3(activeBuzzer.idx);
     }
   });
+
+  document.addEventListener("click", (e) => {
+    const digBtn = e.target.closest("[data-dig-topic]");
+    if (digBtn) {
+      window.digDeeper(digBtn.dataset.digTopic);
+    }
+  });
 }
 
 window.digDeeper = (topic) => {
@@ -376,6 +392,12 @@ async function loadQuiz(sourcePath, archiveMode) {
     const res = await fetch(`${sourcePath}?t=${Date.now()}`);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     quizData = await res.json();
+
+    const banner = document.getElementById("error-banner");
+    if (banner) {
+      banner.textContent = "";
+      banner.classList.add("hidden");
+    }
 
     const metaEl = document.getElementById("session-meta");
     if (metaEl) {
@@ -445,11 +467,10 @@ function renderMnemoAndDig(item) {
        </div>`
     : "";
 
-  const cleanTopic = escapeHtml(item.reponse).replace(/'/g, "\\'");
   return `
     ${mnemoHtml}
     <div class="pt-1">
-      <button onclick="digDeeper('${cleanTopic}')" class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 underline underline-offset-4">
+      <button type="button" data-dig-topic="${escapeHtml(item.reponse)}" class="text-xs font-semibold text-indigo-400 hover:text-indigo-300 underline underline-offset-4">
         ✦ Approfondir « ${escapeHtml(item.reponse)} » en entraînement ciblé →
       </button>
     </div>
@@ -876,9 +897,9 @@ function computeScores() {
   const m3Score = Object.values(state.m3).reduce((acc, v) => acc + (v.points || 0), 0);
   const total = m1Score + m2Score + m3Score;
 
-  const answeredM1 = Object.values(state.m1).filter((v) => v.correct !== null).length;
-  const answeredM2 = Object.values(state.m2).filter((v) => v.correct !== null).length;
-  const answeredM3 = Object.values(state.m3).filter((v) => v.points !== null).length;
+  const answeredM1 = Object.values(state.m1).filter((v) => v.correct !== null && v.correct !== undefined).length;
+  const answeredM2 = Object.values(state.m2).filter((v) => v.correct !== null && v.correct !== undefined).length;
+  const answeredM3 = Object.values(state.m3).filter((v) => v.points !== null && v.points !== undefined).length;
   const completionPct = Math.round(((answeredM1 + answeredM2 + answeredM3) / Math.max(1, totalQuestions)) * 100);
 
   if (quizData && quizData.date_generation) {

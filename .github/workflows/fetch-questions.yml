@@ -4,13 +4,29 @@ on:
   schedule:
     - cron: '6 7 * * *'
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Régénérer même si l'édition du jour existe déjà"
+        type: boolean
+        required: false
+        default: false
+      date:
+        description: "Date cible YYYY-MM-DD (laisser vide pour aujourd'hui)"
+        type: string
+        required: false
+        default: ''
 
 permissions:
   contents: write
 
+concurrency:
+  group: fetch-questions
+  cancel-in-progress: false
+
 jobs:
   fetch-questions:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout du dépôt
         uses: actions/checkout@v4
@@ -21,24 +37,38 @@ jobs:
           python-version: '3.12'
 
       - name: Installation des dépendances
-        run: |
-          pip install --upgrade pip
-          pip install google-genai pydantic
+        run: pip install --quiet google-genai pydantic
 
       - name: Appel API Gemini & Archivage
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          INPUT_FORCE: ${{ inputs.force }}
+          INPUT_DATE: ${{ inputs.date }}
         run: |
-          python scripts/generate_quiz.py
+          args=()
+          if [ "$INPUT_FORCE" = "true" ]; then
+            args+=(--force)
+          fi
+          if [ -n "$INPUT_DATE" ]; then
+            args+=(--date "$INPUT_DATE")
+          fi
+          python scripts/generate_quiz.py "${args[@]}"
 
       - name: Commit des nouvelles questions et archives
+        env:
+          INPUT_DATE: ${{ inputs.date }}
         run: |
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add data/
           if git diff --staged --quiet; then
             echo "Aucune modification."
-          else
-            git commit -m "chore(data): édition et archive du $(date +'%Y-%m-%d')"
-            git push
+            exit 0
           fi
+          quiz_date="$INPUT_DATE"
+          if [ -z "$quiz_date" ]; then
+            quiz_date=$(python -c "import json; print(json.load(open('data/questions.json', encoding='utf-8')).get('date_generation', ''))")
+          fi
+          git commit -m "chore(data): édition et archive du ${quiz_date}"
+          git pull --rebase --autostash origin main
+          git push

@@ -6,11 +6,11 @@ Application web interactive d'entraînement inspirée de l'émission **Questions
 
 ## ✨ Fonctionnalités principales
 
-### 1. Les 3 manches officielles (45 points au total)
+### 1. Les 3 manches officielles (60 points au total)
 Chaque édition quotidienne (générée automatiquement et archivée) reproduit le déroulé complet d'une émission :
-* **Manche 1 — Le « Neuf points gagnants » (9 pts)** : 9 questions directes de rapidité à 1 point avec explication détaillée et astuce mnémotechnique.
+* **Manche 1 — Le « Neuf points gagnants » (12 pts)** : 12 questions directes de rapidité à 1 point avec explication détaillée et astuce mnémotechnique.
 * **Manche 2 — Le « Quatre à la suite » (16 pts)** : 4 thèmes au choix de 4 questions chacun. Un compteur visuel suit tes séries consécutives (avec célébration sonore et confettis sur un 4/4).
-* **Manche 3 — Le « Face-à-face » Mode Buzzer (20 pts)** : 5 énigmes à 4 indices dégressifs (4, 3, 2, puis 1 point). Lance le défilement automatique (6 secondes par indice) et déclenche le buzzer à la souris ou avec la barre `Espace`.
+* **Manche 3 — Le « Face-à-face » Mode Buzzer (32 pts)** : 8 énigmes à 4 indices dégressifs (4, 3, 2, puis 1 point). Lance le défilement automatique (6 secondes par indice) et déclenche le buzzer à la souris ou avec la barre `Espace`.
 
 ### 2. Bilan analytique & Archives
 * **Historique des éditions** : Sélecteur permettant de rejouer n'importe quelle édition précédente, avec sauvegarde indépendante de la progression par date.
