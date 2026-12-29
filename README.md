@@ -1,5 +1,8 @@
 # 🏆 Studio QPUC — Entraînement Quotidien à la Culture Générale
 
+[![Génération des questions (Gemini)](https://github.com/sambarbarin/qpuc-daily/actions/workflows/fetch-questions.yml/badge.svg)](https://github.com/sambarbarin/qpuc-daily/actions/workflows/fetch-questions.yml)
+[![Déploiement GitHub Pages](https://github.com/sambarbarin/qpuc-daily/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/sambarbarin/qpuc-daily/actions/workflows/deploy-pages.yml)
+
 Application web interactive d'entraînement inspirée de l'émission **Questions pour un champion**, enrichie d'un module dédié à la **géographie mondiale (195 États souverains)** et d'un **générateur de sessions thématiques par IA**.
 
 ---
@@ -39,14 +42,43 @@ Un espace entièrement indépendant du mode QPUC regroupant les **195 États sou
 
 ---
 
+## ⚙️ Pipelines & Statut en direct
+
+| Pipeline | Déclenchement | Rôle | Statut |
+| :--- | :--- | :--- | :--- |
+| **1. Génération des questions (Gemini)** | Cron quotidien `07:06 UTC` (`6 7 * * *`) ou manuel (`force`, `date`) | Génère l'édition du jour (36 entrées), valide la structure, bloque les doublons et fuites d'indices, archive dans `data/archives/` et met à jour `data/index.json` | [![Génération](https://github.com/sambarbarin/qpuc-daily/actions/workflows/fetch-questions.yml/badge.svg)](https://github.com/sambarbarin/qpuc-daily/actions/workflows/fetch-questions.yml) |
+| **2. Déploiement GitHub Pages** | Après succès du workflow 1, push sur `main` ou manuel | Construit et déploie le site statique (`index.html`, `app.js`, `data/`) sur GitHub Pages | [![Déploiement](https://github.com/sambarbarin/qpuc-daily/actions/workflows/deploy-pages.yml/badge.svg)](https://github.com/sambarbarin/qpuc-daily/actions/workflows/deploy-pages.yml) |
+
+> Les badges ci-dessus reflètent automatiquement l'état de la dernière exécution sur GitHub Actions. Pour rattraper ou régénérer une date, lance le workflow **1. Génération des questions (Gemini)** manuellement avec les paramètres optionnels `date` (`YYYY-MM-DD`) et `force` (`true`/`false`).
+
+---
+
+## 🛠️ Technologies utilisées
+
+| Couche | Technologies |
+| :--- | :--- |
+| **Frontend** | HTML5, JavaScript (Vanilla ES6+), [Tailwind CSS](https://tailwindcss.com/) (CDN), Google Fonts (*Plus Jakarta Sans*), `canvas-confetti`, Web Audio API |
+| **Stockage client** | `localStorage` (progression par date, série, grades, carnet d'erreurs, pays maîtrisés, clé API locale) & `sessionStorage` (cache des modèles) |
+| **Module Monde** | Données statiques JSON (`data/world.json`, 195 États), distance de Levenshtein (correction tolérante), drapeaux via [FlagCDN](https://flagcdn.com/) |
+| **Script de génération** | Python 3.12, SDK `google-genai` (API Google Gemini + `response_schema`), Pydantic, `zoneinfo` (`Europe/Paris`) |
+| **IA côté client (BYOK)** | API REST Google Gemini (`v1beta`) avec *Google Search grounding* optionnel |
+| **Données & CI/CD** | JSON versionné dans Git (`data/archives/`), GitHub Actions, GitHub Pages |
+
+---
+
 ## 🗂️ Structure du projet
 
 ```text
-├── index.html                    # Interface principale & navigation responsive
-├── app.js                        # Logique des manches, buzzer, carnet, quiz Monde & API Gemini
+├── index.html                      # Interface principale & navigation responsive
+├── app.js                          # Logique des manches, buzzer, carnet, quiz Monde & API Gemini
+├── scripts/
+│   └── generate_quiz.py            # Génération quotidienne, anti-doublons, contrôle des fuites & archivage
 ├── data/
-│   ├── questions.json            # Édition QPUC du jour
-│   ├── index.json                # Index des éditions archivées
-│   └── world.json                # Base statique des 195 États souverains (drapeaux, capitales, continents)
+│   ├── questions.json              # Édition QPUC du jour
+│   ├── index.json                  # Index des éditions archivées (jusqu'à 120 sessions)
+│   ├── archives/                   # Archives datées YYYY-MM-DD.json
+│   └── world.json                  # Base statique des 195 États souverains (drapeaux, capitales, continents)
 └── .github/workflows/
-    └── deploy-pages.yml          # Pipeline CI/CD de déploiement sur GitHub Pages
+    ├── fetch-questions.yml         # Pipeline 1 : génération quotidienne via Gemini & commit des données
+    └── deploy-pages.yml            # Pipeline 2 : build & déploiement sur GitHub Pages
+```
